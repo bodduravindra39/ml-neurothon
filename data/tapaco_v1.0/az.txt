@@ -1,0 +1,624 @@
+0	3392725	Otuz yaşım var.		
+0	4100977	Mən acam!		
+0	4314789	Mənim otuz yaşım var.		
+56	3303847	Mən şagirdəm.		
+56	4174536	Mən iş axtarıram.		
+56	4339181	Mən bu kitabı oxuyuram.		
+56	4343078	Mən bu kitabı oxumuşam.		
+56	5933520	Mən universitetdə oxuyuram.		
+183	3990128	Bu qapıları açın!		
+183	4512416	Qapını aç!		
+183	4512417	Qapını açın!		
+312	4337019	Sizin şərabınız var.		
+312	4337020	Sənin şərabın var.		
+336	3989176	O gənc idi.		
+336	3997731	O cavandır.		
+447	3989071	O səni istəyir.		
+447	3989072	O sizi istəyir.		
+537	4314721	Bayırda qar yağır.		
+537	4337065	Şıdırğı yağış yağır.		
+563	2705357	Bu fabrikada işlədim.		
+563	2705370	Bu fabrikada işləyirdim.		
+563	4337026	Mən bu fabrikdə işləmişəm.		
+598	4407401	Onun uzun burnu var.		
+598	4407404	Sənin yekə burnun var.		
+599	4336745	Körpə hələ yatır.		
+599	4336746	Körpə yatır.		
+771	2715185	İki oğlum var.		
+771	3990467	Mənim iki uşağım var.		
+771	4101000	Bizim iki uşağımız var.		
+824	3997693	O öskürdü.		
+824	4407393	Burnum axır.		
+906	2634884	Mən həkim dəyiləm.		
+906	2920520	Həkim deyiləm.		
+1047	3997766	Sən artıq unutmusan.		
+1047	3997767	Siz artıq unutmusunuz.		
+1301	2864477	Bir dil heç vaxt kifayət deyil.		
+1301	4801009	Bir dil kifayət deyil.		
+1480	3664203	Dənizdə adalar var.		
+1480	3664204	Dənizdə adalar yerləşir.		
+1483	4405004	Bu kitabı oxuyun!		
+1483	4405006	Oxu bu kitabı!		
+1498	5366724	Sən niyə Yaponiyaya gəldin?		
+1498	5366726	Sən nə üçün Yaponiyaya gəldin?		
+1498	5366731	Niyə Yaponiyaya gəldin?		
+1767	3304256	İşimə nifrət edirəm.		
+1767	3702659	Öyrənməyə nifrət edirəm.		
+1786	4174306	Çəkirsən?		
+1786	4174307	Siqaret çəkirsiniz?		
+1856	2423300	Nə vaxt gələcəksən?		
+1856	2887954	Hansıyla başlayım?		
+1856	3989935	Siz nə vaxt qayıtdınız?		
+1856	3989936	Sən nə vaxt qayıtdın?		
+1856	3990949	O nə vaxt evə gedəcək?		
+1856	4036462	Evə nə vaxt gedirsən?		
+1916	3305119	Şansımı sınayacağam.		
+1916	4339194	Mən əlimdən gələni edəcəm.		
+1988	4337091	Ağlayırsan?		
+1988	4337092	Ağlayırsınız?		
+1997	2768833	Mən utancaq dəyiləm.		
+1997	4407343	Mən qorxmuram.		
+2143	2681096	Qəhvə içərsən?		
+2143	3674799	Çay içərsinizmi?		
+2143	5344047	Kofe içirsiniz?		
+2143	5344048	Kofe istəyirsiniz?		
+2143	5344051	Mən kofe istəyirəm.		
+2248	2676409	Bir alma yeyirəm.		
+2248	4090160	Onlar alma yeyirlər.		
+2248	4090161	Biz alma yeyirik.		
+2248	4090170	Almanı mən yedim.		
+2248	4090176	Mən alma yeyirəm.		
+2248	4090187	O bir dənə alma yedi.		
+2248	4090197	Almanı o yedi.		
+2248	4090253	Banan yeyirəm.		
+2248	7463584	Mən xiyar yeyirəm.		
+2286	3304267	Gecə oldu.		
+2286	4422265	Hava qaralır.		
+2343	3702770	Gəlməyəcəyəm.		
+2343	3702771	Mən gəlməyəcəyəm.		
+2395	4279703	İnəklər bizə süd verirlər.		
+2395	4418994	İnəklər bizi südlə təmin edirlər.		
+2395	4418999	İnək bizi südlə təmin edir.		
+2654	2144297	Tualetlər harada?	774	
+2654	4321366	Tualet haradadır?		
+2717	3989098	O mənim ən kiçik qardaşımdır.		
+2717	4100989	Bu mənim qardaşımdır.		
+2949	4339102	Subayam.		
+2949	4340698	Evli deyiləm.		
+2962	4407530	O müəllimədir.		
+2962	4419553	O, həkimdir.		
+2962	5415715	O, müəllimdir.		
+3018	4407548	Maşının var?		
+3018	4407549	Maşınınız var?		
+3087	3307084	Quşlar cəh-cəh vurdu.		
+3087	4170676	Quşlar oxuyurlar.		
+3087	4170683	Quşlar oxudular.		
+3088	4170675	Quşlar uçurlar.		
+3088	5342257	Quş uçur		
+3094	4409404	Quşun qanadları olur.		
+3094	4409409	Quşların qanadları olur.		
+3094	4409411	Quşların qanadları var.		
+3105	4279525	Mən xəstəxanada idim.		
+3105	4321364	O, xəstəxanadadır.		
+3326	2661676	Baş ağrılarım var.		
+3326	4170682	Mən başım ağrıyır.		
+3326	4407371	Başım ağrıyır.		
+3326	4407376	Başım partlayır.		
+3327	2603353	Bıçağım itidir.		
+3327	4191145	Mənim bıçağım itidir.		
+3330	4109172	Polis çağırın!		
+3330	4109173	Polis çağır!		
+3353	2920526	Müəllim deyiləm.		
+3353	2920528	Mən müəllim deyiləm.		
+3410	2705368	Mən kişiyəm.		
+3410	3990924	Mən gəncəm.		
+3410	3990925	Mən cavanam.		
+3427	5366763	Qadın cavandır.		
+3427	5366764	Qadın gəncdir.		
+3432	4405016	Üç uşağım var.		
+3432	4405017	Mənim üç uşağım var.		
+3448	4024811	Sen ananı sevirsen?		
+3448	4024826	Sen anani sevirsenmi?		
+3573	4090333	Mənim yaxşı lüğətim var.		
+3573	4090334	Məndə yaxşı bir lüğət var.		
+3681	3306942	Mənə bir portağal ver.		
+3681	3306943	Mənə bir apelsin ver.		
+3707	4410864	İnsanlar əbədi yaşaya bilmirlər.		
+3707	4410867	İnsanların əbədi yaşamağı mümkün deyil.		
+3724	2836687	Mən qəhvə içə bilmirəm.		
+3724	2836689	Qəhvə içə bilmirəm.		
+3724	3304255	Kofeyə nifrət edirəm.		
+3724	3702655	Mən qəhvəyə nifrət edirəm.		
+3724	3702656	Qəhvəyə nifrət edirəm.		
+3724	5344046	Kofedən zəhləm gedir.		
+3823	3307001	Bir çarşab qeder ağsan.		
+3823	4344103	Sən kağız kimi ağappaqsan.		
+4407	2415369	Məktəbə getmə vaxtı.		
+4407	4337073	Sən məktəbə getməlisən.		
+4421	3989888	Sizin müəlliminiz kimdir?		
+4421	3989890	Sənin müəllimin kimdir?		
+4839	3773644	Dənizdə üzərkən ehtiyatlı olmalısan.		
+4839	3773645	Dənizdə üzərkən ehtiyatlı olmalısınız.		
+5078	4090265	Bu mənim lüğətimdir.		
+5078	4090317	Bu lüğət mənimdir.		
+5143	4343046	Sən məndən hündürsən.		
+5143	4343047	Siz məndən hündürsünüz.		
+5454	2680520	Bu bir balıq deyil.		
+5454	4116401	Bu balıq deyil.		
+5876	3988832	İndi sənin növbəndir.		
+5876	7419680	Sıra sizde.		
+6034	3304165	Qulağım ağrıyır.		
+6034	4407693	Qulaqlarım ağrıyır.		
+6073	3990603	Siz dəvət olunmamısınız.		
+6073	3990607	Sən dəvət olunmamısan.		
+6365	4191079	Bu sənindir?		
+6365	4191081	Bu sizindir?		
+6365	4191082	Bu sizinkidir?		
+6464	4339261	Sən qaydaları pozdun.		
+6464	4339262	Siz qaydaları pozdunuz.		
+7123	4411192	Deyilənə görə qıjıların çiçəyi olur.		
+7123	4411193	Deyirlər ki, qıjılar çiçək aça bilir.		
+7521	4417006	O ölüb?		
+7521	5364199	Ölüb?		
+7521	5364200	Öldü?		
+7855	2420317	Mən çaxır içdim.		
+7855	2775546	Şərabı içdim.		
+7874	2680510	Səndən daha yaxşıyam.		
+7874	2680511	Mən səndən daha yaxşıyam.		
+7877	4340468	Ata işləyir.		
+7877	4340470	Atalar işləyir.		
+7880	2676491	Sənin haqqında danışıram.		
+7880	2676492	Sizin haqqınızda danışıram.		
+7891	2676497	Məktəbinə getdim.		
+7891	2676498	Mektəbinizə getdim.		
+7892	2676386	Çətirlərimiz harada?		
+7892	3989094	Bizim çətirlərimiz haradadır?		
+7983	3303250	Bir it gördüm.		
+7983	4116391	Mən it gördüm.		
+7983	4436545	İti görürəm.		
+8054	2775543	Pendir sarı.		
+8054	5344075	Pendir sarıdır.		
+8258	4100973	Bu onun evidir.		
+8258	4106750	Bu onların evidir.		
+8258	4414778	Bu onların yeridir.		
+8271	3988754	Ukraynanın paytaxtı Kiyevdir.		
+8271	4099303	Kiyev Ukraynanın paytaxtıdır.		
+8271	4099311	Kiyev Ukraynanın paytaxt şəhəridir.		
+8437	4409738	Dəməşq Suriyadadır.		
+8437	4409747	Dəməşq Suriyada yerləşir.		
+8494	4108973	O hələ sağdır.		
+8494	4314733	O sağdır!		
+8782	4097317	İtaliya gözəl ölkədir.		
+8782	4097327	İtaliya çox gözəl ölkədir.		
+9107	4100876	Budur, Yaponiyanın bayrağı.		
+9107	4100889	Bu Yaponiyanın bayrağıdır.		
+9343	3702684	Ərəb dilini sevirəm.		
+9343	3702685	Mən ərəb dilini sevirəm.		
+9470	3990414	Siz öz vəzifənizi yerinə yetirməlisiniz.		
+9470	3990417	Sən öz vəzifəni yerinə yetirməlisən.		
+9623	3702674	Lazanyanı sevirəm.		
+9623	3702675	Mən lazanyanı sevirəm.		
+9768	3988986	Siz onu nə vaxt gördünüz?		
+9768	3988987	Sən onu nə vaxt gördün?		
+10176	3991832	Bu kitablar köhnədirlər.		
+10176	4337022	Kitab köhnədir.		
+10176	4410889	Bu köhnə kitabdır.		
+10176	4410890	Bu kitab köhnədir.		
+10354	3307112	Bu ruçkadır.		
+10354	4344149	Bu qələmdir.		
+10356	4412915	Sizin üç qələminiz var.		
+10356	4412916	Sənin üç qələmin var.		
+10821	7463764	Atam Çinə getdi.		
+10821	7463779	Atam Çinə gedir.		
+10961	3702653	Kimyaya nifrət edirəm.		
+10961	3702654	Mən kimyaya nifrət edirəm.		
+11016	2413928	Sizin məktəbiniz haradadır?		
+11016	4168193	Sənin məktəbin hardadır?		
+11296	4279694	O səni tanıyır?		
+11296	4279696	O sizi tanıyır?		
+11627	2920533	Mən turist deyiləm.		
+11627	2920534	Turist deyiləm.		
+11643	7463551	Ermənistanda çoxlu turist var?		
+11643	7463553	Ermənistanda turist çoxdur?		
+11911	4407292	Siz harada tennis oynayırsınız?		
+11911	4407293	Harada tennis oynayırsan?		
+11988	4407350	Mən ondan qorxmuram.		
+11988	4407351	Ondan qorxmuram.		
+12074	4422167	Tom evdədir.		
+12074	4422173	Tom evdə idi.		
+12808	4464810	O məndən bir az gödəkboyludur.		
+12808	4464811	O, boyda məndən bir az gödəkdir.		
+12916	4343089	Bu it ağdır.		
+12916	4343091	İt ağdır.		
+12929	4099338	Meri Macarıstanda idi.		
+12929	4099342	Mari Macarıstanda olub.		
+12958	3986577	Vaxt gələr, başa düşərsən.		
+12958	5156256	Bir gün anlayacaqsan.		
+12958	5156257	Bir gün başa düşəcəksən.		
+12958	5156258	Bir gün anlayacaqsınız.		
+12958	5156259	Bir gün başa düşəcəksiniz.		
+12973	3989967	Bu sizin itinizdir.		
+12973	3989968	Bu sənin itindir.		
+13099	4321345	İşləmək mənim xoşuma gəlir.		
+13099	4321346	Mən işləməyi sevirəm.		
+13181	4340802	İndi yağış yağır?		
+13181	4340803	Yağır indi?		
+13929	4097365	Onların toyu sabah olacaq.		
+13929	4279535	Onların toyu sabahdır.		
+14833	3994971	Siz Avstriyanın harasında böyümüsünüz?		
+14833	3994974	Sən Avstriyanın harasında böyümüsən?		
+14924	4339207	Sən Tomaşın dostusan, elə deyil?		
+14924	4339208	Siz Tomaşın dostusunuz, elə deyil?		
+15168	4411006	Tom qan itirir.		
+15168	4411007	Tomun qanaxması var.		
+15180	4000946	Sizin probleminizi başa düşürəm.		
+15180	4000949	Sənin problemini başa düşürəm.		
+15417	4100983	Tom səni sevir.		
+15417	4100985	Tom sizi sevir.		
+15711	4339269	Vodka hanı?		
+15711	4339271	Vodka haradadır?		
+17224	4417109	Mənim xalam Nyu-Yorkda yaşayır.		
+17224	4417110	Bibim Nyu-Yorkda yaşayır.		
+18008	4410978	Ətrafıma baxdım.		
+18008	4410981	Ətrafıma göz gəzdirdim.		
+18410	3304265	İnsan ölümlüdür.		
+18410	4344046	Hər bir insan ölməlidir.		
+19408	2837312	Kitablarınızı bağlayın.		
+19408	3990022	Kitabı bağla.		
+19408	3990023	Kitabı ört.		
+20039	4407345	Ümid edirəm arzum həyata keçər.		
+20039	4407346	Ümid edirəm ki, arzum reallaşar.		
+21256	4116332	Simic olma!		
+21256	4116335	Xəsis olma!		
+24412	2680502	İtləri sevirəm.		
+24412	3991016	Mən itləri çox sevirəm.		
+24520	3306903	Onu çox düşünərəm.		
+24520	3989177	Mən tez-tez onların haqqında düşünürəm.		
+25127	2922490	Mən qısqanc idim.		
+25127	2922491	Qısqanc idim.		
+25144	4436575	Ona pul lazımdır.		
+25144	4436577	Onun pula ehtiyacı var.		
+25761	2919875	Rumıniyanın paytaxtı Buxarestdir.		
+25761	4099248	Buxarest Rumıniyanın paytaxtıdır.		
+25764	4109006	Stokholm İsveçin paytaxtıdır.		
+25764	4109008	İsveçin paytaxtı Stokholmdur.		
+26910	3995001	Bilmək istəyirəm niyə.		
+26910	3995002	Niyəsini bilmək istəyirəm.		
+30042	4407389	Onun burnu qanadı.		
+30042	4407395	Onun burnu qanayır.		
+30042	4407408	Sizin burnunuz qanayır.		
+30086	3303489	Hə,bir dəqiqəyə səninle birlikdə olacaq.		
+30086	3303493	Bəli, bir dəqiqə içərisində sizinlə birlikdə olacaq.		
+30157	2922498	Xoşbəxt idim.		
+30157	2922499	Mən xoşbəxt idim.		
+30184	4407604	Bu sadəcə qandır.		
+30184	4407608	Bu qan deyil.		
+30297	2416656	Bu ulduzlar haqqında bir kitabdır.		
+30297	4419550	Bu kitab ulduzlar haqqındadır.		
+30316	2423331	Mahnı oxumaq istəyirəm.		
+30316	4191144	Mahnı oxumaq istərdim.		
+30319	2423662	Kürsülər ağacın altında.		
+30319	2427996	Kürsülər ağacın altındadır.		
+30340	2603327	O yatmır.		
+30340	3303278	O yatmaz.		
+30370	2678514	Yalnız yoldaşık?		
+30370	3990591	Biz sadəcə dostuq?		
+30427	2768831	Küçəyə işədim.		
+30427	2768832	Mən küçəyə işədim.		
+30432	2769033	Sandviç yeyirdim.		
+30432	2769035	Mən sandviç yeyirdim.		
+30442	2836714	Sən yaxşı müəllimsən.		
+30442	2836724	Siz yaxşı müəllimsiniz.		
+30496	2919865	Onlar bu planetə Yer deyərlər.		
+30496	3989019	Onlar bu planeti "Yer" adlandırırlar.		
+30502	2919885	Bir maşın istərsənmi?		
+30502	2919886	Bir maşın istərsinizmi?		
+30502	4108829	Maşın istəyirsiniz?		
+30502	4108831	Maşın istəyirsən?		
+30506	2920488	Mən irqçi deyiləm.		
+30506	2920489	İrqçi deyiləm.		
+30508	2920492	Mən pis bir şəxs deyiləm.		
+30508	3991495	Mən pis adam deyiləm.		
+30509	2920493	Diktator deyiləm.		
+30509	2920494	Mən diktator deyiləm.		
+30511	2920513	Mən agent deyiləm.		
+30511	2920515	Mən casus deyiləm.		
+30512	2920518	Mən polis nəfəri deyiləm.		
+30512	2920519	Polis nəfəri deyiləm.		
+30513	2920529	Mən xain deyiləm.		
+30513	2920530	Xain deyiləm.		
+30514	2920531	Yeniyetmə deyiləm.		
+30514	2920532	Mən yeniyetmə deyiləm.		
+30515	2920535	Mən üzv deyiləm.		
+30515	2920536	Üzv deyiləm.		
+30516	2920538	Mən narkoman deyiləm.		
+30516	2920539	Narkoman deyiləm.		
+30517	2920540	Bu bizim əsas hədəfimizdir.		
+30517	4417092	Bu bizim əsas məqsədimizdir.		
+30533	2942579	Bizim qızımız yox.		
+30533	2942580	Qızımız yox.		
+30535	2989046	İtim çox təmizdir.		
+30535	2989047	Mənim itim çox təmizdir.		
+30536	2989048	İtim təmizdir.		
+30536	2989049	Mənim itim təmizdir.		
+30554	3061431	Qırmızı bir maşınım var.		
+30554	3988971	Mənim maşınım qırmızıdır.		
+30563	3134330	İndi bişirirsən.		
+30563	3134331	İndi bişirsiniz.		
+30563	3134332	Sən indi bişirirsən.		
+30563	3134333	Siz indi bişirsiniz.		
+30579	3303229	Hotel Hardadir?		
+30579	4421150	Restoran hanı?		
+30579	4421153	Restoran haradadır?		
+30583	3303254	Çirkinəm.		
+30583	3990460	Mən çirkinəm.		
+30583	3990461	Mən eybəcərəm.		
+30587	3303258	Haradan zəng edirsən?		
+30587	3303259	Haradan Zəng edirsiniz?		
+30589	3303263	Yay Tətilini harda keçirdin?		
+30589	3303265	Yay Tətilini harada keçirdiniz?	3479	
+30637	3303468	Nə baş verdiyini bilirəm.		
+30637	3303478	Nə olduğunu bilirəm.		
+30645	3303515	O dəqiqə ayaqqabilarımı geyindim.		
+30645	3303517	Dərhal çəkmələrimi geyindim.		
+30649	3303526	Dərhal eve getsən yaxşı olar.		
+30649	3303535	Dərhal evə gəl.		
+30650	3303528	Lütfən dərhal geri dön.		
+30650	3303529	Xahiş edirəm geri qayıt.		
+30654	3303551	Dərhal bir həkim çağrıldı.		
+30654	3303566	Dərhal bir həkim çağırıldı.		
+30756	3305142	Onlara bir təşəkkür qeydi yazmağı düşünmürsən?		
+30756	3305157	Onlara təşəkkür qeydi yazmağın gərəkdiyini düşünmürsən?		
+30764	3305196	Biz udacağıq.		
+30764	4340775	Biz qalib gələcəyik.		
+30766	3305200	Getmək məcburiyyətində qaldıq.		
+30766	4116412	Biz yeriməli olduq.		
+30811	3306938	İt necıdir?		
+30811	4109197	İt necədir?		
+30823	3306988	Biz qardaş kimiyik.		
+30823	4407601	Biz qan qardaşlarıyıq.		
+30872	3453078	Tom çeçələyir.		
+30872	3453083	Tom çeçələyərək danışır.		
+30895	3702686	Riyaziyyatı sevirəm.		
+30895	3702687	Mən riyaziyyatı sevirəm.		
+30896	3702689	Almaları sevirəm.		
+30896	3702690	Mən almaları sevirəm.		
+30910	3836756	Mən ağzıpərtöv deyiləm.		
+30910	3836757	Ağzıpərtöv deyiləm.		
+30926	3986509	Uşaqlarınız varmı?		
+30926	4407655	Uşaqlarınız var?		
+30940	3986586	O Fransada idi.		
+30940	4090471	O Fransada olub.		
+31020	3988929	Onlar hələ məktəbdədirlər.		
+31020	5362565	O, həmişə məktəbdədir.		
+31025	3988947	Siz həqiqəti deyirdiniz, elə deyilmi?		
+31025	3988949	Sən həqiqəti deyirdin, elə deyilmi?		
+31040	3989026	Siz optimistsiniz.		
+31040	3989028	Sən optimistsən.		
+31047	3989055	Mən bunu sənə verə bilərəm?		
+31047	3989056	Mən bunu sizə verə bilərəm?		
+31054	3989087	Siz burada heç nə tapmayacaqsınız.		
+31054	3989088	Sən burada heç nə tapmayacaqsan.		
+31080	3989168	Siz hər şeyə hazır olmalısınız.		
+31080	3989169	Sən hər şeyə hazır olmalısan.		
+31091	3989903	Siz mənim dediyimə fikir vermirsiniz. Sizin fikriniz başqa yerdədir.		
+31091	3989906	Sən mənim dediklərimə fikir vermirsən. Sənin fikrin başqa yerdədir.		
+31092	3989909	Bu gəminin yeni bir kapitana ehtiyacı var.		
+31092	3989917	Bu gəmiyə yeni kapitan lazımdır.		
+31098	3989927	Siz hardan bildiniz ki, mən kanadalıyam?		
+31098	3989929	Sən hardan bildin ki, mən kanadalıyam.		
+31101	3989938	Mən onların arasında oturdum.		
+31101	3989941	Mən onların arasında əyləşdim.		
+31105	3989955	Siz buddistsiniz?		
+31105	3989957	Sən buddistsən?		
+31121	3990004	Müharibə haqqında nə düşünürsünüz?		
+31121	3990005	Müharibə haqqında nə düşünürsən?		
+31130	3990037	Əlbəttə ki qala bilərsən.		
+31130	3990038	Əlbəttə ki qala bilərsiniz.		
+31187	3990495	Səhvə görə mən cavabdehəm.		
+31187	3990497	Səhvə görə mən məsuliyyət daşıyıram.		
+31191	3990510	Hamı məni sevir.		
+31191	3990512	Məni hər kəs sevir.		
+31207	3990978	Niyə Bostona getmədiniz?		
+31207	3990979	Niyə Bostona getmədin?		
+31213	3991027	Siz mənim fikirlərimi oxuyursunuz.		
+31213	3991028	Sən mənim fikirlərimi oxuyursan.		
+31259	3991280	Siz Ermənistana nə vaxt gedəcəksiniz?		
+31259	3991282	Sən Ermənistana nə vaxt gedəcəksən?		
+31275	3994746	Mən oturdum.		
+31275	3994748	Mən əyləşdim.		
+31277	3994766	Mən bilirəm ki, siz də bilmirsiniz.		
+31277	3994768	Mən bilirəm ki, sən də bilmirsən.		
+31282	3994837	Mən ona həqiqəti deyəcəm.		
+31282	7556455	Mən sizə həqiqəti deyəcəm.		
+31287	3994900	Sizin çəkmələriniz məndə deyil.		
+31287	3994902	Sənin çəkmələrin məndə deyil.		
+31311	3997354	Mən daha sənin müəllimin deyiləm.		
+31311	3997356	Mən daha sizin müəlliminiz deyiləm.		
+31337	3997812	Mənim bacımı gördün?		
+31337	3997814	Mənim bacımı gördünüz?		
+31344	4000882	Siz Sankt Peterburqda yaşyırsınız.		
+31344	4000884	Sən Sankt Peterburqda yaşayırsan.		
+31353	4000972	Sən qapını bağlamalısan.		
+31353	4000974	Siz gərək qapınızı bağlayasınız.		
+31377	4001126	Misirdə hansı dil danışılır?		
+31377	4001132	Misirdə hansı dildə danışırlar?		
+31439	4076494	O daha sənin problemin deyil.		
+31439	4076495	O daha sizin probleminiz deyil.		
+31534	4090306	Bu sənin lüğətindir?		
+31534	4090314	Bu sizin lüğətinizdir?		
+31590	4097284	Sən Portuqaliyada xoşbəxt idin?		
+31590	4097286	Siz Portuqaliyada xoşbəxt idiniz?		
+31615	4097390	Sənin mənə nə edəcəyimi deməyə haqqın yoxdur.		
+31615	4097391	Sizin mənə nə edəcəyimi deməyə haqqınız yoxdur.		
+31631	4099230	Sənin üç pişiyin var.		
+31631	4099235	Sizin üç pişiyiniz var.		
+31679	4099881	Tom Avstraliyaya köçdü.		
+31679	4099884	Tom Avstraliyaya yola düşdü.		
+31679	4099886	Tom Avstraliyaya getdi.		
+31689	4100855	Yaponiya Asiyadadır.		
+31689	4100874	Yaponiya Asiyada yerləşir.		
+31729	4100936	Əgər iştirak etmək istəyirsinizsə, qeydiyyatdan keçməlisiniz.		
+31729	4100938	Əgər iştirak etmək istəyirsənsə, qeydiyyatdan keçməlisən.		
+31787	4108825	Sən bunu bacararsan ya yox?		
+31787	4108827	Sən bunu edə bilərsən, ya yox?		
+31816	4109112	Toma vəziyyəti başa saldın?		
+31816	4109113	Toma vəziyyəti izah etdiniz?		
+31856	4110951	Biz mənzildə yaşayırıq.		
+31856	4110952	Biz bina evində yaşayırıq.		
+31875	4116288	Yeriyə bilmirdim.		
+31875	4116290	Mən yeriyə bilmədim.		
+32005	4191121	Bunun haqqında fikirləşməməyə çalışıram.		
+32005	4191122	Çalışıram ki, bunun haqqında düşünməyim.		
+32005	5366762	O barədə düşünməməyə çalışıram.		
+32054	4279476	Qoyma səni dişləsin.		
+32054	4279477	Sizi dişləməyinə icazə verməyin.		
+32056	4279483	Bu Amerika səfirliyidir.		
+32056	4279485	Bu ABŞ səfirliyidir.		
+32083	4279587	Avstraliyanın harasındansan?		
+32083	4279589	Avstraliyanın harasındansınız?		
+32147	4321187	Su safdır.		
+32147	4321189	Su təmizdir.		
+32162	4321296	Mən sizin istədiyinizi edə bilmərəm.		
+32162	4321297	Mən sənin istədiyini edə bilmərəm.		
+32197	4321362	Parolu bilmirəm.		
+32197	4321363	Mən şifrəni bilmirəm.		
+32202	4336671	Qatil Tomdur.		
+32202	4336673	Tom qatildir.		
+32218	4336782	Siz ölümdən qorxursunuz.		
+32218	4336783	Sən ölümdən qorxursan.		
+32228	4336889	Tom sizi istəmir.		
+32228	4336890	Tom səni istəmir.		
+32237	4336952	Onun atasını tanıyırsan?		
+32237	4336954	Siz onun atasını tanıyırsınız?		
+32242	4336993	Mən sizin alman aksentinizi sevirəm.		
+32242	4336995	Sənin alman aksentini sevirəm.		
+32255	4337069	Mənim yaxşı bir lüğətə ehtiyacım var.		
+32255	4337070	Mənə yaxşı bir lüğət lazımdır.		
+32270	4339116	Düşünürəm ki, sən bundan artığına layiqsən.		
+32270	4339119	Məncə sən bundan da artığına layiqsən.		
+32274	4339132	Toma de ki, bu səhv idi.		
+32274	4339134	Toma deyin ki, bu bir səhv idi.		
+32288	4339185	Bu sənin vertolyotundur?		
+32288	4339186	Bu sizin vertolyotunuzdur?		
+32291	4339200	Bu sənin taleyindir.		
+32291	4339201	Bu sizin taleyinizdir.		
+32292	4339204	Tom gəncdir.		
+32292	4339205	Tom cavandır.		
+32295	4339214	Siz Tomu axtarırsınız?		
+32295	4339215	Tomu axtarırsan?		
+32301	4339250	Çiçək sarıdır.		
+32301	4339251	Gül sarıdır.		
+32304	4339263	İzah etməyə ehtiyac yoxdur.		
+32304	4339264	İzaha ehtiyac yoxdur.		
+32316	4340482	Mən sənin həyatını xilas etdim.		
+32316	4340483	Mən sizin həyatınızı xilas etdim.		
+32324	4340505	Mən sənin müəllimin olacam.		
+32324	4340506	Mən sizin müəlliminiz olacam.		
+32324	4340507	Mən sizin müəlliməniz olacam.		
+32324	4340508	Mən sənin müəllimən olacam.		
+32348	4340777	Tom yaxşılaşır.		
+32348	4340780	Tom sağalır.		
+32355	4340807	Tom səni tapacaq.		
+32355	4340809	Tom sizi tapacaq.		
+32360	4343042	Səni nə qorxutdu?		
+32360	4343043	Sizi nə qorxutdu?		
+32361	4343048	Tom oxumağa başladı.		
+32361	4343049	Tom mahnı oxumağa başladı.		
+32369	4343062	Maşın mavidir.		
+32369	4343063	Maşın göydür.		
+32395	4404968	Gecədir. Ailə şam edir.		
+32395	4404969	Gecədir. Ailə axşam yeməyi yeyir.		
+32413	4407328	Sizi gözləmirdim.		
+32413	4407329	Səni gözləmirdim.		
+32438	4407378	Qalx yatağan!		
+32438	4407379	Oyan yatağan!		
+32444	4407387	Bunu içmək fikrim yoxdur.		
+32444	4407388	Bunu içməyəcəm.		
+32457	4407414	Uşağın burnu qanayır.		
+32457	4407415	Uşağın burnundan qan gəlir.		
+32467	4407430	Çox yaxşı. Necəsiniz?		
+32467	4407431	Çox yaxşı. Necəsən?		
+32468	4407432	Sən məni həmişə təəccübləndirirsən.		
+32468	4407433	Siz məni həmişə təəccübləndirirsiniz.		
+32472	4407437	Tom barmağını kəsdi.		
+32472	4407440	Tom barmağını kəsib.		
+32473	4407438	Elə indicə barmağımı kəsdim.		
+32473	4407439	Barmağımı kəsmişəm.		
+32489	4407513	Sizin ətiniz var.		
+32489	4407514	Sənin ətin var.		
+32490	4407516	Siz acsınız.		
+32490	4407517	Acsan.		
+32493	4407523	Sən qapını açırsan.		
+32493	4407525	Siz qapını açırsınız.		
+32497	4407535	Bu sizin nəvəniz Ninadır.		
+32497	4407536	B sənin nəvən Ninadır.		
+32531	4407676	Yaşıl çay içirsən?		
+32531	4407678	Yaşıl çay içirsiniz?		
+32534	4407684	Yaşıl çay xoşlayırsan yoxsa qara çay?		
+32534	4407685	Hansını xoşlayırsan, yaşıl çay yoxsa qara çay?		
+32535	4407687	Duz yoxdur.		
+32535	7463642	Duz qalmayıb.		
+32535	7463650	Bu duz deyil.		
+32542	4409436	Qatar hanı?		
+32542	4409438	Qatar haradadır?		
+32545	4409447	O, emalatxanadan qayıtdı.		
+32545	4409453	Çox güman ki, o, emalatxanadan qayıdıb.		
+32563	4409512	Bayquşlar qaranlıqda görə bilirlər.		
+32563	4409513	Bayquş qaranlıqda görə bilir.		
+32577	4409614	İsa sizə nifrət edir.		
+32577	4409616	İsa sənə nifrət edir.		
+32578	4409618	İsa sizi sevir.		
+32578	4409621	İsa səni sevir.		
+32621	4410910	Siz onların qanını qaraldırsınız.		
+32621	4410918	Onları məyus edirsən.		
+32623	4410927	İstəyirəm məni onların yanına aparasan.		
+32623	4410928	Məni onların yanına aparmağınızı istəyirəm.		
+32638	4410996	Qoca ötən həftə öldü.		
+32638	4410997	Qoca kişi keçən həftə öldü.		
+32687	4411264	Sürücü sənsən.		
+32687	4411266	Sürücü sizsiniz.		
+32699	4411295	Onların heç biri sürücü deyil.		
+32699	4411297	Onların heç birisi sürücü deyil.		
+32737	4411901	Siz məni dayandıra bilməzsiniz.		
+32737	4411903	Məni dayandıra bilməzsən.		
+32774	4412913	Sənin üç maşının var.		
+32774	4412914	Sizin üç maşınınız var.		
+32778	4412928	Tomun üç əmisi var.		
+32778	4412929	Tomun üç dayısı var.		
+32833	4417106	Nyu-York xoşuna gəlir?		
+32833	4417107	Nyu-York xoşunuza gəlir?		
+32891	4422170	Tom evə gəldi.		
+32891	4422172	Tom evə qayıtdı.		
+32893	4422184	O Londonda yaşayır.		
+32893	4422185	Yana Londonda yaşayır.		
+32899	4422251	Mənə külqabı lazımdır.		
+32899	4422253	Zəhmət olmasa, mənə külqabı verin.		
+32913	4436917	Saqqız çeynəyirəm.		
+32913	4436918	Saqqızı çeynədim.		
+32925	4512429	Müharibə sona çatdı.		
+32925	4512445	Müharibə sona çatmışdı.		
+32932	4512466	Moskva xoşuna gəldi?		
+32932	4512467	Moskva xoşunuza gəldi?		
+32955	4800852	Alma düşdü!		
+32955	7931770	Alma gacdy		
+32981	5156237	Aydın danış!		
+32981	5156238	Aydın danışın!		
+32998	5156268	Mənim kompyuterim bahalıdır.		
+32998	5156269	Mənim bilgisayarım bahalıdır.		
+33039	5343344	Bəli, hərdən.		
+33039	5343345	Hə, hərdən.		
+33046	5343461	O, dini musiqiyə qulaq asır.		
+33046	5343462	O, dini musiqi dinləyir.		
+33103	5362618	Bu ətiri bəyənirsən?		
+33103	5362619	Bu ətiri bəyənirsiz?		
+33104	5362623	O, məni bütün dostları ilə tanış etdi.		
+33104	5362626	O, məni bütün dostlarına təqdim etdi.		
+33106	5362639	Kataloniyanın müstəqilliyi haqqında nə düşünürsən?		
+33106	5362643	Kataloniyanın müstəqilliyi barəsində nə düşünürsən?		
+33123	5367526	Tom sənə həqiqəti deyir.		
+33123	5367533	Tom sənə gerçəyi söyləyir.		
+33126	5369929	Sən mənə işarə vurursan?		
+33126	5369931	Sən məni nəzərdə tutursan?		
+33144	5415704	Bu qadını harada gördün?		
+33144	5415706	Bu qadını harada gördünüz?		

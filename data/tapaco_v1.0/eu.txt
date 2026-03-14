@@ -1,0 +1,573 @@
+0	849899	Gose naiz.		
+0	878339	Jan nahi dut		
+0	878346	Gosea dut		
+0	3375384	Egarri naiz.		
+0	6618433	Gosez hiltzen ari naiz!		
+0	6945434	Jaten		
+56	858404	Eskolara oinez noa.		
+56	6701428	Unibertsitateko ikasleak gara.		
+56	6923711	Ikasitu egingo dut.		
+56	6923713	Lan joaten dut.		
+75	412582	Ez dut japoniera hitz egiten.	7438	
+75	854488	Ez dut japonieraz hitz egiten		
+88	1333151	Nire lagun bat da.		
+88	6736677	Bera nire laguna da.		
+118	666165	Zenbat denbora egon zara hemen?		
+118	862450	Zenbat denbora egon zinen?		
+321	941833	Eskerrik asko. Ez horregatik		
+321	1329638	"Mila esker"."Ez horregatik".		
+321	1333105	"Eskerrik asko." "Zuri."		
+321	1333107	"Esker aunitz." "Deusetaz."		
+537	412585	Euria ari du.		
+537	883644	Gaur euria egiten du		
+537	5637210	Mangia jardun.		
+537	6638508	Euria egin zuen.		
+537	6771623	Gaur euri egiten du.		
+537	6813285	Euria dakar		
+692	3802040	Ireki ahoa!		
+692	6485082	Zabal ezazu ahoa!		
+1301	2864479	Hizkuntza bat ez da inoiz nahikoa.		
+1301	5978135	Hizkuntza bakarra inoiz ez da aski.		
+1302	3081427	Bi katu dauzkat.		
+1302	3388084	Bi katu ditut.		
+1758	6680341	Atea jotzen daude		
+1758	6680369	Atea jotzen ari dira		
+1759	3375826	Tokion jaio nintzen 1968an.		
+1759	3375827	Tokion jaio nintzen 1968. urtean.		
+1803	4031266	Kikara beteta dago.		
+1803	6731828	Katilua beterik dago.		
+1854	412607	Zeragatik galdetzen duzu?		
+1854	6941782	Zergatik galdetzen duzu?		
+1856	4579238	Noiz itzuliko zara etxera?		
+1856	6819679	Zer ordutan irtengo zara?		
+1856	6819828	Zer ordutan etorriko zara?		
+1964	1085606	Inoiz ez baino, berandu hobe.		
+1964	3426048	Hobe da berandu inoiz ez baino.		
+2143	6000832	Té apur bat nahiko zenuke ?		
+2143	6892608	Edaten du kaferik?		
+2296	874270	Norena da liburu hori?		
+2296	6701439	Liburu hau norena da?		
+2654	941916	Non dago komuna?		
+2654	1471145	Non dago bainugela ?		
+2693	1361293	Nun dago farmazia bat?		
+2693	6837573	Non dago botika?		
+2962	858650	Medikua da.		
+2962	3227548	Doktorea da.		
+2962	6674931	Irakaslea da.		
+2962	6945593	Doktorea zara.		
+3106	1361295	Hospitale bat, mesedez?		
+3106	1361296	Hospitale bat, otoi?		
+3273	4579249	Gaztelaniaz badakite.		
+3273	4579250	Espainieraz badakite.		
+3273	6860959	Gazteleraz hitz egiten dut.		
+3313	1333115	"Zer moduz?" "Ondo, eskerrik asko."		
+3313	5188607	<<Nola zaude?>> <<Ondo nago, eskerrik asko.>>		
+3326	412615	Buruko mina daukat.		
+3326	6701443	Buruko mina dugu.		
+3410	865600	Gaztea naiz.		
+3410	6924702	Ni gizon naiz.		
+3421	666154	Ni Kolonbiakoa naiz.		
+3421	946347	Ni Kolombiakoa naiz.		
+3540	5605656	Zulo bat ixteko, beste bat ireki		
+3540	5620007	Beltz guztiak ez dira ikatz		
+3780	6933974	Filma dibertigarria izan zen?		
+3780	6938115	Filma gustatu zitzaizuen?		
+3827	435825	Aspaldian ez zaitut ikusi.		
+3827	863256	Aspaldiko!		
+3827	915489	Ez zaitut aspaldian ikusi.		
+3827	1238750	Azpaldiko.		
+3827	6924628	Duela aspaldi zen.		
+3848	862620	Nolako zura, halako ezpala.		
+3848	3458700	Aita biltzaileari, seme hondatzaile		
+4816	4084998	Hemen al da?		
+4816	4838193	Hor al zaude?		
+4816	6813336	Hemen?		
+5653	3372810	Soineko ederra da.		
+5653	3372814	Soineko polita.		
+5737	3800617	Nekatu al zara?		
+5737	4031255	Nekatuta zaude orain?		
+5737	4838204	Logale?		
+5737	4838232	Unaturik?		
+5737	4838233	Nekatuta?		
+6013	2011238	Eskutitz bat irakurtzen ari naiz.		
+6013	6889128	Gutun bat irakurtzen nabil		
+6876	5188723	Zurekin hitz egin behar dut.		
+6876	6635040	Berarekin hitz egitea gustuko dut.		
+8782	3375845	Italia herrialde polita da.		
+8782	3802034	Italia oso herri ederra da.		
+8782	4031324	Italia herrialde ederra da.		
+8801	937622	Nik hiru neba dauzkat.		
+8801	4031338	Hiru anai ditu.		
+9623	627535	Lasagna maite dut.		
+9623	6879153	Lasaña maite dut.		
+9691	3372657	Ez dut zientzia gustuko.		
+9691	3372658	Ez dut zientzia atsegin.		
+9884	6701437	Bihar ikusiko dut.		
+9884	6701441	Bihar ikusiko zaituztet.		
+10378	3375821	Kyoton jaio nintzen 1980an.		
+10378	3375825	Kyoton jaio nintzen 1980. urtean.		
+10385	5188653	Koloretsua jarri zen.		
+10385	6701432	Aurpegia gorri dago.		
+10861	3372085	Hurbil bizi naiz.		
+10861	3372086	Gertu bizi naiz.		
+10861	6736672	Ni auzo honetan bizi naiz.		
+10928	6782179	Haiek esan didate.		
+10928	6782184	Haiek esan zidaten.		
+10928	6782189	Esan didate.		
+10942	6023096	Irri egin nuen!		
+10942	6023098	Irri egin ezazu!		
+10942	6813401	Irri egin ezazue!		
+10955	4031342	Zoritxarrez egia da.		
+10955	4838954	Tamalez egia da.		
+11047	927520	Behar bada ezin izango dut egin.		
+11047	5187584	Ez naiz gai hori egiteko.		
+11210	5879842	Utz iezadak, mesedez, hire liburua.		
+11210	5879844	Utz iezadazu, mesedez, zure liburua.		
+11254	930943	Gaur goizean tebista ikusi dut.		
+11254	6626730	Goizean telebista ikusi dut.		
+11287	858089	Beti maiteko zaitut.		
+11287	3379434	Beti maite izango zaitut.		
+12038	6122391	Ez dut soinurik entzuten.		
+12038	6891513	Ez dut ezer entzuten.		
+13181	6701440	Euria ari du?		
+13181	6813411	Euria dakar?		
+13342	4085817	Hiru hegazkin geneuzkan.		
+13342	4085819	Hiru hegazkin genituen.		
+13354	858362	Ez al duzu dirurik?		
+13354	4238255	Ba al du dirurik?		
+13360	6933985	Atzedenaldi txiki bat egin dezakegu?		
+13360	6942001	Pixka batik atseden hartzen dugu?		
+13749	5188646	Asko gustatuko litzaidake pelikula hau ikustea.		
+13749	6873608	Film hau ikusi nahi dut.		
+14180	6879284	Zorionez, ez da berriro gertatuko.		
+14180	6879310	Hau berriro ez gertatzea espero dut.		
+14840	4031346	Zer esan nahi du hitz horrek?		
+14840	6328851	Zein da hitz honen esanahia?		
+17007	628000	Kontuz txakurrarekin!		
+17007	5208937	Kontuz zakurrarekin!		
+17565	976825	Musika entzuteko gustukoa dut.		
+17565	976826	Musika entzutea gustatzen zait.	7461	
+18039	3476586	Hau Tonyren liburua da.		
+18039	3788332	Liburu hau Tonyrena da.		
+18058	930939	Bete.		
+18058	6892367	Bete ezazu gordailua, mesedez.		
+18775	5183292	Dei nazazu.		
+18775	5208253	Dei iezadazu!		
+18775	5208255	Deituidazu!		
+18775	5208256	Deituidak!		
+18775	5208258	Deituidan!		
+18775	5208259	Deitu!		
+19039	3372260	Nire betaurrekoak galdu ditut.		
+19039	6000776	Nire puntuak galdu ditut.		
+20543	6885636	Sami joan zen.		
+20543	6892956	Sami joan egin zen.		
+20615	6879347	Hori lagunduko duela pentsatzen dut.		
+20615	6892958	Uste dut hori gertatuko dela.		
+20616	6885637	Tom ezagutzez du Mary, ezta?		
+20616	6885640	Tom ezagutzen du Mariri,ezta?		
+20616	6892960	Tomek Mary ezagutzen du, ezta?		
+20683	858403	Eskolara bizikletaz doa.		
+20683	2126027	Bizikletaz joaten da eskolara.		@change or unlink
+20683	6734333	Bera eskolara bizikletaz joaten da.		
+21196	6071075	Layla Sami bizi zegoela konturatu zen.		
+21196	6775004	Leila konturatu zen Sami bizirik zegoela.		
+22424	6819681	Berak alde batera utzi ninduen		
+22424	6941216	Utzi ninduzun!		
+22424	6945600	Abandonatu ninduzun.		
+23516	6885654	Ez naiz ona matematiketan.		
+23516	6892964	Ez naiz batere ona matematiketan.		
+24679	863295	Aupa, Tom.		
+24679	1215552	Kaixo, Tom		Saluting&Farewell
+25438	659459	Bera heldu arte itxarongo dut.		
+25438	1332890	Hemen itxarongo dut bera itzuli arte.		
+27808	3387005	Egin dezagun ingelesez.		
+27808	3387007	Hitz egin dezagun ingelesez.		
+27862	1215537	Sally izena naiz		
+27862	1329630	Sally izena dut.		
+27941	914358	Getter Jaani-ren ondoan hil nahi dut.		
+27941	914359	Getter Jaani-rekin hil nahi dut.		
+27960	6700710	euskera irakasten duzu?		@change;@check translation
+27960	6700713	euskara irakasten duzu?		@change;@check translation
+28484	412612	Kondoirik ba al duzu?		
+28484	6886256	Kondoirik baradamazu?		
+28517	413144	Non daude dutxak?		
+28517	3802039	Dutxak non dira?		
+30107	3372673	Tonyk ahots atsegina dauka.		
+30107	3372674	Tonyren ahotsa atsegina da.		
+30453	6328904	Oso ahazkorra naiz.		
+30453	6328905	Ahazkorra naiz oso.		
+30763	853832	Atzo zure aitarekin tupust egin nuen.		
+30763	853840	Atzo zure aita ezagutu nuen.		
+30763	915532	Zure aitarekin egon nintzen atzo.		
+31631	5188609	Zuk hiru katu dituzu.		
+31631	5188610	Zuek hiru katu dituzue.		
+31870	3754682	1950eko apirilaren 3an jaio nintzen.		
+31870	3754683	Ni 1950eko apirilaren 3an sortu nintzen.		
+32775	4085794	Hiru hegazkin dauzkagu.		
+32775	4085796	Hiru hegazkin ditugu.		
+33901	941702	Ni zu baino politagoa naiz?		
+33901	6873606	Zu baino ederragoa naiz.		
+33946	3375798	Etxe berria eraiki dut.		
+33946	3375799	Etxe berria eraiki nuen.		
+34189	5164347	Bizikleta bat du?		
+34189	5164348	Bizikleta dute?		
+34189	5164350	Bizikleta bat dute?		
+35215	3372081	Gurasoekin bizi naiz.		
+35215	3375792	Nire gurasoekin bizi naiz.		
+37124	6000826	Hau erabaki garrantzitsua da.		
+37124	6000830	Erabaki garrantzitsua da.		
+38425	854491	Kolore berdea atsegin dut.		
+38425	854492	Kolore berdea gogoko dut.		
+39082	871991	Nork egin du hori?		
+39082	6819806	Nork egingo zuen hori?		
+39892	6885635	Azaltzeko oso zaila da.		
+39892	6892946	Zaila da azaltzeko.		
+40521	3372685	Euskara ikasten ari naiz.		
+40521	3372694	Euskara irakasten ari naiz.		
+40550	871989	Zer egin duzu gaur?		
+40550	6879328	Zer egin behar dugu gaur?		
+41099	6938094	Utzi atsedena pixka bat mesedez		
+41099	6942002	Baimen iezadazu pixka bat, mesedez, atseden hartzea.		
+41398	3139195	Bederatziak dira dagoeneko.		
+41398	3259789	Dagoeneko bederatziak dira.		
+44994	854812	Gogoan dut esan zuena.		
+44994	854815	Gogoan dut esan zenuena.		
+45206	3756678	Zein da zure lorerik gogokoena?		
+45206	3756687	Zeintzuk dira zure lorerik gogokoenak?		
+45206	3756689	Zeintzuk dira zuen lorerik gogokoenak?		
+46112	1333134	Milesker ez erretzeagatik.		
+46112	1333135	Eskerrik asko ez erretzeagatik.		
+46378	858355	Zopa hau zapore ona du.		
+46378	858357	Ahogozoko zopa da hau.		
+46832	412648	Haren imajinazioa besterik ez da.		
+46832	6886211	Bere irudimena baino ez da.		
+49458	1215657	Zure begiak polita dira		
+49458	1215658	Zu begiak politak dauka		
+54721	3375823	Hiroshiman jaio nintzen 1945ean.		
+54721	3375824	Hiroshiman jaio nintzen 1945. urtean.		
+57805	897796	Etorri da dagoeneko?		
+57805	6819798	Oraindik hemen zaudete?		
+64276	6885579	Hemen dembora asko nengoan.		
+64276	6885626	Hemen dembora asko nengoen.		
+66718	863303	Kaixo, ze izen duzu?		
+66718	874274	Kaixo, zein da zure izena?		
+67640	3375828	Osakan jaio nintzen 1977an.		
+67640	3375829	Osakan jaio nintzen 1977. urtean.		
+68140	6018769	Zure frantsez maila nahiko ona da.		
+68140	6062101	Zuk nahiko ondo dakizu frantsesez.		
+68140	6062105	Zuk nahiko ondo egiten duzu frantsesez.		
+68930	6845184	Hamahiru urtekin hasi nintzen frantsesa ikasten.		
+68930	6889157	Hamairu urte nituela hasi nintzen frantsesa ikasten		
+69242	5188700	Ez naiz ezertaz gogoratzen.		
+69242	6892899	Ezin dut ezer ez gogoratu.		
+69242	6892932	Ez du ezer ez gogoratzen.		
+69377	895065	Ez da gona hori motzegia?		
+69377	3372277	Gona hori ez da motzegia?		
+69906	3387015	Hirian bizi zara?		
+69906	3387016	Hirian bizi zarete?		
+70128	1361439	Kezkatuta nago, ez ote den eguerdiko ordu batak arte etorriko.		
+70128	1361440	Uste dut ez dela eguerdiko ordu batak arte etorriko.		
+76292	5165484	Badakik zergatik.		
+76292	5165486	Badakin zergatik.		
+76292	5165488	Badakizu zergatik.		
+82129	6618250	Amatatu irratia, mesedez.		
+82129	6668306	Itzali irratia, arren.		
+89752	863344	Kaixo panpoxa!		
+89752	867989	Kaixo polita!		
+89752	6923773	Kaixo neska ederra!		
+91603	666162	Zenbat arreba dituzte?		
+91603	941692	Zenbat arreba dituzu?Zenbat anaia dituzu?		@change
+91603	946342	Zenbat anaia-arreba dituzu?		
+91603	2709837	Zenbat ahizpa-neba dituzu?		
+92994	865011	Ez dut nire etxe akuran jarriko.		
+92994	879394	Nire etxea ez dut errentan emango.		
+93047	6892893	Anbulantzia deituko dut?		
+93047	6938180	Anbulantzia deitzen diogu?		
+94015	6827127	Gaur ez daukat jateko gogorik.		
+94015	6862206	Gaur ez dut jan nahi.		
+94620	412709	Zurekin hitz egin nahiko nuke edozein modutan.		
+94620	5178990	Edozein modura zurekin dantzatzea gustatuko litzaidake.		
+94620	5183495	Edonola ere, zurekin dantzatu nahiko nuke.		
+94620	5183500	Gustura dantzatuko nintzateke zurekin.		
+94764	6020918	Non egon zara gaur gauean?		
+94764	6020922	Non egon zinen bart?		
+97490	6831749	Zein izan zen zure lehen maskotaren izena?		
+97490	6831780	Zein izan zen zure lehenengo maskotaren izena.		
+100989	6892639	Hiri onetan erligio askatasuna dago		
+100989	6945675	Hiri honetan erlijio askatasunik badago.		
+103760	6782199	Zer jaten dute tximinoak?		
+103760	6782244	Zer jaten dute txinpanzeek?		
+104366	4238199	Jakintzak hobeak eta libreagoak egiten gaitu.		
+104366	6771601	Adimenak hobeagoak eta askeagoak egiten gaitu.		
+109729	6788084	Emaidazu atzera nire poltsa.		
+109729	6788094	Buelta iezadazu nire poltsa.		
+109746	5203636	Eman iezaiezu eskudirua.		
+109746	5203637	Eman dirua haiei.		
+111390	4838222	Arnasa?		
+111390	4838223	Hatsa?		
+111390	4838224	Arnasketa?		
+115166	6000774	Tomek ezin du hau egin.		
+115166	6000775	Tomek ezin du egin.		
+120388	3476460	Zenbat balio du euritako honek?		
+120388	5369269	Aterki hau zenbat da?		
+123109	3259844	Berak literatura garaikidea ikasten du.		
+123109	3259845	Bera literatura garaikidea ikasten ari da.		
+124129	863170	Eguerdia da.		
+124129	5188620	Hamabiak dira.		
+125498	5999970	Jo nazazu.		
+125498	5999972	Jo nazazue.		
+126432	5203638	Eman erdia niri.		
+126432	5203639	Eman iezadazue erdia.		
+126432	5203642	Emaidazu erdia.		
+126432	5203643	Eman iezadazu erdia.		
+126432	5203644	Berorrek eman niri erdia.		
+127942	3800221	Autobusa hemen gelditzen al da?		
+127942	3800224	Autobusa gelditzen den tokia hemen al da?		
+129071	858852	Kaixo, Ken Saitou deitzen naiz.		
+129071	863307	Kaixo, nire izena Ken Saitou da.		
+129219	858625	Zakur bat eta sei katu ditu.		
+129219	3382408	Bi txakur eta sei katu ez ditu.		
+130468	6595053	Berarekin dantza ezazu!		
+130468	6889447	Nirekin dantzatu.		
+131409	6892997	Zutaz maitmindu nintzela pentsatu nuen		
+131409	6892999	Zutaz maiteminduko naizela pentsatzen dut		
+134015	3372166	Hyogoko Unibertsitatean ikasten dut.		
+134015	3372170	Hyogoko Unibertsitateko ikaslea naiz.		
+134077	412877	Txirrinaren hotsak esnatu egin ninduen.		
+134077	932551	Txirrinak esnatu ninduen.		
+139338	858601	Burdindegian aurkituko duzu.		
+139338	858604	Kinkila-dendan aurkituko duzu.		
+145315	6922159	Nahi nuke pozik gehiago nago.		
+145315	6933977	Sorte gehiago edukitzea nahiko nuke.		
+150232	6766825	Anne zara?		
+150232	6766826	Anne dira?		
+150285	5180095	Jendea Hong Kong-en protestaka dabil.		
+150285	6049561	En Honkongo oni demonstras.		
+151856	6631198	Itsatsiko duzu?		
+151856	6631200	Itsasten duzu?		
+155667	6886207	Zein desberdintasun dago arrain eta piano baten artean?		
+155667	6886209	Zein desberdintasun dago piano eta arrain baten artean?		
+157305	861193	Ba al daukate neurri haundiagoan?		
+157305	861197	Ba al daukazu hau neurri haundiagoan?		
+160025	3372206	Has gaitezen garagardoarekin.		
+160025	3372208	Has gaitezen garagardo batekin.		
+163625	1632046	Beti ikasbehar.		
+163625	1632054	Ez da egunik ezer ikasten ez danik.		
+163625	1632058	Egunero zerbait ikasten.		
+168450	932405	Gustatzen zaizu futbola?		
+168450	6000817	Futbola gustatzen zaizu ?		
+168476	6088980	Atea ez da mugituko.		
+168476	6942007	Tom-ek etxe bat erosi zuen itsasorako bista bikainarekin.		
+176853	3347548	Nire anaia mutila bat da eta nire arreba neska bat dat		Speaker is a boy
+176853	3347565	Nire nire neba mutila bat da eta ahizpa neska bat da.		Speaker is a girl
+180551	4932191	Gaur gauean izotz handia egingo duela aurreikusten da.		
+180551	4932193	Gaur gauean horma beltzak joko duela aurreikusten da.		
+180981	5165474	Hire alaba drogazalea duk.		
+180981	5165475	Hire alaba drogazalea dun.		
+180981	5165476	Zure alaba drogazalea da.		
+183265	4861704	Tom, ez duzu barkamena eskatu beharrik.		
+183265	4861705	Tom, ez duzu zertan barkamena eskatu.		
+183265	5369266	Tomek ez du zertan barkamena eskatu.		
+184054	6845200	Bakarrik daude hiru aukera.		
+184054	6845211	Hiru aukera baino ez daude.		
+188940	6782221	Haiek dira Tom-en semeak?		
+188940	6782224	Ken altua da, ni ez.		
+188940	6782291	Dira horiek Tom-en umeak?		
+195032	6919661	Akatz gertatu zen		
+195032	6919670	Akats bat gertatu zen.		
+200716	1361059	Gaur auto handi bat bidetik atera da.		
+200716	6020961	Gaur errepidetik auto bat atera da.		
+206402	4033447	Tomek eta Maryk ez diote elkarri hitz egiten.		
+206402	4033448	Tomek eta Maryk ez dute elkarrekin hitz egiten.		
+228111	2011232	Esango zenidake nola egin hori?		
+228111	2011234	Esan ahal didazu nola egin hori, mesedez?		
+235583	6610095	Etxea zaintzen ari ginen.		
+235583	6610097	Etxea zaintzen dugu.		
+236140	855433	Bere amak arrazoia zeukan.		
+236140	6889152	Bere amak esan zuena ez zen gezurra		
+239478	3375807	Gero esango dizut.		
+239478	3375808	Gero esango dizuet.		
+256111	858587	S.E.S.B. Sobietar Errepublika Sozialisten Batasuna esan nahi du.		
+256111	3382628	SESBek Sobietar Errepublika Sozialisten Batasuna esan nahi du.		
+256111	5152265	SESB akronimoak adierazten du Sobietar Errepublika Sozialisten Batasuna.		
+257503	6889139	Tom-i eta Mariari saskibaloira jokatzea gustatzen zaie		
+257503	6889140	Tom eta Maria gustoko dute saskibaloira jokatzea		
+269150	3372105	Nork ikasi nahiko luke polonieraz?		
+269150	3372106	Nork ikasi nahi du polonieraz?		
+271247	858578	Operatzea erabaki zuen.		
+271247	858615	Operatu egin da.		
+280592	5176608	Ez dugu ezer egiten		
+280592	5180091	Ez gaude ezer egiten.		
+281375	6018756	Ez badugu ahalegin guztiekin jokatzen, nola irabaziko dugu?		
+281375	6018767	Tomek ez zuela ezer edan nahi esan zuen.		
+285150	6847058	Beraiek listan agertzen dira.		
+285150	6847059	Bera listan agertzen da.		
+289346	6595070	Bular politak dituzu.		
+289346	6595071	Titi politak dituzu.		
+289675	976829	Beharriekilan aditzen dut.		
+289675	976830	Belarriekin entzuten dut.		
+290440	6905223	Nola ahaztu ahal dut?		
+290440	6905224	Nola ahazt dezaket?		
+290440	6924619	Nola ahaztu dezaket?		
+290465	6771614	Zerbait hotza nahi duzu oraindik?		
+290465	6771615	Zerbait hotza nahi du oraindik?		
+294176	3372230	Ez nago zuekin ados.		
+294176	3372231	Ez nator bat zuekin.		
+294274	2877350	Tatoeba euskaratu nuen 2010 udan.		
+294274	3372701	Tatoeba 2010eko udan euskaratu zen.		
+311255	6937986	Nor gonbida dezakedan galdetzen dut		
+311255	6941995	Nor gonbidatu behar dudan galdetzen dut.		
+317876	857829	Jim frantsesean eta alemanean aditua da.		
+317876	6595046	Jimek frantsesa eta alemaniarra menperatu ditu.		
+329247	6023087	Non daude marrubiak?		
+329247	6023088	Non daude frutak?		
+334089	6328937	Zurgina naiz.		
+334089	6328939	Arotza naiz.		
+335467	6680389	Koloreak guztatzen zaizkio?		
+335467	6680391	Koloreak guztatzen zaizkizu?		
+355624	6610054	Nire familian hiru mutil dira.		
+355624	6610063	hiru mutil dira nire familian		
+356546	6092074	Tomek ondo jantzi zen.		
+356546	6092076	Tomek ondo janzten da.		
+358586	6788098	Tom kotxeak gustuko dituela dakizu.		
+358586	6788124	Dakizunez Tom-i autoak gustatzen zaizkio.		
+358586	6788129	Dakizunez Tom-i gustatzen zaizkio autoak.		
+365954	6845181	Soka hau ez da oso gogorra.		
+365954	6845198	Soka hau ez da behar bezain gogorra.		
+368272	6934003	Naturak inoiz ez du bere legeak apurtzen		
+368272	6934006	Naturak ez ditu inoiz ez bere legeak apurtzen		
+368272	6938146	Natura inoiz ez da hausten legeak.		
+380491	874275	Zeinena da erlojua?		
+380491	941889	Norena da erlojuak?		
+389557	5188719	Tomek ez dauka dirua kotxe bat erosteko.		
+389557	5204536	Tomek ez dauka dirurik auto bat erosteko.		
+397539	5164344	Geldi. Ez dut egin nahi.		
+397539	5164345	Geldi. Ez dut nahi.		
+403009	1361279	Nire medikuak medikamentu hau hartzeari uztea aholkatu dit.		
+403009	1361289	Nire medikuak botika hau hartzeari uztea gomendatu dit.		
+406145	5176623	Bat batean, atea golpe batekin itxi zen		
+406145	5183601	Bat-batean, ate kolpe batez itxi zen.		
+408312	1361281	Botika batean egiten dut lan.		
+408312	1361283	Farmazia batean egiten dinat lan.		
+408312	1361284	Botika batean egiten diat lan.		
+417601	5185252	Neska-lagun bat daukat txarto usaintzen duena.		
+417601	5185259	Badut txarto usaintzen duen neska-lagun bat.		
+419936	3382532	Luis Bonfa musikari aparta da.		
+419936	3382533	Luis Bonfa musikari bikaina da.		
+425790	6636119	Emakume horrengandik aldendu beharko lirateke.		
+425790	6636120	Emakume harengandik aldendu beharko zinateke.		
+431738	5176625	Norbait atean golpeka zegoela iruditu zitzaidan.		
+431738	5183594	Norbait horman kolpeka ari zela entzun nuela iruditu zitzaidan.		
+434369	6819739	Jakin nahi duzu zer pentsatzen dudan?		
+434369	6880226	Zer pentsatzen dudan jakin nahi duzu ?		
+441914	6610056	Nostalgia neukan.		
+441914	6610059	Nostalgikoa jarri nintzen.		
+447960	6782239	Azkenean Tom-i irabazi diot		
+447960	6782273	Azkenean Tom garaitu nuen.		
+515803	6885558	Mundu guztia ikusi zuen zer pasatu duena.		
+515803	6892940	Mundu guztia ikusi zuen gertatutakoa.		
+567836	6072401	Zer iruditzen zaizu jantzi hau?		
+567836	6072402	Zer iruditzen zaizu konjunto hau?	7458	
+576364	5208183	Ez duzu haiekin joan behar.		
+576364	5208185	Ez zara haiekin zertan joan.		
+580043	6782187	Bilatzen saiatuko naiz		
+580043	6782236	Aurkitzen saiatuko naiz.		
+589126	6788156	Ez daukazu beldurrik, ezta?		
+589126	6788157	Zu ez zaude beldurtuta, edo bai?		
+594101	6631183	Kontuz! Iruzurra da!		
+594101	6631184	Kontuz! Segada bat da!		
+594864	6595060	Neskalagun bezala maite zaitut.		
+594864	6595062	Neskalagun bezala nahi zaitut.		
+598303	6922142	Lantoki ari zara?		
+598303	6924580	Lanean zaude?		
+625328	5187684	Ez nago haserre horretaz.		
+625328	5208241	Ez nago horregatik haserre.		
+626333	5203816	Gaur Tomen hogeita hamargarren urtebetetzea da.		
+626333	5203828	Gaur Tomen 30. urtebetetzea da.		
+648261	6760908	Tom oso ondo egon da.		
+648261	6760910	Tom primeran egon da.		
+659964	6104958	Espero dugu tom ez egitea hori		
+659964	6104960	Espero dugu Tomek hori ez egitea.		
+684223	6104953	Tom ez zegoen prestatuta hori egiteko.		
+684223	6104963	Tomek hori egiteko ez zegoen prest.		
+684229	6104954	Hori egitea idea txarra izan zen.		
+684229	6104959	Hori egitea ideia txarra zen	7438	
+684233	6104957	Tomek eta biok elkarrekin egin genuen.		
+684233	6104961	Tom eta biok hori egin genuen elkar.		
+685025	6088938	Ni ez naiz inoiz Japonian egon.		
+685025	6088942	Inoiz ez naiz Japonian egon.		
+758031	6610068	Umeak zaintzen ari naiz		
+758031	6610076	Umeak zaintzen arin naiz.		
+758032	6610073	haurtzain nabil		
+758032	6610083	Ume zain nabil.		
+758416	6626604	Joan zaitez izotza erostera.		
+758416	6626606	Zoaz izotza erostera.		
+774974	6782191	Badakit Tom Mary lagundu zuela		
+774974	6782235	Badakit Tom-ek Mary lagundu zuela.		
+775614	6788146	Oraindik ere nahi duzu te pixka bat?		
+775614	6788154	Jarraitzen duzu tea nahi izaten?		
+775620	6788108	Hiztegia erabil dezakezu.		
+775620	6788153	Hiztegia erabili dezakezu.		
+780158	6827784	Horko neskak nire ahizpak dira.		
+780158	6827785	Horko neskak nire arrebak dira.		
+780159	6827787	Horko mutilak nire nebak dira		
+780159	6827788	Horko mutilak nire anaiak dira.		
+780414	6831724	Egun batean bakarrik egon naiz eta jadanik joan nahi dut.		
+780414	6831736	Bakarrik egon nintzen egun baterako eta gustatuko litzaidake hemen geratzea.		
+780417	6831726	Tomek eta Maryk nire autoa garbituko dutela zin egin didate.		
+780417	6831745	Tom eta Mary sin egin zidaten nire autoa garbitu zutela.		
+780418	6831731	Ez nago ziur ea gauza ona edo txarra denik.		
+780418	6831750	Ez nago ziur idei on edo txar bat denik.		
+780419	6831734	Tom eta Mary denbora asko igaro dute batera.		
+780419	6831763	Tom eta Mary denbora asko eman dute elkar.		
+780420	6831737	Hor nagoenetik, aldi batean soilik hitz egin dut Tomekin.		
+780420	6831755	Hemen nagoenetik bakarrik hitz egin dut aldi batez Tomekin.		
+780426	6831742	Gurekin afaltzera etorri nahiko zenuke gaur gauean?		
+780426	6831766	Gustatuko litzaizuke gauean gurekin afaltzea?		
+780428	6831723	Tom eta Mary zerbait erosi behar dute.		
+780428	6831730	Tom eta Maria erosi behar dute gauza batzuk.		
+780428	6831740	Tom eta Mary gauza batzuk erosi behar dituzte		
+780430	6831725	Berak hitz egiten du frantsesez bikain.		
+780430	6831727	Berak frantsesez bikain egiten du.		
+780828	6839623	Tom donut bat jan zuen.		
+780828	6839665	Tom ezin du dantzarik egin.		
+780830	6839618	Tom txanoa aukeratu du.		
+780830	6839648	Tom kapela bat aukeratu zuen.		
+780963	6845207	Uste dut arazo bat dudala.		
+780963	6845229	Arazo bat dudala uste dut.		
+783242	6879316	Hurrengo hilabetean Austrialatik alde egingo dugu.		
+783242	6879317	Austriala utziko dugu hurrengo hilabetean.		
+783346	6879326	Tom egin zuena baikaina izan zela pentsatzen nuen.		
+783346	6879332	Tom egin zuena bikaina zela uste nuen.		
+783414	6892965	Ni ere bai haserre nago gertatutakoarekin.		
+783414	6892991	Gertatu zenarekin azerre nago baita ere		
+787290	6924252	Dirurik ez baduzu, utziko dizut pixka bat.		
+787290	6924665	Dirurik ez baduzu, zerbait utziko dizut.		
+787291	6924251	Ez badaukazu nahikoa diru hori erosteko, utziko dizut pixka bat.		
+787291	6924662	Diru nahikorik ez baduzu, zerbait utziko dizut.		
+790937	874251	Nik eskuak txikiak ditut eta hankak ere bai da begiak beltzak dira.		@needs native check
+790937	4438890	Esku txikiak, hanka motzak eta begi beltzak ditut.	4597	
+827737	6775008	Ez zegoen maiteminduta.		
+827737	6775018	Ez nengoen maiteminduta.		
+831735	6782183	Kontainer berdea iglu forma du.		
+831735	6782228	Sabor ontzi berdeak iglu forma dauka.		
+844013	6774993	ZUretzat		
+844013	6774994	Zuretzat zer esan nahi du ama on bat izatea?		
+914402	6638499	Suhiltzaileak etorri ziren.		
+914402	6638503	Suhitzaileak etorri ziren.		
+914404	6638484	Istripua ez dut gogoratzen.		
+914404	6638490	Ez dut istripua gogoratzen.		
+914405	6638485	Ez dakit norekin zihoan.		
+914405	6638494	Ez dakit norekin joaten nintzen.		
+914736	6774998	Ez zenez oso urgentea, beste egun batean operatuko naute.		
+914736	6775011	Urgentea ez denez, beste egun batean operatuko naute		
+914772	6782223	Hemen lehen abizena ipini eta han bigarrena.		
+914772	6782227	Hemen zure lehenengo abizena ipini, eta bertan bigarrena.		
+914779	6782192	Bueltatuko direla esaten dute.		
+914779	6782220	Bueltatuko direla diote.		
+914782	6782216	Garrantzitsua zela esan zidaten.		
+914782	6782257	Garrantzitsua dela esan didate.		
+914791	6782246	Ezin da zaborra bertan utzi.		
+914791	6782306	Ezin da zaborra hor utzi.		
+915156	6919658	Berari esker hemen gaude.		
+915156	6919683	Berak ezker hemen gaude.		

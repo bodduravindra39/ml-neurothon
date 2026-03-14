@@ -1,0 +1,2092 @@
+0	584329	Mor de foame!	3559	
+0	1064173	Îmi este puțin foame.		
+0	1142939	Mi-e foame.		
+0	1144316	Mi-e o foame de urs.		
+0	1195199	Sunt foarte flămând.	3559	
+0	2536749	Mi-e sete.	4152;4882	
+0	3606833	Eu voi mânca.		
+0	4209572	Vreau să mănânc ceva.		
+0	4616915	Sunt mort de foame.		
+0	5200512	Nu pot să beau alcool.		
+0	5676467	Îmi este foame.		
+0	6709714	Mă abțin de la alcool.		
+0	7794116	Mi-e foarte sete.		
+10	399604	Vorbiți engleză?		most important phrases
+10	399605	Vorbești engleză?		most important phrases
+10	1136528	Nu vorbeşti engleza?		
+10	1136529	Nu vorbiţi limba engleză?		
+10	4948793	Vorbești limba engleză?		
+50	712483	De ce eşti atât de nervos?		
+50	1143235	De ce sunteţi, băieţi, aşa de supăraţi?		
+50	3610745	De ce sunt supărați?		
+56	1307286	Sunt student.		
+56	2638634	Eu voi citi cartea.		
+56	2651096	Citesc o carte.		
+56	2709529	Sunt începător.		
+56	3049847	Studiez la universitate.		
+56	3606842	Eu voi lucra.		
+56	4222653	Am citit cartea.		
+56	4538776	Citesc cărți.		
+56	5171122	Nu am timp acum.		
+56	5676461	Voi învăța.		
+56	5676570	Muncesc.		
+56	6538110	Mâinile mele sunt legate.		
+56	6538111	Am mâinile legate.		
+56	7361732	Chiar acum nu am timp.		
+59	1089733	Unde este banca?		
+59	5171138	Unde e banca?		
+75	448466	Nu vorbesc japoneza.		
+75	5140057	El poate vorbi japoneză.		
+83	6581869	Nu l-am văzut.		
+83	6581871	Nu l-am zărit.		
+88	706060	Tu eşti prietenul meu.		
+88	2507840	Este un prieten de-al meu.		
+88	3583968	Eşti prietenul meu.		
+88	5179483	Acesta e prietenul meu.		
+99	2536302	Nu vorbesc franceza destul de bine!		
+99	5200500	Nu pot vorbi franceza bine.		
+118	2515944	Cât timp ai de gând să stai?		
+118	2536175	Cât ai stat?	4152;4882	
+118	6061199	Pentru câtă vreme rămâi?		
+118	6061200	Pentru cât timp rămâi?		
+136	1435040	Eu sunt vegetarian.		male speaker
+136	1435041	Eu sunt vegetariană.	4882	female speaker
+136	6579794	Nu mănânc niciodată carne.		
+138	2536616	Nota de plată, vă rog.		
+138	6561338	Aduceți-mi nota de plata, vă rog.		
+159	1159850	Azi e foarte cald.	3559;4971	
+159	1163888	Astăzi este foarte cald.	3559	
+159	6794384	Astăzi este agitat.		
+212	3754392	Este mai ușor să spui decât să faci.	4084;4152	
+212	4878660	Este mai ușor de zis decât de făcut.		
+288	2216196	Cum poti avea tupeul sa afirmi asa ceva?		
+288	4538871	Cum îndrăznești să spui așa ceva!		
+288	4538873	Cum îndrăzniți să spuneți așa ceva!		
+314	1117407	Știi cum să conducă o maşină?		
+314	6542129	Poți să conduci o mașină?		
+321	2793552	Vă mulțumesc foarte mult! — Cu plăcere.		
+321	3365933	Mulțumesc! — Cu plăcere!		
+340	1136649	Vorbeşte puţin engleza.	3559	
+340	4988709	El știe puțină engleză.		
+345	862416	Fericirea nu se cumpără.		
+345	2705058	Deși este bogat, nu este fericit.	3559	
+345	4980433	În ciuda bogăției lui, nu este deloc fericit.		
+345	4980434	În ciuda bogăției ei, nu este deloc fericită.		
+347	2536560	Nimeni nu a venit.	3559	
+347	5123358	Nimeni nu vine.		
+350	4538590	Dă-mi numărul.		
+350	4538592	Dați-mi numărul.		
+427	7726513	Ninge azi.		
+427	7726514	Va ninge azi.		
+427	7726520	Astăzi ninge.		
+447	1981996	Ea îl cinsteşte pe el.		
+447	5196770	Ea îl iubește.		
+447	5197868	Ea îl adoră.		
+465	4988688	Au murit unul după celălalt.		
+465	5474988	Ei au murit unul după altul.		
+537	902137	A început să ningă.		
+537	2568448	Plouă.	4152	
+537	4049025	Plouă cu găleata.	3559	
+537	4882167	A plouat abundent.		
+537	4882231	Afară plouă abundent.		
+537	7726395	Ninge afară.		
+582	1136996	Nu cunosc numele lui.		
+582	5082483	Nu-mi amintesc care este numele lui.		
+631	4698959	Acesta este un bun început.		
+631	6620822	Este un semn rău.		
+658	1288415	A fost bucuroasă că a trecut examenul.		
+658	4932520	Ea era fericită fiindcă a luat examenul.		
+700	6579817	Asta n-am spus-o eu.		
+700	6579818	N-am zis asta.		
+706	4146868	Acum mi-a picat fisa.		
+706	4210975	Încep să înțeleg.		
+824	5161546	Am o temperatură mare.		
+824	5676870	Tușesc.		
+896	2705125	Am o fiică.		
+896	3772839	Am un prieten.		
+904	2605293	Ce studiază un sovietolog?		
+904	2605294	Ce cercetează un sovietolog?		
+1127	6603122	Niciodată n-am văzut un astfel de lucru.		
+1127	6603123	Niciodată n-am văzut așa ceva.		
+1200	5123572	Te rog, scuză-mă că am venit târziu.		
+1200	5123575	Scuză-mă că am întârziat.		
+1200	5123582	Te rog, iartă-mă că am întârziat.		
+1298	4981663	Nu dormeam.		
+1298	5676854	Nu am putut să dorm.		
+1298	5677603	Nu pot să dorm.		
+1302	3081378	Am două pisici.		
+1302	4121525	Avem un câine și o pisică.		
+1321	2536289	N-am nimic mai bun de făcut.	4882	
+1321	5201034	Nu pot face mai bine de atât.		
+1434	1091943	El nu fumează.		
+1434	2639112	Fumatul interzis.		
+1434	2705112	Nu aveți voie să fumați aici.		
+1438	2536076	Câștig 100 de euro pe zi.		
+1438	6536083	Câștig 100€ pe zi.		
+1515	5161556	Ea a continuat să muncească.		
+1515	5161567	Ea continua să muncească.		
+1694	1119727	Vorbiţi franceza?		
+1694	1119728	Vorbești franceză?		
+1707	4886069	Din ce motiv ai plâns?		
+1707	4886071	Care a fost motivul pentru care plânsetului tău?		
+1743	1561503	Proletari de peste tot, uniți-vă!		
+1743	1567444	Proletari din toate ţările, uniţi-vă!	3559	
+1751	6635609	Eliberați-vă de prejudecăți.		
+1751	6635611	Eliberează-te de prejudecăți.		
+1758	4697127	A bătut ușor la ușă.		
+1758	5121433	E un ciocănit la ușă.		
+1856	2705009	Când s-a întors el?		
+1856	3146798	La ce oră vii?		
+1856	3146805	La ce oră veniți?		
+1856	4199152	Când începem?		
+1856	4539168	Când o să se întoarcă?		
+1856	4988620	La ce oră o să pleci?		
+1856	6546268	La ce oră vei pleca?		
+1856	6546962	Când ai plecat?		
+1856	6546963	Când te întorci?		
+1893	2536389	De ce nu mergem acasă?		
+1893	4812760	Mergem înăuntru.		
+1916	1153871	Voi face tot ce îmi stă în putere.		
+1916	4898296	Îmi voi asuma acest risc.		
+1916	5676515	Voi încerca.		
+1963	487332	Nu se poate în ambele moduri.		
+1963	5125024	Nu poți fi în două locuri deodată.		
+1964	1136553	Trebuie să înveţi toată viaţa.		
+1964	1136554	Trebuie să învăţaţi toată viaţa.		
+1964	1136555	Trebuie să studiaţi toată viaţa voastră.		
+1964	2705591	Mai bine mai târziu decât niciodată.		
+1964	2794282	Nu e niciodată prea târziu pentru a învăța.	3559	
+1997	5677615	Nu îmi va fi frică.		
+1997	6910887	Nu-mi e rușine.		
+1997	6910888	Nu îmi este rușine.		
+2143	411905	Aș vrea să beau o cafea.		
+2143	1168718	Bei cafea?		
+2143	3515008	O cafea, vă rog.		
+2143	4948787	O cafea, te rog.		
+2219	1185157	Aş vrea să vorbesc cu John.		
+2219	5324662	Aș vrea să vorbesc cu Jean.		
+2248	2635783	Eu voi mânca mărul.		
+2248	2639026	Mănânc un măr.		
+2248	2639091	Ea a mâncat mărul.		
+2251	7749237	Iarna se înnoptează repede.		
+2251	7749239	Iarna, noapte vine devreme.		
+2251	7749240	Zilele sunt mai scurte iarna.		
+2296	698957	Cine este autorul acestei carți?		
+2296	4898190	Ai idee cine a scris această carte?		
+2296	5909005	A cui e cartea?		
+2387	7058650	Bagajele mele lipsesc.		
+2387	7837972	Mi-am pierdut bagajele.		
+2504	1059646	A fost ocupat.		
+2504	4809215	Ea este ocupată.		
+2803	5004064	Am întrebat de el pe cineva.		
+2803	5004065	Am întrebat de ea pe cineva.		
+2949	705813	Nu sunt ocupat acum.		
+2949	1327095	Eu sunt liber.	4971	
+2949	3175090	Sunt un om liber.		
+2949	5677609	Sunt celibatar.		
+2949	6609884	Nu sunt ocupat chiar acum.		
+2949	6609886	Nu sunt ocupat în acest moment.		
+2951	712068	Maşina aceea este a mea.		
+2951	902155	Eu plec cu autobus.		
+2951	1436312	Este bicicleta mea.		
+2992	1142892	Câţi ani ai?		
+2992	1142893	Ce vârstă ai?		
+2992	1147450	Ce vârstă aveţi?		
+3018	3438790	Ai o mașină?		
+3018	3438794	Aveți o mașină?		
+3084	699628	Voi rămâne acasă astăzi.		
+3084	3614406	Revin.		
+3084	4422286	Sunt acasă.		
+3084	4823932	Astăzi rămân acasă.		
+3084	5198704	M-am întors.		
+3084	6732258	Suntem în casă.		
+3085	1064284	Te rog spune-mi cum să ajung la plajă.		
+3085	5195203	Cum ajung la plajă?		
+3085	6561576	Încotro e plaja?		
+3206	1064197	Noi trebuie să respectăm întotdeauna regulile.		
+3206	6537089	Trebuie să respectăm regulile.		
+3215	4843639	El are două maşini.		
+3215	5138833	El conduce propria sa mașină.		
+3316	7726361	Zăpada se topește.		
+3316	7726366	Neaua se topește.		
+3316	7726507	Zăpada s-a topit.		
+3316	7726509	Zăpada a dispărut.		
+3317	584798	Mă dor picioarele.		
+3317	6587345	Mă doare piciorul.		
+3320	7726398	A nins ieri.		
+3320	7726399	Ieri a nins.		
+3326	583918	Am o durere de cap teribilă.		
+3326	1133954	El a avut dureri de cap.		
+3326	2536620	Mă doare capul.	4152	
+3330	2348508	Sunati la politie!		
+3330	2348509	Chemaţi poliţia!		
+3330	2536628	Sună la poliție!		
+3330	2536629	Cheamă poliția!		
+3353	2639126	Nu sunt profesor.		
+3353	2639127	Nu sunt profesoară.		
+3383	4538585	Dă-mi cartea.		
+3383	4538587	Dați-mi cartea.		
+3386	4538588	Dă-mi pușca.		
+3386	4538589	Dați-mi pușca.		
+3399	1288421	El merge pe jos până la școală.		
+3399	1294943	Merge la şcoală pe jos.		
+3410	2704918	Sunt bărbat.	4971	
+3410	2704919	Sunt om.		
+3428	4694444	Ești în vârstă. (Ești bătrân)		
+3428	5324664	El nu mai este tânăr.		
+3431	3669212	Sunt plictisitoare.		
+3431	3669213	Sunt plictisitor.		
+3461	475837	Vă rog să nu vorbiți atât de repede.		
+3461	2536612	Vorbește mai rar, te rog!	3559	
+3540	1064239	Nu judeca după aparențe.		
+3540	2792125	Nu hainele îl fac pe călugăr.		
+3540	5144504	Nu tot ceea ce strălucește este aur.		
+3540	5197094	Nu judeca oamenii după înfățișare.		
+3540	5208324	Niciodată nu trebuie să judecăm oamenii după înfățișarea lor.		
+3540	5820617	Nu judeca o carte după copertă.		
+3540	6878170	Aparențele înșală.		
+3590	1195295	Este funcţionar bancar.		
+3590	5165141	El lucrează la bancă.		
+3597	5121488	Are cineva stare de vomă?		
+3597	6609810	Cine este bolnav?		
+3602	2353011	Unde mergem?		
+3602	2353013	Unde ne ducem?		
+3638	7726505	A căzut multă zăpadă.		
+3638	7726518	A nins mult.		
+3642	487294	Nimeni nu trăiește in această casă.	3559	
+3642	1137842	Nimeni nu locuieşte în această clădire.		
+3724	1195216	Nu beau cafea.		
+3724	5211248	Nu pot să beau cafea.		
+3770	1136828	Râzi în legătură cu ce?		
+3770	4961340	Ce te-a făcut să râzi?		
+3770	6616163	Ce te face să zâmbești?		
+3781	706181	Mă voi duce la film.		
+3781	1327084	De ce nu ne-am duce să privim un film?		
+3781	1346221	Ce-ai zice dacă am merge la cinema?		
+3781	6857392	Să mergem să vedem un film.		
+3781	8002760	Să mergem la un film.		
+3791	708937	Acea casă este a mea.		
+3791	5212681	Asta e casa mea.		
+3849	5158212	Un copil ars se teme de foc.		
+3849	5158221	Cine s-a fript cu ciorba suflă și-n iaurt.		
+3908	5229177	Există o dovadă de netăgăduit că Tom este hoțul.		
+3908	6637587	Există dovezi incontestabile că Tom este hoțul.		
+3918	1279062	Eu i-am împrumutat lui maşina.		
+3918	1279075	Eu am maşina la dispoziţia lui.		
+4144	1192813	Părea tânăr.		
+4144	2705299	Pare tânăr.	3559	
+4335	5169870	Nu-mi place să înot în piscine.		
+4335	5169873	Nu-mi place înotul în piscine.		
+4345	1291099	Nu atinge butonul acela!		
+4345	1294985	Nu atinge acel buton!		
+4538	2705551	Pari plictisită.		
+4538	2705552	Pari plictisit.		
+4538	2708236	El pare foarte obosit.	3559	
+4599	2705310	Astăzi nu sunt liber.	4882	male speaker
+4599	3610288	Eu sunt foarte ocupat astăzi.		
+4599	3610294	Eu sunt foarte ocupată astăzi.		
+4668	2536134	Îl voi împușca.		
+4668	4987300	O să-l împușc.		
+4816	6542154	Vei sta acasă?		
+4816	7837959	Aici?		
+4830	1910831	Ea vorbeşte fluent engleza.		
+4830	2705574	El vorbește engleză bine.		
+4867	4944010	Avem destul timp.		
+4867	4950576	Avem tot timpul din lume.		
+4867	5212297	Avem mult timp.		
+5046	4897332	Ei produc televizoare în această fabrică.		
+5046	4897333	Ei produc, în această fabrică, televizoare.		
+5046	4897335	În această fabrică ei produc televizoare.		
+5050	5027003	O să-ți arăt pe unele dintre ele.		
+5050	5027004	O să-ți arăt pe unii dintre ei.		
+5154	1163900	Dacă n-ar fi fost apa, n-am fi putut trăi.		
+5154	2317719	Nu poți exista fără apă.	3559	
+5261	5684278	Nu sunt obișnuit cu un astfel de comportament.		
+5261	6826713	Nu sunt obișnuită cu un asemenea tratament.		female speaker
+5305	5123569	Îmi era teamă că poate am întârziat.		
+5305	5171118	Mi-era teamă că voi întârzia.		
+5511	1136851	Te-ai spălat deja pe mâini?		
+5511	7058854	Te-ai spălat pe mâini?		
+5544	4847228	Trebuie să te supui legilor.		
+5544	4847232	Trebuie să te conformezi legilor.		
+5544	6537088	Trebuie să respectați legile.		
+5551	1064403	Sunt convinsă că el este nevinovat.		
+5551	5141471	Pariez pe ultimii mei bani că el e inocent.		
+5551	5141473	Sunt sigur că el e nevinovat.		
+5705	5261335	Nu-mi pasă dacă e puțin rece.		
+5705	5261336	Nu mă deranjează dacă e puțin frig.		
+5737	3998710	Ești obosit acum?		
+5737	3998712	Ești obosită acum?		
+5780	7611502	Vine Crăciunul!		
+5780	7611505	Crăciunul se apropia.		
+5780	7634675	Iarna se apropie.		
+5780	7667125	Vine iarna.		
+5780	7749219	Iarna vine în curând.		
+5809	610954	Ai luat deja prânzul?		
+5809	1288397	Ți-ai terminat micul-dejun?		
+5967	5212686	Am nevoie să cumpăr una.		
+5967	7992892	Trebuie să cumperi una.		
+5980	1137600	Vă deranjează să deschideţi fereastra?		
+5980	1292616	Deschide fereastra, te rog.		
+5992	1496620	Am uitat.		
+5992	5208419	Am uitat asta.		
+5992	5676468	Nu îmi amintesc.		
+5992	5676469	Nu îmi aduc aminte.		
+5997	1119735	Vorbiţi germana?		
+5997	1119736	Vorbeşti germana?		
+6019	1119750	Vorbiţi suedeza?		
+6019	1119751	Vorbeşti suedeza?		
+6022	1119702	Vorbiţi ebraica?		
+6022	1119703	Vorbeşti ebraica?		
+6023	1119752	Vorbiţi letona?		
+6023	1119753	Vorbeşti letona?		
+6026	1119729	Vorbiți arabă?		
+6026	1119730	Vorbeşti araba?		
+6027	2348451	Vorbeşti olandeza?		
+6027	2348452	Vorbiţi olandeza?		
+6028	1119695	Vorbiţi chineza?		
+6028	1119697	Vorbeşti chineza?		
+6030	399597	Vorbiți italiană?		
+6030	399598	Vorbești italiană?		
+6032	1119745	Vorbiţi spaniola?		
+6032	1119746	Vorbeşti spaniola?		
+6033	1119737	Vorbiţi turca?		
+6033	1119738	Vorbeşti turca?		
+6076	712076	Trebuie să vii cu mine.		
+6076	5212273	Trebuie să mă urmezi.		
+6088	2536239	Mulțumesc pentru explicația dumneavoastră.		
+6088	5201036	Mulțumesc pentru explicație.		
+6091	2536086	Îi voi suna mâine când mă întorc.		
+6091	6908928	Îi voi suna mâine când voi veni acasă.		
+6297	3285244	El a făcut infarct.		
+6297	3285245	El a avut un infarct.		
+6365	6581972	Asta îți aparține?		
+6365	6581973	Aceasta îți aparține?		
+6533	2536291	Toată lumea are puncte forte și puncte slabe.		
+6533	5123509	Toți au părți bune și slabe.		
+6533	5123514	Toți au atât puncte forte cât și puncte slabe.		
+6596	2977808	Mi-a arătat-o.	4152	
+6596	2977810	Mi l-a arătat.	4152	
+6721	7581562	Vreau să fiu lăsat în pace.		
+6721	7581563	Vreau să fiu lăsat singur.		
+6749	1136578	Nu tradu această propoziţie!		
+6749	1136579	Nu traduceţi această propoziţie!		
+6754	2568414	Sunt de acord, dar numai cu o condiție.		
+6754	6582840	De acord, dar doar cu o singură condiție.		
+6809	4984079	Nu-mi da nicio idee.		
+6809	4984106	Nu-mi da-ți nicio idee.		
+6876	2317650	Am un dicționar.	3559	
+6876	2536489	Am o vorbă cu tine.		
+6876	2653633	Vreau să vorbesc cu ea.		
+6876	6397514	Am dicționarul.		
+6884	5134574	El poate de asemenea să vorbească franceza.		
+6884	5134575	El poate să vorbească și franceza.		
+6980	2963834	Ai câștigat?		
+6980	6857432	Am câștigat?		
+7020	4812764	Căsătorește-te cu mine.		
+7020	5676807	Să ne căsătorim.		
+7109	5001707	Trebuie să vorbesc cu cineva.		
+7109	5004092	Am nevoie de cineva cu care să vorbesc.		
+7113	6637089	Sunt plătit cu ziua.		
+7113	6637090	Sunt plătit la zi.		
+7232	4980754	Doarme?		
+7232	4980755	El doarme?		
+7264	2634367	Cărțile sunt pe masă.		
+7264	4992558	Cartea e pe masă.		
+7265	2423796	Mă numesc Emily.		
+7265	3004017	Numele meu este Emily.		
+7363	6578150	Aveți vreo întrebare despre meniu?		
+7363	6578155	Aveți vreo întrebare în privința meniului?		
+7727	2635784	Am mers la școală ieri.	3559	
+7727	4991379	Am fost prezent ieri la școală.		
+7727	4991383	Am fost prezent la școală ieri.		
+7727	4991386	Am fost ieri prezent la școală.		
+7727	4991388	Ieri am fost prezent la școală.		
+7727	4991394	La școală am fost prezent ieri.		
+7727	4991396	La școală ieri am fost prezent.		
+7727	4991397	Ieri la școală am fost prezent.		
+7748	2639122	Pisica este sub masă.		
+7748	4946921	Sub masă este o pisică.		
+7748	5189789	Pisica e sub masă.		
+7776	2639274	Vremea este însorită.		
+7776	6605256	Răsare soarele.		
+7824	2657513	Eu trăiesc într-un oraș.		
+7824	5191436	Locuiesc în oraș.		
+7826	2700733	El este cântăreț.		
+7826	2700734	Ea este cântăreață.		
+7826	5141962	Ei sunt cântăreți.		
+8005	2709587	Nu deschide ușa aceasta, te rog.		
+8005	2709589	Nu deschideți ușa aceasta, vă rog.		
+8006	2536367	- Vă mulțumesc pentru ajutor. - Cu plăcere.	3559	
+8006	3146829	"Mulțumesc pentru ajutor." "Pentru puțin."		
+8009	4144636	A încercat să se sinucidă.		
+8009	5138828	El a încercat să se omoare.		
+8415	4913675	El este iubit de toată lumea.		
+8415	6732286	Toți îl iubesc.		
+8470	2536412	E o surpriză.	3559;4152	
+8470	7058785	Surpriză!		
+8774	1059684	El cântă bine la pian.		
+8774	2536684	El cântă la pian foarte bine.		
+8858	2536225	Aș vrea să pot merge în Japonia.		
+8858	2536226	Îmi doresc să fi putut merge în Japonia.		
+8858	2706048	Vreau să plec în Japonia.		
+8859	2536220	Pur și simplu fugi de problemele vieții.		
+8859	4988624	Tu doar bagi problemele vieții sub preș.		
+8864	5820685	Aceasta este de departe cea mai bună metodă.		
+8864	6543418	Fără îndoială, asta este cea mai bună metodă.		
+8864	6700261	Aceasta este, în mod incontestabil, cea mai bună metodă.		
+8954	1121727	Mi-am pierdut cheile mele.		
+8954	4831864	Mi-am pierdut cheia.		
+9003	5171120	Durerea era cumplită.		
+9003	5210514	Durerea era de nesuportat.		
+9107	1147458	Acesta este pavilionul Japoniei.		
+9107	1153158	Acesta este drapelul Japoniei.		
+9216	1144307	Trebuie să nu o faci acum.		
+9216	4950652	Nu e nevoie să o faceți imediat.		
+9443	4812493	Îți amintești cine sunt?		
+9443	6561431	Îți amintești?		
+9459	4146383	Nu lipsește nimic.		
+9459	5208448	Nu voi pierde nimic.		
+9459	5208449	Nu am nimic de pierdut.		
+9510	5123359	Nimeni nu a fost prezent.		
+9510	6607645	Nu era țipenie de om acolo.		
+9567	1059652	Mă tem că va ploua mâine.		
+9567	3395061	Mâine va ploua.		
+9604	5196929	Stau la parter.		
+9604	5196931	Eu locuiesc la parter.		
+9643	5165887	Mă întreb dacă asta este dragoste.		
+9643	5212682	Este asta dragoste?		
+9686	4029430	Sunt șomer.		
+9686	4029435	Eu sunt șomer.		
+9686	5676478	Nu muncesc.		
+9858	4950565	Asta s-a făcut deja.		
+9858	5181951	Asta a fost făcută deja.		
+9884	1108692	Ne vedem mâine!	4882	
+9884	1108693	Pe mâine!		
+9969	5349476	Cât costă un măr?		
+9969	5349479	Câte mere sunt acolo?		
+9977	2536141	Asta e ceea ce aș fi spus.	3559	
+9977	7995933	I-am spus.		
+9980	3395180	Dacă începem să călcăm Elveția, devine mare cât Germania.		
+9980	5158990	Dacă calci cu fierul de călcat Elveția, ar fi mai mare decât Germania.		
+10081	1982035	Ea a zâmbit.		
+10081	6673320	Ea a izbucnit în râs.		
+10081	7058837	Ea a plâns.		
+10119	4932497	El este absent din motive de boală.		
+10119	4932499	El este absent din cauza bolii.		
+10176	1137005	Aceasta este o carte foarte veche.		
+10176	4895785	Această carte este într-adevăr veche!		
+10182	4948740	Spune-mi ce se întâmplă.		
+10182	6541856	Spune-mi ce s-a întâmplat.		
+10214	1147563	Vorbeşte prea mult.		
+10214	4831833	Vorbești prea mult.		
+10287	4897310	Acest joc s-a încheiat.		
+10287	4897311	Acest joc s-a terminat.		
+10359	4209194	Pot să-ți împrumut stiloul?		
+10359	6545825	Pot folosi pixul tău?		
+10385	1059615	Ești roșu la față.		
+10385	1138142	Obrajii i-au luat foc.		
+10636	2536071	Nu știu dacă am timp.		
+10636	3110811	Nu știu dacă am timpul necesar.		
+10681	2536072	Educația pe lumea asta mă dezamăgește.		
+10681	3110803	Educația în lume mă dezamăgește.		
+10753	1292614	Ea a făcut aceeași greșeală din nou.		
+10753	1292615	Ea iar a făcut aceeași greșeală.		
+10757	1059483	A venit să ne roage să-l ajutăm.		
+10757	5168889	El a venit să ne ceară ajutorul.		
+10757	5189824	Ea mi-a cerut ajutorul.		
+10766	3209201	Nu-i pot uita amabilitatea.		
+10766	3209202	Nu-i pot uita bunătatea.		
+10813	702210	Este o fotografie recentă?		
+10813	3110815	Este asta o poză recentă?		
+10861	4913666	Locuiesc alături.		
+10861	5165142	Locuiesc aproape de aici.		
+10876	5003068	Este el doctor?		
+10876	5003072	E el medic?		
+10942	7058704	Zâmbește.		
+10942	7058749	Zâmbiți!		
+10950	4987509	De unde îl știi?		
+10950	5349474	Cum de vă cunoașteți?		
+10950	6059784	Cum v-ați cunoscut?		
+10950	6059786	Cum ai ajuns să-l cunoști?		
+10950	6059818	De unde va cunoasteti?		
+10952	582949	Muiriel a împlinit 20 de ani acum.	3996	
+10952	2536063	Muiriel are acum 20.		
+10956	2536111	Asta e replica MEA!		
+10956	6580611	Asta este răspunsul meu.		
+10958	2536131	Sunt așa de gras.	3559	
+10958	5299723	Sunt prea gras.		
+10964	2536324	Nimeni nu mă înțelege.		
+10964	5123375	Nimeni nu poate să o înțeleagă.		
+10980	2568455	E foarte inteligentă, nu-i așa?		
+10980	4272522	E deșteaptă cu-adevărat, nu-i așa?		
+10983	3096598	Nu ai fost obosit?		informal;masculine object
+10983	3096599	Nu ai fost obosită?		informal;female object
+10983	3096600	Nu ați fost obosit?		formal;masculine object
+10983	3096601	Nu ați fost obosită?		formal;feminine object
+10983	4974939	Nu ați fost obosiți?		formal;informal;masculine object
+10983	4974940	Nu ați fost obosite?		formal;informal;feminine object
+11010	4303271	Aştept ajutorul tău.		
+11010	6545773	Contez pe ajutorul tău.		
+11016	862835	La ce liceu mergi?		
+11016	3610639	Unde e școala ta?		
+11016	3610641	Unde este școala ta?		
+11047	862824	Nu pot să o fac.	3559	
+11047	5676502	Nu pot!		
+11095	582938	Matematicienii sunt ca Francezii: orice le-ați spune ei îl traduc pe limba lor și îl transformă în cu totul altceva.		
+11095	2536725	Matematicienii sunt ca francezii: orice le-ai spune, traduc în limba lor și îl transformă în ceva cu totul diferit.		
+11250	2536692	De ce nu mănânci legume?		
+11250	2705069	De ce nu mâncați legume?		
+11255	2568471	Hei? Ești încă aici?		
+11255	2568472	Hei? Mai ești aici?		
+11297	4948777	Fii sincer cu mine.		
+11297	4948781	Fii onest cu mine.		
+11297	4948782	Fii cinstit cu mine.		
+11333	2536232	Ar putea îngheța săptămâna viitoare.		
+11333	2536234	Ar putea fi îngheț săptămâna viitoare.		
+11350	1151760	Azi e 18 iunie şi e aniversarea Muirielei!		
+11350	6536077	Astăzi este 18 iunie și este ziua lui Muiriel.		
+11593	2433830	Aşi dori să merg cu dumneavoastră.		
+11593	6581976	Mi-ar plăcea să merg cu tine.		
+11701	487317	Noi adesea dăm peste turiștii japonezi în această zonă.		
+11701	6688126	De multe ori, întâlnim turiști japonezi în acestă zonă.		
+11781	5092494	Tatăl meu e funcționar la bancă.		
+11781	5092500	Tatăl meu lucrează pentru o bancă.		
+12086	6545838	Ce face mătușa ta?		
+12086	6545839	Cu ce se ocupă mătușa ta?		
+12166	6061226	Ăsta nu-i al meu.		
+12166	6065794	Asta nu-mi aparține.		
+12166	6556859	Asta nu-i a mea.		
+12166	6993136	Nu este al meu.		
+12265	1136974	Nu poţi să-l amâni pe mâine?		
+12265	1144344	Nu-l poţi amâna până mâine?		
+12274	5676813	Pot să înot.		
+12274	6607394	Eu pot câștiga.		
+12292	5595103	Ea s-a concentrat asupra studiilor sale.		
+12292	5595106	Ea s-a axat asupra studiilor sale.		
+12318	5001205	Din câte știu eu, ea este cinstită.		feminine subject
+12318	5001206	Din câte știu eu, el este cinstit.		masculine subject
+12536	2536070	Am fost în munți.		
+12536	5676568	Am fost la munte.		
+12630	5165896	Ai corectat lucrările?		
+12630	5165897	Ai dat calificative testelor?		
+13114	5123520	Oricine poate să o facă.		
+13114	6732295	Aceasta este ceva ce poate face oricine.		
+13119	3096607	Nu ești încântat?		
+13119	3096609	Nu sunteți încântat?		
+13144	4980410	Cu toate că era sărac, a fost fericit.		
+13144	4980411	Cu toate că era săracă, a fost fericită.		
+13226	2536074	Ești în calea mea.		
+13226	6541721	Îmi stai în cale.		
+13371	7790797	Te rog urează-mi baftă.		
+13371	7790798	Te rog urează-mi noroc.		
+13376	2536711	- Bună dimineața, a zis Tom cu un zâmbet.	3559	
+13376	4829252	"Bună ziua", a spus Tom, zâmbind.		
+13456	6840343	Tom pare șovăitor.		
+13456	6914667	Tom pare nesigur.		
+13536	5229195	Sub nicio formă va putea Tom vreodată să jongleze.		
+13536	5229196	Sub nicio formă Tom va putea vreodată să jongleze.		
+13591	4913355	Unde e telecomanda?		
+13591	4913356	Unde este telecomanda?		
+13591	4913357	Unde este telecomanda pentru televizor?		
+13686	2348466	El poate vorbi franceza.	3559	
+13686	5134560	El știa să vorbească în franceză.		
+13686	5134561	El știa să vorbească franceza.		
+13686	5134562	El vorbește franceza.		
+13686	5134572	El are o bună cunoaștere a francezei.		
+13686	5134582	El e fluent în franceză.		
+13686	5134583	El stăpânește bine franceza.		
+13701	1163906	Stau la acest hotel.		
+13701	5001509	Stau la hotelul acela.		
+13708	487032	Să ne gândim la ce poate fi mai rău.		
+13708	2536150	Să luăm în considerare cel mai rău lucru care s-ar putea întâmpla.		
+13708	7124130	Să ne gândim la cel mai rău lucru care se poate întâmpla.		
+13849	7772914	Cât costă ceasul acesta?		
+13849	7772918	Cât costă acest ceas?		
+13942	4950647	Spune-mi ce ar trebui să fac.		
+13942	4950711	Spune-mi ce vrei să fac.		
+14123	5027054	Nu împușca pe cineva.		
+14123	5027056	Nu trage în cineva.		
+14217	5138353	El e sigur de succes.		
+14217	6578159	Sunt sigur că vei reuși.		
+14620	5191409	Nu contează ce a spus ea.		
+14620	5191419	Nu contează ceea ce ea a spus.		
+14620	5191423	N-are importanță ce a spus el.		
+14850	1163920	Iar plouă!		
+14850	2705560	Iarăși plouă.	4882	
+15020	4844825	Cât va mai dura furtuna?		
+15020	5157382	Cât va ține furtuna?		
+15020	5157384	Cât va dura furtuna?		
+15559	5092321	Tatăl meu a fost ocupat.		
+15559	5092332	Tatăl meu este întotdeauna ocupat.		
+15669	1143242	Aş putea renunţa în curând şi să trag un pui de somn.		
+15669	2536077	Aș putea renunța în curând și să trag un pui de somn în loc.		
+15693	487037	Este un cuvânt pentru care aș vrea sa găsesc un înlocuitor.		
+15693	2536146	E un cuvânt căruia mi-ar plăcea să-i găsesc un substitut.	3559	
+15695	4829323	Sunt logodită cu el.		
+15695	4829324	Sunt logodit cu ea.		
+15878	5141945	Ei o să meargă la cumpărături.		
+15878	5141946	Ei merg la cumpărături.		
+16026	2433786	El nu ştie aproape nimic despre acest animal.		
+16026	2705547	El nu știe prea multe despre acest animal.		
+16474	3608129	Nu este uşor să vorbeşti engleza.		
+16474	3796107	A vorbi engleza nu este uşor.		
+16980	1136539	Îl poţi folosi oricând.		
+16980	1136541	Îl puteţi folosi oricând.		
+16994	3498127	Este foarte bolnav.		
+16994	3498167	Este foarte bolnavă.		
+17248	1192783	Îmi pare rău că nu am răspuns mai devreme scrisorii tale.		
+17248	5037557	Îmi pare rău pentru răspunsul întârziat.		
+17277	6914665	Trebuie să păstrăm tradițiile familiei.		
+17277	7012324	Trebuie să menținem tradițiile familiei.		
+17283	5168886	El are o menajeră.		
+17283	5168887	El are o servitoare.		
+17418	6555355	Cheamă o ambulanță.		
+17418	6555356	Cheamă salvarea.		
+17508	6541837	Credeam că e adevărat.		
+17508	7588684	Am crezut că asta este în regulă.		
+17758	3627268	Ea este fericită.	3559	
+17758	3627273	El este fericit.	3559	
+17982	5161541	Ea are optzeci și unu de ani.		
+17982	5161542	Ea a făcut 81 de ani.		
+17995	2634493	Cred că el este nevinovat.		
+17995	5141494	El trebuie să fie nevinovat.		
+18015	7058633	Am fost înșelați.		
+18015	7588669	Ei chiar s-au folosit de tine.		
+18079	1137015	Îmi place să joc tenis.		
+18079	1143601	Îmi place tenisul.		
+18088	5129095	El a intrat ilegal într-o casă.		
+18088	5129103	El a spart o casă.		
+18088	5129109	El a intrat prin efracție într-o casă.		
+18113	5121440	Cineva te privește.		
+18113	5121441	Cineva se uită la tine.		
+18418	1137528	Fata seamănă cu mama sa.		
+18418	6695243	Ea seamănă cu mama lui.		
+18570	4944030	Chiar m-am săturat de viață.		
+18570	5177809	M-am săturat de viață în ultimul hal.		
+19379	7854016	Oprește trenul.		
+19379	7854017	Opriți trenul.		
+19408	4538775	Închide-ți cartea.		
+19408	4538778	Închide cartea.		
+19408	4538781	Închide-ți cărțile.		
+19868	708922	Poate o să ningă.		
+19868	7726379	Se poate să ningă.		
+19906	4886094	Nu sunt sigur de ce.		
+19906	4886097	Nu sunt sigur din ce motiv.		
+20671	2665767	Trebuie să mă duc la spital.		
+20671	4929764	Trebuie să merg la spital.		
+21413	3655931	Beau lapte.		
+21413	5189586	Am băut lapte.		
+24412	1279240	Îmi plac foarte mult câinii .		
+24412	2705580	Îmi plac câinii foarte mult.		
+25127	4293334	Este gelos.		
+25127	4293337	Ești gelos.		
+25127	4293338	Ești geloasă.		
+25127	6764080	Tu nu erai gelos.		
+25761	1144719	Capitala României este București.		
+25761	2650918	București este capitala României.		
+26240	1138137	Vine uneori să se întâlnească cu mine.	3559	
+26240	5138909	El vine să mă vadă când și când.		
+27109	4998314	Nu uita să-ți faci temele, bine?		plural object
+27109	4998319	Nu uitați să vă faceți temele, bine?		plural subject, plural object
+27607	2536207	Întreabă cum a fost asta posibilă.		
+27607	2536219	Întreabă cum e asta posibilă.		
+27777	1163907	A continuat să plângă cât e noaptea de lungă.		
+27777	3209187	Am plâns întreaga noapte.		
+28191	4927895	El a fost bun faţă de mine.		
+28191	4927897	El a fost bun cu mine.		
+28371	2536221	Dacă te uiți la versuri, ele nu înseamnă prea mult.		
+28371	4988629	Dacă asculți versurile o să vezi că nu spun nimic.		
+28456	902130	Oamenii de la Madrid sunt nebuni.		
+28456	2536404	Oamenii din Madrid sunt ciudați.		
+28469	2536429	O, îmi pare rău.		
+28469	4961456	Oh, scuze.		
+28487	2536466	Viața fără dragoste e pur și simplu complet inutilă.		
+28487	6857405	Viața fără iubire este fără sens.		
+28990	1147378	Vă mulţumesc pentru răspunsul prompt.		
+28990	2034808	Mulţumesc pentru răspunsul dumneavoastră prompt.		
+29048	6555361	Nu frâna dintr-o dată.		
+29048	6555363	Nu frâna brusc.		
+29327	1136525	Fă-ţi temele acum!	3559	
+29327	1136526	Acum fă-ţi temele.		
+29327	1136527	Făceţi-vă temele acum.	3559	
+29417	5205073	Te gândești serios să divorțezi?		
+29417	5205078	Te gândești serios la divorț?		
+29445	5261353	Aș putea împrumuta un creion?		
+29445	5261354	Poți să-mi împrumuți un creion?		
+29524	5156192	O promisiune e o promisiune.		
+29524	6561340	Afacerile sunt afaceri.		
+29819	3455074	Cît timp va dura călătoria cu taxiul pînă la gara feroviară?		Romanian - Moldova
+29819	4932320	Cât timp durează, cu taxiul, drumul până la stație?		
+30099	5120378	Cine a făcut plăcinta asta?		
+30099	5120379	Cine a făcut această prăjitură?		
+30262	5041280	După luna aprilie vine mai.		
+30262	5041281	Mai vine după luna aprilie.		
+30262	5041283	Mai vine după aprilie.		
+30579	2706005	Unde este restaurantul?		
+30579	2706007	Unde se află restaurantul?		
+30727	3096594	Ai fost obosit.		
+30727	3096595	Ai fost obosită.		
+30727	3096596	Ați fost obosit.		
+30727	3096597	Ați fost obosită.		
+30727	7726692	Se simțea obosit.		
+30727	7726693	El se simțea obosit.		
+30821	4988729	Nu întârzia la școală.		
+30821	4988732	Să nu întârzii la școală.		
+31034	7668737	Iarna ninge.		
+31034	7668739	La iarnă ninge.		
+31208	6587700	Nu ești perfect.		
+31208	6587705	Voi nu sunteți perfecți.		
+31299	4303234	El predă engleză prietenilor săi.		
+31299	4303235	El îi învaţă engleză pe prietenii săi.		
+31327	6635585	Care este melodia dumneavoastră preferată?		
+31327	6635586	Care este cântecul dumneavoastră preferat?		
+31455	2534219	Îi știi pe toți.		
+31455	2534220	Știi pe toată lumea.		
+31959	6824575	Noi rămânem aici.		
+31959	7719165	Vom sta aici.		
+32123	5181921	Unde este valiza mea?		
+32123	5181925	Unde îmi este valiza?		
+32237	986465	Îl știi pe tatăl dumneaei?		
+32237	4829212	Îl cunoști pe tatăl lui?		
+32341	1138009	Se ridica întotdeauna la înălţimea cuvântului său.		
+32341	1143841	Îşi ţine întotdeauna promisiunile.		
+32341	1143842	Se ţine întotdeauna de cuvânt.		
+32358	7058572	Nu există limite pentru ambiția lui.		
+32358	7058573	Ambiția lui nu cunoaște limite.		
+32436	5196997	Ei s-au îndreptat spre vest.		
+32436	5196998	Ei s-au îndreptat către vest.		
+32617	1185109	Toţi vom muri mai devreme sau mai târziu.		
+32617	4965833	Mai devreme sau mai târziu, vom muri.		
+32651	1288366	O frunză moartă a căzut pe pământ.		
+32651	1295068	O frunză moartă căzu pe pământ		
+32692	1120905	El este un şofer cu experienţă.		
+32692	1120906	El este un conducător auto cu experienţă.		
+32990	5001683	Cineva venea.		
+32990	5027026	Venea cineva.		
+33652	7772908	Vă place orașul acesta?		
+33652	7772911	Vă place acest oraș?		
+33960	5164121	Studenții s-au întors.		
+33960	5164122	Studenții au revenit.		
+33960	5164127	Studenții revin.		
+33995	1143558	Nu îmi place să studiez verbe neregulate.		
+33995	2536734	Nu-mi place să învăț verbe neregulate.		
+34114	6910879	Îmi caut ochelarii.		
+34114	6910880	Mă uit după ochelari.		
+34122	4303266	Am iubit cartea aceea!		
+34122	6581992	Mi-a plăcut această carte.		
+34122	6581994	Cartea aceasta mi-a plăcut.		
+34283	2708482	Cât vă datorez?		
+34283	4812796	Ce îți datorez?		
+34283	6578530	Ce datorez?		
+34340	4965856	Fie nu vor, fie nu pot face.		
+34340	4982375	Ei fie nu doresc, fie nu pot.		
+35155	3847619	Nu tot ce-i este permis lui Jupiter îi este permis și unui bou.		
+35155	5158943	Ceea ce îi este permis lui Jupiter nu este în mod necesar permis și unui bou.		
+35211	862434	Acest tren opreşte în fiecare staţie.		
+35211	4895935	Acest tren oprește în toate stațiile.		
+35735	4980648	Îmi plac trenurile foarte mult.		
+35735	4987215	Îmi plac trenurile cu adevărat.		
+35793	405982	Doamnă Ionescu, aș vrea să vă întreb ceva.		
+35793	1119734	Vreau să te întreb ceva, domnișoară Ionescu.		
+35795	399599	Vorbiți japoneză?	3559	
+35795	399600	Vorbești japoneză?		
+35898	5763270	Mi-e teamă că e o neînțelegere.		
+35898	5763272	Mi-e teamă că este o neînțelegere.		
+35898	5763274	Din păcate există o neînțelegere.		
+35989	5138116	El este vechiul meu prieten.		
+35989	5138133	El e un vechi prieten de-al meu.		
+36017	2348500	Suntem prieteni buni.		
+36017	2348501	Suntem buni prieteni.		
+36253	4913513	De partea cui ești?		
+36253	4915654	De ce parte ești?		
+36752	6555340	Laptele s-a acrit.		
+36752	6555343	Laptele s-a stricat.		
+36822	488758	Vă rugam să așteptați treizeci de minute.		
+36822	5191427	Te rog să aștepți o jumătate de oră.		
+37256	2704920	Sunt jucător de tenis.		
+37256	5677643	Sunt tenismen.		
+37344	4980406	Cu toate că era obosit, a muncit.		
+37344	7726685	Chiar dacă era obosit, lucra.		
+37691	3610355	Vreau să trăiesc în Italia.		
+37691	6296034	Vreau să locuiesc în Italia.		
+39374	2348444	Ce nu înţelegi?		
+39374	2348445	Ce n-ai înţeles?		
+39374	2348446	Ce-i cu tine de nu-nţelegi?		
+39414	4859765	Taie-l în două bucăți.		
+39414	4928241	Taie-l în jumătate.		
+39414	4928247	Împarte-l în două.		
+39416	1824379	Faceţi bine celor ce vă urăsc.		
+39416	1824383	Faceți-le bine celor care vă urăsc.		
+39422	1192756	Crezi că-s urâtă?		female speaker
+39422	1192757	Crezi că-s urât?		male speaker
+39432	1195669	N-am pisică.		
+39432	1197120	N-am nicio pisică.		
+39432	2634897	Nu am pisică.	4971	
+39437	4948749	Eu sunt Ricardo.		
+39437	6824285	Sunt Ricardo.		
+39558	5763260	N-am înțeles sensul.		
+39558	5763261	Nu am înțeles sensul.		
+39851	6609707	Urcă în mașină.		
+39851	6609708	Urcați în mașină.		
+40030	5120430	Nu am fost conștient că cineva m-ar fi privit.		
+40030	5121656	Din câte știu, nimeni nu s-a uitat la mine.		
+40058	5131106	De ce nu-i cerem lui sfatul?		
+40058	5131110	De ce nu cerem părerea lui?		
+40853	5261350	N-am avut nicio problemă în a găsi biroul lui.		
+40853	5261352	Am găsit cu ușurință biroul lui.		
+40871	5138097	El m-a prins de mână.		
+40871	5138107	El m-a strâns de mână.		
+41039	6688132	Dacă îmi găsești cartea, mi-o trimiți?		
+41039	6688134	Dacă dai peste cartea mea, mi-o trimiți?		
+41831	5210430	Nu sunt acasă în zilele de duminică.		
+41831	5210431	Nu sunt acasă duminicile.		
+42184	4225505	Legea este aceeași pentru toată lumea.		
+42184	5144681	Toată lumea este egală în fața legii.		
+42916	6824514	Tom vopsește.		
+42916	6824517	Tom zugrăvește.		
+43329	4959978	Oriunde vă duceți, duceți-vă, vă voi urma.		
+43329	6060592	Oriunde mergi, te voi urma.		
+43350	1292592	Ieri am dormit douăsprezece ore.		
+43350	1292594	Ieri am dormit jumătate din zi.		
+43548	5003977	Există cineva care poate răspunde?		
+43548	5003980	Există cineva care poate să răspundă?		
+43548	5027044	Poate altcineva să dea un răspuns?		
+43548	5027047	Poate să răspundă altă persoană?		
+43743	1119732	Scuză-mă, vorbeşti engleză?		
+43743	1144673	Scuzaţi-mă, vorbiţi engleză?		
+43743	2534192	Mă scuzaţi, vorbiţi engleza?		
+44388	4927915	Trec dincolo de râu.		
+44388	4927917	Trec peste râu.		
+44419	1982068	Am fost puţin dezamăgită.		
+44419	1982083	Am fost puţin surprinsă.		female speaker
+44419	1982087	Am fost puţin suprins.		male speaker
+44419	4828908	Am fost un pic dezamăgit.		
+44419	4828910	Am fost un ușor dezamăgit.		
+44459	1136826	Trebuie să plec chiar acum?		
+44459	3209256	Trebuie să mă duc acum?	3559	
+44760	610869	Tatăl meu nu este acasă.		
+44760	5092505	Tatăl meu e departe de casă.		
+44978	1555876	Plecăm din când în când la pescuit.		
+44978	6909001	Câteodată mergem la pescuit.		
+44994	1064411	Îmi aduc aminte de ce a spus el.		
+44994	5191378	Îmi amintesc ceea ce ai spus.		
+44996	3745342	El mi-a telefonat.		
+44996	4975187	El m-a sunat.		
+45081	5686612	Am scăpat ca prin minune.		
+45081	5686617	Am scăpat cu greu.		
+46112	6827889	Vă rugăm să vă abțineți de la fumat.		
+46112	6827891	Te rog să te abții de la fumat.		
+46163	5024549	Aș vrea să vă mulțumesc pentru că ați venit astăzi.		
+46163	5024552	Aș vrea să îți mulțumesc pentru că ai venit astăzi.		
+46287	4878732	Sunt ocupat cu făcutul temelor.		
+46287	4963806	Sunt ocupat cu temele.		
+46882	5055774	Ce vreme urâtă!		
+46882	6581974	Vremea a fost groaznică.		
+46895	951672	Marilyn Monroe a murit acum treizeci și trei de ani.		
+46895	4974967	Marilyn Monroe a murit cu treizeci și trei de ani în urmă.		
+46986	709928	Această maşină a fost făcută in Japonia.		
+46986	1138141	Acest automobil a fost fabricat în Japonia.		
+47482	6060851	Te pot invata una si alta.		
+47482	6060852	Te-as putea invata cite ceva.		
+48092	7668746	A nins mult iarna trecută.		
+48092	7668749	Iarna trecută a nins o grămadă.		
+48092	7668764	A fost multă zăpadă iarna trecută.		
+48301	6702220	Am studiat-o cu atenție.		
+48301	6702221	L-am studiat cu atenție.		
+48612	862380	Am amînat evenimentul.		
+48612	4882032	Am amânat evenimentul.		
+48884	705997	Ai avut un weekend plăcut?		
+48884	706000	Ai avut un sfârşit de săptămână plăcut?		
+49261	4143888	Care este adresa ta de e-mail?		
+49261	4143889	Care este adresa dumneavoastra de e-mail?		
+49657	1200897	Am venit, am văzut, am cucerit.		
+49657	1201214	Venii, văzui, învinsei.		
+49692	1138058	Sunt mereu sub presiune.		
+49692	4948944	Sunt în permanență sub stres.		
+49726	1143562	Îmi place foarte mult munca mea.		
+49726	4946140	Sunt pasionat de munca mea.		
+49726	5195195	Chiar îmi place jobul meu.		
+50004	5868923	Era o cafenea în apropierea școlii.		
+50004	5868924	Aproape de școală era o cafenea.		
+50068	1278815	Vrei, nu vrei, trebuie să faci asta.		
+50068	1979975	Îţi place sau nu, trebuie să o faci.		
+50068	2708431	Fie că îți place sau nu, trebuie să faci asta.		
+50580	408049	Studentul acesta este american.		
+50580	408050	Acest student este american.		
+50659	4179147	Ai dormit bine?		
+50659	6732334	A dormit bine?		
+50706	5141953	Ei îmi spun căpitan.		
+50706	5141955	Ei mă strigă căpitan.		
+51465	5001542	Eram pe cale să plec când ai telefonat.		
+51465	5001543	Eram pe punctul de a plecat când ai sunat.		
+51552	2434299	În situaţii excepţionale luaţi legătura cu agentul meu.		
+51552	2434306	În caz de urgenţă, luaţi legătura cu agentul meu.		
+51983	6580191	De data asta nu vei scăpa nepedepsit.		
+51983	6580192	De data asta, nu vei scăpa de pedeapsă.		
+52232	1144299	A mers împreună cu ea.		
+52232	5197886	Ea a plecat cu el.		
+55557	4927930	I-am îndeplinit cerințele.		
+55557	4927931	Am răspuns cerinţelor lui.		
+55568	1136513	Încetează să te mai duci acolo.		
+55568	1136514	Încetaţi de a vă mai duce acolo.		
+58580	670692	Poţi alege orice carte vrei.		
+58580	1138318	Poţi alege ce carte vrei.		
+58636	1279285	Nimeni nu neagă faptul, că pămîntul este glob.		
+58636	1294742	Nimeni nu neagă faptul că pământul este rotund.		
+58935	1136587	Nava a eşuat pe stânci.		
+58935	1136588	Nava s-a izbit de stânci.		
+59097	1136599	Te rog să-mi răspunzi fără întârziere.		
+59097	1136600	Vă rog să îmi răspundeţi în scurtă vreme.		
+59483	5197900	Ea a mers până la gară pentru a-l însoți.		
+59483	5197904	Ea l-a condus până la stație.		
+59526	4984113	Noi nu ne temem de nicio dificultate.		
+59526	4984114	Nu ne este frică de nicio dificultate.		
+60791	6638293	El este student în anul doi.		
+60791	6638294	Ea este studentă în anul doi.		
+61136	4538596	Dă-mi mingea.		
+61136	4538597	Dați-mi mingea.		
+61324	5358769	Mi-a trecut durerea de cap.		
+61324	5358776	Capul nu mă mai doare.		
+62153	5337289	Tom a tras în Mary.		
+62153	5337291	Tom a împușcat-o pe Mary.		
+62399	4988708	Am mers prea departe.		
+62399	6581986	Chiar am vorbit prea aspru.		
+62945	5224089	Tom a bătut din palme.		
+62945	5224090	Tom a aplaudat.		
+63504	4040897	Sunteți nervos.		
+63504	4040900	Ești nervos.		
+63504	4040902	Ești nervoasă.		
+63857	5138863	El mi-a scris din când în când.		
+63857	5138875	El mi-a scris uneori.		
+63857	5138877	El mi-a scris din timp în timp.		
+64515	5079902	Ia o umbrelă cu tine.		
+64515	5087680	Ia-ți umbrela cu tine.		
+64805	5123473	Toți îl vorbesc întodeauna de bine pe Tom.		
+64805	5123475	Toți îl vorbesc de bine pe Tom întodeauna.		
+64805	5123477	Toți îl vorbesc pe Tom întodeauna de bine.		
+64861	6604833	Tom mi-a spus că este supărat.		
+64861	7361709	Tom a spus că era supărat.		
+66025	4948863	Tom a roșit.		
+66025	4948864	Tom s-a înroșit.		
+66207	2705203	Nimeni din clasă nu aleargă așa de repede ca și el.		
+66207	5165116	Nimeni din clasa lui nu aleargă mai repede decât o face el.		
+67562	4222686	Cred că voi rămâne aici.		
+67562	4222687	Cred că o să rămân aici.		
+67947	7589278	Și-a întâlnit egalul.		
+67947	7589280	A dat de dracul.		
+68095	6637049	Tom este conștient de neajunsurile sale.		
+68095	6637053	Tom este conștient de defectele sale.		
+69152	4538626	Nu-mi pasă ce crezi tu.		
+69152	4538627	Nu mă interesează ce crezi tu.		
+69310	5123378	Nimeni nu a putut să rezolve problema.		
+69310	5123392	Nimeni nu a putut rezolva puzzle-ul.		
+69310	5123413	Nimeni nu a rezolvat problema.		
+69318	5138349	El consideră succesul său datorându-se norocului.		
+69318	5138351	El atribuie succesul său norocului.		
+69829	1136697	Mama este ocupată cu ţinerea gospodăriei.		
+69829	1136699	Mama este ocupată cu îngrijirea casei.		
+70319	1327087	Eram acasă.		
+70319	5677591	Am fost acasă.		
+70744	5345665	Nu îți pot arăta.		
+70744	5345666	Nu pot să-ți arăt.		
+70890	5001685	Vei găsi pe cineva.		
+70890	5001706	O să găsești pe cineva.		
+71290	4184044	Aștepți pe cineva?		
+71290	5004080	Așteptați pe cineva?		
+71474	1059640	Au și ei problemele lor.		
+71474	5142975	Ei au propriile lor necazuri.		
+71510	2653627	Îți place baseball-ul?		
+71510	5156217	Nu-ți place baseballul?		
+71783	1292651	Veniți sub umbrela mea sau vă veți uda.		
+71783	1292652	Vino sub umbrela mea sau te vei uda.		
+71888	4538600	Dă-mi cheile.		
+71888	4538603	Dați-mi cheile.		
+72580	4959954	Du-te acasă!		
+72580	4982494	De ce nu mergi acasă?		
+73684	5189769	Ei voiau protecție.		
+73684	5189770	Ei vreau protecție.		
+74395	2434155	Tom are o experienţă bogata în lucru cu computatoarele.		
+74395	2434183	Tom are o experienţă bogată în computatoare.		
+74787	6699724	Conduita lui era admirabilă.		
+74787	6699725	Conduita lui a fost admirabilă.		
+74824	5001295	Trebuie să jucăm după reguli.		
+74824	5001297	Trebuie să jucăm conform regulilor.		
+74824	6537094	Trebuie să respectăm regulile jocului.		
+74999	5684298	Am crezut că ți-e foame.		
+74999	6828920	Credeam că îți este foame.		
+75573	8002803	Am spus asta.		
+75573	8002804	Noi am spus asta.		
+75830	3857543	El a desenat cu compasul un cerc.		
+75830	3857544	Am desenat un cerc cu compasuri.		
+76806	4981716	Le era dor de Tom.		
+76806	4981719	Ei au uitat de Tom.		
+77014	4895827	Nu ne place violența.		
+77014	6871422	Noi detestăm violența.		
+77014	6871423	Detestăm violența.		
+77906	2536701	Vântul s-a calmat.		
+77906	6709957	Vântul s-a potolit.		
+81073	1136744	Sună-mă cândva.		
+81073	7789416	Sună-mă într-una din zilele astea.		
+81810	5157476	O furtună nu i-a permis avionului să decoleze.		
+81810	5157481	O furtună a împiedicat decolarea avionului.		
+82149	3610737	Eu văd casa.		
+82149	4831862	Văd o casă.		
+82623	1981978	Eşti sigur că nu putem repara aparatul foto?		
+82623	4895748	Ești sigur că nu putem repara acest aparat foto?		
+83247	2534206	Am avut o vacanţă splendidă în Suedia.		
+83247	6580620	Am avut o vacanță fantastică în Suedia.		
+83383	4987298	Am plătit aproape 50 de dolari.		
+83383	5169866	Am plătit cam cincizeci de dolari.		
+84122	4881815	De atunci, el se ocupă cu activitățile religioase.		
+84122	4881819	De atunci, el este implicat în activități religioase.		
+84310	7677940	Soarele a topit zăpada.		
+84310	7677942	Soarele a topit neaua.		
+85819	3209207	Trebuie să depăşeşti dificultăţile.		
+85819	6734335	Trebuie să depășiți dificultățile.		
+85897	2863708	Știi ce trebuie făcut.		
+85897	3282540	Știi ce să faci.		
+85932	6537144	Trebuie să dai explicații pentru comportamentul tău.		
+85932	6878197	Trebuie să-ți justifici comportamentul.		
+86189	7633955	A urcat scările.		
+86189	7633956	El a urcat scările.		
+87422	6587365	Nu am vreo explicație.		
+87422	6587367	Nu am nicio explicație.		
+87438	4895811	Ea a profitat de bunătatea lui.		
+87438	4895812	El a profitat de amabilitatea ei.		
+87540	6561403	Școala începe lunea următoare.		
+87540	6561407	Școala începe în următoarea zi de luni.		
+89740	582928	Vinul e poezie turnată într-o sticlă.	3996	
+89740	2536713	Vinul este poezie îmbuteliată.		
+90132	4989168	Știi ceva?		
+90132	7058736	Ascultă...		
+90151	5217164	Tom pare tânăr.		
+90151	6783280	Tom arată tânăr.		
+90229	6582821	Am să-l obțin pentru tine.		
+90229	6582822	Îl voi lua eu pentru tine.		
+90443	6061186	E un sat.		
+90443	6061187	Asa-i la tara.		
+90649	5212691	Câte pălării ai?		
+90649	5212693	Câte pălării deții?		
+90797	5189802	Cine este de serviciu astăzi?		
+90797	5189806	Cine e de pază azi?		
+92064	4844922	Şcoala era interesantă.		
+92064	4844923	Şcoala era captivantă.		
+93039	2752188	Ți-ai atins obiectivele?		
+93039	4998211	Ți-ai îndeplinit obiectivele?		
+93730	6732339	Prețul la gaz urcă.		
+93730	6732341	Prețul la benzină urcă.		
+94166	4545627	Astăzi voi lua cina alături de voi.		@needs native check
+94166	4545630	Astăzi voi lua cina cu tine.		
+94226	4876956	Este o zi la fel de caniculară ca cea ieri.		
+94226	4877028	Astăzi este la fel de cald ca ieri.		
+94775	1136663	Casa a luat foc.		
+94775	6709909	Casa era în flăcări.		
+94836	2708234	Tatăl meu nu este acasă acum.		
+94836	6609853	Tatăl meu nu e acasă în acest moment.		
+94844	670649	Când aduni trei cu patru , obţii şapte.		
+94844	1059702	Dacă aduni trei cu patru, obții șapte.		
+95606	5367217	El de-abia a reușit să treacă testul.		
+95606	5367218	El a reușit să treacă testul cu greu.		
+96234	6672590	Argumentul tău este neîntemeiat.		
+96234	6672591	Argumentul tău este nefondat.		
+96234	6672593	Argumentul dumneavoastră este nefondat.		
+96234	6672594	Argumentul vostru este neîntemeiat.		
+96555	6568284	Poți să dai detalii.		
+96555	6568288	Puteți să dați detalii.		
+97421	4950484	Trebuie să te concentrezi pe punctele tale forte.		
+97421	4950494	Trebuie să te concentrezi asupra punctelor la care ești bun.		
+97662	6623248	Ei arată drăguți împreună.		
+97662	6623249	Le stă bine împreună.		
+98281	3455068	Sora mea cea mare practică fuga în fiecare zi.		Romanian - Moldova
+98281	3525296	Sora mea mai mare face jogging în fiecare zi.		
+98526	6826694	Eram obișnuită cu căldura.		
+98526	6826695	Eram obișnuit cu căldura.		
+99318	1136984	Există stele fără număr în galaxie.		
+99318	6713930	Există o infinitate de stele în galaxie.		
+100919	4943877	Chiar și mama mea știe.		
+100919	6161053	Chiar și mama știe.		
+100934	1136924	Înţelege fizica.		
+100934	1919469	El este strălucitor în fizică.		
+102369	5164200	Noi nu am fost acasă ieri.		
+102369	5164205	Noi nu am fost ieri acasă.		
+103290	6607453	Tom a dorit asta să fie în felul acesta.		
+103290	6607454	Tom a dorit ca asta să fie așa.		
+105221	6856617	O voi susține.		
+105221	6856618	Îl voi susține.		
+105376	4948843	Când va începe cursul de japoneză?		
+105376	4948851	Când vor începe orele de japoneză?		
+107084	923823	Era ultima persoană pe care mă așteptam să o văd într-un loc ca acela.		
+107084	1291032	Ea era ultima persoană pe care mă așteptam s-o văd într-un asemenea loc.		
+107240	6578209	Ceața devine mai densă.		
+107240	6578212	Ceața se îngroașă.		
+108627	5079916	Nu e nicio problemă.		
+108627	6798525	Nu există nici un fel de problemă.		
+108649	6825057	L-am căutat peste tot.		
+108649	6825060	L-am căutat prin toate colțurile.		
+109527	4980758	Van Gogh chiar și-a tăiat una dintre urechi?		
+109527	4980760	Van Gogh și-a tăiat cu adevărat una dintre urechi?		
+110729	4965572	Tom însuși și-a dat foc.		
+110729	4982388	Tom s-a ars.		
+110841	6838087	A fost o experiență care mi-a deschis ochii.		
+110841	6838088	A fost o experiență revelatoare.		
+111008	4960812	Tom a fost înțeles greșit.		
+111008	4982482	Tom este înțeles greșit.		
+111793	5165889	El poate vorbi și rusa.		
+111793	5165890	El poate vorbi rusa de asemenea.		
+111793	5165891	El poate vorbi și în rusă.		
+111793	5165892	De asemenea, el vorbește rusa.		
+112385	4991293	Noi întrebăm profesorul în fiecare zi.		
+112385	4991297	Noi îi punem întrebări profesorului în fiecare zi.		
+114346	4988712	Băiatul a umplut geanta lui cu haine.		
+114346	6637098	Băiatul și-a înghesuit toate hainele în geantă.		
+114517	5229265	Aceste mănuși sunt ale lui Tom.		
+114517	5229268	Aceste mănuși îi aparțin lui Tom.		
+114577	698964	Fii iubit.		
+114577	4694619	Să fii iubit.		
+114698	6635635	Sam nu are rezistența necesară pentru a termina un maraton.		
+114698	6635636	Sam nu este suficient de rezistent pentru a termina un maraton.		
+114757	5130433	Cheltuielile mele casnice, cresc de la an la an.		
+114757	5144789	Cheltuielile mele de trai sunt în creștere de la an la an.		
+114887	5048619	Nu sunt disponibil pentru tine.		
+114887	5048621	Nu sunt disponibilă pentru tine.		
+114898	5211380	Azi-noapte a fost foarte cald și umed, așa că nu am dormit prea bine.		
+114898	5212269	Azi-noapte a fost foarte cald și umed, și nu am putut să dorm foarte bine.		
+114898	5212271	Azi-noapte a fost foarte cald și umed, și a fost dificil de dormit.		
+115322	2534149	Va fi foarte ocupat lună viitoare.		
+115322	5156560	Voi fi foarte ocupat luna viitoare.		
+115953	4539082	În care țară te-ai născut?		
+115953	4539083	În care țară v-ați născut?		
+116749	4886103	Trebuie să știu de ce.		
+116749	4886104	Trebuie să știu motivul.		
+117419	7007490	Ține-te departe de Tom.		
+117419	7007493	Stai la distanță de Tom.		
+117695	6709768	Nu face mișcări bruște.		
+117695	6709770	Nu faceți mișcări bruște.		
+117916	706167	Nu vreau să merg dacă nu mergi cu mine.		
+117916	706171	Nu vreau să mă duc daca nu vii cu mine.		
+118980	4988603	O ofertă ca aceea nu e de refuzat.		
+118980	4988606	Nu se refuză așa ofertă.		
+119085	5142980	Ei au fiice gemene.		
+119085	5142981	Ei au gemene.		
+119638	4946001	Îmi pare rău de ceva ce am făcut.		
+119638	4946003	Regret ceea ce am făcut.		
+121769	4943950	O faci intenționat!		
+121769	4943951	O faci cu bună știință!		
+121909	5001686	Voi spune cuiva.		
+121909	5001704	O să spun cuiva.		
+122077	5001687	Voi suna pe cineva.		
+122077	5001690	O să sun pe cineva.		
+122165	4929941	Întâi trebuie să treci peste cadavrul meu!		
+122165	4929943	Doar peste cadavrul meu!		
+122694	5681187	Iei parte la activitățile comunității?		
+122694	5681188	Participi la activitățile sociale?		
+122741	5156631	Am avut picioarele inflamate ziua următoare.		
+122741	5156632	M-au durut picioarele ziua următoare.		
+123516	5200495	Nu suport lașii.		
+123516	5595480	Nu am nici o toleranță pentru lași.		
+124251	1119733	"Vorbiți nemțească?" "Nu, eu nu."		
+124251	1143975	- Vorbiţi germana? - Nu, nu vorbesc.		
+124424	4981638	Am auzit (pe cineva) țipând.		
+124424	4981647	Am auzit țipete.		
+124787	4913396	Democrația încurajează libertatea.		
+124787	4913400	Democrația promovează libertatea.		
+126500	6635588	Tom este gol-goluț.		
+126500	6635589	Tom este complet gol.		
+126700	1059673	Aș vrea să cumpăr niște aspirină.		
+126700	4694612	Aș vrea aspirină.		
+127239	1064157	El abia a ajuns.		
+127239	5197107	Acesta tocmai a sosit.		
+127260	5021008	Ne-a spus să plecăm imediat.		
+127260	5021016	Ne-a spus să începem imediat.		
+127279	1143585	Îmi place să cânt la pian.		
+127279	1144649	Îmi place să fac pianul să sune.		
+127633	4809210	El nu mai este singur.		
+127633	5191390	El nu se mai simte singur.		
+127634	5201915	E timpul pentru mine să-mi verific ochii.		
+127634	5201917	E timpul pentru mine să-mi fac un control la ochi.		
+128161	5367141	Fără efort, nimic nu este posibil.		
+128161	5367143	Nimic nu este posibil fără a depune efort.		
+128621	1153867	A fost pionier în acest domeniu.		
+128621	1153868	A fost deschizător de drumuri în acest domeniu.		
+128929	1805291	Este ora opt seara.		
+128929	4859713	Este ora două dimineața.		
+129186	5161554	El era obosit, dar a continuat să muncească.		
+129186	5161574	Ea era obosită, dar muncea în continuare.		
+129186	5161582	Ea continua să muncească chiar dacă era obosită.		
+129583	4143849	Nu vrem să facem asta.		
+129583	5450851	Nu ar trebui să facem asta.		
+129650	5358761	Pentru mine e OK dacă iei cartea aia.		
+129650	5358862	Nu contează pentru mine dacă iei cartea aia.		
+129650	5358866	Nu mă deranjează dacă iei cartea aia.		
+130283	5925379	Nu face obrăznicii când eu nu sunt aici.		
+130283	6066247	Să nu faci obrăznicii când nu sunt eu aici.		
+130553	7581518	Câți ani ai acum?		
+130553	7581520	Ce vârstă ai acum?		
+131889	5175517	Îmi asum întreaga responsabilitate pentru acțiune.		
+131889	5175520	Îmi asum responsabilitatea deplină pentru acțiune.		
+132379	5210516	Când s-a terminat?		
+132379	5210517	Când s-a sfârșit?		
+132733	1153892	A spus-o din amabilitate.		
+132733	6581987	A făcut totul din bunătate.		
+133045	5261345	Condusul sub influența băuturilor alcoolice este o problemă serioasă.		
+133045	5261346	Condusul în stare de ebrietate e o problemă serioasă.		
+133535	6578305	John este prietenul meu cel mai bun.		
+133535	6578306	John este cel mai bun prieten de-al meu.		
+134340	5206460	Cred că îmi pierd mințile.		
+134340	5206470	Cred că o să înnebunesc.		
+135135	4877051	Robert este mulțumit de funcţia lui curentă.		
+135135	4877052	Robert este mulțumit de poziţia lui actuală.		
+135321	2568423	Nu vrea să-i spui despre viața ta sexuală.		
+135321	5201928	El nu vrea să vorbești despre viața ta sexuală cu el.		
+135334	5157275	Furtuna s-a potolit.		
+135334	5157283	Furtuna s-a domolit.		
+135465	6582962	Tom se înțelege bine cu John.		
+135465	6582963	Tom are o relație bună cu John.		
+135638	5217113	Tom arată demn.		
+135638	6587362	Tom pare a fi un om cinstit.		
+135741	5157269	Ne-am adăpostit de furtună într-un hambar apropiat.		
+135741	5157271	Ne-am ascuns de furtună într-o magazie din apropiere.		
+135790	4988699	Multe recenzii la cărți făcute de consumatori pe Amazon sunt false.		
+135790	5144891	Multe comentarii ale consumatorilor de pe Amazon sunt false.		
+135831	3222644	El s-a îndrăgostit de fată.		
+135831	3222645	El s-a amorezat de fată.		
+137932	5928097	Am nevoie de niște medicamente pentru a îi calma durerea.		
+137932	6635632	Am nevoie de medicamente pentru a diminua durerea.		
+138199	1136804	Nu am fost atent şi m-am suit în alt autobuz din greşeală.		
+138199	6704132	Nu am fost atent și m-am urcat în autobuzul greșit.		
+138440	1138041	Incendiul a izbucnit după ce personalul a plecat acasă.		
+138440	3676591	Focul s-a stins după ce pompierii au ajuns la casă.		
+138545	5211235	El s-a decis imediat.		
+138545	5211236	El s-a decis repede.		
+140155	6561587	Regretăm moartea lui.		
+140155	6561588	Regretăm decesul său.		
+140155	6561590	Regretăm moartea sa.		
+140531	4961118	Numele meu este Ricardo, al tău?		
+140531	4998312	Numele meu este Ricardo. Pe tine cum te cheamă?		
+140594	5138387	El și-a recunoscut greșelile.		
+140594	5138775	El a recunoscut că e vinovat.		
+140594	5138800	El a recunoscut defectele sale.		
+140594	5369365	El și-a mărturisit crima.		
+143445	1279028	Noi ştim că hoţul eşti tu.		
+143445	1294638	Ştim că eşti hoţul.		
+143635	1294209	Primarul a negat că a primit mită.		
+143635	1294210	Primarul a negat să fi primit vreo mită.		
+143751	1137981	Vreau să părăsesc Parisul.		
+143751	1137983	Vreau să plec din Paris.		
+143929	5076276	Dacă poți să citești asta înseamnă că poți să vorbești o limbă străină.		
+143929	5076277	Dacă poți citi asta înseamnă că poți vorbi o limbă străină.		
+143994	6741796	Cicatricea de pe fruntea lui, iese cu adevărat în evidență.		
+143994	6824378	Cicatricea de pe fruntea lui este vizibilă.		
+144481	4538865	Să nu faci așa ceva.		
+144481	4538868	Să nu faceți așa ceva.		
+144633	5686660	Nu-mi place să mă amestec printre oameni.		
+144633	5686663	Nu-mi place să socializez.		
+144866	5159047	Demonstrația e lăsată pe seama cititorului.		
+144866	5159051	Demonstrația e lăsată cititorului.		
+145169	5090292	Ne-am plimbat în parc.		
+145169	5090294	Am făcut o plimbare prin parc.		
+145213	5123490	Nu știu către cine să mă îndrept.		
+145213	5123522	Nu știu cu cine să mă consult.		
+145313	1136642	N-ai luat masa de seară?		
+145313	1136643	N-ai cinat?		
+145535	2536739	Sunt alături de mine cu bucurie.		
+145535	2536740	Mă susțin cu bucurie.		
+145544	2568458	Justiția este scumpă.		
+145544	2568459	Dreptatea costă mult.		
+146265	4885744	Societatea este compusă din persoane.		
+146265	6826671	Comunitatea este formată din indivizi.		
+146715	6630141	Citiți această carte în timpul vostru liber.		
+146715	6630143	Citește această carte în timpul tău liber.		
+146977	3209024	Tocmai am spus o mare prostie.		
+146977	3209025	Tocmai am spus ceva foarte stupid.		
+147272	7707663	Ce cină deosebită!		
+147272	7707665	Ce cină splendidă!		
+148003	6060873	Ești plătit pentru asta?		
+148003	6066270	Ești plătită pentru asta?		
+148003	6066275	Sunteți plătiți pentru asta?		
+148003	6066277	Sunteți plătite pentru asta?		
+148700	5244222	Tom nu știe unde s-a dus Mary.		
+148700	5244236	Tom nu știe unde a plecat Mary.		
+148761	5177808	Să nu te miști de aici.		
+148761	6546039	Nu te mișca de aici.		
+149141	1124706	El este vecinul meu, dar nu-l cunosc bine.	3559	
+149141	4980427	Cu toate că este vecinul meu, nu îl cunosc foarte bine.		
+149141	4980428	Cu toate că este vecina mea, nu o cunosc foarte bine.		
+149255	6061238	Are un fiu?		
+149255	6061239	El are un fiu?		
+149259	6061240	Ce vrei să muncești?		
+149259	6061241	Ce muncă vrei să faci?		
+149796	4885195	Absența sa a dat naștere la tot felul de zvonuri.		
+149796	4885200	Absența lui a dus la tot felul de zvonuri.		
+152692	4929733	Nu trebuie să îți fie rușine.		
+152692	5676552	Nu trebuie să-ți fie rușine.		
+153510	4948917	Sub degetul mare.		
+153510	7707482	Soția îl ține sub papuc.		
+154349	1192707	Ai o masă în patio?		
+154349	5169931	Ai o masă pe terasă?		
+154655	6582964	În orice caz, nu-mi place.		
+154655	6582965	Oricum, nu-mi place.		
+155012	1279181	După ceasul meu de mână este ora zece.		
+155012	1279183	Ceasul meu indică ora zece.		
+155017	5369649	Nu este ușor să instruiești câinii.		
+155017	5369653	Nu este ușor să dresezi câinii.		
+155187	1288363	Mi-am croit cale prin mulțime.		
+155187	1288364	M-am strecurat prin mulțime.		
+155193	5141456	El m-a forțat să mă împotrivesc voinței mele.		
+155193	5141457	El m-a forțat să merg împotriva voinței mele.		
+155654	4945968	S-a săturat de citit.		
+155654	4950581	A obosit de la citit.		
+155967	1292566	Le sunt recunoscător.		
+155967	1292569	Le sunt recunoscătoare.		
+156444	5037790	În luna martie, multe flori înfloresc.		
+156444	5037795	În luna martie înfloresc multe flori.		
+156542	6639819	Nu sunt de acord cu tine în totalitate.		
+156542	6723120	Nu sunt total de acord cu tine.		
+156542	6723121	Nu sunt de acord în totalitate cu tine.		
+156782	5161529	Ea chiar vrea să piardă din greutate.		
+156782	5161530	Ea chiar vrea să slăbească.		
+156901	5165904	Ai vrea să bei nițel diseară?		
+156901	5165915	Hai să dăm pe gât câteva băuturi diseară.		
+156959	7668759	Aici ninge foarte rar iarna.		
+156959	7668763	Aici ninge rareori iarna.		
+157747	1119741	Vorbiţi klingona?		
+157747	1119743	Vorbeşti klingona?		
+158113	2433837	Dacă mâine va ploua, eu nu voi veni.		
+158113	4427399	Dacă mâine plouă, nu voi merge.		
+158715	408052	Am discutat deja cu acest student.	3559	
+158715	408053	Am discutat deja cu studentul acesta.		
+160477	1279162	Ceasul meu zilnic întârzie trei minute.		
+160477	1294688	Ceasul meu rămâne în urmă cu trei minute pe zi.		
+160609	448206	Fraţilor!		
+160609	4948865	Frații mei!		
+162002	3507548	Sunt foarte curios.		
+162002	3507549	Sunt foarte curioasă.		
+162366	411937	Plecam la munte dacă aveam bani.		
+162366	411938	Aș fi plecat la munte dacă aș fi avut bani.		
+162563	7667122	Îmi place iarna.		
+162563	7749214	Iubesc iarna.		
+162837	6871463	Am stat în Londra timp de două săptămâni.		
+162837	6871464	Am rămas în Londra două săptămâni.		
+162948	4961191	Ați putea să o spuneți pe litere pentru mine, vă rog?		
+162948	4961192	Ai putea să o spui pe litere pentru mine, te rog?		
+163210	7633968	A venit iarna.		
+163210	7667119	A sosit iarna.		
+163210	7667120	Sosi iarna.		
+163210	7667121	Veni iarna.		
+163210	7667123	Iarna s-a încheiat.		
+164172	4961184	Studiez limbi străine de una singură.		
+164172	4961186	Studiez limbi străine de unul singur.		
+164483	5134555	El poate să cânte la fluier.		
+164483	6614186	El știe să cânte la flaut.		
+165289	4885081	Am fost dezamăgit de noul produs.		
+165289	4885083	Noul produs m-a dezamăgit.		
+165646	5164158	Porumbelul reprezintă pacea.		
+165646	5367253	Porumbelul simbolizează pacea.		
+166826	5084409	Numele tatălui lui Tom este John.		
+166826	5084411	Tatăl lui Tom se numește John.		
+167026	6635511	Nu-ți certa prietenul.		
+167026	6635512	Nu-ți mustra prietenul.		
+168170	5130533	Acest aparat nu mai este de actualitate.		
+168170	5130534	Această mașină este învechită.		
+168377	1138045	Îi scrie fiului ei din când în când.		
+168377	1138046	Îi scrie fiului ei când şi când.		
+169774	6061195	Vrei să mergi undeva în seara asta?		
+169774	6061196	Vrei o ieșire în seara asta?		
+170176	4831943	Vei fi fericit.		
+170176	4831944	Vei fi fericită.		
+170603	7864500	Am câștigat cursa.		
+170603	7864501	Eu am câștigat cursa.		
+170677	1185118	Din nefericire nu cred că aş fi de prea mult ajutor.		
+170677	5406416	Probabil că ceea ce pot face eu este foarte puțin.		
+170739	5003963	A întrebat careva de mine?		
+170739	5121429	A cerut cineva să mă vadă?		
+170739	5121430	A întrebat cineva de mine?		
+170846	5200538	Te rog să stai pe scaunul ăsta și așteaptă.		
+170846	5200543	Te rog, așază-te aici și așteaptă.		
+171094	411911	Aș merge la film dacă aș avea timp.		
+171094	411912	Merg la film dacă am timp.		
+171094	411914	Mergeam la film dacă aveam timp.		
+171094	411915	Aș fi mers la film dacă aș fi avut timp.		
+171684	4948840	Când va începe cursul de italiană?		
+171684	4948848	Când vor începe orele de italiană?		
+172018	6840320	Ești lipsit de imaginație.		
+172018	6840322	Ești lipsită de imaginație.		
+174179	5141475	El a sosit în siguranță.		
+174179	5141476	El a sosit nevătămat.		
+175112	5450833	Plimbarea noastră este legată de condițiile meteorologice.		
+175112	5450835	Plimbarea noastră depinde de condițiile meteorologice.		
+175157	4877033	Îmi voi lăsa slujba actuală.		
+175157	4877034	Îmi voi lăsa locul de muncă actual.		
+176238	1136516	Îţi voi da o zi să te gândeşti la asta.		
+176238	1136517	Vă voi da o zi să vă gândiţi la acest lucru.		
+176473	1136660	Suntem în faţa unei alegeri dificile.		
+176473	1136661	Ne confruntăm cu o alegere dificilă.		
+177648	6561584	Voi strânge din dinți.		
+177648	6561585	Voi lua taurul de coarne.		
+177648	6561586	Îmi voi lua inima-n dinți.		
+179862	5001342	El ori este beat ori nebun.		masculine
+179862	5001343	Ea ori este beată ori nebună.		feminine
+180664	6582912	Am o pereche de mănuși.		
+180664	6582913	Am niște mănuși.		
+180777	6061805	Bărbatul era beat criță.		
+180777	6061806	Bărbatul se îmbătase ca un porc.		
+180833	4978302	Ori vorbești acum ori taci pentru totdeauna.		
+180833	5058749	Vorbește acum sau taci pentru totdeauna.		
+181015	5164327	Menstruația mea este regulată.		
+181015	5164331	Ciclul meu menstrual meu este foarte regulat.		
+182682	3096602	Ai fost obosit?		
+182682	3096603	Ai fost obosită?		
+182682	3096604	Ați fost obosit?		
+182682	3096605	Ați fost obosită?		
+182719	4816703	El este un pictor.		
+182719	4829014	El este pictor.		
+182902	5196981	Am fugit în direcția soarelui.		
+182902	5196982	Am alergat spre soare.		
+182936	4946692	El este sub anestezie.		
+182936	4948939	El a fost anesteziat.		
+185182	6579829	Lucrurile se înrăutățesc.		
+185182	6579830	Treburile se înrăutățesc.		
+188523	706097	Este încă în curs de testare.		
+188523	706098	Este înca în faza de testare.		
+188929	4929944	Trebuie geantă?		
+188929	4929949	Trebuie pungă?		
+189282	5001353	Alege fie pe unul fie pe altul.		
+189282	5001357	Alege fie pe una fie pe alta.		
+192078	1195224	Cartea este policromă.		
+192078	1195228	Cartea e multicoloră.		
+192836	5244203	Tom nu știe când se va întoarce Mary.		
+192836	5244206	Tom nu știe când va veni Mary.		
+195954	1555836	Îţi sunt dator cu 3.000 de yeni.	4882	
+195954	4646597	Îţi datorez 3.000 de yeni.	4882	
+196025	3069922	Puteam să vedem luminile orașului în depărtare.		
+196025	3076360	Puteam vedea în depărtare luminile oraşului.		
+196322	1185076	Vrei să traduci asta în franceză?		
+196322	1185077	Vei traduce asta în franceză?		
+196734	7588663	O dată e de ajuns.		
+196734	7588664	O dată e destul.		
+196734	7588665	O dată ajunge.		
+197625	5212674	Nouă chiar ne plac picnicurile mult.		
+197625	5212675	Iubim picnicurile.		
+197849	5196910	Ne cerem scuze pentru inconvenient.		
+197849	5196912	Ne cerem scuze pentru neplăcerile create.		
+198499	5156006	Efectele doctoriei se atenuau.		
+198499	5595244	Efectele medicamentului au început să dispară încetul cu încetul.		
+198597	5196787	Ea locuiește cu el.		
+198597	5196788	Ea trăiește cu el.		
+199620	5211290	Nu vii mâine la petrecere?		
+199620	5211338	Nu vei veni la petrecere mâine?		
+200031	5197888	Ea a mers cu el la grădina zoologică.		
+200031	5197891	Ea s-a dus cu el la zoo.		
+200128	610865	Ea lucrează zi şi noapte.		
+200128	3610051	Ea lucrează zi și naopte.		
+202738	6640234	Ar putea fi benefică.		
+202738	6640235	Ar putea fi benefic.		
+203755	6639817	Declarația nu este pe deplin adevărată.		
+203755	6723119	Afirmația nu este adevărată în întregime.		
+203781	5299114	Am fost rugat să părăsesc compania.		
+203781	5299116	Mi s-a cerut să părăsesc compania.		
+203856	1136547	A atribuit eşecul său ghinionului.		
+203856	1136548	Şi-a atribuit eşecul ghinionului.		
+204517	1981728	În spatele lui Tom, se ascunde o săptămână de lucru.		
+204517	6794386	Tom a avut o săptămână agitată.		
+204772	1144313	M-a încunoştiinţat despre schimbarea de plan.		
+204772	5684269	El mi-a spus despre modificarea planului.		
+205149	6595156	Mi-a corectat manuscrisul.		
+205149	6595157	El mi-a corectat manuscrisul.		
+205334	5120579	Îmi voi întoarce privirea.		
+205334	5120583	Mă voi uita în cealaltă parte.		
+205365	6741792	Ea iese în evidență în comparație cu ceilalți.		
+205365	6741794	Ea se deosebește de ceilalți.		
+205460	1291071	Ia două pastile de aspirină.		
+205460	1291072	Ia două aspirine.		
+205969	6578248	Nu poți să bei apă aici.		
+205969	6578250	Nu puteți bea apă aici.		
+205969	6578255	Aici nu puteți să beți apă.		
+205990	2709520	Sper să mori.		
+205990	2709522	Sper să muriți.		
+207068	1288367	Tom nu a gustat din prânz.		
+207068	1288368	Tom nu s-a atins de prânz.		
+207151	4844871	Ştirea a fost captivantă.		
+207151	4844872	Vestea a fost interesantă.		
+208041	5130399	Această revistă se adresează tinerilor.		
+208041	5130402	Această revistă este destinată tinerilor.		
+211465	408056	Cărțile studentului acestuia sunt noi.		
+211465	408057	Cărțile acestui student sunt noi.		
+216870	5155962	Vorbește cu prietenul tău să te ajute.		
+216870	5155965	Să te ajute prietenul tău.		
+217209	1291101	A fost supus torturii de către polițiști.		
+217209	1291104	A fost torturat de polițiști.		
+219399	4959927	Ei să-și facă treaba.		
+219399	6055721	Ei să-și facă treburile.		
+219399	6055725	Ei să-și îndeplinească sarcinile.		
+219399	6060599	Lasă-i să facă ce au de făcut.		
+220907	5229159	Profesorul l-a acuzat pe Tom că a copiat.		
+220907	5229160	Profesorul l-a acuzat pe Tom de fraudă.		
+227139	1119769	"Când a murit?" "Nu cu mult timp în urmă."		
+227139	1144679	„Când a murit el?” „Nu cu mult timp în urmă.”		
+228281	5928102	Doctorul i-a dat unele medicamente pentru a îi calma durerea.		
+228281	6060602	Doctorul i-a dat niște medicamente pentru a-i calma durerea.		
+228609	4950544	Intenționez să cultiv această idee în mintea studenților.		
+228609	4984272	Intenționez să-i bat la cap pe studenți cu această idee.		
+228979	6637575	Propunerea a fost aprobată în unanimitate.		
+228979	6637576	Propunerea a fost adoptată în unanimitate.		
+230850	4876569	Toată lumea care a lucrat la acest proiect a devenit milionară.		
+230850	4876570	Toţi care au lucrat la acest proiect au devenit milionari.		
+230932	5141972	Visurile lor s-au împlinit.		
+230932	5141973	Visurile lor s-au realizat.		
+232336	7058593	Trebuie să începem acum.		
+232336	7995828	Trebuie să începem îndată.		
+235694	4993447	O persoană cu IMC între 25 și 29 e considerată supraponderală.		
+235694	4993454	O persoană având indicele de masă corporală de la 25 la 29 e considerată supraponderală.		
+236394	6637072	Nu irosi muniția.		
+236394	6637073	Nu irosiți muniția.		
+237231	4928245	A ajuns aproximativ la ora două.		
+237231	5406422	El a venit aproximativ pe la două.		
+237249	7876146	Am avut exact același sentiment.		
+237249	7876147	Am avut exact aceeași impresie.		
+237537	4981741	Tom era îngăduitor.		
+237537	4981742	Tom era indulgent.		
+237537	4981744	Tom era blând.		
+238981	4950671	Am vrut ca Tom să o facă.		
+238981	4950676	I-am ordonat lui Tom să facă asta.		
+242005	6700221	Hărnicia a fost factorul principal ce a dus la promovarea sa remarcabilă.		
+242005	6700222	Hărnicia a fost factorul principal în promovarea sa remarcabilă.		
+245237	5196986	Din punct de vedere gramatical propoziția nu este corectă.		
+245237	5196987	Propoziția nu este corectă din punct de vedere gramatical.		
+245329	2433871	Aş dori să telefonez în Japonia.		
+245329	2433878	Aş dori să dau un telefon în Japonia.		
+246845	6061800	Asta deja nu se mai folosește în sens figurat.		
+246845	6061801	Sensul figurat nu mai este în uz.		
+248091	4980623	Ea a încercat de mai multe ori, dar nu a reușit.		
+248091	4980625	Ea a încercat de câteva ori, dar a eșuat.		
+248473	1136429	A mers călare până la mare.		
+248473	1136431	A mers pe cal până la mare.		
+257394	2863726	A pierdut trenul de la opt și jumătate.	3559	
+257394	3282541	A pierdut trenul de opt jumate.		
+257394	3282935	A pierdut trenul de 8:30.		
+266691	1185084	Forţele aliate atacau dinspre vest.		
+266691	5405704	Forțele aliate atacau din vest.		
+268119	5144629	Nu-mi place stilul lui Tom de a face afaceri.		
+268119	5144630	Nu-mi place modul în care Tom face afaceri.		
+270015	5206304	Cred că e puțin probabil că noi vom putea să evadăm din această închisoare.		
+270015	5206305	Cred că e puțin probabil că vom putea evada din închisoarea asta.		
+273014	3096616	Melanie a omorât accidental o muscă.		
+273014	4974937	Melanie a omorât o muscă din greșeală.		
+273488	5686841	Mai este puțin vin rămas.		
+273488	5686842	A mai rămas un pic de vin.		
+276356	6060875	Poți fi, te rog, atent?		
+276356	6066278	Poți fi te rog atentă?		
+276356	6066279	Puteți fi vă rog atenți?		
+276356	6066282	Puteți fi atent, vă rog?		
+276356	6066283	Puteți fi, vă rog, atentă?		
+276587	5001580	Nu este nimeni altul decât Tom.		
+276587	5026906	Nu este nimeni altcineva decât Tom.		
+283716	5452751	Poate fi spălată această rochie?		
+283716	5452754	Este posibil ca această rochie să fie spălată?		
+283754	1136536	Rockul este muzica celor tineri.		
+283754	1919354	Rock-ul este muzica preferată a tinerilor.		
+284406	6673315	Acest argument este un nonsens absolut.		
+284406	6673316	Acest argument este o absurditate totală.		
+284961	4538949	Arată-mi totul.		
+284961	4538957	Arătați-mi totul.		
+285914	4886111	Acesta este, probabil, motivul.		
+285914	4886112	Probabil de aceea.		
+285940	6825047	Veți fi trași la răspundere.		
+285940	6825048	Vei fi tras la răspundere.		
+286016	6578240	Lui Tom îi lipsește familia.		
+286016	6578243	Lui Tom îi este dor de familie.		
+286696	4213344	Am primit scrisoarea dumneavoastră alaltăieri.		
+286696	4213347	Am primit scrisoarea ta alaltăieri.		
+287849	4900900	Tocmai am sosit. Nici măcar n-am desfăcut încă valizele.		
+287849	5197105	Tocmai am sosit. Nici măcar nu mi-am despachetat bagajele.		
+288381	6629832	Care este distracția ta preferată?		
+288381	6629833	Care este distracția voastră preferată?		
+290722	2348506	Nu-i ușor să scapi de-un viciu.		
+290722	2348507	Nu-i uşor să scapi de un obicei rău.		
+290917	5299127	Am fost rugat să repar bicicleta.		
+290917	5299130	Mi s-a cerut să repar bicicleta.		
+292177	5159007	Înțelegi conceptul valorii în timp a banilor?		
+292177	5159010	Înțelegi conceptul de valoare timp a banilor?		
+292177	5159014	Înțelegi conceptul de modificare a valorii banilor cu timpul?		
+292309	5474959	Societatea are o mare influență asupra indivizilor.		
+292309	5474960	Societatea are un impact însemnat asupra indivizilor.		
+292852	5158945	Când sunt îndoieli, acuzatul este în avantaj.		
+292852	5158948	De îndoială profită învinuitul.		
+292852	5158951	Dubiul este în favoarea acuzatului.		
+295138	4886120	Acesta este motivul real.		
+295138	4886121	Acesta este adevăratul motiv.		
+295229	4977403	Acest magazin vinde îmbrăcăminte și încălțăminte, pentru bărbați și femei deopotrivă.		
+295229	4977405	Acest magazin vinde îmbrăcăminte și încălțăminte atât pentru bărbați cât și pentru femei.		
+296196	8002826	Sună-mă dacă ai dificultăți.		
+296196	8002827	Sună-mă dacă ai probleme.		
+297844	4927903	Sunt total împotriva ei.		
+297844	4927905	Sunt complet împotriva lui.		
+303501	5138141	El m-a văzut și a dat din cap.		
+303501	5138143	El mi-a recunoscut prezența cu o înclinare a capului.		
+304379	5299709	Aceasta nu este cheia mea.		
+304379	5299710	Cheia aceasta nu este a mea.		
+305075	1163916	E întotdeauna la timp la întâlnirile lui.		
+305075	1163917	E întotdeauna punctual la întâlnirile lui.		
+308695	706028	Pune-te în locul ei.		
+308695	706030	Închipuie-ţi că eşti in locul ei.		
+308778	6828902	Nu mai este necesar.		
+308778	6828904	Nu mai este nevoie.		
+309416	4950546	Puteți defini clar acest cuvânt?		
+309416	4950549	Puteți defini explicit acest cuvânt?		
+310742	408059	I-am dat cărțile acestui student.		
+310742	408060	I-am dat cărțile studentului acestuia.		
+311099	7166760	Ei, pur și simplu, au nevoie de un țap ispășitor.		
+311099	7166763	Au nevoie doar de un țap ispășitor.		
+311375	5144677	Necunoașterea legii nu constituie o scuză.		
+311375	5144679	Necunoașterea legii nu reprezintă un pretext de apărare.		
+312151	1982002	Nici nu vorbea cu el.		
+312151	5197865	Ea nici nu ar fi vorbit cu el.		
+314552	4812518	Mary nu are un soț.		
+314552	4812519	Mary nu a avut un soț.		
+314552	4829017	Mary nu are soț.		
+314552	4829018	Mary nu a avut soț.		
+315927	4897320	Această idee este baza cererii mele.		
+315927	4897326	Această idee stă la baza revendicării mele.		
+321465	5157229	Nu reușesc să văd motivul.		
+321465	5157232	Nu reușesc să înțeleg motivul.		
+322448	5164244	Viața este ca o călătorie.		
+322448	5164245	Viața seamănă cu o călătorie.		
+322879	5157262	Un om egoist nu se gândește la nimic altceva decât la propriile sale sentimente.		
+322879	5157264	Un om egoist se gândește doar la sentimentele sale.		
+323035	5239740	Tom i-a lăsat ceva mâncare lui Mary.		
+323035	5239742	Tom a lăsat ceva mâncare pentru Mary.		
+329013	4901194	Tragedia a avut loc brusc.		
+329013	4901198	Tragedia s-a petrecut brusc.		
+332175	4961378	Mă voi duce să îi spun lui Tom.		
+332175	5181954	Mă voi duce să îl informez pe Tom.		
+333044	6635605	Christopher Columb detesta inexactitățile istorice.		
+333044	6709939	Cristopher Columbus a detestat inexactitățile istorice.		
+335115	5206267	Cred că e improbabil că o situație ca aceasta s-ar întâmpla vreodată din nou.		
+335115	5206270	Cred că e improbabil ca o situație ca aceasta să se întâmple vreodată din nou.		
+335330	6586263	Este foarte sufocant aici înăuntru.		
+335330	6586264	Este un aer foarte închis aici înăuntru.		
+336532	1981684	De ce cineva spune „Bună ziua!”, atunci când ziua de fapt nu este bună?	4971	
+336532	2536712	De ce se spune „Bună ziua”, când ziua nu e bună?	4971	
+337835	4809776	Ei s-au bucurat în capitală.		
+337835	4829022	Ei au făcut o excursie în capitală.		
+342361	6061197	Unde pot găsi un translator?		
+342361	6061198	Unde pot găsi un ghid de conversație?		
+342761	4698964	De unde au venit aceste persoane?		
+342761	4698965	De unde vin aceste persoane?		
+346839	3222627	El ar trebui băgat în puşcărie.		
+346839	3222628	El ar trebui trimis la închisoare.		
+347933	5141482	El a răspuns nepoliticos.		
+347933	5141484	El a dat o replică grosolană.		
+352835	4950461	El este înrudit cu ea prin căsătorie.		
+352835	4950463	Datorită căsătoriei el este înrudit cu ea.		
+353946	6607682	Tu pui întrebări stupide.		
+353946	6607684	Tu pui întrebări idioate.		
+354869	7864476	Este infectat.		
+354869	7864477	Este infestat.		
+355926	7589301	Încerc să muncesc.		
+355926	7589302	Încerc să lucrez.		
+358247	6798573	Nu pot să-l înțeleg.		
+358247	6798576	Nu pot s-o înțeleg.		
+358499	4987220	V-ar plăcea să studiați cu mine?		
+358499	4987221	Ți-ar plăcea să studiezi cu mine?		
+366054	4885184	Tom merge la alergat pe orice fel de vreme.		
+366054	4885187	Tom se duce să alerge pe orice fel de vreme.		
+367061	7058774	Inhalează!		
+367061	7058776	Inspiră!		
+367777	3285251	Atenţie, domnule, că alunecă!		
+367777	3285252	Atenţie, domnule, alunecă!		
+369555	7864444	Cineva te așteaptă afară.		
+369555	7864445	Afară este cineva care te așteaptă.		
+372671	6568305	Nu mai este lemn de foc.		
+372671	6568306	Nu mai sunt lemne pentru foc.		
+375215	7864451	Este cineva contra?		
+375215	7864454	Este cineva împotrivă?		
+376303	7576577	Ea a chiulit deseori.		
+376303	7576578	Ea a lipsit de la ore adesea.		
+377886	4876930	Poţi mirosi oceanul de aici.		
+377886	4876932	Poţi simţi mirosul oceanului de aici.		
+380372	6585453	Știi exact despre ce vorbesc.		
+380372	6585455	Știi foarte bine despre ce vorbesc.		
+380504	4538593	Dă-mi microfonul.		
+380504	4538594	Dați-mi microfonul.		
+382534	1136871	Mai degrabă aş sta acasă dacă ţie ţi-e egal.		
+382534	1136872	Mai degrabă aş sta acasă dacă pentru tine e totuna.		
+386347	5686826	Unde sunt restul fișierelor?		
+386347	5686831	Unde sunt restul dosarelor?		
+386347	5686833	Unde sunt dosarele rămase?		
+386347	5686836	Unde sunt dosarele care au rămas?		
+387830	7588660	Se pare că Tom va întârzia.		
+387830	7996488	Probabil Tom va întârzia.		
+388390	5367112	Pentru a dovedi că un suspect este vinovat, procurorii trebuie să demonstreze în instanța de judecată veridicitatea acuzațiilor lor.		
+388390	6867575	Procurorii în instanță trebuie să-și justifice afirmațiile pentru a demonstra că un suspect este vinovat.		
+394466	5130607	Am stat în pat din cauza gripei.		
+394466	5130609	Din cauza gripei am stat în pat.		
+399742	4932357	Cât de profundă este dragostea ta?		
+399742	4932359	Cât de sinceră este dragostea ta?		
+404531	7669393	Mulți copaci sunt fără frunze iarna.		
+404531	7669394	Mulți copaci își pierd frunzele iarna.		
+405025	1137558	Această aplicaţie vă va lăsa să sincronizaţi fotografiile şi muzica dumneavoastră între toate aparatele dumneavoastră.		
+405025	1137565	Cu ajutorul acestei aplicaţii, veţi putea sincroniza fotografiile şi muzica între aparatele dumneavoastră.		
+405304	5181801	Remarca lui a fost într-adevăr nepotrivită.		
+405304	5181804	Mențiunea lui a fost într-adevăr inadecvată.		
+405800	5181787	Nu am cunoștință despre planurile lor.		
+405800	5181789	Nu cunosc nimic despre planurile lor.		
+406111	4913353	Documentarul a fost relatat de către Morgan Freeman.		
+406111	4913354	Documentarul a fost prezentat de Morgan Freeman.		
+406638	5208390	Felul în care te uiți la ceva depinde de situația ta.		
+406638	5208404	Felul în care o persoană privește lucrurile depinde de situația sa.		
+406669	699631	Nu sunt atât de idiot încât sa te cred.		
+406669	6764043	Nu sunt destul de prost să te cred.		
+407039	4882179	Iernile au fost foarte friguroase.		
+407039	4882184	Iernile erau foarte friguroase.		
+407090	4885058	Ea a fost dezamăgită în dragoste.		
+407090	4885060	Ea a suferit o dezamăgire în dragoste.		
+408179	3209250	Cineva mi-a furat permisul de conducere.	3559	
+408179	3209252	Cineva mi-a furat permisul auto.		
+408772	3871154	Ai un strugure.		
+408772	3871155	Aveți un strugure.		
+408930	4961449	Vorbește despre tine, te rog.		
+408930	4965575	Te rog vorbește-mi despre tine însuți.		
+412033	5221725	Lui Tom nu-i place genul acela de muzică.		
+412033	5221726	Lui Tom nu-i place acel tip de muzică.		
+413096	5239768	Tom a împrumutat camera sa foto lui Mary.		
+413096	5239769	Tom i-a împrumutat lui Mary camera sa foto.		
+415402	1136667	Tom a avut ceva probleme la ajustarea setărilor.		
+415402	1136669	Tom a avut ceva probleme la configurarea parametrilor de funcţionare.		
+415441	4950453	Tom a fost prins când accelera.		
+415441	4984273	Tom a fost prins depășind viteza.		
+416703	4946725	Câinele a fost în cutia de sub masă.		
+416703	4946933	Câinele a fost într-o cutie de sub masă.		
+417191	4987239	Mi-am petrecut sfârșitul de săptămână cu bunica mea.		
+417191	4987241	Mi-am petrecut weekend-ul cu bunica mea.		
+418259	1288401	Acești ochelari nu mai sunt buni pentru ochii mei; văd cu greu. Va trebui să-mi iau alții noi.		
+418259	1288403	Acești ochelari nu îmi mai sunt buni; mi-e greu să văd. Va trebui să-mi comand o nouă pereche.		
+418299	1292553	Precum ne tot demonstrează George Bush, pentru a fi președintele Statelor Unite îți trebuie doar un bob de inteligență.		
+418299	2034608	Precum a demonstrat din abundenţă George Bush, a fi preşedintele Statelor Unite necesită doar o inteligenţă moderată.	3559	
+420151	5030935	Acțiunile au picat bine de tot.		
+420151	6723116	Prețurile acțiunilor au scăzut brusc.		
+420670	6635643	Nu trebuie să vă faceți griji cu privire la interceptarea convorbirilor telefonice.		
+420670	6635646	Nu trebuie să vă îngrijorați în ceea ce privește interceptarea convorbirilor telefonice.		
+425571	4885826	Mary lucrează pentru un ONG în Africa.		
+425571	4917750	Mary lucrează în Africa pentru o organizație non-guvernamentală.		
+425659	4913653	Uită-te în față!		
+425659	4913655	Priveşte în față!		
+427774	6639804	El este ecologist.		
+427774	6639805	Ea este ecologistă.		
+428361	6589029	Beneficiile depășesc costurile.		
+428361	6589030	Beneficiile sunt mai mari decât costurile.		
+428783	6824615	Tom a mers încet înapoi.		
+428783	6824616	Tom a pășit încet înapoi.		
+430714	7578352	Doar un pic.		
+430714	7578355	Doar puțin.		
+431655	6555352	Nu pot să nu plâng.		
+431655	6555353	Nu mă pot abține să nu plâng.		
+438202	4984004	Nu suna pe niciunul.		
+438202	5022466	Nu suna pe nimeni.		
+438651	4844918	Este liniştitor.		
+438651	4844919	Este încurajator.		
+440517	4538799	Nu ești nebun.		
+440517	4538800	Nu ești nebună.		
+440981	6732241	Tom a stat liniștit.		
+440981	6732243	Tom a stat nemișcat.		
+441806	4984248	Dublează-ți pariul.		
+441806	4984263	Dublează-ți miza.		
+442625	6709166	Vă rog să mă însoțiți.		
+442625	6709170	Te rog să mă însoțești.		
+444164	4959929	Ei însuși să o facă.		
+444164	4984161	Lasă-i să o facă singuri.		
+444779	4946685	Tom se află sub control.		
+444779	4987949	Tom are controlul.		
+444779	4987951	Tom este șeful.		
+446777	7773116	Nu pot să fiu fericit aici.		
+446777	7773117	Nu pot să fiu fericită aici.		
+449140	7864466	M-am gândit la propunerea ta.		
+449140	7864468	Am luat în considerare propunerea ta.		
+449347	4896001	Am luat în considerare toate aceste posibilități.		
+449347	4896010	M-am gândit la toate aceste posibilităţi.		
+450965	5041258	1 aprilie 2013 este o zi de luni.		
+450965	5041259	1 aprilie 2013 pică într-o zi de luni.		
+452874	4929783	Nu este nevoie să plătiţi în numerar.		
+452874	4929784	Nu este necesar să plătiţi cash.		
+452949	6630137	Fă acest lucru în timpul tău liber.		
+452949	6630138	Faceți acest lucru în timpul vostru liber.		
+453516	1136677	Voi veni să îl ridic mai târziu.		
+453516	1136678	Voi veni să-l iau mai târziu.		
+453747	5144801	Eu lucrez pentru binele public.		
+453747	5835463	Eu lucrez pentru bunăstarea publică.		
+456866	5041253	Noul termen începe în luna aprilie.		
+456866	5772954	Noul termen începe în aprilie.		
+459228	6635515	Comportamentul lui Tom era ireproșabil.		
+459228	6635517	Comportamentul lui Tom a fost impecabil.		
+459569	5130405	Cuvintele mele nu au fost destinate vouă.		
+459569	5130406	Cuvintele mele nu v-au fost adresate vouă.		
+459753	5001217	Din câte știu eu, el nu are nimic de-a face cu scandalul.		masculine subject
+459753	5001218	Din câte știu eu, ea nu are nicio legătură cu scandalul.		feminine subject
+463374	4934240	Mi-a ajuns acest loc!		
+463374	4934241	M-am săturat de acest loc.		
+466182	6827898	V-ați depășit pe voi înșivă.		
+466182	6827899	Te-ai depășit pe tine însuți.		
+468346	1136875	Stau la mătuşa mea pe timpul verii.		
+468346	1292582	Voi sta la mătușa mea în timpul verii.		
+470176	4927886	Sunt împotriva spuselor lui.		
+470176	4927891	Sunt împotriva afimaţiilor lui.		
+474235	6576345	Ce făceai înainte?		
+474235	6576348	Cu ce te ocupai înainte?		
+480918	4881858	Acțiunile guvernului au fost condamnate la nivel mondial.		
+480918	4881862	Acțiunile guvernului au fost condamnate în întreaga lume.		
+481263	6700241	Tonul vocii poate indica anumite sentimente.		
+481263	6700242	Tonalitatea vocii poate indica anumite trăiri.		
+483584	1138038	Majoritatea a votat cu el.		
+483584	1138039	Majoritatea a fost de partea lui.		
+484978	1279014	Toţi au fost amabili cu fata cea nouă.		
+484978	5123357	Fiecare era prietenos cu noua fată.		
+484984	1278889	Nu a fost permis nimănui să părăsească camera.		
+484984	5123337	Nimeni nu a fost lăsat să iasă din cameră.		
+486182	584887	Sadako voia să mai spună ceva, dar gura parcă îi înţepenise.		
+486182	584896	Sadako voia sa mai spună ceva, dar buzele îi înţepeniseră.		
+488684	5181772	Tom a râs tare și în mod necorespunzător.		
+488684	5181773	Tom a râs zgomotos și inadecvat.		
+491809	1288381	Politica lui pune accentul pe ajutorul social național.		
+491809	1294850	Politica lui pune accentul pe bunăstarea naţională.		
+492488	4963765	Am discutat problema unii cu alții.		
+492488	4982431	Am discutat problema cu fiecare dintre ei.		
+492488	6153856	Am discutat problema între noi.		
+492892	6709962	Furtuna de zăpadă s-a potolit treptat.		
+492892	6709965	Viscolul s-a potolit treptat.		
+492986	6767649	Nu sta la vedere.		
+492986	6767650	Stai în afara razei vizuale.		
+494909	4885820	Dragostea comunității este mai importantă pentru mine decât banii.		
+494909	4885823	Pentru mine, dragostea societății este mai importantă decât banii.		
+503109	706145	A traversat frontiera.		
+503109	706147	A trecut frontiera.		
+503662	4950637	Nu voi face ceea ce ați vrut să fac.		
+503662	4984173	Nu am de gând să-ți fac ceea ce-mi ceri.		
+504378	5138791	El consideră succesul său ca fiind o urmare a muncii grele.		
+504378	5474622	Succesul său este legat de efortul depus.		
+506170	4900937	Nu știu nici măcar cu ce o să mă îmbrac.		
+506170	4900939	Nu știu nici măcar ce o să port.		
+508526	4946670	El este prizonier.		
+508526	4987971	El este încătușat.		
+509725	4963766	Ei s-au ciocnesc unii cu alții.		
+509725	4982426	S-au ciocnit unii cu alții.		
+509910	5197072	Au mers unul lângă altul din întâmplare.		masculine
+509910	5197074	Au mers una lângă alta din întâmplare.		feminine
+511124	5196921	Nu vreau să îți creez vreo problemă.		
+511124	5196926	Nu vreau să îți creez niciun fel de neplăcere.		
+512080	4980408	În ciuda greșelilor lui, îl iubesc.		
+512080	4980409	În ciuda greșelilor ei, o iubesc.		
+512364	3097527	Ai șapte pături.		
+512364	3097528	Aveți șapte pături.		
+515290	5197040	El și-a îndreptat eforturile către studierea limbii engleze.		
+515290	5197046	Ea și-a direcționat eforturile să învețe să vorbească limba engleză.		
+516513	1288407	Ea a strigat de agonie.		
+516513	1288408	Ea a urlat de durere.		
+518015	6709711	Când vă îndoiți, abțineți-vă.		
+518015	6709713	Când te îndoiești, abține-te.		
+522640	1138007	Frumosul nu e totuna cu binele de fiecare dată.		
+522640	1138015	A fi frumos nu înseamnă neapărat şi a fi bun.		
+524575	708939	Preţurile vor fi din ce în ce mai mari.		
+524575	708940	Preţurile vor creşte din ce în ce mai mult.		
+524599	5684254	Este foarte dificil să pui lucrurile în ordine.		
+524599	5684256	Este foarte greu să așezi lucrurile în ordine.		
+529463	5156014	Pastila ta e gata.		
+529463	5156016	Leacul tău e pregătit.		
+529468	5156001	Voi afla cum funcționează doctoria.		
+529468	5156003	Voi afla cum merge doctoria.		
+529955	5157171	Rata divorțurilor este așteptată să crească.		
+529955	5157173	Se așteaptă ca rata divorțurilor să crească.		
+530972	6827617	Din cauza furtunii trenurile au fost oprite.		
+530972	6827620	Trenurile au fost oprite din cauza furtunii.		
+535252	5201932	Vom găsi un remediu.		
+535252	5201933	Vom găsi un leac.		
+538562	4943887	Nici măcar nu ascultai.		
+538562	4987992	Nici măcar nu asculți.		
+538892	4943885	Nu ai ridicat nici măcar un deget.		
+538892	6161059	Nici măcar nu ai mișcat un deget.		
+538892	6161060	Nici măcar nu ai pus mâna.		
+539757	7864510	Ar fi grozav!		
+539757	7864511	Ar fi minunat!		
+541858	7812049	Tom era șeful.		
+541858	7812050	Tom era la conducere.		
+544858	5181899	Lungimea părului lui Tom este până la umeri.		
+544858	5181901	Tom are părul lung până la umeri.		
+553648	5024579	Voi corecta temele mâine.		
+553648	5024581	O să corectez tema mâine.		
+555199	6878180	Nimic nu m-ar ispiti să-l înșel.		
+555199	6878182	Nimic nu m-ar tenta să-l înșel.		
+558254	6060823	Fața lui Tom deveni dintr-odată lipsit de expresie.		
+558254	6060827	Chipul lui Tom deveni dintr-odată inexpresiv.		
+559619	4943881	Nu pot să mă duc nici dacă vreau.		
+559619	6161057	Chiar dacă vreau nu mă pot duce.		
+560615	6537109	Continui tradițiile familiei.		
+560615	6537110	Eu duc mai departe tradițiile familiei.		
+563617	4932418	Cât de îngrozitor este?		
+563617	4988180	Cât de tare este asta?		
+567930	1186846	Ori Tom, ori eu trebuie să plec.		
+567930	5001324	Ori plec eu, ori Tom.		
+568191	5681191	Valorile sociale se schimbă din generație în generație.		
+568191	5681192	Valorile sociale se schimbă de la o generație la alta.		
+568366	4829039	Nu este necesar să te îmbraci formal. Este un eveniment informal.		
+568366	4829190	Nu este nevoie să te îmbraci formal. Acesta este un eveniment informal.		
+570802	6578178	Acest film este recomandat cu precădere.		
+570802	6578180	Acest film este deosebit de recomandat.		
+570925	4538845	Se poate un asemenea lucru?		
+570925	4538846	Se poate așa ceva?		
+571363	6857406	Am avut un coșmar noaptea trecută.		
+571363	6857407	Am avut un vis urât noaptea trecută.		
+571978	7058651	Sunt plictisit cu viața mea.		
+571978	7058652	Sunt sătul de viața mea.		
+574276	7772945	Dă-mi voie să-ți felicit pentru victoria ta în turneu.		
+574276	7772948	Dați-mi voie să vă felicit pentru victoria dumneavoastră în turneu.		
+574294	6620867	Ipoteza ta e plauzibilă.		
+574294	6620868	Ipoteza dumneavoastră e plauzibilă.		
+576571	7705540	Toți se uită la el.		
+576571	7705541	Toți îl privesc.		
+579803	6908953	Nu-i datorezi nimic.		
+579803	6908955	Nu-i ești dator cu nimic.		
+592353	5196991	Cui îi este destinată asta?		
+592353	5196992	Cui îi este adresată asta?		
+593130	4961386	Te rog să nu spui nimănui că sunt aici.		
+593130	4961388	Te rog nu permite nimănui să știe că sunt aici.		
+594266	5164231	Probabil că ea nu a întreținut relații sexuale cu el.		
+594266	5164233	Probabil că ea nu a avut contact sexual cu el.		
+595949	5861918	El este un inspector.		
+595949	5861920	El este inspector.		
+596580	5184390	Vei verifica anvelopele?		
+596580	5184419	Vrei să verifici anvelopele?		
+596861	5224669	Pentru uz oral.		
+596861	5224670	Pentru administrare orală.		
+599416	5367230	Trunchiul este principala parte a unui copac.		
+599416	5367231	Trunchiul este partea principală a unui copac.		
+600146	6586048	Astea sunt probleme serioase.		
+600146	6586049	Astea sunt chestiuni serioase.		
+600188	5164116	De ce este nefericit?		masculine
+600188	5164119	De ce este nefericită?		feminine
+603505	5144902	Această aplicație poate ajuta.  		
+603505	5144903	Această aplicație poate fi de ajutor.  		
+603600	5181780	Am crezut că spusele lui Tom au fost nepotrivite.		
+603600	5181781	Am crezut ca spusele lui Tom au fost inadecvate.		
+605976	5868979	El corespundea descrierii.		
+605976	5868980	El a corespuns descrierii.		
+606848	7187007	Acuzația ta este absurdă.		
+606848	7187009	Acuzația dumneavoastră este absurdă.		
+612490	7719716	Noi toți te dorim să revii.		
+612490	7719723	Noi toți vrem să te întorci.		
+612935	4950551	Cu ce s-a ocupat până atunci?		
+612935	4950553	Până atunci cu ce treabă a fost ocupat?		
+618491	4988832	Creatia si-a omorat propriul creator.		
+618491	4988834	Creatia si-a omorat creatorul.		
+620280	7864523	Este bine să ai de unde alege.		
+620280	7864525	Este bine să ai opțiuni.		
+622371	7876158	Ce treabă plictisitoare!		
+622371	7876160	Ce sarcină plictisitoare!		
+622632	1185100	Centimetrul este o unitate de lungime.	5972	
+622632	5181910	Un centimetru este o unitate de măsură pentru lungime.		
+624297	6701323	Am fost foarte reticent.		
+624297	6701324	Am fost foarte reticentă.		
+631225	6723195	Potrivit surselor, nu au existat victime.		
+631225	6723196	Conform relatărilor, nu s-au înregistrat pierderi.		
+633280	6764039	Ce fel de muzică?		
+633280	6764040	Ce gen de muzică?		
+639540	6581954	Îmi plac basmele.		
+639540	6581955	Îmi plac poveștile.		
+643075	7187016	Evident, genul acesta de argumente sunt absurde.		
+643075	7187018	În mod evident, astfel de argumente sunt absurde.		
+643983	6699736	Vreau să fiu consecventă și corectă.		
+643983	6699737	Vreau să fiu consecvent și corect.		
+644444	6586612	Tom a pledat vinovat pentru delapidare.		
+644444	6586613	Tom a pledat vinovat pentru deturnare de fonduri.		
+645957	6773372	Nu mâncați în grabă.		
+645957	6773373	Nu mânca în grabă.		
+646755	7166654	De ce te-ar chema în instanță?		
+646755	7166656	De ce te-ar cita în instanță?		
+647694	6734330	Puteți depăși obstacolele.		
+647694	6734332	Poți depăși obstacolele.		
+651471	6595169	Permiteți-mi să clarific.		
+651471	6595170	Permite-mi să clarific.		
+654425	7581505	Este în geanta ta.		
+654425	7581506	Este în plasa ta.		
+657260	6767602	Sunt indiferent.		
+657260	6767603	Sunt indiferentă.		
+665114	6582977	Ai stricat lampa?		
+665114	6582978	Ai spart lampa?		
+673424	4960786	Tabloul a fost pictat de un pictor celebru.		
+673424	4960787	Tabloul a fost realizat de un pictor faimos.		
+678472	6064120	Tom luă unul pentru echipă.		
+678472	6064121	Tom luă una pentru echipă.		
+680575	6639147	Era ridicol de fierbinte.		
+680575	6639148	Era ridicol de cald.		
+683989	7058777	Țipă!		
+683989	7058778	Strigă!		
+712435	6609812	Doream să merg la universitate.		
+712435	6609813	Doream să studiez la universitate.		
+718330	7996472	Antrenamentul era greu.		
+718330	7996473	Antrenamentul era dur.		
+718503	5177805	Cred că mă voi duce la culcare acum.		
+718503	5177806	Cred că mă voi preda acum.		
+724583	6589573	Câte dicționare ai?		
+724583	6589575	Cât de multe dicționare ai?		
+743053	6595164	Sami este directorul unui birou de traduceri renumit.		
+743053	6595165	Sami este directorul unui renumit birou de traduceri.		
+756865	6576383	Ia-o mai încet.		
+756865	6576384	Ia-o mai lent.		
+756867	6576375	Vânezi?		
+756867	6576376	Mergi la vânătoare?		
+756870	6576368	Să facem curat.		
+756870	6576369	Să facem curățenie.		
+756984	6578392	Mai cumpără fructe.		
+756984	6578394	Cumpără mai multe fructe.		
+756993	6578369	Preferă numerele pare.		
+756993	6578370	Preferă numerele cu soț.		
+756995	6578372	Să călătorești este obositor.		
+756995	6578373	Să călătorești este extenuant.		
+756996	6578374	Acordă-i timp.		
+756996	6578375	Dă-i timp.		
+757497	6857423	Operația este periculoasă?		
+757497	6857424	Operația este riscantă?		
+775427	4901221	Compasiunea este baza oricărei morale.		
+775427	4901222	Compasiunea stă la baza oricărei morale.		
+777261	4932482	Tom s-a prăbușit din cauza căldurii.		
+777261	4932483	Tom a leșinat din cauza căldurii.		
+777272	1136652	Trăim într-o comunitate globală.		
+777272	4829052	Suntem o parte a societăţii globale.		
+778777	5181810	Îmi plac toate felurile de muzică.		
+778777	5181812	Îmi plac toate genurile muzicale.		
+778777	5181816	Îmi plac tot felul de genuri de muzică.		
+780448	2348498	Tipul ăla e plin de răutate.		
+780448	2348499	Copilul se dovedeşte a fi obraznic.		
+790364	5130500	Nu pot să răspund la solicitarea dumneavoastră, fără să mă gândesc.		polite singular and plural
+790364	5130503	Nu pot răspunde solicitării dumneavoastră, fără sa mă gândesc.		polite singular and plural
+790474	5164240	Pălăria ta este similară cu a mea.		
+790474	5201912	Pălăria ta seamănă cu a mea.		
+817643	5452748	Am refuzat să fiu plătit.		
+817643	6153917	Am refuzat să mi se facă plata.		
+839656	5181755	Ei au spus că el a avut un comportament jenant.		
+839656	5181758	Ei au spus că el s-a comportat rușinos.		
+841008	5095888	Mai mult de jumătate din trupele Uniunii au fost capturate.		
+841008	5145866	Mai mult de jumătate din soldații Uniunii au fost luați prizonieri.		
+841030	5033404	Președintele Clinton a negat orice acțiuni dezonorabile.		
+841030	5370033	Președintele Clinton a negat orice lipsă de onestitate în acțiunile sale.		
+841614	5214967	Acestui gem nu i s-au adăugat aditivi.		
+841614	5686703	Acestui gem nu i s-au adăugat nici un fel de aditivi.		
+842460	5196780	Ea l-a privit zâmbind.		
+842460	5196781	Ea l-a privit cu un zâmbet.		
+842523	1981993	Ea îl cinsteşte pe el şi pe drumurile pe care le străbate.		
+842523	5197871	Ea îl venerează pe el și pe pământul pe care el îl calcă.		
+843167	4943876	Chiar și imparțialitate este parțială.		
+843167	6161052	Chiar și neutralitatea este părtinitoare.		
+844191	5211240	Nu aș vrea să fiu judecător.		
+844191	5211241	Nu mi-ar plăcea să fiu judecător.		
+844291	7192550	Ea este cea care câștigă pâinea în familia aceasta.		
+844291	7192551	Ea este sprijinul acestei familiei.		
+845000	6068042	E un om la toate.		
+845000	6068043	E un om bun la toate.		
+879047	4994691	Vreau doar să te înțeleg.		
+879047	4994692	Nu vreau decât să te înțeleg.		
+882099	5181876	Va fi organizată o operațiune în Orientul Îndepărtat.		
+882099	5181878	În Orientul Îndepărtat va avea loc o operațiune.		
+962966	6061189	E veselie mare aici.		
+962966	6061190	E atmosfera vesela aici.		
+962967	6061191	E bine aici.		
+962967	6061192	Ce bine e aici.		

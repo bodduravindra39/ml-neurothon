@@ -1,0 +1,262 @@
+56	3693699	Ta estudiá yo.		
+56	5345214	Ta lé yo maga libro.		
+183	3270054	Abri este puerta.	4020	
+183	3614798	Ya abrí tu cunel puerta.		
+356	4704265	Cosa el sabor de este sopas?		
+356	4704266	Cosa el sabor d'este sopas?		
+419	4753441	Nunca yo ay olvidá cuntigo.		
+419	4753442	Nunca yo ay olvidá cun ustedes.		
+419	4753443	Nunca yo ay olvidá con vosotros.		
+579	4633889	¿Usted ta andá na escuela de pie?		
+579	4633897	¿Ta andá usted escuela de pie?		
+579	4633900	¿Ta andá tú escuela de pie?		
+579	4633902	¿Ta andá vos escuela de pie?		
+1030	4313950	Tiene tu miedo murí?		
+1030	4313951	Tiene tu miedo na muerte?		
+1637	4737895	No quiere yo man-late.		
+1637	4737896	No quiere yo atrasá.		
+1653	4741077	No quiere yo virá.		
+1653	4741080	No quiere yo volvé.		
+1661	3292338	Largo de suyo pelo.		
+1661	4359704	Tiene le largo pelo.		
+1856	3420181	Cuando tu vené?	4020	
+1856	3507268	Que hora kel ta principiá?		
+1856	3575519	Que ora tu ay salé?		
+2143	4153500	Quiere yo tomá café.		
+2143	4784588	Quiere yo café.		
+2143	4784624	Ta tomá tu café?		
+2143	4784626	Ta tomá ustedes café?		
+2143	4784628	Ta tomá vosotros café?		
+2296	3455666	De quien libro esté?		
+2296	5380367	Sabe tu quien ya escribí cuneste libro?		
+2654	4539544	Donde el CR?		
+2654	5278758	Donde el baño?		
+2717	3244161	Este de mio hermano.		
+2717	3557491	Ele de mio hermana mayor.		
+2992	4625661	¿Cuántos años ya usted?		
+2992	4625663	¿Cuántos años ya tú?		
+2992	4625665	¿Cuántos años ya vos?		
+2992	4625669	¿Cuántos años ya evos?		
+2992	4625672	¿Usted, cuántos años ya?		
+3026	3580379	Verde el mga pono.		
+3026	4789761	Verde el ponô.		
+3105	4448274	Talla le na hospital.		
+3105	4633829	Ele na hospital.		
+3105	4633830	Na hospital ele.		
+3105	4633831	Na hospital le.		
+3105	4633836	Ele tallá na hospital.		
+3105	4633840	Tallá ele na hospital.		
+3327	4757260	Agudo el cuchillo.		
+3327	4757272	Tiene yo un cuchillo agudo.		
+3394	4799045	Ta brillá gayot el luna.		
+3394	4799046	Bien claro el luna.		
+3910	4727244	Medutin ele.		
+3910	4727247	Tiene le miedo de suyo propio sombra.		
+4305	3625498	Tiene jardín na atrás de mio casa.		
+4305	5360773	Na detrás del casa el jardín.		
+4456	4753444	Nusabe yo donde yo principiá.		
+4456	4753445	Nusabe yo donde principiá.		
+4862	4797972	Tiene yo ojos.		
+4862	4797973	Tiene yo maga ojos.		
+5552	4147877	Pronto quemá el palo.		
+5552	4789768	Ta quemá el ponô.		
+5809	4450402	Ya cená ya tu?		
+5809	5380103	Ya acabá ya tu almorzá?		
+5865	3555626	Tiene yo dos hijo y dos hija.		
+5865	3555628	Tiene yo dos anák mujer y dos anák hombre.		
+5964	4737871	No quiere yo entrameté.		
+5964	4741110	No quiere yo quedá envuelto.		
+5992	4031673	No puede yo acordá.		
+5992	4031675	Hindé yo ta acordá.		
+7004	3576115	Hindé tu entrá?	4020	
+7004	3667712	Quiere tu entrá?		
+8535	4784519	Tapao de nieve el monte.		
+8535	4784525	Tapao de snow el monte.		
+9261	4804611	De quien esté lápiz?		
+9261	4804612	De quien lápiz esté?		
+9436	4088731	Tiene kitá visita.		
+9436	4088734	Tiene kamé visita.		
+9570	5365179	Ay cae ulán ahora tarde.		
+9570	5365181	Ay cae ulán este tarde.		
+9925	4817904	¿Cuánto este sombrero?		
+9925	4817905	¿Cuánto el precio de este sombrero?		
+10081	5184818	Ya principiá le ré.		
+10081	5184824	Ya principiá le llorá.		
+10094	4789755	Manada ponô ya tumbá.		
+10094	4789756	Ya tumbá manada ponô.		
+10172	4757267	Dale cumigo prestá de tuyo cuchillo.		
+10172	4757268	Puede yo prestá de tuyo cuchillo?		
+10314	3625089	De tuyo esté coche?		
+10314	3625090	De ustedes esté coche?		
+10569	4801820	Ta comé silá de cuchillo patí tenedor.		
+10569	4801821	Ta usá silá cuchillo y tenedor si ta comé.		
+10574	4757259	Mapurúl el cuchillo.		
+10574	4757270	Hindé agudo el cuchillo.		
+12536	3616152	Tallá yo na monte.		
+12536	4784542	Tallá yo aquel na monte.		
+13288	4628895	Day off de suyo mañana.		
+13288	4628896	Nuay le trabajo mañana.		
+15663	3440544	"Por ejemplo" el cosa quiere decir el "Tatoeba" na lenguaje de Hapon.		
+15663	4333303	El "Tatoeba", quiere decir na lenguaje japón "por ejemplo".		
+16025	4791738	Hindê ta nadá el maga piedra.		
+16025	4791743	Hindê tan lútang el piedra.		
+16976	4633906	Usted jendêh necesita estudía.		
+16976	4633911	Jendêh usted necesita estudía.		
+16976	4633917	Jendêh tú necesita estudía.		
+16976	4633918	Jendêh vos necesita estudía.		
+17261	3309415	Ta hipá ele.	4020	
+17261	4809439	Duro le ta resollá.		
+18780	3251898	Si hinde ele llega, cosa tu ay hace?		
+18780	3559057	Cosa ya tu asé si hindé ele vené?		
+19985	4272845	Quiere tu quedá rico?		
+19985	4272846	Quiere ustedes quedá rico?		
+21415	4743067	Necesita yo cambiá.		
+21415	4743103	Necesita yo mudá.		
+26551	3293572	Por que no quiere silá cumigo?		
+26551	3293574	Por que hindé silá ta gustá cumigo?		
+27777	5387803	Entero noche yo ya llorá.		
+27777	5387804	Ya llorá yo entero noche.		
+28236	4774888	Ya abrí el ventana.		
+28236	4774902	Abierto el maga ventana.		
+30042	4556933	Ta sangrechá de tuyo nariz.		
+30042	4784639	Ya salé sangre de suyo nariz.		
+30184	4804619	Sangre lang ese.		
+30184	4804622	HIndê 'se sangre.		
+31072	3625597	Flaco gayot tu.		
+31072	4668786	Bien flaco man tu.		
+31887	4804593	Necesita le toalla.		
+31887	4804598	Necesita yo un toalla.		
+31915	3546512	No quiere yo aqui murí.		
+31915	4741083	No quiere yo murí aquí.		
+34611	4801849	Cada aga, ta almorzá yo miel.		
+34611	4801852	Ta comé yo honey para almuerzo cada aga.		
+34763	4789614	Quiere yo un ventilador.		
+34763	4789616	Quiere yo un electric fan.		
+35073	4780832	Man mirahan kitá na Domingo.		
+35073	4780872	Man mirahan kitá Domingo.		
+36564	4741150	Ya comprá le periódico.		
+36564	4741151	Ya comprá le newspaper.		
+39442	3567267	Besá cun Tom.	4020	
+39442	3567268	Man-kiss cun Tom.		
+43340	4313635	Nuáy tu andá na escuela ayer.		
+43340	4313636	Nuáy tu allá na escuela ayer.		
+45599	4640142	Necesita que yo na casa ya este noche antes de oscurezca.		
+45599	4640144	Este noche debe na casa ya yo antes de oscurezca.		
+52498	4787953	Nutricioso el leche.		
+52498	4787954	Ma-sustancia el leche.		
+52615	4787951	Quiere quiere yo leche.		
+52615	4787952	Quiere yo leche.		
+55476	2777879	Ta usa tu mga aretes caro.	3128	Chavacano
+55476	5311363	Caro el maga aretes que ta usá tu.		
+59512	3255814	Tiene le miedo.	4020	
+59512	4153560	Tiene ustedes miedo.		
+59512	4153562	Tiene tu miedo.		
+62676	3440561	Ya tosé yo sangre.		
+62676	3576112	Ya escupí yo sangre.		
+69999	4331795	De tuyo se sen.		
+69999	4331797	De tuyo se dinero.		
+70540	4799064	Ya durmí yo na barco.		
+70540	4799065	Ya durmí yo abordo na barco.		
+71024	4286631	Hindé ele de mío tata.		
+71024	4583618	Hindé vo de mío tata!		
+72580	4447593	Por que hindé le ta birá aquí?		
+72580	4447594	Por que hindé le olét ta vené aquí?		
+74790	4640135	Ta admirá sila a unos otros.		
+74790	4640137	Ellos ta admirá a unos otros.		
+74856	4640126	Loco sila contigo.		
+74856	4640127	Loco sila con usted.		
+74856	4640128	Loco sila con vos.		
+78262	4711374	Tiene le dos amigo de otro lugar.		
+78262	4711389	Tiene le dos amigo na foreigner.		
+86046	4804606	Ay sacá yo toalla para cuntigo.		
+86046	4804607	Anda yo sacá toalla cuntigo.		
+89466	4787911	Ta tomá si Tom vino.		
+89466	4787912	Ta tomá vino si Tom.		
+89552	4787946	Ya tomá si Tom leche.		
+89552	4787947	Ya tomá leche si Tom.		
+92244	4801859	El que tiene buyug tiene tamén miel.		
+92244	4801862	Quien tiene buyug tiene tamén honey.		
+108584	4155611	Nuáy quien ta entendé cuntigo.		
+108584	4155612	Nuáy quien ta entendé cun ustedes.		
+114759	3720134	Man lumús era yo si hindé por causa de tuyo ayuda.		
+114759	3720135	Man lumús era yo si nuáy tu ayudá.		
+124386	4789619	Hindê ta andá el ventilador.		
+124386	4789620	Hindê ta funcioná el ventilador.		
+126798	4633695	Tiene un diccionario na escritorio.		
+126798	4633700	Tiene un diccionario na mesa de trabajo.		
+126798	4633706	Tiene un diccionario encima del escritorio.		
+126798	4633708	Tiene un diccionario encima del mesa de trabajo.		
+129289	3306192	No cunele despiertá.		
+129289	4155593	No despertá cunele.		
+129489	3999955	No puede kamé ayudá cun Tom.		
+129489	3999957	No puede kitá ayudá cun Tom.		
+129495	4029715	Un poco gordo le.		
+129495	4626947	Gordito le.		
+129537	4079080	Chino tu?		
+129537	4079083	Chino ustedes?		
+129543	4083523	Largá cunel pala.		
+129543	4083524	Poné abajo cunel pala.		
+129552	4085314	Bien suerte kitá.		
+129552	4085315	Bien suerte kamé.		
+129567	4115097	Puede tu siguí cumigo?		
+129567	4115101	Puede ustedes siguí cumigo?		
+129582	4115231	Manada kitá sen.		
+129582	4115232	Manada kitá dinero.		
+129591	4139581	Dublá de tuyo rodillas.		
+129591	4139583	Dublá de tuyo dos tuhúd.		
+129708	4622533	Man ulán gahá?		
+129708	4622535	Ay cáe gahá ulán?		
+129709	4622546	Puede yo pidí favor alcanzá cumigo ese periódico encima del mesa?		
+129709	4625746	¿Puede tú favor entregá conmigo el periódico na mesa?		
+129710	4624307	¿Cósa es su etnia? ¡Zamboangueño!		
+129710	4639226	¿Cósa el de tuyo etnia? ¡Zamboangueño!		
+129718	4624568	Devolvé al remitente.		
+129718	4624573	Devolvé con el remitente.		
+129723	4625805	Desayuná.		
+129723	4625813	Almorzá.		
+129729	4626463	Yo un haragán.		
+129729	4626464	Haragán yo.		
+129733	4630812	Todo kita ta man camali, amo ba?		
+129733	4630813	Todo kita ta hace malí, así?		
+129736	4633745	Yo solía preferir el té negro al café, pero recientemente he estado bebiendo una buena cantidad de ambos.		
+129736	4633753	Antes más ta preferí yo el cha negro que el café, pero recientemente ta tomá ya yo un buen cantidad de ambos.		
+129741	4633932	Usted hay estudía.		
+129741	4633933	Tú hay estudía.		
+129741	4633935	Vos hay estudía.		
+129741	4633936	Evos hay estudía.		
+129741	4633939	Hay estudía usted.		
+129741	4633940	Hay estudía tú		
+129741	4633941	Hay estudía vos.		
+129748	4640102	El maga medicamentos de Tom es no hay na baño.		
+129748	4640106	No hay na baño el medicamentos de Tom.		
+129751	4640159	Ya lancéa con Tom na pecho tres veces.		
+129751	4640161	Tres veces ya lancéa na pecho con Tom.		
+129754	4645237	Ya decidí ya ba tu si vendé tu de tuyo casa o hindé?		
+129754	4645239	Ya decidí ya ba ustedes si vendé ustedes de ustedes casa o hindé?		
+129762	4668813	Mirá tu cunel casa de techo colorao.		
+129762	4774886	Mirá tu cunaquel casa na colorao el techo.		
+129802	4737443	Nusabe yo cosa cuntigo ay pasá.		
+129802	4737444	Nusabe yo cosa ay pasá cuntigo.		
+129830	4741154	Ya comprá le ticket para eroplano.		
+129830	4741155	Ya comprá le ticket de eroplano.		
+129874	4757275	Cuidao cunese cuchillo!		
+129874	4757285	Tiene cuidao cunese cuchillo!		
+129896	4784391	Ay sintá lang yo aquí.		
+129896	4784393	Aquí lang yo sintá.		
+129911	4784641	Puede yo agarrá de tuyo pecho?		
+129911	4784642	Puede yo tanteá de tuyo pecho?		
+129936	4787920	De tuyo esté vino?		
+129936	4787922	Este de tuyo vino?		
+129959	4789777	Calvo ya el maga ponô.		
+129959	4789778	Nuay más hojas el maga ponô.		
+130000	4801808	Mabuling esté tenedor.		
+130000	4801809	Ma-sucio esté tenedor.		
+130000	4801812	Tiene un tenedor.		
+130024	4804599	Necesita si Tom un toalla seco.		
+130024	4804600	Necesita si Tom un seco toalla.		
+130028	4809403	Tom, ya olvidá tu peiná de tuyo pelo.		
+130028	4809405	Tom, ya olvidá ka peiná dikaw pelo.		
+130146	5380386	Sabe tu quien de suyo tata?		
+130146	5380388	Sabe tu quien el tata de suyo?		
+130160	5380482	Sabe tu cosa quiere si Tom?		
+130160	5380483	Sabe tu cosa si Tom quiere?		

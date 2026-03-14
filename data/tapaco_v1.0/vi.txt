@@ -1,0 +1,962 @@
+0	5825	Tôi đói quá rồi!		
+0	5841	Tôi khát nước.		
+0	488429	Tôi sắp sinh em bé		
+0	516985	Tôi khát.		
+0	619147	Tôi cảm thấy kiến bò bụng.		
+0	654283	Tôi đói.	6263	
+0	655881	Tôi có nhiều khát vọng.		
+0	724080	Tôi đói quá.		
+0	1542165	Tôi đang ăn.		
+0	3140260	Tôi không được phép uống rượu.		
+0	3606829	Tôi sẽ ăn.		
+22	748904	Em tôi xem ti vi.		
+22	749066	Anh trai tôi đang xem tivi.		
+50	3333593	Tại sao cậu lại buồn?		
+50	3333594	Tại sao anh lại buồn?		
+50	4789679	Cái gì làm bạn lo lắng như vậy?		
+56	515477	Tôi đi bộ đến trường.		
+56	571082	Tôi đang đọc một cuốn sách.		
+56	886800	Tôi đã đọc hết quyển sách.		
+56	2639226	Tôi đang làm việc.		
+56	3543998	Tôi đã xem một quyển sách.		
+56	3714423	Tôi sẽ đi học.		
+56	5172031	Hiện tôi đang bận.		
+56	5172032	Bây giờ, tôi đang bận.		
+56	5754239	Tôi đi bộ tới trường.		
+75	510358	Tôi không nói tiếng Nhật.		
+75	523249	Ông ấy nói tiếng Anh.		
+159	507776	Hôm nay khá nóng.		
+159	3344511	Hôm nay cực nóng.		
+314	537015	Bạn có biết lái xe không?		
+314	557088	Bạn có lái xe được không?		
+345	3344581	Hạnh phúc không thể mua được.		
+345	4785991	Bạn không thể mua được hạnh phúc.		
+347	5812	Không ai tới hết.		
+347	3538065	Chẳng ai đến cả.		
+355	1727475	Tôi có một điều muốn nói.		
+355	3335765	Tôi muốn kể với bạn đôi điều.		
+377	1587964	Bạn rất can đảm.		
+377	1587965	Bạn rất dũng cảm.		
+377	1587966	Mày rất can đảm		
+377	1587967	Mày rất dũng cảm		
+511	3481653	Không phải ngẫu nhiên mà chiến tranh đã xảy ra.		
+511	3481654	Chiến tranh không xảy ra do ngẫu nhiên.		
+537	5850	Đang mưa.		
+537	1556568	Trời đang mưa to.		
+537	2481807	Trời đã mưa.		
+537	3384625	Chiều nay mưa như trút.		
+709	568442	Cái đó không đắt.		
+709	614527	Giá của nó không đắt.		
+813	1542178	Hút thuốc đe dọa sức khỏe của bạn.		
+813	4302226	Hút thuốc có hại cho sức khỏe.		
+1308	497692	Bạn muốn dùng cà phê hay dùng trà?		
+1308	684888	Bạn thích dùng cà fê hay trà?		
+1308	4177958	Bạn muốn uống trà hay cà phê?		
+1321	5731	Tôi không có gì tốt hơn để làm hết.		
+1321	4273076	Bạn đã làm mọi thứ bạn có thể làm.		
+1323	3333589	Anh đã đọc hết nó rồi à?		
+1323	3333590	Anh đã đọc hết quyển đó rồi à?		
+1323	5161422	Bạn đã đọc hết chưa?		
+1479	3633469	Tôi không muốn đi học.		
+1479	3633470	Tôi không muốn đến trường.		
+1486	477596	Tất cả mọi người sinh ra đều được tự do và bình đẳng về nhân phẩm và quyền lợi. Mọi con người đều được tạo hóa ban cho lý trí và lương tâm và cần phải đối xử với nhau trong tình anh em.		
+1486	509062	Mọi người sinh ra tự do và bình đẳng về nhân phẩm và quyền lợi. Họ có lý trí và lương tâm, và phải cư xử với nhau trên tinh thần anh em.		
+1508	1548745	Cha của tôi rảnh vào ngày thứ bảy.		
+1508	1548746	Ba tao rảnh vào thứ bảy.		
+1680	510156	Chị ấy chắc chắn biết điều đó.		
+1680	3680934	Bạn biết điều này.		
+1707	409543	Sao em ấy lại khóc?		
+1707	4184805	Vì sao con khóc?		
+1893	5760	Sao mình không đi về đi?		
+1893	3320939	Chúng ta hãy vào trong nào.		
+1893	4785967	Chúng tôi đang đi vào trong.		
+1916	742546	Tôi thích thử chứng minh điều đó.		
+1916	3606826	Tôi sẽ thử.		
+1916	5147615	Tôi sẽ thử xem sao.		
+1963	626126	Một nghề thì sống, đống nghề thì chết.		Tục ngữ
+1963	2808725	Không chó bắt mèo ăn dơ.		
+1964	5894	Không bao giờ trễ quá để học hỏi.		
+1964	612783	Chậm còn hơn không.		
+1964	1706020	Việc học là có thể bất kể tuổi tác của bạn.		
+1966	651197	Betty là người đã đến muộn thế.		
+1966	652139	Betty là người đến sau cùng.		
+1993	593031	Chị ấy có vẻ cô đơn.		
+1993	620868	Bà ấy dường như cô đơn.		
+2142	679272	Sẽ mưa to.		
+2142	2660126	Giống như mưa vậy.		
+2142	5146436	Trông như là sắp có mưa.		
+2143	510432	Tôi muốn có một tách cà phê.		
+2143	733130	Bạn có muốn dùng chút cà phê không?		
+2143	2661861	Anh uống cà phê không ?		
+2143	5763115	Bạn có muốn một cốc cà phê không?		
+2216	337935	Rửa chân đi.	1030	
+2216	660507	Bạn hãy rửa chân đi.		
+2248	736227	Tôi đang ăn nấm.		
+2248	2654732	Tôi đang ăn táo.		
+2248	3322924	Nó đã ăn hết tất cả táo.		
+2248	5772436	Tôi đang ăn hoa quả.		
+2255	3550249	Nó sẽ phá vỡ.		
+2255	3568286	Nó sẽ vỡ.		
+2448	1554930	Tách nào của bạn?		
+2448	1554931	Cái tách nào là của bạn?		
+2448	5404943	Túi bạn là cái nào?		
+2539	3109157	Xin điền vào đơn này.		
+2539	3109158	Xin điền vào mẫu đơn này.		
+2949	563068	Tôi cảm thấy cô đơn.		
+2949	1541888	Có có một ít thời gian.		
+2949	1552386	Tôi độc thân.		
+2949	1552387	Tôi đơn thân.		
+2949	1552389	Tao độc thân.		
+2951	513530	Đây là xe hơi của tôi.		
+2951	667452	Chiếc xe đạp này của tôi.		
+2956	5725	Tao không thích mày nữa.		
+2956	2857900	Tớ không thích cậu nữa.		
+3326	5817	Tôi bị nhức đầu.		
+3326	516990	Tôi bị đau nửa đầu.		
+3326	662517	Anh ta có bệnh đau đầu.		
+3399	529865	Nó đi về phía trường.		
+3399	543704	Chị ấy đi bộ đến trường.		
+3461	510400	Xin đừng nói nhanh như vậy.		
+3461	510733	Bạn làm ơn nói chậm hơn.		
+3461	577173	Yêu cầu bạn nói chậm hơn một chút!		
+3461	1570321	Bạn có thể nói chậm hơn được không?		
+3540	606819	Đừng đánh giá con người qua vẻ bên ngoài của họ		
+3540	659251	Đừng đánh giá công vệc theo vẻ bên ngoài.		
+3540	759676	Không được phán xét sự việc theo vẻ ngoài của nó.		
+3540	1550788	Mớ kim loại đó không phải vàng.		
+3540	4950208	Những thứ lấp lánh đó không phải vàng.		
+3590	893119	Tôi đang làm việc ở ngân hàng.		
+3590	1618481	Anh ấy làm việc trong một ngân hàng.	1030	
+3629	1550247	Tao chẳng biết nó sống ở đâu nữa.		
+3629	1550249	Tôi không biết cô ấy sống ở đâu.		
+3662	1552932	Tôi luôn đói bụng		
+3662	1552933	Tôi luôn cảm thấy đói bụng.		
+3662	1552934	Lúc nào tôi cũng cảm thấy đói		
+3662	1552935	Lúc nào tao cũng cảm thấy đói		
+3673	1574424	Đây là bạn của chúng tôi, Tom.		
+3673	1574425	Đây là bạn của bọn tớ, Tom		
+3827	536963	Tôi không gặp anh ấy từ nhiều năm.		
+3827	3313444	Tôi đã không nhìn thấy bạn trong một thời gian dài.		
+3827	5149406	Ồ! Đã từ lâu lâu lắm rồi.		
+3965	1550789	Tôi cần một người dịch.		
+3965	1550790	Tôi cần một thông dịch viên.		
+4138	837490	Cô ấy phải ngưng hút thôi.		
+4138	3669886	Bạn phải ngưng hút thuốc.		
+4138	3669889	Mày phải ngừng hút thuốc.		
+4138	3669891	Mày phải dừng hút thuốc.		
+4138	5148908	Cô ấy phải dừng hút thuốc lá.		
+4176	1572655	Mày nói cực kỳ nhanh.		
+4176	1572657	Bạn nói nanh không tưởng.		
+4288	582983	Tôi có được dùng điện thoại không?		
+4288	1564358	Tôi có thể dùng điện thoại của bạn được không?		
+4376	5763184	Trời mưa to suốt cả ngày.		
+4376	5763222	Trời mưa to nguyên một ngày.		
+4497	515848	anh ấy hát không hay lắm.		
+4497	1836476	Anh ta hát không hay.		
+4607	5767755	Tôi thích xem phim Hollywood.		
+4607	5767756	Tôi thích coi phim Hollywood.		
+4816	717937	Mày ở đây à?		
+4816	1554986	Bạn có về nhà bây giờ không?		
+4816	4192896	Anh sẽ ở nhà không?		
+4830	537077	Anh ấy nói tiếng Anh thông thạo.		
+4830	3304583	Cô ấy là một người nói tiếng Anh nhuần nhuyễn.		
+5140	893167	Đó là đĩa CD của tôi.		
+5140	3481624	Đó là cái CD của tôi phải không?		
+5147	1563760	Làm theo cách mà nó đã chỉ mày.		
+5147	1563761	Làm theo cách mà anh ấy đã chỉ bạn.		
+5151	337930	Bạn không thể uống nước biển vì nó quá mặn.		
+5151	757736	Người ta không thể uống nước biển, bởi nó rất mặn.		
+5680	675683	Tôi không biết liệu George sẽ đến hay không.		
+5680	1552523	Tôi không biết George có đến hay không.		
+5760	592755	Tôi đã nói tất cả.		
+5760	1564035	Tôi không còn gì để nói nữa.		
+5809	4785964	Bạn đã ăn chưa?		
+5809	5767767	Em ăn sáng chưa?		
+5980	1552955	Nó mở của sổ.		
+5980	1552956	Hắn mở cửa sổ.		
+5980	1573190	Bạn có thể mở cửa sổ được không?		
+5980	1573191	Bạn có thể vui lòng mở cửa sổ không?		
+6159	5821	Chúc mừng giáng sinh!		
+6159	3309376	Giáng sinh vui vẻ!		
+6499	3320896	Đừng lo lắng, anh sẽ luôn ở bên em.		
+6499	3320897	Đừng lo, lúc nào tao cũng ở bên mày.		
+6658	6275499	Tớ không nhớ nổi hôm qua tớ phải ăn những gì		
+6658	6275501	Tớ không nhớ nổi hôm qua mình ăn gì.		
+6875	1554979	Trượt băng trên hồ này an toàn.		
+6875	1554980	An toàn khi trượt băng trên hồ này.		
+7048	5767796	Ti vi không lên hình.		
+7048	5767797	Ti vi hỏng rồi.		
+7446	740890	Việc làm kiếm tiền tốt, nhưng mặt khác tôi phải làm việc mỗi ngày mười hai giờ.		
+7446	1838425	Cô ấy chắc mai sẽ tới.		
+8258	1549237	Căn nhà đó là của nó.		
+8258	1549239	Căn nhà đó thuộc về anh ấy.		
+8258	4192891	Đó là nhà của ông ta.		
+8839	3537936	Cho nó thêm cơ hội.		
+8839	3537937	Cho nó cơ hội khác đi.		
+8856	3537792	Vấn đề này rất phiền phức.		
+8856	5647138	Vấn đề này phiền phức vô cùng.		
+9002	5789	Tốt nhất là hãy làm theo mọi thứ anh ấy nói với bạn.		
+9002	513738	Bạn hãy làm tất cả những gì anh ta nói.		
+9142	563125	Chúng tôi đói.		
+9142	1581872	Chúng đang đói.		
+9201	510433	Làm ơn cho tôi một cốc nước.		
+9201	592835	Bạn làm ơn cho tôi cái gì để uống.		
+9416	5777	Mất bao nhiêu thời gian để đi từ đay tới ga?		
+9416	581034	Mất bao nhiêu lâu để tới ga?		
+9417	1566042	Tôi đã thăm nuwows Mỹ rồi.		
+9417	5404925	Tôi đã từng tới Mỹ rồi.		
+9510	1547293	Chẳng có ai ở trong đó cả.		
+9510	1547693	Không có ai quanh đây cả.		
+9627	557027	Tình yêu làm người ta mù quáng.		
+9627	6216720	Tình yêu mù quáng.		
+9884	496288	Hẹn mai gặp bạn.		
+9884	1541870	Tạm biệt. Mai gặp lại.		
+9884	6216737	Mai gặp lại nhé.		
+10073	1623961	Tôi sẽ đến đó ngay cả trời có mưa.		
+10073	1637038	Tôi sẽ đi tới đó ngay cả khi trời mưa.		
+10081	513518	Nó òa ra khóc.		
+10081	520191	Anh hãy nói to lên.		
+10081	1509600	Nó đang khóc.		
+10081	1509601	Cô ấy đang khóc.		
+10081	1548773	Nó đã khóc.		
+10081	1548774	Cô ấy đã khóc		
+10096	1554981	Mày nghĩ cô ấy ở với ai?		
+10096	1554984	Tụi bây nghĩ nó ở với ai?		
+10155	1552380	Bạn làm gì trong thời gian rảnh?		
+10155	1552382	Bạn làm gì lúc rảnh?		
+10155	1552384	Mày làm gì khi rảnh rỗi?		
+10317	1543762	Đó là xe của anh ta.		
+10317	4302220	Chiếc xe này là của ổng.		
+10538	510381	Điều gì đã xảy ra tại đây?		
+10538	529866	Cái gì xảy ra ở đây?		
+10683	5754815	Tôi sẽ dùng một tách trà.		
+10683	5754819	Tôi sẽ uống trà.		
+10813	5676	Tấm hình này có mới không?		
+10813	3481931	Nó có phải là tấm hình mới chụp không?		
+10953	1585469	Nó trị giá 30 €.		
+10953	3549793	Cái này sẽ tốn €30.		
+10980	5852	Cô ấy thông minh lắm phải không?		
+10980	5160034	Cô ấy thực thông minh, có phải không?		
+10984	1514959	bạn có biết câu trả lới không?		
+10984	1514961	bạn có biết đáp án không?		
+11145	1554926	Để tôi thử.		
+11145	4332918	Cho tôi một manh mối.		
+11190	525175	Hãy im đi và lắng nghe!		
+11190	6216748	Im đi nghe đây!		
+11251	1575816	Chiếc xe hơi đã đâm vào tường.		
+11251	1575819	Chiếc xe đã đụng vô tường.		
+11251	1575821	Cái xe ô tô đã tông vào tường.		
+11289	713727	Hôm qua là kỷ niệm ngày sinh của tôi.		
+11289	1727521	Hôm qua là sinh nhật của tôi.		
+11946	659246	Tôi bị đau mắt.		
+11946	6275553	Mắt tớ đau.		
+11946	6535192	Mắt tôi đang bị đau.		
+12090	575141	Các bạn hãy khẩn trương để khỏi lỡ chuyến xe buýt.		
+12090	684853	Nhanh lên không bạn lỡ xe buýt.		
+12495	513538	Anh ấy xin tôi lời khuyên.		
+12495	2847887	Anh ấy xin lời khuyên của tôi.		
+13144	525563	Mặc dù nghèo, anh ấy vẫn hạnh phúc.		
+13144	3333289	Mặc dù anh ấy nghèo, nhưng anh có một cuộc sống hạnh phúc.		
+13360	513516	Chúng ta hãy nghỉ một chút.		
+13360	5161445	Hãy nghỉ một chút nào.		
+13562	545007	Ông có thể chỉ cho tôi lối đi tới ga?		
+13562	876987	Xe buýt đỗ chỗ nào ạ?		
+13562	3681272	Làm thế nào tôi có thể đi đến ga xe lửa?		
+14162	1808194	Ga tàu điện ngầm gần nhất ở đâu?		
+14162	1808195	Ga metro gần nhất ở đâu?		
+14601	1574381	Nhật bản không lớn bằng Gia nã đại.		
+14601	1574383	Japan không to bằng Canada.		
+14601	1574384	Japan không bự bằng Canada.		
+14663	1074580	Thương em thương cả đường đi lối về.		
+14663	3338581	Nếu anh yêu em, hãy yêu cả chó của em.		
+15376	5759601	Tuần trước họ bận à?		
+15376	5759602	Tuần trước người ta bận à?		
+15489	569642	Anh cần gặp bác sĩ.		
+15489	5761945	Bạn nên nhờ bác sỹ tư vấn thì hơn.		
+15545	508991	Tôi không tin ở Thượng đế.		
+15545	513510	Tôi là kẻ vô thần.		
+15545	513713	Tôi không tin rằng có Thượng đế.		
+15681	5796	Nhưng mà vũ trụ là vô tận.		
+15681	5148015	Không còn nghi ngờ gì nữa: vũ trụ là vô tận.		
+15681	5150292	Nhưng vũ trụ là vô hạn.		
+15687	5684	Nếu thế giới không như bây giờ, thì tôi có thể tin ai cũng được.		
+15687	407100	Nếu mà thế giới không như thế này, cái gì tôi cũng tin.		
+15824	1550223	Con sông này rất đẹp.		
+15824	1550225	Dòng sông này đẹp.		
+16855	1280972	Tôi ghét thời tiết này		
+16855	6227379	Tôi rất ghét cái thời tiết này.		
+17434	520122	Tôi biết rằng đó là chất dẻo nhưng nó có vị như là gỗ.		
+17434	4274423	Tôi đã biết nó là nhựa nhưng nó có mùi giống gỗ.		
+18199	6275701	Cậu chở mình tới trạm tàu nhé?		
+18199	6275702	Cậu cho mình đi nhờ tới trạm tàu nhé?		
+18258	4165011	Lẽ ra bạn phải thừa nhận sai lầm của mình.		
+18258	4174992	Anh phải thừa nhận thất bại của anh.		
+18282	4305256	Tôi không thể hiểu ý của nó.		
+18282	6546651	Tôi hoàn toàn không thể hiểu cách suy nghĩ của cô ấy.		
+18288	791744	Bố anh ấy là thầy thuốc phải không?		
+18288	1718550	Cha của anh ta có phải là bác sĩ không ?		
+18760	3537906	Tom đã đi Boston hồi hôm qua.		
+18760	3537907	Hôm qua Tom đã đi Boston.		
+18760	3537908	Tom đã đi Boston hôm qua rồi.		
+19408	1808209	Đóng sách lại!		
+19408	1808210	Đóng sách của bạn lại!		
+19959	5928	Tôi muốn có máy MP3!		
+19959	3109151	Tôi muốn một máy nghe mp3.		
+26215	7787479	Dân du mục Ả-rập sống trong sa mạc.		
+26215	7787481	Người bê-đu-anh sống trong sa mạc.		
+26215	7787482	Người bối đô nhân sống trong sa mạc.		
+26756	1550428	Bạn dạy tiếng Ả rập.		
+26756	1554965	Chúng tôi đang học tiếng Ả rập.		
+26756	1554966	Tụi tao đang học tiếng Ả Rập.		
+27925	1510568	tại sao không chịu nói điều đó với tôi trước ?		
+27925	6564819	Tại sao bạn không nói điều đó sớm hơn?		
+27977	5895	Anh ấy nói với tôi chuyện đời của anh.		
+27977	1818974	Anh kể tôi nghe chuyện đời của mình		
+28130	571644	Tôi không bơi giỏi.		
+28130	764872	Tôi bơi không thạo lắm.		
+28401	5736	Làm sao để tìm được thức ăn khi đang ở ngoài không gian?		
+28401	3806614	Làm sao để tìm thức ăn ngoài vũ trụ?		
+28471	5783	Rất là khó để thành thạo tiếng Pháp trong hai hay ba năm.		
+28471	620877	Khó có thể nắm vững tiếng Pháp trong hai hoặc ba năm.		
+28500	5794	Đây là bạn tôi tên Rachel, chúng tôi học trường trung học với nhau.		
+28500	513702	Đây là bạn gái Rachel của tôi, chúng tôi cùng đi đến trường.		
+28504	5799	Ý cậu là cậu không biết hả?!		
+28504	337934	Tại sao bạn lại có thể không biết được?		
+28511	5801	Tôi đi mua sắm một chút. Một tiếng sau trở lại.		
+28511	566931	Tôi phải đi mua hàng, tôi sẽ về sau một tiếng đồng hồ.		
+30042	1571488	Mũi của mày đang chảy máu.		
+30042	1571491	Mũi của bạn đang chảy máu.		
+30042	1571493	Mũi của cậu đang chảy máu.		
+30325	510405	Xin cho biết tên phố này là gì?		
+30325	3680939	Đây là đường gì?		
+30457	1543695	Bạn nói tiếng gì?		
+30457	1552392	Mày biết những ngôn ngữ nào?		
+30662	1547578	Mày đã hết đánh vợ mày chưa?		
+30662	1547580	Mày đã ngừng đánh vợ mày rồi hả ?		
+31503	3539490	Tôi không giống bạn!		
+31503	3539491	Tao không giống mày!		
+31503	3539492	Tớ không giống cậu.		
+31743	1571577	Tôi có 2 quyển sách.		
+31743	2931539	Tôi có hai cuốn sách.		
+32293	5161433	Tom là anh trai của tôi.		
+32293	5161434	Tom là em trai của tôi.		
+32898	1572636	Tôi đã làm vỡ đồ gạt tàn của bạn rồi.		
+32898	1572638	Tao đã làm bể đồ gạt tàn thuốc của mày rồi.		
+32913	1555056	Tôi đã nhai kẹo gum.		
+32913	1555103	Tôi nhai kẹo cao su.		
+33144	558897	Anh trông thấy người đàn bà đó ở đâu?		
+33144	5164672	Bạn thấy người phụ nữ đó ở đâu?		
+33454	872487	Đọc sách là việc thú vị.		
+33454	4608364	Đọc sách thì rất thú vị.		
+33466	1598577	Thuốc này sẽ làm bạn dễ chịu.		
+33466	1598578	Thuốc này sẽ làn bạn khỏe mạnh.		
+33559	748909	Anh ấy rất chính xác trong công việc.		
+33559	749065	Anh ấy rất cẩn trọng trong công việc của mình.		
+33614	581028	Vì vụ tai nạn toàn bộ giao thông bị ngừng trệ.		
+33614	581066	Vì vụ tai nạn giao toàn bộ thông bị gián đoạn.		
+33701	513716	Mắt phải tôi bị một cái gì.		
+33701	5763225	Mắt phải của tôi bị gì đó rồi.		
+34391	515064	Không có gì quan trọng hơn tình bạn.		
+34391	3309503	Không gì quý hơn tình bạn.		
+34478	1598581	Ngôi làng và thị trấn khác nhau chỗ nào?	1030	
+34478	1598582	Sự khác biệt giữa làng và thị trấn là gì.		
+35254	691697	Đã 7 giờ sáng .		
+35254	6546674	Đã bảy giờ rồi.		
+36107	6275567	Helen xuống ở trạm tiếp theo.		
+36107	6275568	Helen xuống ở trạm kế tiếp.		
+38178	5754229	Bạn là người hùng của tôi.		
+38178	5754230	Bạn là nữ anh hùng của tôi.		
+38241	515055	Lao động luôn luôn thắng lợi.		
+38241	604491	Không có việc gì khó chỉ sợ lòng không bền.		by Ho Chi Minh
+38667	5813	Làm ơn nhìn mặt tôi khi nói chuyện!		
+38667	3313624	Hãy nhìn mặt tôi khi tôi nói chuyện với anh!		
+38784	513421	Chị tôi không phải là người nấu ăn giỏi, tôi cũng vậy.		
+38784	534210	Chị tôi không biết nấu ăn, cả tôi cũng vậy.		
+39248	5844	Bạn không nói với anh ấy cái gì à?		
+39248	1554863	Mày không nói nó bất cứ điều gì phải không?		
+39416	1824403	Hãy làm những gì tốt đẹp cho những kẻ ghét các ngươi.		
+39416	1824404	Hãy đối tốt với kẻ ghét mình.		
+39560	5763081	Chúng tôi cho họ đồ ăn.		
+39560	5763082	Chúng tôi tặng họ thức ăn.		
+39760	893268	Trong lũ trẻ có một đứa đang học, còn những đứa khác toàn bộ đang chơi.		
+39760	2652774	Trong đám trẻ chỉ có 1 đứa đang học còn lại thì lo chơi.		
+39857	515471	Chiều nay bạn có ở nhà không?		
+39857	6242297	Tối nay anh về nhà chứ?		
+40398	1555105	Tom chẳng có ý kiến gì.		
+40398	1555106	Tom chẳng bình luận gì.		
+40505	512526	Chị ấy nói hầu như chị ấy biết tất cả.		
+40505	3121016	Bạn nói như thể bạn đã biết mọi thứ.		
+40755	684844	Khi nó nhìn thấy tôi , nó chạy mất.		
+40755	3364793	Khi cô ấy thấy tôi, cô ấy đã bỏ chạy mất.		
+42290	525511	Tin đồn đã được xác nhận là không có cơ sở.		
+42290	525547	Đã được xác định rằng tin đồn là vô căn cứ.		
+42290	5772344	Tin đồn hóa ra là không có thật.		
+42326	1552431	Nó sẽ không thích cái này.		
+42326	1552433	Nó sẽ không ưa cái này.		
+42326	1552437	Nó sẽ không thích điều này.		
+42326	1552438	Nó sẽ không thích việc này.		
+42399	572483	Anh ấy có thể tiếp cận Đại sứ quán Mỹ.		
+42399	572487	Anh ấy tiếp cận được Đại sứ quan Mỹ.		
+43523	564702	Đó không phải là cái mà tôi gọi.		
+43523	571067	Đó không phải là cái tôi đã yêu cầu.		
+43621	5905	Ai cũng muốn tin rằng mọi giấc mơ đều có thể trở thành hiện thực.		
+43621	1586972	Tất cả mọi người đều muốn tin rằng những giấc mơ có thể trở thành hiện thực.		
+43724	4297389	Nghe được tin, nó liền té xỉu.		
+43724	4297396	Nghe được tin, cô ấy liền ngất xỉu.		
+43743	558958	Xin lỗi, ông có nói tiếng Anh không?		
+43743	5159037	Cảm phiền. Bạn có thể nói tiếng Anh không?		
+44443	604667	Họ đổ tội cho George vì thất bại.		
+44443	5159017	Họ đổ lỗi cho George.		
+44754	581129	Anh muốn bao nhiêu quả táo?		
+44754	736214	Bạn muốn bao nhiêu táo?		
+46916	515062	Tôi không thể nhận tặng phẩm này được.		
+46916	1548775	Tôi không thể nhận món quà này.		
+46916	1548776	Tôi không thể chấp nhận tặng phẩm này.		
+47633	876971	Bạn có thể đẩy cửa mở ra không?		
+47633	876972	Bạn có thể mở cửa ra không?		
+47983	4305284	Sau khi ăn, chúng tôi đi ngủ.		
+47983	4305285	Sau khi ăn, tụi tao đi ngủ.		
+47983	4305286	Sau khi ăn, bọn tớ đi ngủ.		
+48245	542116	Roma là một thành phố đáng đến thăm.		
+48245	1573256	Thành phố Rome đáng để viếng thăm.		
+48351	1574392	Nó ra biển bơi.		
+48351	1574395	Nó ra biển để bơi.		
+48578	1574506	Tụi tao biết bài hát này.		
+48578	1574511	Bài hát này quen thuộc đối với chúng tôi.		
+50656	1554796	Ngón chân của nó chảy máu.		
+50656	1554799	Ngón chân của bả chảy máu.		
+50790	1581667	Không phải, tôi là người Anh.		
+50790	1586868	Không, tao là người Anh.		
+50790	1588905	không phải, tớ là người Anh.		
+51111	1554945	Nó tự nuôi sống bản thân.		
+51111	1554946	Nó sống với chính nó.		
+51111	1554947	Nó sống một mình.		
+51824	1558401	Nó có một máy ảnh.		
+51824	1558402	Nó có một máy ghi hình.		
+51994	3304677	Đi theo tôi và tôi sẽ chỉ cho bạn đường đi.		
+51994	3304679	Đi theo tao rồi tao sẽ chỉ cho mày cách.		
+52110	1550254	Tụi tao đã chọn Henry làm đội trưởng của đội của tụi tao rồi.		
+52110	1550256	Chúng tôi đã chọn Henry làm đội trưởng của đội chúng tôi.		
+55191	1549248	Nó chẳng biết phải làm gì, chỉ biết khóc thôi.		
+55191	1549249	Nó không kiềm được nước mắt.		
+55305	3309273	Nó chạy nhanh nhất mà nó có thể.		
+55305	3309274	Anh ấy chạy nhanh nhất mà anh ấy có thể.		
+55379	4745501	Tôi yêu hoa lắm.		
+55379	4745502	Tôi rất yêu hoa.		
+55431	703491	Tôi quen anh ấy khi tôi là sinh viên.		
+55431	6618627	Tôi từng quen anh ta khi còn đi học.		
+59658	5939	Có lẽ bạn nói đúng, tôi đã quá ích kỷ.		
+59658	733131	Có lẽ bạn có lý, tôi đã tỏ ra ích kỷ.		
+60345	534004	Rất tiếc là chị ấy ốm.		
+60345	534025	Đáng tiếc rằng chị ấy ốm.		
+60763	1564368	Sao mày xấu thế?		
+60763	1564369	Sao mày xấu quá vậy?		
+60763	1564370	Sao bạn xấu quá?		
+61170	536971	Đôi giầy đã cũ nát.		
+61170	1571470	Đôi giày đã sờn cũ.		
+63536	511686	Được đằng chân, lân đằng đầu.		
+63536	2806770	Được dang chân, lấn dang đầu.		
+63855	1552010	Nó yếu quá.		
+63855	1552011	Cô ấy quá yếu.		
+63855	1552420	Bà ấy yếu quá.		
+63855	1552424	Nó không bì được với tôi.		
+64399	3134224	Tôi đặt quyển sách đó từ nước Anh.		
+64399	3134225	Tôi đặt hàng quyển sách đó từ Anh quốc.		
+68034	535627	Hằng ngày chị ấy chơi quần vợt sau khi tan học.		
+68034	606824	Hằng ngày sau khi tan học cô ấy chơi quần vợt.		
+68071	3313555	Chiếc đầm của nó trông có vẻ rẻ tiền.		
+68071	3313558	Chiếc đầm của cô ta trông có vẻ rẻ.		
+69409	1558379	Tôi cần kêu thợ sửa cái TV này.		
+69409	1558380	tôi phải sửa cái tivi này.		
+70258	1716326	Tôi muốn nghỉ ngơi một chút.		
+70258	5761853	Tôi muốn nghỉ một chút.		
+70576	1573218	London chẳng còn là thành phố sương mù nữa.		
+70576	1573220	Luân đôn không còn là xứ sở sương mù nữa.		
+71501	3839340	Cô ấy thích thơ và nhạc.		
+71501	3839542	Cô ấy thích thi ca và âm nhạc.		
+71551	1552368	Không phải mọi thứ đều trắng và đen.		
+71551	1552369	Không phải thứ gì cũng có màu trắng đen.		
+72509	4302025	Cái bánh pizza này thật ghê tởm!		
+72509	4302028	Cái bánh pizza này gớm quá đi!		
+73647	538456	Nhìn xa được đến đâu, vẫn chỉ trông thấy một cánh đồng lúa mỳ.		
+73647	6535212	Nhìn hết tầm mắt, không có gì ngoài cánh đồng lúa mì.		
+74924	669461	Họ đã lấy nhau, khi họ còn rất trẻ.		
+74924	1250195	Họ cưới nhau khi còn trẻ.		
+75142	3304575	Hiện tại nó có vẻ ổn.		
+75142	3304576	Hiện tại cô ta có vẻ ổn.		
+75266	1550520	Đèn giao thông luôn hoạt động.		
+75266	1550521	Đèn giao thông hoạt động liên tục.		
+75817	5767741	Tôi đã hy vọng có thể hoàn thành việc này hôm qua.		
+75817	5767743	Tôi đã hy vọng có thể làm xong trong hôm qua.		
+80680	5763311	Chấp nhận yêu một người.		
+80680	5763312	Đồng ý quen một người.		
+81610	2639237	Tôi tặng dì quà sinh nhật.		
+81610	4786305	Dì đã gửi cho tôi một món quà sinh nhật.		
+81899	1574518	Chúng tôi đáp máy bay từ Tokyo đi Sapporo.		
+81899	1574519	Chúng tôi đi máy bay từ Tokyo đến Sapporo.		
+83180	3541763	Tại sao tôi không làm được điều đó?		
+83180	7823273	Tại sao bạn không thể làm điều đó?		
+83566	520123	Muriel là người Anh-điêng.		
+83566	521448	Muriel là người Ấn Độ.		
+89805	1574379	Chỗ của tôi ở đây.		
+89805	1574380	Chỗ của tao ở đây.		
+90590	575118	Tôi sắp thông báo cho anh những thông tin mới nhất từ làng.		
+90590	742566	Tôi sẽ thông báo cho bạn về những tin tức mới nhất ở làng.		
+93086	1542114	Chuông báo cháy vang lên.		
+93086	6920001	Chuông báo cháy đã vang lên.		
+93750	409551	Em ngủ sớm đi.		
+93750	749068	Em tốt hơn là ngủ sớm đi.		
+93939	1574521	Hôm nay chẳng có gió.		
+93939	1574522	Không có gió hôm nay.		
+93939	1574524	Hôm nay đéo có gió.		
+95758	557048	Anh ấy không chịu nổi cơn đau.		
+95758	713738	Cơn đau quá mức anh ta chịu đựng được.		
+96235	1552929	Giữ yên tay của bạn nào.		
+96235	1552931	Giữ yên tay của mày nào.		
+97265	6285772	Cố mở mắt nhé.		
+97265	6285773	Cố giữ cho mắt cậu mở ra.		
+98506	535770	Câu chuyện có hậu.		
+98506	5767682	Câu truyện có một cái kết hay.		
+99302	2507752	Chó đâu rồi?		
+99302	2507753	Con chó đâu rồi?		
+99302	2507755	Chó mô rồi?		
+99953	3537941	Hôm qua nó đi đâu vậy?		
+99953	3537943	Hôm qua nó đã đi đâu?		
+99953	3537944	Hôm qua cô ta đã đi đâu vậy?		
+101137	517832	Tôi làm vỡ kính rồi.		
+101137	568609	Tôi đã đánh vỡ kính của tôi.		
+101685	1575841	Xe hơi đã thay thế xe đạp.		
+101685	1575842	Xe đạp đã thế chỗ cho xe hơi.		
+102315	1547582	Con về nhà được không?		
+102315	1547584	Tôi có thể về nhà không?		
+104505	1551992	Tom đã đến nhờ chúng tôi giúp đỡ.		
+104505	6244499	Tom tới nhờ bọn mình giúp.		
+107606	1547589	Ba của nó sẽ không đến, ổng bận lắm.		
+107606	1547591	Ba của cô ấy sẽ không đến, ông ấy rất bận.		
+109659	511690	Ông tôi là người quá tỉ mỉ.		
+109659	713726	Ông tôi rất khó chiều.		
+112036	537081	Hổ lớn hơn và khỏe hơn mèo.		
+112036	1542199	Hổ thì lớn hơn và mạnh hơn mèo.		
+112426	2857862	Tối qua mày ngủ ở đâu?		
+112426	2857863	Tối qua anh ngủ ở đâu?		
+112426	2857864	Tối qua em ngủ ở đâu?		
+112426	2857865	Tối qua tụi bây ngủ ở đâu?		
+112426	2857866	Tối hôm qua bạn ngủ ở đâu?		
+113269	572511	Chúng tôi cho chó của chúng tôi ăn ba lần một ngày.		
+113269	3364810	Chúng tôi cho chó ăn ba lần mỗi ngày		
+115167	3481670	Tôi không thể thực hiện nó lúc này.		
+115167	4608377	Giờ tôi chưa thể làm được.		
+115392	1541951	Anh ta đi ra ngoài bất chấp cơn mưa.		
+115392	5763179	Anh ta bước ra ngoài, mặc kệ trời mưa.		
+116220	2507748	Đây là áo của cha tôi.		
+116220	2507749	Đây là áo của ba tôi.		
+116220	2507750	Đây là áo của bố tôi.		
+116695	4184766	Nếu có gì thắc mắc, đừng ngại hỏi nhé.		
+116695	4255211	Nếu bạn có bất kỳ câu hỏi nào, cứ hỏi đừng ngại		
+116919	5760715	Nhìn vào mắt cô ấy là biết cô ấy yêu bạn.		
+116919	5760718	Ánh mắt cô ấy nói lên rằng cô ấy yêu bạn.		
+117565	1572661	Tôi đặt số lượng sau chất lượng.		
+117565	1572663	Tôi quan trọng chất lượng hơn số lượng.		
+118309	5763213	Tom dắt chó đi dạo mỗi sáng.		
+118309	5763214	Sáng nào Tom cũng dắt chó đi dạo.		
+119338	1574528	Một thanh niên muốn gặp bạn.		
+119338	5763307	Một người trẻ tuổi muốn gặp bạn.		
+120373	5759633	Để đề phòng thì bạn có thể mang ô theo.		
+120373	5759636	Để đề phòng thì cứ mang ô theo, bạn thấy thế nào?		
+122750	5763122	Cái đó dùng tốt lắm.		
+122750	5763125	Dùng được lắm.		
+122750	5763126	Rất hiệu quả.		
+122893	1250210	Họ lỗ mất tận 1 triệu yên.		
+122893	1510763	Tụi nó lỗ tới 1 triệu yên.		
+122893	1510764	Chúng nó lỗ tới một triệu yên lận.		
+122964	1558456	Nó nhìn tôi và cười ngượng ngịu.		
+122964	1558457	Nó cười thẹn thùng với tôi.		
+123192	893171	Cát chui vào mắt tôi.		
+123192	6535207	Có ít cát trong mắt tôi.		
+123242	1554958	Cô ấy sinh bé gái hồi hôm qua.		
+123242	1554959	Hôm qua, cô ấy đã sinh ra một bé gái.		
+123541	2639100	Ai phát hiện ra nguyên tố Radium vậy ?		
+123541	3468156	Ai đã phát hiện ra ra-di-um?		
+124130	497678	Đừng hỏi những gì họ nghĩ. Hãy hỏi những gì họ làm.		
+124130	639957	Đừng hỏi họ nghĩ gì. hãy hỏi họ làm gì.		
+124138	5897	Tôi có lớp ngày mai.		
+124138	507782	Ngày mai tôi sẽ có lớp học.		
+124260	3228471	Chân phải của tôi đau.		
+124260	4205377	Tôi đau cẳng chân phải.		
+126427	3460391	Sao Tom lại hôn tôi?		
+126427	3460392	Tại sao Tom hôn tôi?		
+127606	2820321	Nó vừa lòng chưa?		
+127606	2820322	Ông ta hài lòng chưa?		
+127627	3309279	Nó hỏi tôi có vui không.		
+127627	3309280	Ông ấy hỏi con có vui không.		
+127860	509540	Hộ chiếu là một thứ tối cần thiết khi người ta ra nước ngoài.		
+127860	684835	Hộ chiếu là vật không thể thiếu khi người ta xuất ngoại.		
+127860	4580256	Bạn bắt buộc phải có hộ chiếu mới được đi nước ngoài.		
+128139	4950211	Chúng ta không thể bỏ cuộc.		
+128139	4950212	Chúng ta không thể từ bỏ.		
+128688	520125	Cây đàn ghi ta này quá đắt khiên tôi không thể mua được.		
+128688	1510592	Đàn guitar đó mắc đến nỗi tôi không thể mua nó.		
+131696	619275	Bất kể cái gì xảy ra, quyết định của tôi là không thay đổi.		
+131696	740843	Ra sao thì ra, tôi sẽ không thay đổi ý kiến.		
+132003	5759705	Bạn có nghĩ tôi ngầu không?		
+132003	5759707	Bạn có nghĩ tôi bảnh không?		
+132167	1577499	Khi nó thường xuyên nói dối, không ai sẽ tin nó.		
+132167	1577500	Từ khi nó hay nói dối, không ai tin nó nữa.		
+132692	337902	Tôi không biết đi đâu.		
+132692	5404935	Chả biết đi đâu nữa.		
+133793	2820330	Nhiệt kế xuống tới 0 độ hồi tối qua.		
+133793	2820331	Hôm qua nhiệt kế còn có 0 độ.		
+134498	5759851	Yuko chưa từng nói chuyện với người nước ngoài.		
+134498	5759853	Yuko chưa bao giờ nói chuyện với người ngoại quốc.		
+134588	1574433	Tui bây có biết nhau không?		
+134588	1574438	Tụi mày có quen nhau không?		
+134616	6227372	Mặt trăng không tự phát sáng.		
+134616	6227373	Mặt trăng tự nó không phát sáng.		
+134659	1554954	Đừng để nó lừa dối mày.		
+134659	1554955	Đừng để chúng nó xem mày là trò đùa.		
+134659	1554956	Đừng để tụi nó chơi mày.		
+134659	1554957	Đừng để các bạn đó làm bạn trở thành tên ngốc.		
+135634	516582	Tôi thích cách chị ta cười khi tôi pha trò.		
+135634	620881	Tôi thích cô ấy cười vì những câu nói đùa của tôi biết bao.		
+135839	1564052	Bạn có đôi chân rất sexy.		
+135839	1564053	Mày có dôi chân rất sexy.		
+136944	542118	Axit tác động lên các vật thể có chứa kim loại.		
+136944	4929476	Khi axít tiếp xúc với kim loại, một phản ứng hóa học sẽ xảy ra.		
+137774	1555057	Lúc ngủ nó ngáy to.		
+137774	1555059	Anh ấy ngáy to khi đang ngủ.		
+137774	1555104	Anh ấy ngáy to trong lúc ngủ.		
+137894	496392	Anh ta có thể bơi được 1 dặm.		
+137894	742560	Anh ta có khả năng bơi một dặm ( 1cây số Anh =1609 mét ).		
+138408	1542017	Bạn có cần chúng tôi giúp không?		
+138408	1553772	Bạn có cần sự giúp đỡ của chúng tôi không?		
+140020	1563985	Tôi không tán thành việc bạn đi chơi với anh ấy.		
+140020	1563987	Tao không tán thành việc mày đi chơi với nó.		
+140217	3537801	Thật ngại quá, để ông chờ lâu.		
+140217	3537809	Xin lỗi đã để ông đợi lâu.		
+140217	5148644	Thực sự xin lỗi đã khiến bạn phải chờ.		
+140223	3543988	Bạn trai của bạn đẹp trai quá!		
+140223	3543989	Bạn trai của mày bảnh trai quá!		
+140227	3537782	Cứ đi tới phía trước.		
+140227	3537927	Cứ đi thẳng hoài.		
+140227	3537928	Cứ đi thẳng.		
+140594	516572	Anh ấy nhận tội lỗi của mình.		
+140594	564703	Anh ta thú nhận tội của anh ta.		
+140597	1552334	Tôi chẳng biết ai trong thành phố này.		
+140597	5150168	Tôi không biết bất cứ ai ở thị trấn này.		
+140982	3710650	Tôi nghĩ anh có thể hiểu.		
+140982	3710651	Tôi nghĩ anh có thể lý giải được.		
+142253	529886	Chị ấy đang pha trà.		
+142253	658104	Cô nàng đang pha chè.		
+143161	5759829	Cắt cà rốt giúp tôi.		
+143161	5759832	Cắt cà rốt hộ tôi.		
+143167	1598865	Tôi tính đi vào ngày mai nếu thời tiết tốt.	1030	
+143167	1598866	Tôi tính ngày mai đi nếu thời tiết tốt.	1030	
+143544	2808772	Hai năm rõ mười.		
+143544	4297353	Năm nhân hai bằng mười.		
+143544	4297356	Năm lần hai là mười.		
+144546	3481665	Tôi không nghe được tên cuối của bạn.		
+144546	3481666	Tôi không nghe được họ của bạn.		
+145360	4929475	Bạn cần phải có những phản ứng nhanh mới có thể chơi những trò chơi máy tính này.		
+145360	4948537	Chơi trò chơi điện tử này cần phải phản ứng nhanh nhạy.		
+145381	4948522	Anh ấy cảm thấy rất bất lực trong cuộc sống.		
+145381	5150185	Anh ta cảm thấy bất lực về cuộc sống của chính mình.		
+145382	4948534	Cô ấy sử dụng thời gian rảnh rỗi để câu cá.		
+145382	4948535	Tất cả thời gian rảnh rỗi, cô ấy đều đi câu cá.		
+145608	5880	Cuộc biểu quyết chỉ ra rằng chúng ta phản đối ý kiến được đưa ra.		
+145608	673938	Sự đồng lòng chứng tỏ rằng chúng ta không ủng hộ ý kiến đã được đề nghị.		
+147372	2843247	cam on vi da nhan duoc nhung bo hoa		@change
+147372	6275470	Cám ơn cậu về bó hoa.		
+150306	561454	Tôi sẽ suy nghĩ kỹ trước khi trả lời anh.		
+150306	710544	Tôi phải suy nghĩ điều đó trước khi trả lời anh.		
+151670	2652778	Tôi gần đây đang lên cân.		
+151670	5404947	Gần đây tôi tăng cân rồi.		
+153794	3340026	Tôi đã bị sa thải hồi hôm qua.		
+153794	3340028	Hôm qua tôi đã bị sa thải.		
+154464	1564040	Không được giẫm lên cỏ.		
+154464	1564041	Bước ra khỏi bãi cỏ.		
+155364	1818187	Bạn có thể thấy ở đây một số cách kết hợp màu sắc đẹp.		
+155364	3575815	Bạn có thể thấy một tổ hợp màu rất đẹp ở đây.		
+156124	1498019	Nếu không có mặt trời thì tất cả động vật đều sẽ chết	1030	
+156124	3304354	Nếu không có ánh nắng mặt trời, mọi sinh vật sẽ chết.		
+156267	5759820	Cuốn sách dày thật.		
+156267	5759822	Quyển sách này rất dày.		
+156292	571058	Chị ấy có kinh nghiệm quản lý trẻ em.		
+156292	678161	CÔ ấy có kinh nghiệm về trông trẻ.		
+156555	1550266	Mày có mấy cây vợt?		
+156555	1550271	Các bạn có bao nhiêu cây vợt?		
+156773	684848	Tôi đã đến Australio ba lần.		
+156773	7818090	Tôi đã đến Úc ba lần.		
+156827	566937	Chị ấy có ý định trở thành diễn viên chuyên nghiệp.		
+156827	592856	Cô ấy có tham vọng trở thành diến viên.		
+156960	5759752	Làm ơn cho tôi nói chuyện với Mike.		
+156960	5759753	Có Mike ở đó không?		
+157512	5767791	Đang có một đợt bán hàng giảm giá ở trung tâm thương mại, trước tiên tôi muốn bạn đi với tôi tới đó.		
+157512	5767792	Trước tiên, tôi muốn bạn đi với tôi đến chỗ đang bán hàng giảm giá ở trung tâm mua sắm.		
+158088	3484769	Tôi muốn ăn tráng miệng bằng bánh ngọt.		
+158088	3484770	Tôi muốn dùng bánh ngọt để tráng miệng.		
+161030	1573851	Anh ấy dẫn ngựa của anh ấy ra cổng.		
+161030	1573855	Nó dắt ngựa của nó ra cổng.		
+161116	2846292	Muốn học hay không thì tùy.		
+161116	2846293	Học hay không thì tùy bạn.		
+163719	759692	Bạn sẽ chấp nhận đề nghị của chúng tôi chứ?		
+163719	1514981	Bạn có đồng ý với đề xuất của tôi?		
+165310	1552963	Mày đã tới Okinawa chưa?		
+165310	1552965	Mày đã từng đi Okinawa chưa?		
+165999	520114	Mặt đất bị tuyết bao phủ.		
+165999	717946	Mặt đất đã phủ đầy tuyết.		
+167790	5758909	Đố bạn biết đây là cái gì!		
+167790	5758914	Bạn đoán được đây là gì không?		
+168060	1564348	Tụi nó dùng lại trên đỉnh đồi.		
+168060	1564349	Tụi nó đã đứng trên đỉnh đồi.		
+169612	5758975	Chúng tôi từng đánh nhau.		
+169612	5758977	Chúng tôi từng đối đầu nhau.		
+169612	5758980	Chúng tôi từng cãi nhau.		
+170362	4789669	Hãy nhấp thử một ngụm.		
+170362	4789671	Nhấp thử một ngụm đi.		
+170662	1509591	Một cơn bão sắp đến.		
+170662	1509592	Sắp có một cơn bão.		
+172145	3681138	Tôi nên làm gì trong lúc ấy?		
+172145	3681139	Tôi nên làm gì trong khi chờ đợi?		
+173270	1571569	Quá dễ để tôi giải bài toán.		
+173270	1571574	Quá dễ để tôi giải quyết vấn đề.		
+175246	1581820	Đây là sách của bạn.		
+175246	1581821	Quyển sách này là của bạn.		
+175293	488948	Con mèo đã đuổi sau con chuột.		
+175293	3806606	Con mèo chạy sau con chuột.		
+175293	3806607	Con mèo đuổi con chuột.		
+178266	4255256	Tôi không phụ thuộc chuyện tiền bạc vào bố mẹ tôi		
+178266	4270327	Mi ne finance dependas de miaj gepatroj.		
+179094	4305260	Có vẻ như trời sẽ mưa hôm nay.		
+179094	4305261	Có vẻ như hôm nay trời sẽ mưa.		
+192084	580991	Chiếc cầu mới sẽ hoàn thành từ nay đến tháng ba.		
+192084	5158840	Cây cầu mới sẽ được hoàn thành vào tháng ba.		
+198461	1571441	Tom hỏi Mary có bao nhiêu tiền.		
+198461	1571443	Tom hỏi Mary rằng cô ấy có bao nhiêu tiền.		
+204874	2520966	Trên đường đến đây, nó đã đi lạc.		
+204874	2520968	Nó đã đi lạc đường khi đên đây.		
+206511	1555052	Nó trừng phạt con của nó.		
+206511	1555055	Cô ấy phạt mấy đứa con của cô ta.		
+206514	1554927	Tôi không muốn bị đầu độc.		
+206514	1554928	Tôi không muốn bị ngộ độc.		
+206514	1554929	Tôi không muốn bị trúng độc.		
+208267	5763079	Bạn đã nhìn thấy ai trong số người hầu của tôi?		
+208267	5763080	Bạn đã nhìn thấy người hầu nào của tôi?		
+214012	1509598	Mời quý vị ngồi.		
+214012	1509599	Mời quý quan khách an tọa.		
+216689	1513719	Sức khỏe là tất cả đối với tôi.		
+216689	1513720	Đối với tôi sức khỏe là tất cả.		
+220206	6285759	Các bạn gái trẻ chỉ muốn có thân hình mảnh khảnh		
+220206	6285760	Các bạn gái trẻ chỉ thích mình dây		
+221369	3481611	Chúng ta có những điểm chung nhiều hơn nhiều những gì bạn có thể nghĩ.		
+221369	3481612	Chúng ta có rất nhiều điểm chung hơn những gì bạn nghĩ.		
+221369	5911178	Chúng ta có nhiều điểm chung hơn là bạn tưởng đấy.		
+226337	2820325	Tôi không thể dự đoán cái gì sẽ xảy ra.		
+226337	2820326	Tôi không thể biết trước điều gì sẽ xảy ra.		
+227095	1570305	Bác sĩ đã cấm tôi tham dự cuộc đua marathon.		
+227095	1570308	Bác sĩ đã cấm tôi tham gia chạy việt dã.		
+227435	5759837	Anh ấy đã thổ lộ là thích tôi.		
+227435	5759840	Anh ấy đã thú nhận là thích tôi.		
+228156	3109168	Mày đang làm mất thời gian của tụi tao.		
+228156	3109169	Bạn đang phí thời gian của chúng ta.		
+241551	1573208	Thuế cao được áp cho mặt hàng rượu.		
+241551	1573209	Rượu bị đánh thuế cao.		
+248312	2509583	Con chó sẽ sủa.		
+248312	2509589	Con chó có thể sủa		
+250766	5763096	Ở đây mọi người không hút thuốc.		
+250766	5763097	Người ta không hút thuốc ở đây.		
+259418	1554950	Mọi thứ đều chờ đợi câu trả lời của anh ấy.		
+259418	1554952	Mọi thứ đều treo vì sự trả lời của hắn.		
+264668	1552470	Im lặng. Em bé đang ngủ.		
+264668	1552474	Giữ im lặng. Con nít đang ngủ.		
+265085	3486741	Bạn phải biết là lâu lâu nó sẽ xảy ra một lần.		
+265085	3486742	Bạn phải biết là việc đó thỉnh thoảng vẫn xảy ra.		
+266651	5754186	Bạn đã nói là bạn có thể nói tiếng Pháp.		
+266651	5754188	Bạn đã nói là bạn nói được tiếng Pháp.		
+268421	5767663	Không giống như anh trai mình, tôi không biết bơi.		
+268421	5767664	Khác với cậu em trai, tôi không biết bơi.		
+272393	3622510	Tôi xin hứa tôi sẽ không làm vậy nữa.		
+272393	5404908	Tôi hứa là sẽ không tái phạm nữa.		
+278734	1516035	Rất vui vì bạn đã đến thăm chúng tôi.		
+278734	1516037	tôi không thể tả được niềm vui khi bạn đến thăm chúng tôi.		
+283703	3400431	Tôi sẽ bay đến Hà Nội vào ngày mai.		
+283703	3413568	Ngày mai tôi sẽ bay tới Hà nội.		
+285044	3109159	Jane đã đến thị trần của chúng tôi cách đây ba năm.		
+285044	3109160	Cách đây ba năm, Jane đã đến thị trấn của chúng tôi.		
+285134	3320931	Thực phẩm nhanh hư trong thời tiết nóng.		
+285134	3320933	Thực phẩm nhanh hư khi trời nóng.		
+286005	611300	Còn chỗ trống không ạ?		
+286005	1551991	Có ghế nào trống không?		
+289938	516577	Tôi yêu cầu chị ấy sao bức thư thành bốn bản.		
+289938	5767779	Tôi bảo anh ta phô tô lá thư ra thêm bốn bản.		
+297556	3109178	Tôi đang nóng.		
+297556	3109179	Tôi đang bị nóng.		
+299852	748926	Cô ấy thực sự là một cô gái xinh đẹp.		
+299852	749062	Nàng thật sự là một cô gái duyên dáng.		
+300135	1575847	Nó luôn di chuyển.		
+300135	1575848	Nó lúc nào cũng di chuyển.		
+300342	1564045	Không phải bác sỹ nào cũng sống thọ.		
+300342	1564048	Bác sỹ không phải luôn luôn sống thọ.		
+300751	1551989	Cô ấy là bạn của vợ tôi.		
+300751	1551990	Nó là bạn của vợ tao.		
+302738	4604693	Tôi đã từng học ở Anh trong 6 tháng khi tôi còn là học sinh.		
+302738	6546684	Tôi đã học ở Anh trong vòng sáu tháng khi tôi còn là một học sinh.		
+302862	1542082	Bạn có thể mang cuốn sách về nhà miễn là bạn đừng làm dơ nó.		
+302862	1547609	Bạn có thể đem quyển sách về nhà bao lâu cũng được miễn sao bạn đừng làm dơ nó.		
+304221	5767798	Ai cũng ít nhiều có chút quan tâm đến nghệ thuật.		
+304221	5767799	Tất cả mọi người đều quan tâm đến nghệ thuật dù ít hay nhiều.		
+304322	749524	Đây là quyển sách hay nhất, từ trước tới nay tôi đã đọc.		
+304322	1550540	Đây là quyển sách hay nhất mà tôi đã từng đọc.		
+307317	4305295	Anh đang trồng loại cam nào vậy?		
+307317	4305297	Mày đang trồng giống cam gì?		
+307317	4305298	Bạn đang trồng giống cam gì ở đây?		
+323171	3468187	Chúng ta đã hết bơ.		
+323171	3468189	Chúng ta hết bơ rồi.		
+327644	1567323	Tủ lạnh của tôi bị hư.		
+327644	1567325	Tủ lạnh của tôi không chạy được.		
+328007	1549243	Từ trước đến giờ mày luôn đúng.		
+328007	1549244	Lúc nào mày cũng đúng.		
+328007	1549245	Lúc nào bạn cũng đúng.		
+333093	3484825	Cái máy in bị trục trặc.		
+333093	3484826	Có cái gì đó trục trặc trong cái máy in.		
+334017	5763323	Hãy để tôi mơ mộng.		
+334017	5763325	Để tôi mơ đi.		
+334310	3484827	Tom là một phi công giỏi.		
+334310	3484828	Tom là một hoa tiêu giỏi.		
+340486	6285776	Mọi người đang chờ à?		
+340486	6285777	Mọi người đang đợi à?		
+348446	6275545	Tớ sẽ tới thư viện học bài vào ngày mai.		
+348446	6275546	Tớ sẽ tới thư viện tầm này vào ngày mai để học bài.		
+354355	6546691	Chúng ta có chung nhóm bạn.		
+354355	6546692	Chúng ta có chung hội bạn.		
+360595	5404920	Chúng tôi hết sức xin lỗi về chuyện đã xảy ra.		
+360595	5404922	Chúng tôi rất tiếc về việc đã xảy ra.		
+373452	1542085	Nước biển thì dễ làm vật nổi hơn so với nước ngọt.		
+373452	1547615	Nước muối có lực đẩy mạnh hơn nước ngọt.		
+373452	1547620	Nổi trên nước muối dễ hơn nước ngọt.		
+383423	3549743	Tom đã trở nên nổi tiếng rất nhanh.		
+383423	3549744	Tom trở nên nổi tiếng cực nhanh.		
+385320	1555065	Nó đã đi du lịch bằng một cái tên khác.		
+385320	1555066	Anh ấy đã du lịch với một cái tên khác.		
+396440	6275361	Bạn anh ấy đi cùng mình tới thị trấn.		
+396440	6275364	Bạn anh ấy đi cùng mình vào khu trung tâm.		
+402799	1590375	Chúng ta đã mất dấu của nó.		
+402799	1590376	Chúng ta không nhìn thấy nó nữa.		
+403420	659252	Cô ấy đã lớn nhiều! Chẳng bao lâu cô ấy sẽ cao bằng mẹ.		
+403420	675686	Cô bé đã lớn quá chừng rồi ! Chẳng bao lâu cô sẽ cao bằng mẹ.		
+404088	3484811	Chúng tôi đặt tên cho ngọn núi là Tsurugidake.		
+404088	3484812	Chúng tôi gọi ngọn núi là Tsurugidake.		
+406134	1542157	Khi cô ta chuẩn bị đi ngủ thì có người gõ cửa.		
+406134	5150662	Cô ấy chuẩn bị đi ngủ khi thì có ai đó gõ cửa.		
+412438	1547587	Tom bối rối mỗi khi nó nói chuyện trước công chúng.		
+412438	1547588	Tom trở nên lo lắng khi nó phải nói chuyện ở nơi công cộng.		
+414191	5767786	Anh nhanh tay lên được không?		
+414191	5767787	Anh đi nhanh lên được không?		
+418776	3681118	Tốt hơn bạn nên mở rèm ra.		
+418776	3681120	Bạn nên mở rèm ra thì tốt hơn.		
+420521	5760620	Bằng mọi giá tôi sẽ hoàn thành nó.		
+420521	5760622	Tôi sẽ hoàn thành nó bằng mọi giá.		
+420574	1571452	Tôi đang điều tra vụ án khác.		
+420574	1571453	Tôi đang làm việc với trường hợp khác.		
+420574	1571459	Tôi đang làm vụ mới.		
+423368	1510777	Đi thuyền có thoải mái không?		
+423368	1585457	Du lịch bằng tàu có thoải mái không?		
+423412	1513737	Tởm quá đi!		
+423412	1513738	Gớm kinh khủng!		
+423412	1513741	Điều đó kinh tởm tuyệt đối!		
+424333	1547673	Đức Giêxu chủ trương khoan dung.		
+424333	1547674	Đức Giêxu dạy lòng khoan dung.		
+424343	1547704	Anh ta ở quanh quẩn đâu đây.		
+424343	1547706	Anh ta ở gần đâu đây.		
+424376	1549282	Đó là một vùng mà tôi chưa đi qua.		
+424376	1549283	Đó là một lĩnh vực xa lạ đối với tôi.		
+425970	4604754	Cô ta dành quá nhiều thời gian để xem TV.		
+425970	5161442	Cô ấy dành qua nhiều thời gian xem TV.		
+448843	5763210	Việc lấy mẫu phải được thực hiện sao cho các lựa chọn được đảm bảo là hoàn toàn ngẫu nhiên.		
+448843	5763212	Việc chọn mẫu phải được đảm bảo là hoàn toàn ngẫu nhiên.		
+451907	1572622	Chức năng quan trọng của cảnh sát là bắt bọn trộm.		
+451907	1572623	Chức năng quan trọng của công an là bắt ăn trộm.		
+463810	5754288	Tôi bảo Tom là câu trả lời của anh ấy sai.		
+463810	5754291	Tôi bảo Tom là anh ấy đã trả lời sai.		
+475424	6285764	Cầm nó hộ mình.		
+475424	6285765	Giữ nó cho mình.		
+479924	1555312	Chẳng còn giọt nước nào còn sót lại.		
+479924	1555314	Chẳng còn sót giọt nước nào.		
+484911	2846371	Thật buồn khi chẳng ai đến gặp bạn ở nhà ga cả.		
+484911	3304333	Thật đáng tiếc chẳng ai ra ga đón bạn cả.		
+485143	1759685	Trong xã hội Mỹ, đàn ông là trụ cột gia đình.		
+485143	1808190	Thực tế trong xã hội Mỹ, người đàn ông là trụ cột trong việc nội trợ.		
+487777	1572634	Bất thần, nó té ngửa ra sau.		
+487777	1572635	Bất thình lình, anh ấy té ngửa ra sau.		
+489458	1549255	Nó không thể làm điều đó.		
+489458	1549257	Nó không đời nào làm được việc đó.		
+490987	893181	Vì thời tiết xấu tôi đã không thể xuất phát.		
+490987	3313564	Thời tiết xấu đã ngăn tôi khởi hành.		
+496959	1573232	Robot có thể hoạt động trong điều kiện nguy hiểm.		
+496959	4212187	Người may có thể chịu đựng những điều kiện nguy hiểm.		
+502988	3109170	Nó hối tiếc lỗi lầm của nó.		
+502988	3109171	Anh ấy hối tiếc lỗi lầm của anh ta.		
+507792	1568150	Nó tuy lùn nhưng chơi bóng rổ rất giỏi.		
+507792	1568154	Nó lùn nhưng rất giỏi môn bóng rổ.		
+508655	1564055	Nó tìm chỗ ngủ.		
+508655	1564062	Nó đã tìm nơi để ngủ.		
+510832	3468373	Kể cho tôi nghe tất cả những gì bạn biết về cô ta.		
+510832	6233018	Kể cho tớ biết tất cả về cô ấy đi.		
+524269	1574547	Cha đi đến Detroit để làm việc hằng năm.		
+524269	1574551	Hằng năm, bố đi Detroit để làm việc.		
+525149	515233	Càng nghe, tôi thấy càng hay.		
+525149	2854164	Càng nghe càng thấy trở nên thú vị.		
+526343	4929466	Nếu bạn gặp Tom, hãy nói với nó giúp tôi.		
+526343	4929467	Nếu mày gặp Tom, làm ơn nói nó giùm tao.		
+526343	4929469	Nếu bạn thấy Tom, xin kể cho anh ấy giúp tôi.		
+528260	3484814	Bạn không phải ngồi với tôi.		
+528260	3484815	Bạn không phải ngồi tiếp tôi.		
+528260	3484816	Bạn không phải ngồi nói chuyện với tôi.		
+528437	1563981	Tôi chải tóc 100 lần mỗi tối.		
+528437	1563983	Mỗi buổi tối, tôi chải tóc của tôi 100 lần.		
+528995	510533	Cúc vạn thọ nở cùng với mặt trời.		
+528995	510535	Cúc xu xi nở khi mặt trời chiếu sáng.		
+536791	3460377	Tôi mang túi hộ bạn nhé?		
+536791	3460378	Tôi mang giỏ dùm bạn nhé?		
+543311	3681123	Tom trông coi đứa bé.		
+543311	3681124	Tom chăm sóc đứa bé.		
+546681	5754883	Tôi chuẩn bị đi mua vài chai rượu cho bữa tối.		
+546681	5754894	Tôi chuẩn bị đi mua vài chai rượu về để tối nay ăn cơm sẽ uống.		spoken
+550107	3680917	Bạn giận tôi là đúng.		
+550107	3680918	Bạn có mọi lý do để giận tôi.		
+566156	6275491	Tớ mang ô đề phòng trời mưa.		
+566156	6275492	Tớ mang ô phòng trời mưa		
+566156	6275493	Tớ mang ô nhỡ trời mưa.		
+568159	5763077	Ổ bánh mì được trang trí bằng những con sóc nhỏ xíu được làm rất công phu.		
+568159	5763078	Ổ bánh mì được tô điểm bằng những chú sóc nhỏ xíu được làm rất tỉ mỉ.		
+568530	6275712	Các ngón chân tớ lạnh cóng.		
+568530	6275713	Các ngón chân tớ đóng băng.		
+574468	3839519	Hôm nay tôi đi học.		
+574468	3839521	Hôm nay tôi đến trường.		
+582561	6546601	Cho họ vài phút.		
+582561	6546603	Cho họ một phút.		
+590195	5759030	Buổi tiệc bắt đầu lúc mấy giờ?		
+590195	5759033	Mấy giờ thì bắt đầu mở tiệc?		casual
+596965	4305278	Hoa cẩm chướng có mùi gì?		
+596965	4305281	Hoa cẩm chướng ngửi ra sao?		
+597625	5763156	Bạn có bằng lái tàu không vậy?		
+597625	5763160	Bạn có giấy phép điểu khiển tàu không vậy?		
+626191	1550243	Chúng tôi đã nhìn thấy ánh sáng ở cách xa.		
+626191	1550244	Tụi tao đã nhìn thấy ánh sáng ở xa xa		
+640735	5754264	Tôi không đủ khả năng làm việc đó.		
+640735	5754268	Tôi không thể đảm đương được việc đó.		
+666335	6275324	Chỗ này ít hơn chúng mình muốn.		
+666335	6275326	Số tiền này ít hơn số bọn mình muốn.		
+692490	7664035	Cả Tom và tôi đều đói rã rời rồi!		
+692490	7664036	Cả Tom và tôi đều kiệt sức rồi.		
+715051	6546666	Tom nói rằng anh ấy rất đau lòng.		
+715051	6546667	Tom nói rằng tim anh ta tan nát.		
+721862	6546619	Tôi chắc rằng Tom không muốn ở một mình.		
+721862	6546620	Tôi chắc rằng Tom không muốn trở nên cô đơn.		
+737310	1547556	tôi không có thời gian để ngồi nói chuyện.		
+737310	1547557	Tôi không rảnh để ngồi nói chuyện.		
+841246	837125	Lẽ ra em không nên tiết lộ việc em có mang quá sớm. Anh muốn làm mọi người ngạc nhiên.		
+841246	837185	Vì không thống nhất được nên họ quyết định cứ để ngỏ chuyện đó vào lúc này.		
+963714	4124726	Trời tru đất diệt!		
+963714	4169243	Dio vin mortigu kaj la Tero vin ekstermu!		
+967595	4028125	Tất cả các người yêu tôi.		
+967595	4028293	Tất cả mọi người yêu tôi.		

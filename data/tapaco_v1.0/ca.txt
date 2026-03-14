@@ -1,0 +1,518 @@
+10	467542	Que parla anglès, ell?	6213	
+10	1524315	Ella parla anglès?		
+10	5174102	Parla anglès?		
+10	5174104	Ell parla anglès?		
+56	875441	Ara no tinc temps.	6213	
+56	1519294	Ara estic de servei.	6213	
+56	2062005	Sóc estudiant universitari.		
+56	4928325	Ells estan llegint un llibre.	5812	
+75	1525700	Ella sap parlar japonès.		
+75	5160326	No parlo japonès.		
+118	1539082	Quant de temps us heu estat aquí?		@change;@change or unlink
+118	1539165	Quant de temps hi ha estat?		
+118	1954476	Quant fa que ets aquí?		
+133	467491	França és a l'Europa Occidental.		
+133	1523532	França està a Europa Occidental.		
+170	1518927	Van posar al seu fill John.		
+170	1518930	Van nomenar el seu fill John.		
+340	795101	No parlava gairebé gens d'anglès.		
+340	4969440	Ella sap un poc d'anglès.		
+345	876346	Els diners no poden comprar la felicitat.		
+345	877452	Encara que sigui ric, no és feliç.		
+355	1405867	M'agradaria parlar sobre una cosa.		
+355	1532377	Voldria discutir alguna cosa amb tu.		
+355	5163904	T'he de dir una cosa.		
+355	5163909	Tinc una cosa a dir-te.		
+419	6739630	Sempre et recordaré.		
+419	6739632	Sempre us recordaré.		
+537	507929	Tot just ara acaba de començar a nevar.		
+537	876191	Just acaba de començar a ploure.		
+537	2784259	El temps està plujós.		
+537	4049028	Plou a bots i a barrals.		
+537	5253687	Va començar a ploure.		
+537	5253689	Començà a ploure.		
+582	822974	No recordo com es diu.		
+582	1519343	He oblidat el seu nom.		
+700	1519042	No ho he dit pas.	6213	
+700	6734256	No ho vaig dir mai.		
+914	867042	Per favor, passa'm la sal.		
+914	877585	Passa'm la sal, sisplau.		
+1301	854766	Un idioma mai és suficient.		
+1301	925188	No n'hi ha prou amb una llengua.		
+1301	5203856	Una llengua mai es suficient.		
+1434	853553	Ella no fuma.		
+1434	853554	Ell no fuma.		@change
+1434	4195625	Prohibit fumar.		
+1458	4124471	Estic content que estiguis per aquí.		
+1458	5161254	M'alegra que estigues ací.		
+1458	5161296	M'alegra que estigueu ací.		
+1486	532212	Tots els éssers humans neixen lliures i iguals en dignitat i en drets. Són dotats de raó i de consciència, i han de comportar-se fraternalment els uns amb els altres.		
+1486	1772293	Tots els ésser humans neixen lliure i iguals en dignitat i drets i, dotats com estan de raó i consciència, han de comportar-se fraternalment els uns amb els altres.		
+1525	1016216	Benvingut a Tatoeba.		
+1525	1016217	Benvinguda a Tatoeba.		
+1525	1527550	Benvinguts a Tatoeba.		
+1525	3934113	Benvingudes a Tatoeba.		
+1554	1519211	No em cal res.		
+1554	1519212	No necessito res.		
+1665	1519411	El tren està arribant.		
+1665	1772136	Mira! El tren està allà!		
+1844	875369	Perquè sé parlar xinès.		
+1844	7303603	La raó és perquè sé parlar xinès.		
+1856	876317	Quan tornarà?		
+1856	4997784	A quina hora te'n vas?		
+1899	1524400	El rellotge no va.		
+1899	1524402	El rellotge no funciona.		
+1931	1519378	Mercès per tot.		
+1931	1519379	Gràcies per tot.		
+1964	1525643	Mai no és massa tard per aprendre.		
+1964	1527542	Pots estudiar, l'edat no compta.		
+2142	467561	Tinc por que plogui.		
+2142	1448149	Sembla que plourà.		
+2142	2061540	Va a ploure.		
+2143	467401	Que voldràs te?		
+2143	1448167	Vols prendre una altra tassa de te?		
+2159	877303	Aquest periòdic és gratuït.		
+2159	5166075	Aquest diari és gratuït.		
+2447	876137	Aquí és la teva bossa.	6213	
+2447	5173164	Ací està la teua bossa.		
+2951	467455	Tinc un cotxe.		
+2951	780967	Aquí està la meva bicicleta.		
+2951	1527507	La bicicleta és meva.	6213	
+2958	877231	Jo treballo a un banc.	6213	
+2958	877423	Jo treballo per un banc.		
+3206	1524346	Hem de seguir les regles.		
+3206	1524348	Hem de respectar les normes.		
+3517	877365	Aqui és el teu llibre.		
+3517	5160315	Aquest llibre és teu.		
+3523	1525615	No era conscient que ell estava allà.		
+3523	1529233	Jo ignorava que ell era allà.		
+3540	1303374	Les aparences enganyen.		
+3540	2792142	La campana no fa el monjo.		
+3803	1285551	Matar dos ocells d'un tret.		
+3803	1285554	Matar dos pardals d'un tret.		
+3912	859422	No puc suportar el soroll per més temps.		
+3912	1539025	No puc aguantar aquest soroll.	6213	
+3979	877261	Anem a l'escola amb autobus.		
+3979	3667009	Vaig a l'escola amb autobús.		
+3990	1524283	Els gats s'estimen més el peix que la carn.		
+3990	1524285	Els gats prefereixen el peix a la carn.		
+4010	876082	Tens experiència professional?		
+4010	876083	Teniu experiència professional?		
+4138	1519113	Seria millor que deixessis de fumar.		
+4138	1524281	Has de deixar de fumar.		
+4291	1294776	Ulls que no veuen, cor que no dol.		
+4291	1294779	Del que els ulls no veuen, el cor no se'n dol.		
+4415	1772116	El bus va arribar deu minuts tard.	6213	
+4415	5173791	L'autobús arribà deu minuts tard.		
+4415	5173793	L'autobús va arribar amb deu minuts de retard.		
+4475	781004	És tan alt com jo.		
+4475	1524197	Tu i jo tenim la mateixa edat.		
+4483	875445	Necessito un segell.	6213	
+4483	1448137	Haig de comprar segells.		
+4751	1527261	No has de fer-ho.		
+4751	1527263	Això no ho has de fer.		
+4781	1955151	Van haver d'amputar el braç al Tom.		
+4781	5173866	Li van haver d'amputar el braç a Tom.		
+5098	877545	Ella té més o menys quaranta anys.		
+5098	1529204	Deu tenir uns 40 anys.		
+5143	855004	Tu ets mes alt que ella.		
+5143	875398	Vostè és més alta que ella.		
+5143	1532325	Ets més alt que jo.	6213	
+5154	875468	Si no fos per l'aigua, no podríem viure.		
+5154	5457304	No podem viure sense aigua.		
+5489	1965878	De nit no poden sortir.		
+5489	1965880	Vostè no pot sortir de nit.		
+5506	1524230	Tenien fam.		
+5506	1524232	Tenien gana.		
+5572	1524356	No tenim més te.		
+5572	1524358	No ens queda te.		
+5737	4515915	Encara tens son?		
+5737	5166059	Estàs cansat?		
+5789	877637	Aquest capell és teu?		
+5789	1557163	Aquesta gorra et pertany?		
+5809	856603	Ja has sopat?		
+5809	856606	Ja has acabat de sopar?		
+5809	877214	Ja has esmorzat?		
+5809	877446	Ja heu sopat?		
+5809	4969137	Has desdejunat hui?	5812	
+6151	853549	Avui fa molt fred		
+6151	876134	Avui fa fred!		
+6159	1285320	Bon nadal!		
+6159	1309937	Bones festes de nadal!		
+6171	2061585	Vinc de Rússia.		
+6171	7753385	Jo sóc de Rusia		
+6614	1603211	Puc menjar?		
+6614	1772270	Puc menjar això?		
+6854	3798443	Ella va aixecar la mà.		
+6854	5158996	Ella va alçar la mà.		
+6854	5158997	Ella alçà la mà.		
+7190	856621	La gana és la millor cuinera.		
+7190	1302806	A bona gana, no hi ha pa dur.		
+7285	855104	Aixo depen del contexte		
+7285	5457341	Això depèn del context.		
+7285	5457345	Depèn del context.		
+7445	5163936	Tom no va poder contenir les llàgrimes.		
+7445	5163937	Tom no podia contenir les llàgrimes.		
+9201	875465	Sisplau, possi'm un got d'aigua.		
+9201	1772093	Doni'm alguna cosa per beure, si us plau.		
+9201	4124436	Necessito un got d'aigua.		
+9250	878188	Sisplau, lleva't els mitjons.	6213	
+9250	5173733	Lleva't els calcetins, per favor.		
+9287	1527508	Tinc un problema.	6213	
+9287	1527509	Tinc un maldecap.	6213	
+9557	1525689	Heu d'ajudar-la.		
+9557	1525690	Heu d'ajudar-lo.		
+9557	4080653	Tu l'has d'ajudar.		
+9724	3805163	Per fi ha arribat!		
+9724	4647641	Finalment ell arribà!		
+9745	1525659	Qui ha escrit aquesta carta?		
+9745	1525660	Qui ha escrit la carta?		
+9884	465536	Fins demà.		
+9884	1519275	L'he de veure demà.		
+10214	1772288	Ella parla molt.		
+10214	1957301	Xerres massa.		
+10636	875426	No sé si tindré temps.		
+10636	1519477	No sé si tinc temps per a això.		
+10685	1519221	Va prometre que s'hi casaria.		
+10685	1519222	Va prometre que es casaria amb ella.		
+11041	1772353	Només de veure'l vaig començar a riure.		
+11041	2138648	Em vaig petar de riure tan punt el vaig veure.		
+11249	876048	Vostè no sap qui sóc.		
+11249	876049	Vostès no saben pas qui sóc jo.		
+11805	5173817	No recorde on el vaig comprar.		
+11805	5173818	No recorde on ho vaig comprar.		
+11805	5173819	No recorde on la vaig comprar.		
+11805	5173821	No me'n recorde d'on ho vaig comprar.		
+11976	1519235	Te la deixaré.		
+11976	1519236	Te la prestaré.		
+12264	779087	Ell beu un got d'aigua tots els dies pel matí.		
+12264	859368	Beu un got d'aigua tots els matins.		
+12411	1987470	Vostè va faltar ahir, oi?		
+12411	5095491	És veritat que has estat ausent hui?		
+12625	1519225	Qui ho ha dibuixat?		
+12625	1758395	Qui ho ha pintat?		
+13154	1539015	Véns aquí cada dia?		@change
+13154	5173732	Veniu ací tots els dies?		
+13252	875433	Ell parla cinc llengües.		
+13252	3805105	Ell parla cinc idiomes.		
+13400	855274	Vull anar a Amèrica algun dia		
+13400	875454	Vull anar a Amèrica cualque día.		
+13562	507924	On és l'estació de ferrocarrils?		
+13562	877491	Pot indicar-me el camí cap a l'estació?		
+13749	1583127	Vull veure la pel·lícula.		
+13749	5028277	M'agradaria veure aquesta pel·lícula.		
+14207	585908	Dubto que sigui advocat.		
+14207	585913	Dubt que sigui misser.		
+14217	876280	Estic segur de que triomfarà.		
+14217	1525604	Estic segur del seu èxit.	6213	
+14587	1524279	Sap conduir la teva mare?		
+14587	1527535	La teva mama sap conduir?		
+14587	5173129	Ta mare sap conduir?		
+14587	5173131	La teua mare sap conduir un cotxe?		
+15545	467319	Sóc ateu.		
+15545	1525668	No crec en l'existència de Déu.		
+17565	1518893	El meu hobby és escoltar música.		
+17565	5082633	M'agrada escoltar música.		
+18244	585931	Pots comptar amb ell. No t'abandonarà mai.		
+18244	586070	‎Pots comptar amb ell. Mai no et deixarà a l'estacada.		
+19860	4958434	El seu fill va ser expulsat de l'escola.	5812	
+19860	4958436	El seu fill ha sigut expulsat de l'escola.	5812	
+19928	4124477	Per què la neu és blanca?		
+19928	5161297	Per què és blanca la neu?		
+25425	4958560	Ella fumava.	5812	
+25425	4958561	Ella estava fumant.	5812	
+27932	780425	És un piano vell.		
+27932	878106	És un vell piano.		
+29034	879434	El meu pare va aturar de beure.		
+29034	5173121	Mon pare va deixar de beure.		
+29503	1527510	Ets el meu solet.		
+29503	1527511	Ets la llum de la meva vida.		
+29932	507015	Vas trucar el teu amic a Canadà?		
+29932	1957310	Has trucat al teu amic de Canadà?		
+30385	1764577	Vols matar-me?		
+30385	1764578	Estàs intentant matar-me?		
+31688	1538997	He tornat a anar al Japó.		
+31688	2811026	Vaig tornar cap al Japó.		
+32215	4645566	T'estimem.		
+32215	4645567	Us estimem.		
+32215	4645573	T'amem.		
+32215	4645575	Us amem.		
+32370	1603626	No hem vist res.		
+32370	1603628	No vàrem veure res.		
+32738	3866068	Ells són abstemis.		
+32738	3866069	Ells no beuen.		
+34031	1525682	Deu anys és molt de temps.		
+34031	1525683	Deu anys, és molt.		
+35524	856599	És l'època de veure els cirerers.		
+35524	856601	Els cirerers florits estàn en el seu millor moment.		
+36301	1524338	Tinc un amic que m'estima.		
+36301	1524339	Tinc un amic que li agrado.		
+36803	1310149	Has començat a aprendre esperanto.		
+36803	2491463	Ha començat d'aprendre l'esperanto.		
+36996	1519380	Espera aquí fins que ell torni.		
+36996	1758472	Esperi aquí fins que torni.		
+37210	877588	Ell va deixar de fumar.		
+37210	2138571	Ella ha deixat de fumar.		
+37376	1524368	Us ho podeu imaginar?		
+37376	1524370	Us ho podeu figurar?		
+39008	4949102	Aquella xiqueta és un poc tímida.	5812	
+39008	4949107	Aquell xiquet és un poc tímid.	5812	
+40313	878075	La meva germana és molt intel·ligent.		
+40313	1971675	Ma germana és molt espavilada.		
+40364	1557187	En John va fer-se policia.		
+40364	1557188	En John s'ha fet policia.		
+40972	4515795	Ai! Quasi ho oblido!		
+40972	4515796	Ai! Quasi me n'oblido!		
+41291	876239	Em deixes triar-ho una vegada més?		
+41291	1405615	Em deixaràs que ho provi un vegada més?		
+41382	1523392	Siusplau, no voldria sentir res més d'aquesta història.		
+41382	1524408	No vull sentir res d'aquesta història, t'ho prego.		
+44742	1519406	Com voldria poder comprar aquesta guitarra.	6213	
+44742	5173748	M'agradaria poder comprar eixa guitarra.		
+44742	5173750	Tant de bo pogués comprar aquesta guitarra.		
+44742	5173752	Tant de bo poguera comprar eixa guitarra.		
+44789	876322	La reunió d'avui ha sigut cancelada.		
+44789	5173810	La reunió d'avui ha estat cancel·lada.		
+44789	5173811	La reunió de hui ha estat cancel·lada.		
+44789	5173812	S'ha cancel·lat la reunió d'avui.		
+44974	877416	Sap vostè el seu nom per casualitat?		
+44974	1524297	No sabeu pas el seu nom?		
+46810	1036553	El seu pare es japonès.		
+46810	1527350	El pare d'ella ès japonès.		
+48938	1764583	L'Anna no té germana.		
+48938	1764584	L'Anna no té germanes.		
+49611	877557	La població urbana a Amèrica està creixent.		
+49611	1519307	La població urbana dels estats Units va en augment.		
+49664	467381	No em tinguis aquí tot el dia esperant.		
+49664	878033	No em facis esperar així.		
+50924	1525728	Ella fa cinc dies que no va escola.		
+50924	1525730	Va estar cinc dies sense anar a l'escola.		
+52697	877566	No només de pà viu l'home.		
+52697	2817117	No sols de pa viurà l'home.		
+52837	6736688	Saps tot.		
+52837	6736690	Sap tot.		
+52837	6736691	Saben tot.		
+52879	1519332	Aixequeu-vos de seguida.		
+52879	1519333	Lleveu-vos d'hora.		
+54797	1557175	Viuen a l'altra banda del riu.		
+54797	1557176	Viuen a l'altra riba.		
+56082	1519208	No has de marxar, si no vols.		
+56082	1519209	No cal que marxis, si no vols.		
+58360	856442	Espero que estiguis bé.		
+58360	1985121	Espero que us vagi bé.		
+63345	1529231	Porteu-me un ganivet net, voleu?		
+63345	1529232	Feu el favor de portar-me un ganivet net.		
+64317	876118	Fa dos anys que estudio xinès.		
+64317	877979	Estudio xinès des fa dos anys.		
+64552	2130501	Això acabarà malament.		
+64552	2130518	Això no acabarà bé.		
+64552	4969074	Açò no va a acabar bé!	5812	
+65847	1985144	Tom ha anat al metge.		
+65847	1985145	Tom ha anat a cal metge.		
+66282	795053	Va marxar de viatge als Estats Units.		
+66282	1519175	Va anar de viatge a Amèrica.		
+67179	507090	Va agafar el llibre del prestatge.		
+67179	1772217	Ell va agafar un llibre de la lleixa.		
+67441	1527343	Vaig escriure una carta.	6213	
+67441	1529265	He escrit una carta.		
+67642	1527373	Mon pare va morir abans del meu naixement.	6213	
+67642	5173739	Mon pare va morir abans que jo nasquera.		
+67642	5173743	El meu pare va morir abans de néixer jo.		
+67924	877572	Va nevar des del dilluns fins el divendres.		
+67924	4934361	Va nevar de dilluns a divendres.		
+71886	1539024	Els diners obren totes les portes.		
+71886	5029090	Qui paga, mana.	6213	
+73391	1527477	En Tom, si vol, pot parlar amb la Mary.		
+73391	5173848	Tom pot parlar amb Mary, si vol.		
+74806	1764558	És una dona digna d'admirar.		
+74806	1971618	És una dona que mereix admiració.		
+74868	1524430	Saps qui va escriure aquesta novela?		
+74868	5173781	Sabeu qui va escriure aquesta novel·la?		
+76891	4563339	Odien les aranyes.		@change
+76891	4645459	Ells odien les aranyes.		
+81550	1308386	Els drets no es pidolen, sinò que es conquereixen.		
+81550	1308395	Els drets humans no s'ofereixen, sinó que es conquereixen.		
+83504	1527532	Quina posta més maca!	6213	
+83504	5173125	Quina posta de sol més bonica.		
+84798	876125	Em sembla que això és massa car.		
+84798	3680679	Crec que és massa car.		
+85654	1957259	Faig una volta cada matí.		
+85654	1957260	Cada matí passejo una estona.		
+89649	856425	Si us plau, escull de forma assenyada.		
+89649	1979333	Fes una bona tria, siusplau.		
+91725	4969442	La vida es va tornar molt difícil.		
+91725	4969444	La vida s'ha tornat molt difícil.		
+93794	876030	M'aixeco prest al dematí.		
+93794	2977500	Em llevo d'hora al matí.		
+93948	1527529	Avui mentider, demà lladre.		
+93948	1527530	Aquell que menteix, robarà.		
+94480	1519188	És un noi espavilat.		
+94480	1519189	És un noi despert.		
+95316	3446016	Perquè parleu tan fort?		
+95316	3446017	Per què parles tan fort?		
+96253	859240	En primer lloc escrigui el seu nom de pila.		
+96253	876252	En primer lloc, escrigui el seu nom complet.		
+98444	467470	Escriu el nom per si se t'oblida.		
+98444	467472	Escriu el nom, no fos cas que se t'oblidi.		
+99244	879525	Ells varen demanar un augment al sou.		
+99244	4220043	Ells van exigir un augment de salari.		
+113864	1527543	És més barat del que em vaig pensar.		
+113864	2491522	No és pas tan car com ho imaginava.		
+113934	2339582	Ella va entrar per la porta trasera per a que no la vegessin.		
+113934	2401432	Ella va entrar per la porta del darrere perquè no la veiessin.		
+115848	1957255	Sóc feliç amb la meva xicota.		
+115848	1957256	Estic content amb la meva amiga.		
+118644	1523401	Tom ha estat salvat per un passavolant.		
+118644	1523402	Tom ha estat salvat per un que passava per allà.		
+118723	877125	Hi ha alguna oficina postal per aquí?	6213	
+118723	5173838	Hi ha alguna oficina de correus prop d'ací?		
+118723	5173840	Hi ha per ací alguna oficina de correus?		
+120364	3866073	Estàs d'acord amb Tom, no?	6213	
+120364	5173724	Esteu d'acord amb Tom, veritat?		
+121376	1523407	La taxa d'atur és alta.		
+121376	1523408	Hi ha molt d'atur.		
+124294	1524364	Començaré aquest vespre.	6213	
+124294	1524366	Començaré en havent dinat.		
+124294	1524367	Començaré aquesta tarda.		
+124294	1539008	Començo a a tarda.		
+124294	5173120	Començaré esta vesprada.		
+124554	4969434	Porta-ho més a prop.	5812	
+124554	4969435	Apropa-ho.	5812	
+124640	467466	Va explicar el significat literal de la frase.		
+124640	878100	Ell va explicar el sentit literal de l'oració.		
+125750	859247	Jo vinc de Saitama.		
+125750	876326	Jo venc de Saitama.		
+126588	822950	Me'l vaig trobar de casualitat a Tòquio.		
+126588	1345598	Me l'he trobat a Tòquio de casualitat.		
+126728	1519370	Visita'ns siusplau!		
+126728	1519372	Fes-nos una visita, siusplau!		
+126763	1523410	En Tom va copiar el document.		
+126763	1523411	En Tom ha copiat el document.		
+126770	1523465	No tinc tants cèntims com ell.		
+126770	1523466	No tinc tants diners com ell.		
+126778	1523481	Ningú no sabia res del talent literari d'ella.		
+126778	1523482	Ningú no sabia res del seu talemt literari.		
+126818	1524398	Ho donaria tot per reconquerir-la.		
+126818	1524399	Donaria el que fos per reconquerir-la.		
+126824	1524427	És la germana petita d'en Tom.	6213	
+126824	5173855	És la germana menuda de Tom.		
+126850	1525624	Quan el veig ballar no puc parar de riure.		
+126850	1525626	No puc evitar riure quan el veig ballar.		
+126870	1525692	Tot és il·lusió.		
+126870	1979342	Tot el que hi ha a aquest món no és més que un somni.		
+126876	1527274	Continueu sense mi.		
+126876	1527277	Continues sense mi.		
+126904	1527512	Fes-ho com sigui.		
+126904	1527513	Fes-ho peti qui peti.		
+126913	779117	Em deconnecto per dutxar-me i sopar, en uns 40 minuts torno.		
+126913	1527528	Pausa per anar al lavabo i fer un mos; tornem en 40 minuts!		
+126931	1529241	Estimeu la vostra esposa, no?		
+126931	1529243	Estimes la teva dona, oi?		
+126991	1532253	Explica-ho en paraules senzilles.		
+126991	1532254	Explica-ho clar i català.		
+127002	1532331	Estaven satisfets.	6213	
+127002	1532333	Estaven cofois.	6213	
+127087	1557191	Els dies de pluja em posen trist.		
+127087	1557192	Els dies de pluja m'ensopeixen.		
+127109	467326	Em sap greu no haver pogut veure-la.		
+127109	1725822	Em sap greu no haver-la pogut veure.		
+127130	1758413	Vull divertir-me.		
+127130	1758415	Vull passar-m'ho bé.		
+127140	1758447	Aquesta casa és meva, no teva.		
+127140	1758449	Aquesta casa és meva no pas teva.		
+127160	1758532	El vaig esperar fins les deu.		
+127160	1772107	L'esperaré fins les deu.		
+127188	1764566	L'ala de l'ocell estava trencada.	6213	
+127188	5173874	L'ocell tenia una ala trencada.		
+127211	1772080	Explica'm els teus plans per al futur.	6213	
+127211	5173797	Conta'm els teus plans de futur.		
+127327	1901845	Quan isques tanca la porta, per favor.		
+127327	1908699	Quan surtis tanca la porta, si us plau.		
+127331	1901863	Quines xicones més boniques hi ha en este poble!		
+127331	1908692	Quines noies més boniques hi ha en aquest poble!		
+127363	1902119	He anat a veure el metge i m'ha dit que prenga estes pastilles.		
+127363	1908770	He anat a cal metge i m'ha dit que prengui aquestes pastilles.		
+127372	1902187	No t'oblides de posar-te les calces.		
+127372	1908782	No t'oblidis de posar-te les mitges.		
+127381	1902286	Fes-li cosquerelles al peu i veuràs com s'alça.		
+127381	1908780	Fes-li pessigolles al peu i veuràs com s'aixeca.		
+127411	1906271	Clava-me-la per la figa.		
+127411	1908747	Fica-me-la pel cony.		
+127413	1906301	Quin piuot que té el xicon!		
+127413	1908674	Quin cigalot que té el xicot!		
+127414	1906316	M'encanta la seua figueta depilada.		
+127414	1908730	M'encanta el seu conyet depilat.		
+127422	1906430	Sempre hem sigut molt bons follamics.		
+127422	1906431	Sempre hem estat molt bons cardamics.		
+127426	1906518	L'ix un ou pels calçotets		
+127426	1908746	Li surt un ou pels pantalons.		
+127520	1971578	Ha guanyat en tot.		
+127520	1971580	Ho ha guanyat tot.		
+127556	1982120	No ho tindreu fàcil.		
+127556	1982121	Les passareu magres.		
+127561	1982143	Encara romandré aquí tres dies.		
+127561	1982144	Em quedaré tres dies més.		
+127563	1982148	Tom es va oferir per ajudar.		
+127563	1982149	Tom es va apuntar a ajudar.		
+127566	1985139	Per sorpresa meva, es va casar amb una actriu molt bonica.		
+127566	2491461	Ha estat una gran sorpresa per a mi que es casés amb una actora magnífica.		
+127580	1987459	L'any passat no vaig anar al metge.		
+127580	4997735	No vaig anar al metge en tot l'any passat.		
+127627	2136682	M'ha preguntat si jo estava contenta.		
+127627	2136685	M'ha preguntat si jo era feliç.		
+127679	2260288	La meva àvia materna sempre porta aquesta roba passada de moda.		
+127679	2260289	La meva àvia per part de mare sempre porta roba de l'any de la castanya.		
+127776	2655816	Tens dificultats per entendre el que les dones o els nens petits et diuen?	6213	
+127776	5163831	Tens dificultats per entendre el que et diuen dones o nens petits?		
+127806	2793319	No et neguis a fer el bé a qui cal, quan tuvieres poder per fer-ho.		
+127806	2793320	No neguis un favor a qui ho necessita, si a la teva mà està el fer-ho.		
+127816	507939	Com que he viscut a Tòquio, conec bastant bé la ciutat.		
+127816	2797558	Havent viscut a Tokyo, conec bé la ciutat.		
+127848	2854209	Emily m'ha abraçat.		
+127848	5159003	Emily em va abraçar.		
+127960	4103174	Amb qui estàs?		
+127960	4103178	Amb qui esteu?		
+127963	4124469	No m'agrada que juris.		
+127963	5159038	No m'agrada que digues paraulotes.		
+127963	5159039	No m'agrada que digueu paraulotes.		
+127976	4466546	Son bons amics seus.		
+127976	4466549	Son bons amics d'ell.		
+127978	4466570	Son bons amics teus.		
+127978	4466572	Son bons amics vostres.		
+127995	4645552	Puc demanar-li a ella que m'ajudi.		
+127995	4645554	Puc demanar-li que ajudi		
+127995	4645555	Puc demanar-li ajuda a ella.		
+127995	4645558	Puc demanar-li ajuda.		
+127998	467308	Estic tip que em sermonegi constantment.		
+127998	467309	Estic tip dels seus sermons constants.		
+128015	467387	Ningú no li fa ombra.		
+128015	467388	Ningú no li és rival.		
+128022	467413	Em va preguntar quants idiomes parlava.		
+128022	5082883	Ella em va preguntar quantes llengües parlava.		
+128082	4936665	Açò és or.	5812	
+128082	4936667	Esto es oro.	5812	
+128134	4958600	Quan el número 21 es divideix entre 7, el resultat és 3.	5812	
+128134	4958602	El quocient de la divisió de 21 entre 7 és 3.	5812	
+128171	4982765	No em mires amb tanta rancúnia.		
+128171	4982769	No em miris amb tanta rancúnia.		
+128176	4997773	Em sentia de la mateixa manera.		
+128176	4997777	Em sentia igual.		
+128201	507040	Intentà d'ampliar la seva esfera d'influència.		
+128201	877565	Va intentar ampliar el seu cercle d'influència.		
+128426	876058	El Sol apareix a l'horitzont.		
+128426	5173783	El sol aparegué a l'horitzó.		
+128461	586024	Sóc prim però estic gras		
+128461	696310	Sóc una persona prima, però ara he engreixat.		
+128469	6018357	Vaig entendre el que has dit		
+128469	6018360	Entenc tot el que has dit.		
+128553	6858264	Quina és la teva olor preferida?		
+128553	6858266	Quina és la seva olor preferida?		
+128553	6858274	Quina és la vostra olor preferida?		
+128574	6885530	Tinc un amic que els coneix.		
+128574	6885531	Tinc una amica que els coneix.		
+128932	877093	Té alguna cervesa estrangera?		
+128932	879417	Té qualcuna cervesa estrangera?		
+128935	877098	Hauries de estar avergonyit de la teva estupidesa.		
+128935	877099	Haurien d'estar avergonyits de la seva estupidesa.		
+129038	877377	Sigui com sigui, estàs equivocat.		
+129038	878167	Sigui com sigui, t'equivoques.		

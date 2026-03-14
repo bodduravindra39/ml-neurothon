@@ -1,0 +1,1602 @@
+0	1022580	Saya lapar.		OK
+0	2763119	Aku minum air.		
+0	3483831	Lawan kata dari salah adalah benar.		
+0	3804906	Aku haus.		
+0	3805617	Aku kelaparan!		OK
+0	4405153	Aku menginginkan sesuatu untuk dimakan.		
+0	4413137	Aku merasa ingin minum.		
+0	4518888	Aku merasa lapar.		
+0	4568442	Aku lapar!		
+0	4568462	Aku sangat lapar.		
+0	4568464	Aku mulai lapar.		
+0	4642805	Kerongkongan saya kering.		
+10	3362973	Dapatkah dia berbicara bahasa Inggris?		
+10	4095059	Bisakah kau menggunakan bahasa Inggris?		
+10	4194360	Apa kau tidak bisa berbahasa Inggris?		
+10	4261590	Kamu bisa berbahasa Inggris tidak?		
+10	5198204	Apa Anda bisa berbahasa Inggris?		
+10	5198208	Anda bisa bahasa Inggris?		
+10	5198210	Apa Anda tahu bagaimana caranya berbicara dalam bahasa Inggris?		
+15	1496063	Burj Khalifa saat ini gedung pencakar langit tertinggi di dunia.		
+15	4270613	Burj Khalifa adalah bangunan pencakar langit tertinggi di dunia saat ini.		
+43	3864881	Apakah Anda pernah ke Meksiko?		
+43	3864885	Pernah ke Meksiko?		
+49	7248470	Tolong katakan yang sebenarnya.		
+49	7248472	Tolong katakan kebenarannya.		
+49	7837941	Tolong ceritakan yang sebenarnya.		
+50	3864909	Mengapa kamu terlihat begitu sedih?		
+50	3871965	Apa yang membuatmu begitu sedih?		
+50	7248474	Kenapa mereka marah?		
+56	3293790	Saya pergi ke sekolah.		
+56	3934267	Saya adalah seorang siswa.		
+56	7021354	Aku sibuk sekarang.		
+56	7061793	Aku adalah mahasiswa.		
+56	7848332	Saya mahasiswa.		
+64	787478	Mudah didapat, mudah hilang.		
+64	1033917	Tuhan memberi, Tuhan mengambilnya.		
+68	1109554	Saya tidak bodoh.		
+68	1109559	Saya bukan idiot.		
+68	3970752	Aku tidak dungu.		
+74	940023	Saya bertemu dengannya kemarin.		
+74	5832016	Aku melihat mereka kemarin.		
+118	4325201	Berapa lama kamu menginap?		
+118	4331575	Berapa lama kau akan tinggal di sini?		
+138	778143	Boleh saya minta bon?		
+138	5878984	Tolong bonnya.		
+159	751470	Hari ini sangat panas.		
+159	2475514	Hari ini panas sekali!		
+159	7026226	Hari ini panas.		
+183	1503841	Dia membuka pintu.		
+183	4263564	Sudah buka saja pintunya.		
+190	4454882	Olahraga apa yang kau sukai?		
+190	4454888	Olahraga mana yang kamu sukai?		
+190	4568384	Apa olahraga favoritmu?		
+190	4568401	Apa olahraga favorit Anda?		
+190	4568411	Olahraga apa yang paling Anda sukai?		
+309	4323154	Tidak terima kasih, saya hanya melihat-lihat saja.		
+309	5868240	Saya cuma melihat-lihat.		
+336	7061850	Kamu muda, ya.		
+336	7429265	Dia masih muda.		
+336	7846644	Kamu muda.		
+355	3654733	Aku ingin mengajarimu sesuatu.		
+355	4332913	Ada hal yang ingin aku katakan padamu.		
+359	366497	Dia bekerja di pabrik.		
+359	1503777	Dia bekerja pada sebuah pabrik.		
+359	1802016	Dia bekerja di sebuah pabrik.		
+377	4136932	Kamu berani sekali.		
+377	4405137	Kurang ajar sekali kamu!		
+421	4449879	Berikan aku sebotol anggur.		
+421	4449880	Tolong berikan saya anggur satu botol.		
+486	331381	Rumahku dekat stasiun.		OK
+486	331383	Rumahku dekat stasiun dan nyaman.		
+537	1104735	Sedang turun hujan.		OK
+537	4453131	Aku terjebak di tengah hujan.		
+537	5879018	Di luar turun salju lo.		
+571	928955	Tolong beritahu cara penulisan nama Anda.		
+571	7849370	Bagaimana mengeja namamu.		
+576	1503852	Boleh minta api?		
+576	3970893	Apa kamu mempunyai korek?		
+576	4407557	Apa kau punya korek api?		
+576	4449362	Punya korek?		
+582	3295709	Aku tidak bisa mengingat namanya.		
+582	3327040	Saya lupa nama Anda.		
+652	3804877	Baik, aku akan terima tawaranmu.		
+652	3804879	Baik, saya akan terima tawaran Anda.		
+700	5996658	Saya tidak pernah mengatakan itu.		
+700	5996663	Aku tidak pernah berkata itu.		
+714	3253717	Tolong nyalakan lampu.		
+714	4381809	Tolong nyalakan lampunya.		
+714	4449357	Tolong matikan lampunya.		
+714	4449360	Bisakah kau mematikan lampu-lampunya?		
+714	4449361	Tolong matikan lampu-lampunya.		
+756	2346899	Ini komputer saya.		
+756	3253779	Ini adalah komputerku.		
+813	4381842	Merokok tidak baik untuk Anda.		
+813	4407550	Merokok berbahaya bagi tubuh.		
+824	3992435	Dia batuk.		OK
+824	4272679	Aku terkena flu berat.		
+824	4287349	Aku sedang pilek saat ini.		
+824	4325176	Aku terkena flu.		
+824	5865088	Saya demam.		
+889	4413143	Bisakah aku mendapatkan hari libur?		
+889	4413144	Bisakah aku mengambil hari libur?		
+906	2661428	Saya bukan dokter.		
+906	5018129	Aku bukan dokter.		
+914	4321266	Tolong ambilkan aku garamnya.		
+914	4407534	Bisa minta tolong ambilkan garamnya?		
+1035	4413169	Aku akan kembali dalam waktu satu jam.		
+1035	4413171	Aku akan kembali setelah satu jam.		
+1093	4739285	Aku mengembalikannya.		
+1093	4739287	Aku akan membawanya kembali.		
+1093	4739288	Aku akan mengembalikannya.		
+1093	4739290	Aku akan mengirimnya kembali.		
+1200	1651977	Maafkan saya karena datang terlambat.		
+1200	4159745	Maaf aku sudah terlambat cukup lama.		
+1298	3556518	Saya belum tidur.		
+1298	4450007	Aku tidak bisa tidur.		
+1308	331487	Mau kopi atau teh?		
+1308	5085663	Kau seorang peminum kopi atau teh?		
+1321	1503760	Pekerjaanku telah selesai.		
+1321	4325209	Tidak ada hal lain yang bisa kulakukan.		
+1434	1019518	Saya berhenti merokok.		
+1434	1032393	Dilarang merokok di area ini.		
+1434	3955832	Jangan merokok.		OK
+1434	7429226	Dilarang merokok!		
+1464	3890597	Tolong bacakan sekali lagi.		
+1464	4321283	Tolong bacalah sekali lagi.		
+1464	4691963	Teruslah membaca.		
+1497	5819743	Aku belajar dengan sungguh-sungguh supaya lulus ujian.		
+1497	5819744	Aku belajar dengan keras untuk lulus ujian.		
+1525	5031229	Selamat datang di Tatoeba!		
+1525	5079097	Selamat datang di situs Proyek Tatoeba.		
+1529	4113348	Jangan buang kesempatan emasmu.		
+1529	5017990	Jangan biarkan kesempatan itu pergi.		
+1541	2764204	Mama, aku lapar.		
+1541	5032673	Mama, perutku lapar.		
+1553	4446011	Kamu pernah ke Paris?		
+1553	4446019	Apa kamu pernah pergi ke Paris?		
+1559	4641857	Seekor kucing keluar dari kolong meja.		
+1559	5079045	Seekor kucing muncul dari kolong meja.		
+1605	1804173	Hari ini saya ada waktu luang.		
+1605	4555955	Hari ini kami tutup.		
+1605	5053354	Saya tidak ada di kantor hari ini.		
+1605	5898296	Hari ini kami libur.		
+1609	5163955	Dia minum air.		
+1609	5163957	Ia sedang meminum airnya.		
+1629	4413147	Aku tidak mau pergi sendirian.		
+1629	4413148	Aku tidak ingin pergi sendirian.		
+1665	3508138	Keretanya di sini.		
+1665	4642839	Kereta sudah datang.		
+1735	4449224	Ia menikah dengannya.		
+1735	4449226	Ia menikahinya.		
+1837	4788306	Aku butuh beberapa informasi.		
+1837	4788308	Aku butuh informasi.		
+1852	7062017	Kucing tidak suka air.		
+1852	7846435	Kucing benci air.		
+1856	3764494	Kapan kamu pulang ke rumah?		
+1856	3810208	Kapan kamu akan kembali?		
+1856	4284077	Kapan kamu akan pulang?		
+1856	4346893	Kapan kamu akan pergi?		
+1856	4402837	Akan dimulai jam berapa?		
+1856	4476998	Kamu kapan akan pergi?		
+1856	5032878	Kapan kamu pulang?		
+1856	5032894	Kapan kamu kembali ke rumah?		
+1856	5032923	Kamu pulang jam berapa?		
+1856	5032926	Kamu berangkat jam berapa?		
+1856	5032947	Kapan kamu berangkat?		
+1856	6940176	Jam berapa kamu akan datang?		
+1856	7026215	Kamu pergi jam berapa?		
+1893	781610	Mengapa kita tidak pulang?		
+1893	3478349	Ayo masuk kedalam kembali.		
+1893	4325218	Mau pulang?		free translation
+1893	4398769	Kami sedang berada dalam perjalanan pulang.		
+1893	5212129	Ayo kembali.		
+1893	5212131	Ayo masuk kembali ke dalam.		
+1993	3452396	Kamu terlihat khawatir.		
+1993	4168129	Dia terlihat suram.		
+2038	3934377	Tom sedang makan siang.		
+2038	4164693	Tom sedang makan tadi.		
+2142	1503826	Nampaknya hujan.		
+2142	4410653	Aku takut sebentar lagi akan turun hujan.		
+2142	4410672	Sebentar lagi hujan akan turun.		
+2142	4410675	Sepertinya akan mulai turun hujan.		
+2142	4410678	Sepertinya akan turun hujan.		
+2143	331490	Aku ingin minum kopi.		
+2143	331493	Saya ingin meminum secangkir kopi.		
+2143	331494	Ingin minum kopi?		OK
+2143	1503794	Apa Anda mau kopi?		
+2143	5861248	Saya mau kopi.		
+2179	1800228	Mari kita cari tempat yang bisa diduduki di sebelah depan.		
+2179	4453166	Mari kita mencari sesuatu untuk diduduki.		
+2248	751397	Saya sedang makan sebuah apel.		
+2248	4446066	Sekarang sedang makan apel.		
+2248	4446068	Dia sedang memakan sebuah apel.		
+2248	4446069	Mereka sedang memakan apel.		
+2253	3389252	Hal ini tidak akan pernah berakhir.		
+2253	4230565	Tiada akhir		
+2286	3478804	Sekarang malam.		
+2286	4378578	Langitnya semakin gelap.		
+2286	4378580	Langitnya menjadi mendung.		
+2296	3864961	Buku siapa ini?		
+2296	4760023	Siapa yang menulis buku itu?		
+2467	4327376	Bisakah saya membayar dengan menggunakan kartu kredit?		
+2467	4555882	Bisa pakai kartu kredit?		
+2467	5878946	Apa pembayarannya bisa menggunakan kartu kredit?		
+2654	3864927	Di mana kamar kecilnya?		
+2654	3897696	Di manakah toilet?		
+2654	3897697	Di mana toiletnya?		
+2717	4629635	Dia kakak laki-lakiku.		
+2717	4629637	Dia adalah adikku.		
+2717	4629639	Dia adalah kakakku.		
+2717	4629642	Dia kakakku.		
+2717	4629643	Dia adikku.		
+2717	4629646	Itu kakakku.		
+2717	4629648	Ini adikku.		
+2717	4629650	Itu adikku.		
+2717	4629653	Orang ini adalah kakakku.		
+2717	4629660	Ini adik perempuanku.		
+2717	4629673	Dia adik laki-lakiku.		
+2819	4332904	Kami mengkhawatirkanmu.		
+2819	4346899	Aku tidak sengaja bertemu dengannya.		
+2863	5881963	Apa Tom sehat?		
+2863	5889022	Tom orangnya baik?		
+2949	366021	Aku adalah seorang laki-laki tanpa wanita		
+2949	4321257	Aku adalah lelaki yang bebas.		
+2956	3508166	Aku tidak mencintainya lagi.		
+2956	4230728	sudah tidak suka		
+2956	4325206	Aku sudah tidak menyukaimu lagi.		
+2962	902822	Dia seorang dokter.		
+2962	7061854	Dia adalah seorang dokter.		
+2992	1560489	Berapa umurnya?		OK
+2992	6033045	Berapa umurmu?		
+2992	6033047	Berapa usiamu?		
+2993	2763969	"Berapa umurmu?" "Aku enam belas tahun."		
+2993	5029617	"Umurmu berapa?" "16 tahun."		
+2993	5029621	"Umur?" "16."		
+3004	1019414	Apakah anda percaya pada Tuhan?		
+3004	1800304	Apakah kamu percaya akan Tuhan?		
+3018	2696560	Apakah Anda punya mobil?		
+3018	2696561	Apakah kamu punya mobil?		
+3023	4549893	Tom adalah temanku.		
+3023	4549895	Tom itu temanku.		
+3023	4579962	Tom adalah salah satu dari temanku.		
+3023	4579963	Tom adalah seorang kawanku.		
+3023	4579969	Tom adalah seorang temanku.		
+3025	1019369	Mata adalah cermin dari jiwa.		
+3025	1019374	Cermin hati adalah mata.		
+3025	1019375	Mata adalah cermin hati.		
+3191	4453156	Kau bisa makan apapun yang kau inginkan.		
+3191	4453157	Kau bisa makan apapun sesukamu.		
+3206	331476	Peraturan seharusnya dipatuhi.		OK
+3206	3886449	Kami selalu patuh terhadap peraturan.		
+3206	4346878	Kalian harus mematuhi aturan.		
+3206	4381858	Kita harus mematuhi peraturan.		
+3206	4695247	Peraturannya harus dipatuhi.		
+3222	4453137	Paris adalah ibukota dari Prancis.		
+3222	4453141	Ibukota dari Prancis adalah Paris.		
+3326	3804904	Aku sakit kepala.		
+3326	4449983	Saya menderita sakit kepala yang parah.		
+3326	5868227	Kepalaku sakit.		
+3410	7024410	Aku muda.		
+3410	7163635	Aku adalah manusia.		
+3410	7838430	Aku laki-laki.		
+3410	7838431	Aku orang.		
+3410	7838432	Saya manusia.		
+3412	7546011	Aku tidak mau memakannya.		
+3412	7546014	Saya tidak mau memakan itu.		
+3415	3864951	Saya dari Singapura.		
+3415	5891485	Saya datang dari Singapura.		
+3419	5894620	Saya datang dari Australia.		
+3419	5894654	Tempat asal saya Australia.		
+3422	1106232	Saya dari Brazil		
+3422	4219679	Saya datang dari Brasil.		
+3423	3921858	Aku bukan pelajar.		
+3423	4582629	Aku bukan siswa.		
+3423	4582631	Saya bukan siswa.		
+3428	3253640	Dia tidak muda.		
+3428	4239350	Dia sudah berumur.		
+3501	366307	Saya mendengar anda, tapi saya tidak dapat melihat anda.		
+3501	4104352	Suaramu bisa kudengar, tetapi sosokmu tidak bisa kulihat.		
+3769	3810201	Di mana saya bisa beli tiket?		
+3769	3810203	Beli tiket di mana, ya?		
+3781	3478709	Saya pergi ke bioskop.		
+3781	4410564	Bagaimana kalau pergi ke bioskop?		
+3797	4239670	Mari berpesta.		
+3797	4260593	Mari kita mulai pestanya.		
+3827	4284058	WOW! sudah sekian lama.		
+3827	4329098	Itu terjadi dahulu kala.		
+3827	4402783	Aku tidak pernah bertemu dengannya selama bertahun-tahun.		
+3827	5391769	Itu sudah lama terjadi.		
+3848	776022	Seperti ayah, seperti anak.		literal translation
+3848	4669384	Buah apel tidak jatuh jauh dari pohonnya.		proverb
+3848	4669437	Anak perempuan mirip dengan ibunya.		free translation
+3848	4669450	Anak laki-laki mirip dengan ayahnya.		
+3848	4669469	Anak sama seperti orang tuanya.		free translation
+3848	4669511	Murid mirip dengan gurunya.		free translation
+3848	6033702	Seperti ibu, seperti anak perempuan.		
+3959	928631	Bagaimana bisa tercapai simpulan seperti ini?		
+3959	4405116	Kenapa kau berpikir begitu?		
+3959	5160928	Bagaimana kamu bisa terpikirkan hal itu?		
+4012	4449368	Apakah Anda banyak melakukan perjalanan?		
+4012	4449369	Apa Anda sering melakukan perjalanan?		
+4056	366431	Besok dia di rumah.		
+4056	2767475	Dia akan pulang kerumah besok.		
+4144	4083420	Dia terlihat muda untuk orang seusianya.		
+4144	4327381	Dia terlihat muda.		
+4218	1503757	Jawabanmu benar.		OK
+4218	2767471	Itulah jawaban yang benar.		
+4288	3806673	Boleh pinjam ponselmu?		
+4288	3806674	Apakah saya boleh menggunakan ponsel Anda?		
+4288	3975637	Bolehkah saya meminjam telepon Anda?		
+4313	3804741	Aku sudah selesai membaca buku ini.		
+4313	5265459	Aku pernah membaca buku itu sebelumnya.		
+4313	5265464	Aku pernah membaca buku ini sebelumnya.		
+4316	3804755	Apa acara televisi kesukaanmu?		
+4316	4555905	Apa acara TV kesukaanmu?		
+4483	4587382	Aku butuh perangko.		
+4483	4587386	Aku butuh beberapa perangko.		
+4538	1652056	Kamu kelihatan sedang bosan.		
+4538	4136933	Kamu terlihat sangat lelah.		
+4605	751379	Ayo makan siang!		OK
+4605	7024351	Aku sudah makan.		
+4712	638808	Gerbang ditutup pada pukul delapan.		
+4712	3556517	Gerbangnya ditutup jam delapan.		
+5137	7163243	Kamu pintar masak, ya.		
+5137	7838440	Kamu koki yang terampil.		
+5190	2763965	Dia delapan tahun.		
+5190	5029631	Dia 8 tahun.		
+5190	7061856	Dia berumur 8 tahun.		
+5238	1034561	Bagaimana dengan wawancara anda?		
+5238	1034566	Seperti apa wawancara anda?		
+5238	1034584	Bagaimana wawancara anda telah berjalan?		
+5238	4329103	Bagaimana wawancara Anda?		
+5333	2696577	Kukuku patah.		OK
+5333	2696578	Kuku saya patah.		OK
+5366	1033025	Ambilah jalan yang benar.		
+5366	1062438	Ambil jalan di sebelah kanan.		
+5366	4410728	Belok kanan.		
+5366	4410732	Belok kiri.		
+5366	4410733	Belok ke kanan.		
+5366	4410735	Belok ke kiri.		
+5366	5898230	Tolong belok kanan.		
+5476	331310	Ibu sedang masak di dapur.		OK
+5476	5241184	Ibuku sekarang sedang memasak di dapur.		
+5544	331477	Kita harus taat peraturan.		
+5544	4032377	Patuh pada hukum itu diperlukan.		
+5596	1509223	Dia telah menulis sebuah surat.		
+5596	4266951	Dia masih terus menulis surat.		
+5635	4568420	Sudah berapa lama Anda di luar negeri?		
+5635	4568424	Berapa lama kau tinggal di luar negeri?		
+5635	4579972	Berapa lama Anda bepergian ke luar negeri?		
+5659	4449953	Bill tidak melakukan tindak kejahatan itu.		
+5659	4449955	Bill tidak melakukan perbuatan dosa itu.		
+5691	4314080	Saya ada beberapa barang buat kamu.		
+5691	4327560	Aku membawakanmu sesuatu.		
+5737	4345267	Ngantuk?		
+5737	4345397	Kamu capek?		
+5737	7021336	Apa kamu ngantuk?		
+5756	3253738	Kurasa aku paham.		
+5756	3992689	Aku pikir aku paham.		
+5809	1372425	Kamu sudah makan malam?		
+5809	1503809	Kamu sudah makan nasi?		
+5809	3871997	Apakah kamu sudah makan?		
+5809	4579797	Sudahkah kau menghabiskan sarapanmu?		
+5809	4579816	Apa kau sudah menghabiskan sarapanmu?		
+5809	4642789	Sudah makan?		
+5809	4959573	Kalian sudah makan pagi, bukan?		
+5809	4963111	Kamu sudah makan pagi?		
+5809	4963113	Kamu sudah sarapan?		
+5809	4963122	Anda sudah sarapan?		
+5809	4963125	Kalian sudah sarapan?		
+5809	5198261	Apa kau sudah menghabiskan makan malammu?		
+5809	7024367	Kamu sudah makan?		
+5809	7849064	Kamu sudah makan siang?		
+5878	4038655	Dia masih belum datang.		
+5878	7429269	Dia belum datang.		
+5878	7836359	Dia masih belum di sini.		
+5878	7836360	Dia masih belum ada.		
+5980	3978358	Dia membuka jendela.		
+5980	4378746	Bisakah kau membuka jendelanya?		
+5980	5865095	Tolong buka jendelanya.		
+5991	3871967	Apakah kau sedang bicara padaku?		
+5991	4325214	Apa kau membicarakanku?		
+5991	4407515	Apa kau bicara padaku?		
+6258	3871999	Aku baru makan.		
+6258	3938958	Saya baru saja selesai makan.		
+6314	3928730	Aku baru saja selesai sarapan.		
+6314	5898166	Saya baru saja selesai makan pagi.		
+6380	4289088	Aku suka kucing.		
+6380	4559282	Saya suka kucing.		
+6569	928622	Kamu masih muda.		OK
+6569	4579903	Mereka masih muda.		
+6569	4579930	Kamu itu masih muda.		
+6569	4579935	Kau masih belum punya cukup pengalaman.		
+6569	4579940	Kamu itu masih bau kencur.		
+6775	7277841	Lepaskan Tom!		
+6775	7836382	Bebaskan Tom.		
+6883	1817810	Saya pikir dia sakit.		
+6883	3295755	Kukira dia sakit.		
+6892	4731785	Aku terlambat datang ke rapat karena terjebak macet.		
+6892	4731787	Karena macet, aku terlambat datang ke rapat.		
+6892	4731788	Kemacetannya parah sekali, akibatnya aku terlambat datang ke rapat.		
+6977	1022443	Saya tidak akan memberitahu siapapun.		
+6977	4413185	Kamu tidak boleh memberitahukannya pada siapapun.		
+6977	5174997	Ini perihal yang rahasia.		
+6977	5175016	Ini rahasia.		
+6977	5889015	Jangan bilang siapa-siapa.		
+7048	1817809	Televisinya sudah rusak.		
+7048	3374901	Televisi tidak berfungsi.		
+7169	4963131	Saya suka belajar bahasa-bahasa kuno.		
+7169	4963133	Saya suka mempelajari bahasa-bahasa kuno.		
+7206	1033805	Kucing-kucing dapat melihat bahkan di tempat yang gelap.		
+7206	7062008	Kucing bisa melihat dalam kegelapan.		
+7206	7846459	Kucing punya kemampuan melihat dalam gelap.		
+7206	7846461	Kucing bisa melihat sesuatu meskipun dalam gelap.		
+7206	7846462	Kucing bisa melihat meskipun gelap.		
+7206	7846466	Kucing bisa melihat meskipun di tempat gelap.		
+7206	7846489	Kucing bisa melihat sesuatu meski saat gelap.		
+7232	5898205	Kamu sudah tidur?		
+7232	5898210	Kamu lagi tidur?		
+7345	7061826	Apa kamu tahu alamat rumah Tom?		
+7345	7846690	Kamu punya alamatnya Tom?		
+7363	5276577	Apa kamu punya pertanyaan tentang makanannya?		
+7363	5384287	Ada pertanyaan tentang makanannya?		
+7421	4794064	Itu sangat aneh.		
+7421	4794065	Ini agak aneh.		
+7436	1505000	Pada pukul berapa kamu bangun pagi ini?		
+7436	4402842	Anda bangun pada pukul berapa?		
+7592	1372420	Bendera ini sangat indah.		
+7592	3654614	Bendera ini sangat bagus.		
+7822	1019410	Nama keluarga saya adalah Wang.		
+7822	1065525	Nama margaku adalah Wang.		
+7974	2760758	Saya punya rumah.		
+7974	5018215	Aku punya setidaknya satu rumah.		
+7974	5018217	Aku punya tempat tinggal.		
+8153	2475497	Saya bekerja di sini. Saya bukan tamu.		
+8153	2475501	Aku bekerja di sini. Aku bukan tamu.		
+8217	3806666	Pernah ke Amerika?		
+8217	3806667	Apakah Anda pernah ke Amerika?		
+8217	3806668	Pernahkah kamu ke Amerika?		
+8455	7163624	Kamu satu-satunya orang yang bisa menyelamatkan dunia!		
+8455	7838436	Kamu satu-satunya yang bisa menyelamatkan dunia.		
+8523	397138	Saya tidak tahu apa arti kata ini.		
+8523	778116	Saya tidak mengerti kata itu.		
+8573	3897749	Sepeda siapa ini?		
+8573	5881903	Sepeda ini milik siapa?		
+8579	7026224	Aku ingin kertas.		
+8579	7848402	Aku perlu kertas.		
+8618	751648	Dapatkah saya melihat paspor anda?		
+8618	4184307	Tunjukkan paspor Anda.		
+8618	4453075	Boleh saya melihat paspor Anda?		
+8618	4453085	Bisa tolong tunjukkan paspor Anda kepada saya?		
+9030	4552698	Siapa yang bersedia merawat bayi ini?		
+9030	4552700	Siapa yang akan merawat bayinya?		
+9030	4552703	Siapa yang akan menjaga bayinya?		
+9049	1209972	Saya dapat mengerti apa yang dia katakan.		
+9049	3999600	Aku bisa memahami apa yang ia katakan.		
+9088	4454878	Semua anak bisa melakukan itu.		
+9088	4454880	Semua anak bisa melakukan hal semacam itu.		
+9147	331500	Lepaskan jasmu.		OK
+9147	331502	Tolong lepas jasmu.		OK
+9201	4323230	Tolong segelas air putih.		
+9201	4405173	Tolong berikan saya sesuatu untuk diminum.		
+9201	4405175	Beri aku sesuatu untuk diminum.		
+9201	5854037	Bisa saya minta segelas air?		
+9201	5854108	Bisa saya minta satu gelas air?		
+9271	2475542	Inilah dunia kecil.		
+9271	2475543	Ini adalah dunia kecil.		
+9396	4141051	Aku memuji keberanianmu.		
+9396	4331656	Aku kagum dengan keberanianmu.		
+9442	4346900	Aku akan mengantarmu sampai ke bandara.		
+9442	4555895	Saya akan mengantar anda ke bandar udara.		
+9470	5241172	Kau harus melaksanakan tugasmu.		
+9470	5241174	Kau harus memenuhi kewajibanmu.		
+9473	3478363	Tom kehilangan pekerjaannya.		
+9473	3478365	Tom dipecat.		OK
+9473	3478666	Tom telah dikeluarkan.		
+9567	4449963	Mungkin besok akan turun hujan.		
+9567	4449966	Hujan mungkin akan turun besok.		
+9574	4410625	Hujannya bertahan selama seminggu.		
+9574	4413163	Hujan terus terun selama seminggu.		
+9576	4410634	Hujan terus turun hingga sehari penuh.		
+9576	4410637	Hujannya berlanjut hingga sehari penuh.		
+9717	4449350	Tolong nyalakan radionya.		
+9717	4449351	Nyalakan radionya.		
+9717	5013274	Bisa tolong nyalakan radionya.		
+9785	1065545	Tak ada apapun yang kulihat tentang dia, kecuali namanya.		
+9785	4141053	Aku tahu namamu.		
+9818	7062077	Novel barunya akan terbit bulan depan.		
+9818	7842096	Novel barunya akan diterbitkan bulan depan.		
+9884	1109562	Sampai ketemu besok!		
+9884	3478920	Sampai jumpa besok pagi.		
+9950	366422	Makin hari makin dingin.		
+9950	4171923	Hari demi hari suhunya semakin dingin.		
+9979	963456	Saya kehilangan dompet saya.		
+9979	4555875	Saya kehilangan dompet.		
+9979	7153080	Dompetku hilang.		
+10081	1800348	Dia sedang menangis.		
+10081	4113353	Dia tiba-tiba berlinang air mata.		
+10144	1046590	Pertanyaan bagus!		OK
+10144	1156211	Ini pertanyaan yang bagus		
+10155	3810190	Apa yang kamu lakukan saat luang?		
+10155	4381836	Apa yang Anda lakukan untuk menghabiskan waktu liburan Anda?		
+10155	4381838	Bagaimana liburan Anda?		
+10155	4402778	Bagaimana liburan musim panas Anda?		
+10172	3864898	Apakah saya boleh pinjam gunting?		OK
+10172	3864899	Boleh pinjam gunting?		OK
+10172	4454850	Tolong pinjamkan aku pisaumu.		
+10172	4454852	Bisakah kau meminjamkan pisaumu?		
+10172	4454855	Bolehkah aku meminjam pisaumu?		
+10172	4456183	Boleh aku pinjam guntingmu?		
+10172	5865081	Tolong pinjam pisaunya.		
+10202	366002	Selamat tidur, Bu.		OK
+10202	3253715	Selamat malam, Bu.		
+10251	1022451	Dia meninggal kemarin.		
+10251	3046372	Dia meninggal kemaren.		
+10309	3864857	Aku selalu berjalan ke sekolah.		
+10309	4445918	Aku selalu datang ke sekolah dengan berjalan kaki.		
+10314	2167924	Apakah ini mobil anda?		
+10314	5615034	Apakah itu mobilmu?		
+10385	3810086	Mukamu merah.		OK
+10385	4164677	Wajahnya memerah.		
+10385	5192192	Ia tersipu malu.		
+10396	4555924	Langit berwarna biru.		
+10396	4989829	Langit itu biru.		
+10396	7024431	Langitnya biru.		
+10424	6002786	Saya ingat melihat dia.		
+10424	6002787	Saya ingat melihatnya.		
+10737	1257134	Ruangan ini tidak mendapat banyak sinar matahari.		
+10737	1257139	Ruangan ini mendapat sedikit sinar matahari.		
+10813	3807522	Apakah ini gambar yang tadi?	3952	
+10813	4230560	Ini adalah foto terbaru?		
+10942	4177422	Dia selalu memberikan senyuman.		
+10942	4556901	Senyum.		
+10951	366007	Selamat ulang tahun, Muriel!		
+10951	4230553	Selamat Ulang tahun Muiriel!		
+10952	2167927	Muiriel berumur 20 sekarang.		
+10952	2482121	Sekarang, Muiriel sudah berumur dua puluh tahun.		
+10952	4230552	Muiriel sudah 20 tahun		
+10955	3807638	Sayang, benar.		
+10955	3807641	Sayangnya itu benar.		OK
+10955	4989814	Sayangnya, begitu.		
+10964	778161	Tidak ada yang mengerti aku.		
+10964	1517336	Tidak ada yang memahami saya.		
+11013	4141058	Ada dimana barang-barangmu?		
+11013	5832024	Di mana jaketmu?		
+11013	5832025	Di mana jasmu?		
+11013	5832026	Mana jaketmu?		
+11013	5832027	Mana jasmu?		
+11018	4141065	Bahasa Inggrismu meningkat.		
+11018	5999172	Bahasa Inggris Anda meningkatkan.		
+11047	4321264	Aku tidak bisa melakukannya.		
+11047	4587391	Aku tidak akan pernah mau melakukannya.		
+11048	4164088	Orang Inggris pada umumnya konservatif.		
+11048	4171794	Kebanyakan orang Inggris konservatif.		
+11145	4323161	Biarkan aku mencobanya.		
+11145	4556306	Biar saya coba.		
+11145	5999288	Mari saya coba!		
+11145	5999383	Biarkan saya mencoba!		
+11153	787497	Buku ini milikmu?		OK
+11153	4323167	Apa ini bukumu?		
+11203	4582677	Aku sangat suka rasanya semangka.		
+11203	4582678	Aku suka semangka.		
+11203	5494309	Saya suka makan semangka		
+11203	5879039	Aku suka makan semangka.		
+11290	4323208	Aku tahu ayahmu.		
+11290	4323210	Aku mengenal ayahmu.		
+11297	4325162	Katakan padaku yang sebenarnya.		
+11297	4708637	Katakan yang sebenarnya.		
+11331	4445953	Apakah Anda pernah ke London sebelumnya?		
+11331	4445955	Kau pernah pergi ke London?		
+11331	4445959	Kau pernah ke London?		
+11332	4059048	Maaf, bisa tolong ambilkan garam dan mericanya?		
+11332	4407533	Tolong ambilkan garam dan mericanya.		
+11350	3805573	Hari ini tanggal 18 Juni dan merupakan ulang tahunnya Muiriel!		
+11350	4230554	Hari ini tanggal 18 Juni, hari ini adalah hari Ulang tahun Muiriel		
+11593	3390171	Saya ingin pergi dengan anda.		
+11593	4445799	Aku ingin pergi bersamamu.		
+11593	4445873	Aku ingin pergi jalan-jalan denganmu.		
+11788	4989832	Dia melihat langit.		
+11788	4989833	Dia sedang melihat langit.		
+11788	5175009	Ia melihat ke atas langit.		
+11802	3806676	Apakah aku boleh meminjam kamusmu?		
+11802	3806677	Apakah saya boleh meminjam kamus Anda?		
+11840	4587388	Aku kehilangan tiketku.		
+11840	4587389	Aku menghilangkan tiketku.		
+11841	4587376	Aku tidak punya pisau untuk memotongnya.		
+11841	4587378	Aku tidak punya pisau yang bisa kugunakan untuk memotong.		
+11842	4381872	Hati-hati! Di sana ada lubang besar.		
+11842	4405213	Awas! Ada lubang besar di sana.		
+11845	331484	Hampir saja aku tertabrak mobil.		
+11845	1503802	Saya hampir saja ditabrak mobil.		
+11847	4579809	Sudahkah kau mencuci mobilnya?		
+11847	4579824	Apa kau sudah mencuci mobilnya?		
+11872	5199987	Andai saja kau memberitahuku lebih awal.		
+11872	5199989	Andai saja kau memberitahuku sebelumnya.		
+11883	4582545	Apa kau kenal dengan tuan Brown?		
+11883	4582547	Apakah Anda mengenal tuan Brown?		
+11884	4582537	Apa kau pernah ke Prancis?		
+11884	4582538	Apa kau pernah pergi ke Prancis sebelumnya?		
+11885	4579951	Apa yang kau simpan di dalam kantongmu?		
+11885	4579953	Apa yang ada di dalam kantongmu?		
+11886	4579802	Sudahkan kau menghabiskan makan siangmu?		
+11886	4579822	Apa kau sudah menghabiskan makan siangmu?		
+11889	4582403	Apa yang kau katakan pada Paula?		
+11889	4582408	Kamu bilang apa ke Paula?		
+11903	4549934	Pelajaran mana yang paling kamu sukai?		
+11903	4549938	Pelajaran apa yang paling kau sukai?		
+11903	4549942	Apa pelajaran favoritmu?		
+11964	4454837	Kenapa kau tidak mempercayaiku?		
+11964	5087838	Kenapa kamu tidak mempercayaiku?		
+11967	3864910	Mengapa kamu mengatakan itu?		
+11967	4453179	Apa yang membuatmu mengatakan itu?		
+11967	4453180	Kenapa kau berkata begitu?		
+11971	4449998	Pernahkah kau ke Hawaii?		
+11971	4450000	Apa kau pernah ke Hawaii?		
+11972	4446001	Aku dengar Robert sedang sakit.		
+11972	4446005	Katanya Robert sedang tidak enak badan.		
+11979	3046335	Kemaren saya menerima surat Anda.		
+11979	3046337	Kemaren saya menerima suratnya.		
+11979	4332878	Aku menerima suratmu kemarin.		
+12039	4669396	Dia adalah gambaran dari ayahnya.		
+12039	4669398	Dia terlihat sangat mirip dengan ayahnya.		
+12039	4669406	Dia adalah salinan dari ayahnya.		literal translation
+12071	4454971	Tom masih berada di rumah sakit.		
+12071	4454972	Tom masih dirawat di rumah sakit.		
+12072	4549835	Tom bersembunyi di bawah meja.		
+12072	4579957	Tom menyembunyikan dirinya di bawah meja.		
+12074	4454961	Tom ada di rumah.		
+12074	4454962	Tom di rumah.		
+12074	4454963	Tom ada di dalam rumah.		
+12087	4453151	Apa yang membuatnya berubah pikiran?		
+12087	4453153	Kenapa dia berubah pikiran?		
+12089	3810060	Cepat, nanti terlambat.		
+12089	4380688	Cepatlah, atau kau akan terlambat.		
+12089	5861239	Kalau nggak cepat-cepat, nanti terlambat lo.		
+12106	4607152	Kenapa kau tidak datang?		
+12106	4607237	Kenapa tidak datang?		
+12106	4610026	Kenapa dia tidak datang?		
+12107	7061791	Apa yang kamu beli?		
+12107	7848333	Beli apa?		
+12352	3864839	Apakah Anda pernah ke Inggris?		
+12352	3864840	Pernah ke Inggris?		
+12536	3807520	Aku di gunung.		
+12536	4230562	Saya sudah berada di gunung		
+12571	1046624	Saya sakit gigi.		
+12571	4449980	Aku menderita sakit gigi yang parah.		
+12849	5017662	Hawaii adalah surga di atas bumi.		
+12849	5017686	Hawaii adalah surga dunia.		
+12853	1019441	Datanglah ke rumah kapanpun kamu suka.		
+12853	4295803	Kau bisa menelponku kapan saja.		
+12925	4157454	Aku lebih memilih pergi keluar daripada berdiam diri di rumah.		
+12925	4556104	Saya lebih suka pergi keluar daripada diam di rumah.		
+13114	4454863	Siapapun bisa melakukan itu.		
+13114	4454865	Siapapun bisa melakukan ini.		
+13114	4454866	Siapapun bisa melakukannya.		
+13129	4449956	Bill memanggilku semalam.		
+13129	4449958	Bill meneleponku tadi malam.		
+13130	4449921	Bill dapat berlari lebih cepat daripada Bob.		
+13130	4449937	Lari Bill lebih cepat daripada lari Bob.		
+13142	4405164	Apa kau memiliki sebuah rencana?		
+13142	4405165	Apakah ia memiliki sebuah piano?		
+13181	3992415	Hujankah?		
+13181	3992416	Apa sedang hujan?		OK
+13181	3992417	Hujan?		
+13226	1061743	Kau berada di jalanku.		
+13226	1065710	Anda berada dijalan saya.		
+13226	4325186	Kau menghalangi jalanku!		
+13226	4731752	Kau menghalangi.		
+13228	3807593	Terkadang dia bisa menjadi orang aneh.		
+13228	4230568	Dia kadang kadang aneh		
+13259	7062082	Ayah temanku adalah seorang novelis terkenal.		
+13259	7842094	Aku punya teman yang ayahnya novelis terkenal.		
+13360	4413180	Mau istirahat?		
+13360	4413181	Mau istirahat sebentar?		
+13428	777197	Jika Anda mendaftar di Facebook, informasi pendaftaran akan dikirim ke agen intelejen.		
+13428	1121095	Bila anda mendaftar di Facebook, data pribadi anda akan dikirim ke agen intelejen.		
+13562	1106225	Stasiun kereta ada di mana?		OK
+13562	4453066	Di mana tempat pemberhentian busnya?		
+13562	4453069	Di mana halte busnya?		
+13562	4453072	Di mana terminal busnya?		
+13562	4453074	Di mana saya bisa menaiki sebuah bus?		
+13562	4607243	Ada di mana stasiun kereta apinya?		
+13562	4607245	Ada di mana stasiunnya?		
+13562	4610012	Stasiun kereta apinya di mana?		
+13562	4610017	Stasiunnya di mana?		
+13578	1560453	Saya tidak bisa bahasa Jerman.		
+13578	5268815	Aku tidak bisa berbahasa Jerman.		
+13689	4390667	Pernahkah kau pergi ke luar negeri?		
+13689	5250803	Kamu pernah ke luar negeri?		
+13689	5250805	Kamu pernah ke negara lain?		
+13710	3938804	Siapa nama teman Anda?		
+13710	4287328	Nama temanmu siapa?		
+13749	4410565	Aku suka pergi ke bioskop.		
+13749	7021965	Aku suka film.		
+13871	2764173	Aku ingin mati!		
+13871	5029702	Aku harap aku mati.		
+13871	5029718	Aku ingin cepat mati.		
+13871	5029722	Aku sudah tidak sabar untuk mati.		less than natural
+14002	4121129	Sepertinya dia kepalanya sakit.		
+14002	4121130	Sepertinya dia sakit kepala.		
+14217	366432	Dia pasti berhasil.		OK
+14217	1505010	Saya yakin kamu akan berhasil.		
+14591	5268273	Bisakah saudaramu mengendarai mobil?		
+14591	5268274	Lai bisa Uda wak baok oto?		
+14914	3872002	Bagaimana keadaan Mary?		
+14914	5085713	Apa Mary baik-baik saja?		
+14914	5085715	Bagaimana kabarmu, Mary?		
+15159	4454906	Tom pandai dalam hal memasak.		
+15159	4454907	Tom adalah seorang yang pandai memasak.		
+15159	4454908	Tom pandai memasak.		
+15235	5029818	Hari ini saya akan pergi mengunjungi museum.		
+15235	5029829	Aku akan mengunjungi sebuah museum hari ini.		
+15489	2786083	Sebaiknya kamu mendapat pemeriksaan dokter.		
+15489	4331503	Sebaiknya kau berkonsultasi dengan dokter.		
+15489	4413188	Sebaiknya kau pergi ke dokter.		
+15489	4413190	Sebaiknya kau mendapat pemeriksaan dari dokter.		
+15489	4413194	Kau harus berkonsultasi dengan doktermu.		
+15813	4254788	Aku mendengar seseorang bersiul.		
+15813	4271876	Aku mendengar suara siulan seseorang.		
+16012	3046394	Mereka membutuhkannya		
+16012	3046395	Anda membutuhkannya.		OK
+16473	4609920	Kami memanggilnya Mike.		
+16473	4609999	Kami memanggil dia Mike.		
+17029	4447846	Dia sangat menguasai bidang linguistik.		
+17029	4447847	Dia memiliki pengetahuan yang luas tentang bidang linguistik.		
+17493	2475478	Saya tidak bisa bicara hal kebalikannya.		
+17493	2475480	Saya tidak boleh bicara hal kebalikannya.		
+17953	4626354	Apa yang sedang Tom makan?		
+17953	5999600	Apa yang makan Kan?		
+18007	3937253	Bagaimana perasaanmu, Tom?		
+18007	4790503	Apa kabar, Tom?		
+18049	3757308	Mengapa kamu pergi keluar?		
+18049	4453175	Kenapa kau berhenti?		
+18049	4453176	Kenapa kau menyerah?		
+18076	4691909	Mike tersenyum.		
+18076	4691910	Mike tertawa.		
+18091	6682327	Aku suka cokelat.		OK
+18091	6851182	Saya suka coklat.		
+18123	3654666	Tom adalah mahasiswa.		
+18123	4454956	Tom adalah seorang siswa SMA.		
+18123	4454958	Tom adalah seorang mahasiswa.		
+18164	4626328	Tracy kehilangan kacamatanya.		
+18164	4626331	Tracy menghilangkan kacamatanya.		
+18432	4235590	Tolong tunjukkan SIM Anda.		
+18432	4410599	Tolong perlihatkan SIM Anda.		
+18432	4410601	Boleh saya melihat SIM Anda?		
+18624	4733154	Keretanya datang tepat waktu.		
+18624	4733156	Keretanya tiba tepat waktu.		
+18624	4733158	Kereta itu tiba sesuai jadwal.		
+19185	3897742	Bolehkah saya mencoba mengenakan ini?		
+19185	4157462	Bisakah aku mencoba memakainya?		
+19374	5139594	Aku ketinggalan keretaku.		
+19374	5139595	Aku ketinggalan keretanya.		
+19943	331369	Keluargaku keluarga besar.		OK
+19943	788237	Keluargaku adalah keluarga besar.		
+19943	4695237	Keluargaku adalah keluarga yang besar.		
+20223	4449873	Brian memegang tangan Kate.		
+20223	4449876	Briang menggenggam erat tangan Kate.		
+21320	3898493	Kamu tidak akan memerlukan itu.		
+21320	5199948	Kau tidak memerlukannya.		
+21320	5199983	Kau tidak memerlukan itu.		
+21320	5199986	Kau tidak memerlukan ini.		
+23254	7026210	Apa itu kebahagiaan?		
+23254	7026211	Kebahagiaan itu apa?		
+25732	3992369	Saya pasti sudah membuat kesalahan.		
+25732	4390170	Aku pasti sudah membuat sebuah kesalahan.		
+26840	4733185	Sampai hari ini cuacanya selalu dalam keadaan baik.		
+26840	4733186	Sampai hari ini cuacanya selalu cerah.		
+27777	1046630	Dia menangis sepanjang malam.		
+27777	4407504	Aku menangis semalam suntuk.		
+27777	4410616	Hujannya bertahan selama semalam penuh.		
+28026	4793700	Ibuku gila.		
+28026	4793705	Ibu saya gila.		
+28371	5141739	Kalau kamu melihat liriknya, kamu akan tahu kalau itu tidak berarti banyak.		
+28371	5141740	Kalau kau melihat lirik lagunya, kau akan tahu kalau lirik itu tidak begitu berarti.		
+28702	4549948	Tim mana yang kamu favoritkan?		
+28702	4549953	Anda penggemar dari tim mana?		
+28705	2764728	Bangunkan aku jam delapan.		
+28705	2767357	Bangunkan saya pada pukul delapan		
+28969	1062544	Bagaimana kabar orang tuamu?		
+28969	3810299	Bagaimana kabar keluargamu?		
+28990	4449241	Terima kasih telah membalasnya dengan cepat.		
+28990	4449243	Terima kasih telah menjawabnya dengan cepat.		
+29304	4177411	Dia mampu menguasai situasi yang ada.		
+29304	4314755	Dia mampu memahami situasi yang ada.		
+29698	4272677	Kami telah mencoba yang terbaik.		
+29698	5212242	Kami melakukan yang terbaik.		
+29698	5212251	Kami telah melakukan yang terbaik yang kami bisa.		
+29788	4445848	Perkataannya benar-benar menyakitkan.		
+29788	4445851	Aku terluka oleh perkataannya.		
+29837	3971371	Hari ini Anda bisa makan sebanyak yang Anda inginkan.		
+29837	5865080	Hari ini kamu boleh makan sepuasnya.		
+30110	4607133	Siapa yang berlari lebih cepat, Ken atau Tony?		
+30110	4610040	Antara Ken dan Tom, siapa yang berlari dengan cepat?		
+30316	4413178	Aku ingin menyanyikan sebuah lagu.		
+30316	4413179	Aku ingin menyanyikan lagu itu.		
+30785	940437	Dia sering tampil di TV.		
+30785	4329420	Dia sering muncul di televisi.		
+31106	4345461	Jangan mati!		
+31106	7848389	Tolong jangan mati!		
+31106	7848405	Aku mohon, jangan mati!		
+31116	1065630	Apakah bangku ini kosong?		
+31116	1372407	Apakah kursi itu kosong?		
+31686	2761042	Saya hidup di Indonesia.		
+31686	2767483	Saya tinggal di Indonesia.		OK
+31957	5832008	Kami tidak pernah lupa.		
+31957	5832023	Aku tidak akan pernah lupa.		
+32067	4733880	Aku punya saudara kembar.		
+32067	4733889	Aku punya saudara kembar kakak laki-laki.		
+32067	4733893	Aku punya saudara kembar adik laki-laki.		
+33732	4761966	Aku tidak menyangka akan bertemu denganmu di sini.		
+33732	5129416	Tak pernah terpikirkan aku akan bertemu denganmu di tempat seperti ini, bahkan di dalam mimpi sekalipun.		
+33897	1324917	Hanya ibuku yang mengerti aku.		OK
+33897	4706179	Hanya ibuku yang benar-benar mengerti aku.		
+33976	4734170	Jangan ragu untuk menanyakan pertanyaan jika tidak mengerti.		
+33976	4734172	Ketika tidak mengerti, jangan ragu untuk bertanya.		
+34129	3864817	Aku ingin minuman dingin.		
+34129	4405142	Aku ingin minum sesuatu yang dingin.		
+34189	5481964	Apakah kamu punya sepeda?		
+34189	5481965	Apakah Anda punya sepeda?		
+34267	5264612	Aku dan temanku akan pergi ke Jepang pada bulan Agustus.		
+34267	5264615	Awak jo kawan wak ka pai ka Jopang bulan Agustus.		
+35231	3878473	Aku hanya ingin bilang aku cinta padamu		
+35231	3878480	Aku hanya ingin berkata bahwa aku cinta padamu.		
+35254	3864878	Ini sudah jam tujuh.		
+35254	3864879	Sudah jam tujuh.		
+35321	4629572	Tom dan Frank adalah kawan baik.		
+35321	4629574	Tom dan Frank adalah teman yang baik.		
+35368	4924436	Bolehkah aku menciummu?		
+35368	4924439	Boleh aku menciummu?		
+36162	1051113	Apakah jawaban saya tepat?		
+36162	5559505	Apakah jawaban saya benar?		
+36284	4222599	Jangan berharap terlalu banyak.		
+36284	4734013	Jangan terlalu berharap padanya.		
+36394	4945987	Kami menghadapi musim dingin yang keras.		
+36394	4945990	Kami mengalami musim dingin yang sangat sulit.		
+36430	2779532	Apa warna ikan ini?		
+36430	4556302	Ikan ini warnanya apa?		
+37069	863499	Tidak ada mawar yang tidak berduri.		
+37069	3891397	Kamu tidak bisa membuat dadar tanpa memecah telur.		
+37093	4059211	Aku yang pertama.		
+37093	4897803	Saya mulai.		
+37164	4897822	Cium saya.		
+37164	4897823	Cium aku.		
+37620	4755842	Permisi. Metro ada di mana ya?		
+37620	4755843	Permisi. Stasiun kereta bawah tanah ada di mana ya?		
+37946	3864874	Ayo coba sekali lagi.		
+37946	4715575	Mari kita melakukannya lagi.		
+37946	4715586	Mari kita lakukan lain kali.		
+37946	4715588	Mari kita lakukan lagi.		
+37946	4715590	Mari kita melakukannya sekali lagi.		
+39399	4762029	Apa kau tidak bertugas malam ini?		
+39399	7021331	Apa kalian ada waktu kosong siang ini?		
+39401	5087873	Apa kau punya Facebook?		
+39401	5087879	Punya Facebook?		
+39401	5087881	Apa kamu punya akun Facebook?		
+39401	5087885	Bisakah aku menemukanmu di Facebook?		less than natural
+39406	4726761	Apa kau nabatiwan?		
+39406	4726762	Apa kau seorang nabatiwan?		
+39408	4691912	Tanya Alex.		
+39408	4691920	Cobalah bertanya pada Alex.		
+39409	5885777	Bertanyalah pada Tom.		
+39409	5885778	Tanyalah Tom.		
+39459	5881960	Apa makanan kesukaanmu?		
+39459	7153028	Apa makanan favoritmu?		
+39460	4259697	Kamu tinggal bersama siapa?		
+39460	4447836	Dengan siapa kamu tinggal?		
+39472	2475493	Punya kalian lebih buruk.		
+39472	2475494	Punya kalian lebih jelek.		
+40140	4454890	Kenapa kau membutuhkannya?		
+40140	4454893	Kenapa kau membutuhkan ini?		
+40204	3213142	Saya tidak takut hantu.		
+40204	4168115	Aku tidak takut dengan hantu.		
+40255	1065701	Hanya sepuluh menitan berjalan kaki.		
+40255	5885790	Dari sini hanya 10 menit dengan berjalan kaki.		
+40550	3507333	Apa yang ingin kamu lakukan hari ini?		
+40550	6997872	Apa yang kita akan lakukan hari ini?		
+40589	4454977	Tom berbicara lebih lambat ketimbang Bill.		
+40589	4454979	Tom berbicara lebih lambat daripada Bill.		
+40758	4445753	Aku mendaki bukit dengan berjalan kaki.		
+40758	4445758	Aku menapaki bukit.		
+40881	4917582	Surat itu akan tiba besok.		
+40881	4917583	Surat itu akan sampai besok.		
+40939	1033963	Sayang sekali dia tidak bisa datang.		
+40939	1046598	Sayang sekali kamu tidak bisa datang.		
+40939	4346885	Sayang sekali Anda tidak bisa datang.		
+40955	4144754	Sayang sekali kau tidak bisa bergabung dengan kami.		
+40955	4263304	Sangat disayangkan Anda tidak dapat bergabung dengan kami.		
+41464	4413191	Apa kau sudah pergi ke dokter?		
+41464	4413192	Apa kau sudah mendapat pemeriksaan dari dokter?		
+41606	331316	Mary belum mulai.		OK
+41606	4695236	Mary belum berangkat.		
+42433	1065675	Anda berada dijalan yang benar.		
+42433	4332898	Apa yang kamu lakukan tidak salah.		
+42820	5253099	Tom bermain lempar-lemparan dengan anak laki-lakinya.		
+42820	5253101	Tom bermain dengan anak laki-lakinya.		
+43280	3864865	Siapa yang berlari lebih cepat, Yumi atau Keiko?		OK
+43280	4449383	Antara Yumi dan Keiko, siapa yang larinya cepat?		
+43913	4407585	Belajar bahasa Inggris adalah kerja keras.		
+43913	4407588	Belajar bahasa Inggris membutuhkan kerja keras.		
+44509	4413174	Aku berbalapan lari dengannya.		
+44509	4413175	Aku balapan lari dengannya.		
+44790	4549875	Tom pulang ke rumah lebih awal kemarin.		
+44790	4549880	Tom pulang lebih awal kemarin.		
+44856	4607141	Apa yang kau lakukan di akhir pekan?		
+44856	4607214	Apa saja yang sudah kamu lakukan minggu ini?		
+44876	751287	Apa yang dia katakan di dalam suratnya?		
+44876	4076525	Apa yang tertulis di suratnya?		
+44950	4445977	Jam berapa saat ini di London?		
+44950	4445983	Jam berapa sekarang di London?		
+44953	4549922	Kereta apa yang akan kamu naiki?		
+44953	4549930	Kereta mana yang akan Anda naiki?		
+45000	4410657	Aku harap hujannya akan berhenti.		
+45000	4410661	Aku harap hujannya berhenti.		
+45206	4318544	Bunga mana yang paling Anda sukai?		
+45206	4405135	Bunga apa yang paling kamu sukai?		
+45259	4390677	Jam berapa pertunjukkannya akan dimulai?		
+45259	4731686	Kapan pertunjukannya mulai?		
+45259	4731701	Kapan pemutaran filmnya dimulai?		
+45380	4413155	Mau pergi makan bersamaku?		
+45380	4413156	Maukah Anda pergi makan bersama saya?		
+45868	3936510	Kamu harus makan sesuatu.		
+45868	4691967	Makanlah sesuatu.		
+45993	3888780	Hampir setiap waktu saya makan sarapan di sana.		
+45993	5224396	Aku biasa makan siang di sana.		
+46766	7062022	Novel ini membosankan.		
+46766	7842103	Novel ini membuatku bosan.		
+46867	3654730	Pulpenku tidak sebagus milikmu.		
+46867	4332899	Pulpenmu lebih baik daripada milikku.		
+46902	4445819	Aku tidak hadir dalam pesta itu.		
+46902	4445821	Aku tidak menghadiri pesta itu.		
+47633	366436	Boleh tolong buka pintunya?		
+47633	1216321	Akankah Anda buka pintunya?		
+48097	4410605	Seorang pengemudi harus mengenakan sabuk pengaman.		
+48097	4410607	Orang yang mengemudikan mobil harus mengenakan sabuk pengaman.		
+48366	7033552	Dia belum terbiasa dengan kehidupan di kota.		
+48366	7848338	Dia masih belum terbiasa dengan kehidupan kota.		
+48547	3369246	Pestanya menyenangkan, bukan?		
+48547	4398793	Bagaimana menurutmu pestanya?		
+48547	4453112	Bagaimana menurut Anda pestanya?		
+48547	4453118	Bagaimana pestanya?		
+48801	4454916	Tom memiliki ketertarikan pada pendakian gunung.		
+48801	4454922	Tom tertarik pada pendakian gunung.		
+49058	5253105	Ia memberitahunya untuk belajar lebih keras.		
+49058	5253106	Ia memberitahunya untuk bekerja lebih keras.		
+49404	4405216	Ambil barangmu!		
+49404	5241194	Ambil perlengkapanmu.		
+49404	5241195	Ambil barang-barangmu.		
+49879	4413218	Bisakah kau mengirimiku sebuah brosur?		
+49879	4413219	Bisakah Anda mengirimkan buku panduannya?		
+50068	1019925	Kamu harus melakukannya, suka tidak suka.		
+50068	2475531	Mau kamu suka atau tidak, kamu harus tetap melakukannya.		
+50136	1505048	Tom tidak tahu banyak tentang Indonesia.		
+50136	3363180	Tom tidak mengetahui banyak hal tentang Indonesia.		
+50323	4407580	Saya bisa berbicara bahasa Inggris sedikit.		
+50323	5387471	Saya kurang mahir berbicara dalam bahasa inggris.		
+50561	3864847	Di mana bank terdekat?		
+50561	4410772	Di mana bank yang paling dekat dari sini?		
+50561	4410777	Bank yang terdekat ada di mana?		
+50576	4607134	Tom dan Sue sudah saling mengenal sejak 1985.		
+50576	4607206	Tom dan Sue berkenalan sejak tahun 1985.		
+50659	397173	Apa kamu cukup tidur?		
+50659	4390121	Apakah kamu tidur nyenyak?		
+50718	5268263	Dia berjanji, tak akan memberi tahu siapa pun.		
+50718	5268264	Inyo lah janji indak ka mangecekannyo ka urang lain.		
+51555	4454845	Bisakah kau memperbaikinya?		
+51555	4454846	Tolong betulkan ini.		
+51555	4454848	Tolong perbaiki ini.		
+51555	4454849	Tolong betulkan itu.		
+51595	3938686	Apakah kamu di sana?		
+51595	3938687	Apakah kamu di situ?		
+52985	5147032	Aku mau pergi ke tengah kota.		
+52985	5147034	Aku mau pergi ke pusat kota.		
+53809	4669361	Lilinnya padam dengan sendirinya.		
+53809	4669373	Api lilinnya mati sendiri.		casual
+53809	4669374	Lilinnya mati sendiri.		
+53933	7248486	Kamu tidak perlu menjawab pertanyaan ini.		
+53933	7837925	Kamu tidak perlu menjawab pertanyaan-pertanyaan itu.		
+53940	5230975	Aku sangat suka rambutmu.		
+53940	5230976	Aku suka rambutmu.		
+54256	4579827	Sudahkah kau selesai membersihkan kamarmu?		
+54256	4579828	Apa kau sudah selesai membersihkan kamarmu?		
+55093	5141735	Tidak ada yang ingin kukatakan padamu.		
+55093	5141736	Tidak ada yang ingin kuberitahukan padamu.		
+55462	4098143	Aku tidak bisa pergi sebelum dia datang.		
+55462	4447893	Sebelum dia datang, aku tidak bisa pergi.		
+55648	4726774	Apa kau ingin aku menunggu sampai kau datang?		
+55648	4726776	Haruskah aku menunggu sampai kau datang menjemputku?		
+56082	751364	Kamu tidak harus pergi kecuali kalau kamu memang mau.		
+56082	1574968	Kalau tidak mau pergi, kamu tak usah pergi		
+56366	4407620	Di mana kamu mencobanya?		
+56366	4407621	Di mana kamu mencicipinya?		
+58580	3804883	Kamu boleh pilih buku mana saja yang kamu suka.		OK
+58580	4449809	Kau boleh memilih buku manapun yang kau suka.		
+61532	4453144	Bagaimana cuacanya di New York?		
+61532	4453146	Cuaca di New York bagaimana?		
+63518	7033546	Membayar pajak adalah awal dari kehidupan yang sebenarnya.		
+63518	7033549	Hidup dimulai ketika kau membayar pajak.		
+63518	7848370	Hidup barulah dimulai setelah membayar pajak.		
+63676	4607089	Lari Tom tidak secepat Bill.		
+63676	4607180	Tom tidak berlari secepat Bill.		
+63799	4607099	Kamu dari mana, Karen?		
+63799	4607182	Karen, kamu asalnya dari mana?		
+63992	4454939	Tom lebih tinggi daripada aku.		
+63992	4454940	Tom lebih besar ketimbang aku.		
+63992	4454941	Tom lebih tua ketimbang aku.		
+63992	4454950	Tom lebih tinggi ketimbang aku.		
+63992	4454951	Tom lebih tua daripada aku.		
+63992	4556329	Tom lebih tinggi dari saya.		
+64641	4549847	Tinggi Tom sama dengan Jack.		
+64641	4549879	Tinggi Tom kurang lebih sama dengan Jack.		
+65087	5243317	Aku sudah tidak tahan lagi dengan cuaca panas ini.		
+65087	5243318	Aku tidak tahan dengan cuaca panas ini.		
+65490	5241196	Tom terlihat sedikit kebingungan.		
+65490	5241200	Tom sepertinya agak kebingungan.		
+65549	4454931	Tom tertarik pada matematika.		
+65549	4454932	Tom memiliki ketertarikan pada matematika.		
+65598	4609953	Tom sudah ada di sini, tapi Bill masih belum datang.		
+65598	4609956	Tom sudah berada di sini, tetapi Bill masih belum.		
+65983	4793915	Tom berbicara sangat cepat.		
+65983	4977094	Tom berbicara dengan sangat cepat.		
+65983	5079085	Tom ngomongnya cepat yah.		
+67672	4515409	Aku benar-benar percaya pada keberadaan hantu.		
+67672	4515421	Aku percaya akan adanya hantu.		
+67672	4515422	Aku pikir hantu itu ada.		
+67796	1802023	Apa pekerjaan ayahmu?		
+67796	1802024	Apa yang dilakukan ayahmu?		
+68274	5239371	Apa kamu sudah mulai belajar bahasa Prancis?		
+68274	5239372	Apa kau sudah mulai mempelajari bahasa Prancis?		
+68365	4413208	Masih belum ada kabar darinya.		
+68365	4413209	Aku masih belum menerima kabar darinya.		
+68411	1022432	Namanya Lucifera.		OK
+68411	1065536	Dia bernama Lucifera.		
+69318	5212176	Dia menganggap kalau dirinya berhasil berkat keberuntungannya.		
+69318	5212207	Dia menganggap kalau keberhasilannya adalah karena keberuntungan.		
+69446	2767451	Kamu adalah seorang penjahat.		
+69446	7153041	Kamu adalah pelakunya.		
+69446	7839412	Kau penjahat.		
+70063	4449888	Bill tidak pernah adu mulut dengan orang lain.		
+70063	4449896	Bill tidak pernah bertengkar dengan orang lain.		
+71037	4445702	Kelihatannya itu murah.		
+71037	4445706	Sepertinya itu murah.		
+71511	5229210	Adikku suka musik.		
+71511	5229214	Kakakku suka musik.		
+72394	1509250	Ken dan saudara laki-lakinya hampir serupa.		
+72394	1804228	Ken dan adik laki-lakinya sangat mirip.		
+73077	3885838	Kami bisa menemukan teman-teman kami kemanapun kami pergi.		
+73077	4793925	Kita bisa menemukan teman kemanapun kita pergi.		
+73244	4607101	Kami memilih John untuk menjadi kapten.		
+73244	4607183	Kami memilih John sebagai kapten.		
+73292	5209833	Tom berkata kalau dia ingin menyendiri.		
+73292	5209836	Tam bilang dia ingin melakukan kegiatan kelompok.		
+73292	5209839	Tom bilang dia ingin ditinggal sendiri.		
+74966	4731746	Apa air ini baik untuk diminum?		
+74966	4731748	Apa air ini bisa diminum?		
+75214	7846770	Kita dapat banyak hujan musim panas ini.		
+75214	7846771	Musim panas tahun ini banyak turun hujan.		
+76080	4945981	John dulu menikah dengan Jane.		
+76080	4945982	John dan Jane dulunya adalah pasangan suami istri.		
+76080	4945985	John dulunya adalah suami Jane.		
+76387	4733201	Kami sedang membantu Tom.		
+76387	4733202	Kami membantu Tom.		
+76387	4733203	Kami selalu membantu Tom.		
+76618	5196249	Tom berbohong padamu.		
+76618	5196251	Tom sudah berbohong padamu.		
+78029	1032849	Busnya terlambat karena lalu lintas yang macet.		
+78029	1034213	Busnya terlambat karena kemacetan lalu lintas.		
+78727	5241188	Aku minta maaf sudah mengecewakanmu.		
+78727	5241190	Maaf sudah mengecewakanmu.		
+80244	5196280	Dia cantik dari jauh.		
+80244	5196281	Dari jauh dia cantik.		
+80244	5196284	Dia cantik kalau dilihat dari jauh.		
+80244	5196286	Dia cantik kalau kamu melihatnya dari jauh.		
+81518	1032074	Apa yang akan kamu berikan pada Mike di hari ulang tahunnya?		
+81518	4607188	Apa yang kamu hadiahkan di hari ulang tahun Mike?		
+81891	331575	Kalau naik pesawat lebih mahal lho!		
+81891	4100948	Kalau naik pesawat bakalan mahal tau.		
+82032	4607087	Siapa yang lebih tinggi, kau atau Ken?		
+82032	4607175	Antara kau dan Ken, siapa yang badannya lebih tinggi?		
+82078	5230960	Anda mau mencobanya?		
+82078	5230962	Anda ingin mencoba?		
+82078	5230983	Mau coba?		
+82081	4788288	Aku sudah tidak lagi mempercayai dia.		
+82081	4788294	Aku sudah tidak percaya padanya.		
+82726	4346750	Aku ingin menunjukkannya padamu.		
+82726	4346844	Kamu harusnya melihatnya.		
+83392	4410668	Aku akan tinggal jika hujan.		
+83392	4410670	Jika hujan, aku akan tinggal di rumah.		
+83573	1104720	Dia sedang berusaha untuk berhenti merokok.		
+83573	1503815	Dia mencoba berhenti merokok.		
+83574	4113340	Aku tidak berniat mempermalukanmu.		
+83574	4113342	Aku tidak berniat menyusahkanmu.		
+83757	7546036	Apakah Paris jauh?		
+83757	7546038	Jauhkah Paris?		
+84215	1020443	Sepeda saya telah dicuri semalam.		
+84215	1216293	Kemarin, sepedaku dicuri.		
+84237	4726766	Di Jepang, sekarang pukul tiga pagi.		
+84237	4726770	Di Jepang, sekarang 3:00 pagi.		
+84277	4272691	Seseorang harus melakukan yang terbaik dalam hal apapun.		
+84277	4398812	Kita harus selalu melakukan yang terbaik.		
+84342	2764198	Dia sangat mudah marah.		
+84342	5029729	Dia mudah marah.		
+84342	5029730	Orang itu mudah marah.		
+84342	7883145	Dia mudah sekali marah.		
+84777	3757298	Di mana mereka?		
+84777	3757299	Di manakah mereka?		
+84970	4445874	Jam saya akurat.		
+84970	4445876	Jamku sangat akurat.		
+85667	5212258	Kamu tidak melihat apa-apa?		
+85667	5212260	Kamu melihat sesuatu?		
+89882	4915442	Sulit sekali mencari pekerjaan.		
+89882	4977089	Mencari pekerjaan itu susah.		
+90632	5127475	Kamu punya kantung mata.		
+90632	5127479	Mata kamu ada kantung matanya tuh.		
+91254	4314049	Enam derajat dibawah nol.		
+91254	5881965	Suhunya minus 6 derajat.		
+91254	5882019	Suhunya 6 derajat di bawah titik beku.		
+92396	3928725	Aku baru saja mulai.		
+92396	3959493	Aku baru saja memulainya.		
+92560	7062000	Aku suka biru.		
+92560	7846500	Saya suka warna biru.		
+93074	5894625	Memangnya nggak panas?		
+93074	5894626	Memangnya kamu nggak kepanasan?		
+93074	5894629	Memangnya tidak panas?		
+93074	5894630	Memangnya kau tidak kepanasan?		
+94856	3046356	Saya menerima tawaran Anda.		
+94856	3791623	Saya menyetujui usulnya.		
+95179	2762398	Jadi, apa yang Anda sarankan?		
+95179	5029756	Jadi, apa saran Anda?		
+95179	5029764	Jadi kau menyarankan apa?		
+95179	5029767	Jadi apa yang kau sarankan?		
+95218	5177569	Mereka ini adalah anak-anakku.		
+95218	5177571	Mereka ini adalah anak-anak laki-lakiku.		
+95682	5132118	Dia masih berpikir kita adalah temannya.		
+95682	5132123	Dia terus berpikir bahwa kita adalah temannya.		
+95682	5132125	Dia masih menganggap kita teman.		
+99912	3882924	Mereka pulang lebih awal.		
+99912	3882926	Mereka pergi lebih awal.		
+100807	4731723	Aku berpikir kalau mungkin kau bisa membantuku.		
+100807	4731728	Aku kira kau bisa membantuku.		
+101408	4552711	Apa yang akan kita lakukan minggu depan di waktu seperti ini?		
+101408	4552712	Minggu depan di waktu seperti ini, kita ngapain?		
+104496	4715624	Mari kita melakukannya dengan tidak tergesa-gesa dan sesuaikan dengan kemampuan kita.		
+104496	4715627	Mari kita melakukannya dengan santai dan tidak tergesa-gesa.		
+106967	1505005	Saya lebih suka ikan dibandingkan daging.		
+106967	4059218	Aku lebih suka ikan ketimbang daging.		
+110462	5087891	Di sini terlalu berisik.		
+110462	5087893	Di sini sangat berisik.		
+110717	7153018	Tom membuatku kecewa.		
+110717	7839419	Tom mengecewakanku.		
+110717	7839420	Tom mengkhianati kepercayaanku.		
+110953	4245812	Tom adalah orang Inggris.		
+110953	5137159	Tom orang Inggris.		
+111186	3941928	Tom lanjut berbicara.		
+111186	4217215	Tom terus berbicara.		
+111789	4245619	Dia adalah keturunan orang Rusia.		
+111789	4788303	Dia orang Rusia.		
+113399	4410663	Mari kita menunggu hingga hujannya berhenti.		
+113399	4410665	Mari kita menunggu hujannya berhenti.		
+113426	7061964	Sepedaku dicuri.		
+113426	7846506	Seseorang mencuri sepedaku.		
+113986	7429303	Apa masih ada kursi kosong?		
+113986	7836356	Apa masih ada beberapa kursi kosong?		
+113986	7836357	Apa masih ada kursi yang tersedia?		
+114379	4449420	Aku mengharapkanmu semalam.		
+114379	4449422	Saya mengharapkan kedatangan Anda semalam.		
+114863	4794042	Ketika ayahku mendapatiku pergi keluar dengan Nimrod Nick, dia menjadi sangat marah.		
+114863	4794043	Ayahku sangat marah mengetahui aku pergi keluar bersama Nimrod Nick.		
+115906	7033551	Tom tidak terbiasa dengan kehidupan di kota.		
+115906	7848340	Tom tidak terbiasa hidup di kota.		
+115989	7464495	Tom tidak percaya teori evolusi.		
+115989	7836354	Tom tidak percaya evolusi.		
+115999	4267246	Jika kamu mendengarkan penjelasan pak guru dengan lebih baik lagi, kemungkinan kamu akan bisa memahaminya.		
+115999	4515252	Menurutku jika kamu mendengarkan apa yang dikatakan gurumu dengan seksama, kamu akan bisa memahaminya.		
+116459	1804184	Dia membutuhkan waktu 30 hari untuk mengarungi Samudera Pasifik.		
+116459	1804185	Dia mengarungi Samudera Pasifik dalam waktu 30 hari.		
+116753	5175003	Aku perlu tahu secara pasti.		
+116753	5175019	Aku harus tahu dengan pasti.		
+116939	331379	Rumahku menghadap laut.		OK;casual
+116939	1019637	Rumahku menghadap ke laut.		
+117858	3939332	Aku masih belum yakin.		
+117858	4556326	Saya belum yakin.		
+117915	4381837	Ke mana Anda akan pergi liburan?		
+117915	4622900	Anda akan pergi ke mana di hari libur?		
+119409	3716062	Aku harap aku bisa melakukannya.		
+119409	5032845	Aku harap aku bisa melakukan ini.		
+119461	3757293	Apa kamu merasa bersalah?		
+119461	3757294	Apa Anda merasa bersalah?		
+120718	1019370	Dia buta karena memiliki satu mata.		
+120718	1019371	Sebelah matanya buta.		
+120749	3963680	Harga tiket masuk ke museum tiga puluh dollar.		
+120749	3963681	Tiket masuk ke museum harganya tiga puluh dollar.		
+121115	5026541	Kita harus tetap bekerja.		
+121115	5026543	Kita harus terus bekerja.		
+121997	7153010	Apa yang kamu lakukan di tempat segelap itu?		
+121997	7842027	Sedang apa kamu di tempat gelap seperti itu?		
+122147	1505038	Apakah kamu bisa berbicara dalam bahasa Indonesia?		
+122147	1505042	Apakah Anda bisa berbicara bahasa Indonesia?		
+122147	3363176	Dapatkah anda berbicara bahasa Indonesia?		
+122845	4378745	Dingin sekali ya malam ini.		
+122845	4739299	Sore ini sangat dingin.		
+123443	367218	Saya mengecewakan karena dia (laki-laki) tidak hadir		
+123443	7153019	Aku kecewa karena dia tidak di sini.		
+123678	4609934	Kami mengangkat James sebagai ketua.		
+123678	4609940	Kami memilih James sebagai pembicaranya.		
+123696	4626344	Kami mengangkat Jack sebagai ketua.		
+123696	4626347	Kami memilih Jack sebagai pembicara.		
+123738	4453043	Aku sangat ingin melihat Paris.		
+123738	4453046	Aku sudah tidak sabar ingin pergi ke Paris.		
+123744	4346892	Aku senang kamu menyukainya.		
+123744	4381887	Saya senang Anda menikmatinya.		
+123761	4453158	Nancy terlihat seperti adikku.		
+123761	4453159	Nancy mirip dengan adikku.		
+123791	5265493	Rumahku di dekat sini.		
+123791	5265494	Apartemen saya ada di dekat sini.		
+123817	4582706	Aku membayar $200 untuk pajak.		
+123817	4582707	Aku membayar dua ratus dolar untuk pajak.		
+123996	4607129	Pelayan, tolong bawakan aku air.		
+123996	4610043	Pelayan, boleh saya minta air?		
+124027	4410718	Aku tidak bisa menaikkan lengan kananku.		
+124027	4410719	Aku tidak bisa mengangkat lengan kananku.		
+124308	1257110	Ruangan ini ada AC nya.		
+124308	1257112	Ada AC di ruangan ini.		
+124950	5127494	Ini semua adalah salahku.		
+124950	5127495	Ini semua salahku.		
+124950	5127497	Semuanya adalah tanggung jawab saya.		
+124950	5127498	Seluruhnya adalah kesalahanku.		
+127571	2181046	Dia telah mengijinkannya untuk bepergian sendiri.		
+127571	4413149	Ia membolehkannya pergi sendirian.		
+127571	4413150	Ia mengizinkannya pergi keluar sendirian.		
+130141	7546975	Tahukah kamu milik siapa ini?		
+130141	7546976	Apakah kamu tahu ini milik siapa?		
+131053	4398661	Pria itu sedang makan kacang.		
+131053	4445948	Pria itu makan kacang.		
+131154	949471	Ini alamat e-mail saya.		
+131154	5018071	Ini alamat e-mailku.		
+131996	7838449	Orang tuaku memberitahuku bahwa kita harus menghormati orang yang lanjut usia.		
+131996	7838450	Orang tuaku menyuruhku untuk menghormati orang yang lanjut usia.		
+132275	7033555	Aku lelah dengan kehidupanku yang monoton.		
+132275	7848335	Aku bosan dengan keseharian yang monoton.		
+132275	7848336	Aku lelah dengan hidup yang monoton ini.		
+133243	4447848	Di antara teman-teman Tom, ayahnya ada yang bekerja sebagai seorang astronot.		
+133243	4447850	Tom punya teman yang ayahnya seorang astronot.		
+134165	4261566	Dikatakan bahwa bangsa Viking lebih dulu menemukan benua Amerika sebelum Columbus.		
+134165	4449999	Dikatakan bahwa bangsa Viking mendahului Columbus dalam menemukan benua Amerika.		
+135975	5198228	Dia sering absen dari sekolah.		
+135975	5198229	Dia sering tidak datang ke sekolah.		
+136234	4413140	Hujannya tidak berhenti hingga seharian penuh.		
+136234	4413141	Hujannya tidak berhenti, dan terus berlanjut hingga seharian penuh.		
+136745	397170	Kepala saya masih merasa pusing.		
+136745	3508141	Kepalaku masih terasa pusing.		
+137688	4447832	Dia adalah kepala dari departemen penjualan.		
+137688	4447833	Dia adalah manajer dari departemen pemasaran.		
+138184	4194422	Dia pergi memancing sebagai ganti bermain tenis.		
+138184	4194425	Dia pergi memancing, bukannya bermain tenis.		
+138316	638778	Sepertinya dia yakin bahwa apa yang dia katakan adalah benar.		OK
+138316	4708574	Sepertinya orang itu yakin bahwa apa yang ia katakan benar.		
+138975	4629590	Yumi pergi ke sana seorang diri.		
+138975	4629595	Yumi pergi ke sana sendirian.		
+139962	4760055	Saya makan malam pada pukul tujuh lewat lima belas menit.		
+139962	4760057	Saya makan malam jam tujuh lima belas.		
+139984	779083	Suhu minimum hari ini 3 °C.		
+139984	1509224	Suhu terendah hari ini adalah 3 °C.		
+141572	5888990	Pengarang favoritmu siapa?		
+141572	5888993	Penulis favoritmu siapa?		
+142162	3810088	Penonton tersebut nampak bosan.		
+142162	3810091	Para hadirin nampak bosan.		
+143443	4104373	Ayahku tidak membolehkanku menikahinya.		
+143443	4286142	Ayahku tidak akan membiarkanku menikahinya.		
+143443	4579916	Ayahku tidak membiarkanku menikahinya.		
+144397	4413160	Kami berencana untuk tinggal selama seminggu.		
+144397	4413161	Kami dijadwalkan akan tinggal selama seminggu.		
+144827	3806659	Apakah kamu sudah minum obat?		
+144827	3806660	Sudah minum obat?		
+145250	5865113	Dasar Tom pembohong!		
+145250	6851175	Tom, kamu pembohong.		
+145456	4733983	Tom sudah cukup kooperatif sejauh ini.		
+145456	4733995	Tom sudah cukup membantu.		
+145713	7061818	Tom punya darah tinggi.		
+145713	7846699	Tom tekanan darahnya tinggi.		
+146009	7061823	Tangan Tom besar.		
+146009	7846692	Tom punya tangan yang besar.		
+146111	5891497	UN adalah singkatan dari United Nations.		
+146111	5891499	PBB adalah singkatan dari Persatuan Bangsa-Bangsa.		
+150796	5087844	Aku tidak ingat apa-apa tentang hal itu.		
+150796	5087848	Aku tidak dapat mengingat apapun tentang hal itu.		
+151660	1324884	Saya tidak tahu apakah besok hujan atau tidak.		
+151660	3455576	Aku tidak tahu apakah besok akan hujan.		
+153878	3478160	Tom suka berkeliling sendiri.		
+153878	5878952	Tom suka melakukan perjalanan sendirian.		
+155444	5212264	Dokter itu memberikannya padanya.		
+155444	5212265	Dokter memberikan itu padanya.		
+155760	4453171	Beritahu aku kenapa dia tidak hadir.		
+155760	4453172	Katakan aku alasan kenapa ia tidak hadir.		
+156128	4629579	Kau bisa memanggilku Bob.		
+156128	4629581	Anda cukup memanggil saya Bob.		
+156287	4629615	Kau bisa mengandalkan Jack.		
+156287	4629618	Jack bisa diandalkan.		
+156295	4445932	Kami mengimpor teh dari India.		
+156295	4445934	Negara kami mengimpor teh hitam dari India.		
+156326	4568633	Ia terlalu mabuk untuk berkemudi menuju rumah.		
+156326	4568639	Karena ia terlalu mabuk, ia tidak bisa pulang dengan mobil.		
+156326	4568665	Karena ia sangat mabuk, ia tidak bisa mengemudikan mobilnya menuju rumahnya.		
+156439	4454895	Tidak ada hal yang bisa membuatnya marah.		
+156439	4454897	Apapun yang kau lakukan, dia tidak akan marah.		
+156452	4449987	Piza adalah makanan favoritku.		
+156452	4449988	Piza adalah makanan yang paling aku sukai.		
+156452	4449989	Piza adalah makanan kesukaanku.		
+156471	3806656	Apakah kamu pernah melihat UFO?		
+156471	3806657	Pernah melihat UFO?		
+156528	4582574	Kau seharusnya tidak pergi seorang diri.		
+156528	4582584	Kau tidak boleh pergi sendirian.		
+156528	4582591	Kau tidak seharusnya pergi seorang diri.		
+156772	4136606	Silakan nikmati buah-buahannya sebanyak yang Anda mau.		
+156772	4402743	Silakan dinikmati buahnya.		
+156906	4410760	Bolehkah saya melihat kupon Anda?		
+156906	4410762	Tolong tunjukkan kupon Anda.		
+156957	4453162	Nancy memberitahuku tentang kebakaran itu.		
+156957	4453164	Nancy menceritakan kepadaku tentang kebakaran itu.		
+156966	4413199	Aku ingin pergi ke dokter.		
+156966	4413200	Saya ingin mendapatkan pemeriksaan dari dokter.		
+156970	4445938	Boleh saya lihat daftar minuman anggurnya?		
+156970	4445939	Bisakah aku melihat daftar minuman anggurnya?		
+157014	2181049	Besok aku berencana untuk bepergian ke Hokkaido.		
+157014	3515717	Besok saya akan pergi ke Hokkaido.		
+157038	1800233	Apakah saya bisa berbicara dengan Bapak Sato?		
+157038	3493935	Bolehkah aku berbicara dengan Tn. Sato?		
+157120	4447900	Hari Minggu yang lalu kami pergi ke Hakone dengan berkendara mobil.		
+157120	5013267	Kami berkendara ke Hakone hari Minggu yang lalu.		
+157233	4609960	Siapa yang lebih tinggi, Ken atau Taro?		
+157233	4609962	Antara Ken dan Taro, siapa yang badannya lebih tinggi?		
+157235	3864915	Tom menyelinap keluar kelas.		OK
+157235	4454960	Tom menyelinap keluar dari kelas secara diam-diam.		
+157283	4629601	Yumi adalah salah satu temanku.		
+157283	4629603	Yumi adalah salah seorang dari temanku.		
+157444	1505013	Saya punya banyak koleksi perangko.		OK
+157444	4587381	Aku banyak mengoleksi perangko.		
+157504	4766868	Ini dijual.		
+157504	4766871	Ini untuk dijual.		
+157800	4582683	Saya setuju dengan pendapat Anda mengenai pajak.		
+157800	4582694	Saya sependapat dengan opini Anda terkait pajak.		
+157891	4760061	Dia suka terlambat ke sekolah.		
+157891	4760065	Dia punya kebiasaan datang terlambat.		
+157891	4760068	Dia suka terlambat.		
+157891	4760072	Dia punya kebiasaan buruk selalu datang terlambat.		
+158184	1033006	Awas, Ada lubang di jalanan.		
+158184	1058943	Awas! Ada lubang di atas jalan.		
+158378	4626321	Kami melihat Jane berenang menyeberangi sungai.		
+158378	4626325	Kami melihat Jane menyeberangi sungai dengan berenang.		
+158456	7153035	Dia pergi untuk membeli makanan.		
+158456	7839415	Dia pergi keluar untuk membeli beberapa makanan.		
+158480	4609943	Tracy belum pernah menggunakan sumpit sebelumnya.		
+158480	4609950	Sebelumnya Tracy belum pernah sekalipun menggunakan sumpit.		
+159702	4924426	Kita saling cium		
+159702	4924428	Kita saling berciuman.		
+160335	3371518	Ikeda nama belakangku, dan Kazuko nama depanku.		
+160335	3483986	Nama belakang saya Ikeda dan nama depan saya Kazuko.		
+162780	7429456	Masih ada orang-orang yang tidak bisa membaca.		
+162780	7836355	Masih ada orang yang tuna aksara.		
+163271	4036718	Tom keracunan.		
+163271	4036719	Tom telah diracuni.		
+163883	4224655	apakah anak-anakmu punya kamar sendiri		
+163883	4224657	Anak-anak lu punya kamar sendiri ga?		
+163884	4224660	Anak-anakku tidak memiliki kamarnya sendiri.		
+163884	4224662	Anak-anakku tidak punya kamar sendiri.		
+164278	4032384	Angkat kepalamu.		
+164278	4450048	Balikkan badanmu.		
+164532	331377	Rumahku berada di atas bukit.		
+164532	3326734	Rumah saya terletak di sebuah bukit.		
+168168	4087597	Apa bisa dibetulkan?		
+168168	4263430	Bisakah diperbaiki?		
+171220	3757318	Bisakah saya berbicara dengan Tom?		
+171220	5885775	Boleh aku bicara sama Tom?		
+171220	5885776	Boleh aku kasih tahu ke Tom?		
+172286	4734233	Ternyata itu benar.		
+172286	4734236	Ternyata itu memang benar.		
+172329	7163642	Tom adalah orang yang bisa diandalkan.		
+172329	7838420	Tom laki-laki yang bisa kamu andalkan.		
+172695	3995228	Apakah jam itu bekerja?		
+172695	4318540	Apakah jam itu berfungsi?		
+173999	638762	Dia tidak datang, katanya.		
+173999	638763	Pria itu tidak datang kata perempuan itu.		
+174345	751380	Saya makan hot dog untuk makan siang.		
+174345	3369239	Saya makan Hotdog siang ini.		
+175473	4446427	Saya tidak suka nama Anda.		
+175473	4446429	Saya tidak suka namamu.		
+176248	4924480	Mungkin kalian telah melakukan sebuah kesalahan.		
+176248	4924485	Mungkin kalian telah membuat sebuah kesalahan.		
+176461	4611920	Betapa sombongnya dirimu.		
+176461	4611921	Kamu sangat sombong.		
+179397	4692000	Berhentilah melamun.		
+179397	4717205	Berhentilah bermimpi.		
+179742	1106222	Ada tiga ayam di rumah saya.		
+179742	1106224	Di rumah saya ada tiga ekor ayam.		
+179769	4410691	Aku tetap berada di dalam karena hujan sedang turun.		
+179769	4410705	Karena sedang turun hujan, aku tidak keluar dari rumah.		
+181104	5257369	Tom tidak punya kantor.		
+181104	5257370	Tom tidak punya jabatan.		
+181637	4038610	Tak apa untuk takut, Tom.		
+181637	5405638	Tidak masalah merasa takut, Tom.		
+182870	5229282	Saya punya kakak tiri.		
+182870	5229284	Saya punya adik tiri.		
+183261	7153042	Tersangkanya adalah wanita kulit putih.		
+183261	7839411	Tersangkanya perempuan Kaukasia.		
+186836	5086988	Pergilah ke dokter dan dapatkan resep obat!		
+186836	5086989	Pai lah ka dokter untuak ambiak resep ubek!		
+188281	4381844	Tidak ada ruang untuk ragu.		
+188281	4381845	Masih ada kemungkinan kalau itu benar.		
+192064	7021391	Dia memalsukan umurnya.		
+192064	7021392	Dia memalsukan usianya.		
+199124	4762047	Besok hari gajian.		
+199124	4762055	Aku dapat gaji besok.		
+199124	4762085	Besok adalah hari di mana aku akan mendapatkan gaji.		
+199921	7153022	Film barunya mengecewakan.		
+199921	7839418	Aku kecewa dengan film barunya.		
+204607	4607123	Siapa yang lebih bisa berbahasa Inggris, Yoko atau Yumi?		
+204607	4607199	Antara Yoko dan Yumi, siapa yang bisa berbahasa Inggris dengan baik?		
+206855	4132443	Aku tidak suka cara bicaranya yang lancang.		
+206855	5223001	Aku benci cara bicaranya yang suka lancang.		
+206997	7163637	Kamu bisa lihat manusia transparan?		
+206997	7838427	Kamu bisa melihat manusia transparan itu?		
+207048	5243304	Siapa yang memberitahumu aku sakit?		
+207048	5243306	Siapa yang memberitahumu kalau aku sakit?		
+213098	3810170	Semua orang tertarik pada cerita tersebut.		
+213098	4390788	Semua orang menunjukkan ketertarikan pada cerita itu.		
+219547	5318810	Kalau kamu tidak mau ketinggalan kereta, lebih baik kamu bergegas.		
+219547	5318812	Jika Anda tidak ingin ketinggalan kereta, sebaiknya Anda bergegas.		
+221199	5213871	Tom keluar dari mobilnya.		
+221199	5213884	Tom keluar dari mobil.		
+222031	4582711	Aku tidak sama seperti dulu.		
+222031	4582715	Aku bukan aku yang dulu.		
+222031	4582716	Aku sudah tidak sama seperti yang dulu.		
+222669	4515371	Toko itu punya reputasi yang baik.		
+222669	4515375	Itu adalah toko yang terkemuka.		
+223154	4270695	Aku merasa bodoh.		
+223154	4607233	Aku merasa seperti orang bodoh.		
+227100	5264626	Gadis itu menangkap seekor ikan kecil.		
+227100	5264628	Anak gadih tu manangkok ikan ketek.		
+237473	7098621	Saya malu menanyakan pertanyaan bodoh seperti itu.		
+237473	7842059	Saya malu menanyakan pertanyaan konyol seperti ini.		
+239472	4669354	Dia tidak cocok untuk mengajar.		
+239472	4669356	Dia tidak cocok menjadi guru.		
+241564	4515395	Perasaanku lega setelah mendengar pengumuman itu.		
+241564	4515405	Kabar baik itu membuatku bersemangat.		
+243977	4104371	Hari ini, aku tidak punya waktu senggang.		
+243977	4287354	Aku tidak punya waktu luang hari ini.		
+246058	4731759	Tapi cinta bisa membuatmu patah hati.		
+246058	4731760	Cinta juga bisa mengacaukan pikiran seseorang.		
+253788	5196265	Saya kira Anda terkena flu.		
+253788	5384272	Apakah kamu sedang sakit flu?		
+256601	4788269	Dia punya nyali untuk menolak tawaran itu.		
+256601	4788271	Dia berani menolak tawaran itu.		
+260157	3963693	Bayi ini usianya tiga minggu.		
+260157	3963696	Usia bayi ini tiga minggu.		
+272168	2475489	Saya pernah mendaki gunung Aso.		
+272168	2475491	Saya pernah naik gunung Aso.		
+274270	4607156	Apa yang dikatakan guru itu membuat Mary belajar lebih giat.		
+274270	4607238	Mary belajar dengan lebih giat karena perkataan pak guru.		
+274270	4607241	Apa yang dikatakan oleh pak guru memotivasi Mary untuk belajar lebih giat.		
+275404	4171789	Tom membukakan pintu untuk Mary.		
+275404	5257363	Tom membukakan gerbang untuk Mary.		
+276038	5878997	Cuacanya makin gelap aja ya.		
+276038	6851174	Cuacanya makin buruk aja ya sepertinya.		
+277083	7062078	Film ini adalah adaptasi dari novel.		
+277083	7842089	Film ini didasarkan pada novel.		
+279257	2403662	Suka makanan Indonesia?		
+279257	3363181	Apakah anda menyukai makanan Indonesia?		
+279484	7021368	Ada satu hal yang ingin aku tahu.		
+279484	7021369	Aku penasaran tentang satu hal.		
+280243	4914140	Saya makan sepotong sandwich dengan margarin.		
+280243	4914144	Saya makan sandwich dengan margarin.		
+280915	7062003	Jika aku bisa terlahir kembali, aku ingin jadi kucing.		
+280915	7846498	Kalau aku reinkarnasi, aku ingin terlahir kembali sebagai kucing.		
+288204	4733254	Wanita lebih cerdas ketimbang pria.		
+288204	4733259	Wanita lebih pintar ketimbang pria.		
+288204	4733261	Wanita lebih pandai ketimbang pria.		
+291029	5209859	Tom lumayan bagus.		
+291029	5209860	Tom sangat bagus.		
+295322	7153037	Ada sedikit makanan di kulkas.		
+295322	7839414	Di kulkas hampir tidak ada makanan.		
+297605	4168121	Hal apa yang paling menakutkan dan pernah terjadi padamu?		
+297605	4168122	Hal menakutkan apa yang pernah kamu alami?		
+302268	4734047	Dan di situlah letak perbedaannya.		
+302268	4734052	Hal itulah yang membuat perbedaan.		
+304223	4731772	Hal semacam itu seringkali merupakan sebuah kecelakan daripada niat buruk seseorang.		
+304223	4731776	Hal semacam itu seringkali terjadi karena kecelakaan ketimbang direncanakan.		
+307994	3810198	Mana yang lebih kamu suka: musim panas atau musim dingin?		
+307994	3810199	Kamu lebih suka musim panas atau musim dingin?		
+308254	4557165	Petugas Bea dan Cukai memeriksa kotak-kotak.		
+308254	4557548	Layanan Bea dan Cukai untuk memeriksa barang bawaan.		
+313156	7153008	Sejak kapan kamu menggunakan lensa kontak?		
+313156	7842034	Sudah berapa lama kamu pakai lensa?		
+313156	7842035	Kapan kamu mulai pakai lensa?		
+323370	5250813	Bom waktu yang meledak di dalam bandara itu menewaskan tiga belas orang.		
+323370	5250814	Sebuah bom waktu meledak di bandara dan merenggut nyawa 13 orang.		
+325356	5146935	Aku ingin tahu apa hidupku ini berharga?		
+325356	5146936	Aku ingin tahu apa aku punya alasan untuk hidup?		
+327418	5838139	Itu dulunya rumah kami.		
+327418	5838140	Itu dulunya rumah kita.		
+327467	4989826	Di mana dia akan tinggal?		
+327467	4989827	Di mana kamu akan tinggal?		
+333117	5087812	Aku besar di Boston.		
+333117	5087813	Aku dibesarkan di Boston.		
+333565	4712557	Setelah Tom turun dari tempat tidurnya pada pukul 6:30, ia buru-buru pergi ke dapur dan memasukkan dua potong roti ke dalam pemanggang.		
+333565	4712575	Tom turun dari ranjangnya jam 6:30, lalu beranjak menuju dapur dan meletakkan dua potong roti ke dalam pemanggang.		
+346219	4607139	Wendy, aku ingin kau bertemu dengan adikku Sam.		
+346219	4607210	Wendy, ini adikku Sam.		
+350742	5198240	Ia mengendarai mobil impor.		
+350742	5198241	Dia naik mobil impor.		
+350886	3478386	Saya ingin menjumpai kamu.		
+350886	4555871	Saya ingin bertemu kamu.		
+355161	4407564	Kami akan pergi ke teater.		
+355161	4407567	Kami akan pergi melihat sebuah pementasan drama.		
+367053	4027256	Dia benar-benar seorang yang baik.		
+367053	4027257	Dia benar-benar manis sekali.		
+375790	5147019	Bagaimana kalau kamu membantunya?		
+375790	5147023	Kenapa kamu tidak membantunya?		
+381286	7248632	Boneka itu seram.		
+381286	7248636	Boneka itu menyeramkan.		
+390360	5087015	Mobil apa yang kamu suka?		
+390360	5087023	Oto apo nan katuju?		
+391587	928971	Ia menangis tanpa henti.		
+391587	7846811	Dia terus menangis.		
+399399	4715613	Mari kita melakukannya ketika ia tiba.		
+399399	4715615	Mari kita melakukannya setelah ia tiba.		
+404172	1937829	Dia tidak akan berbicara selama tidak diminta.		
+404172	1937830	Kalau nggak diminta, dia nggak bakal ngomong.		
+405998	7153013	Jika kamu tidur di tempat seperti ini, kamu akan kena flu.		
+405998	7839423	Kalau kamu tidur di sini, nanti kamu kena pilek.		
+406917	1101393	Bin, apakah kamu menyukai bola basket?		
+406917	1101396	Apakah kamu menyukai baseball, Bin?		
+409486	5017587	Bahasa Persia itu tidak sulit.		
+409486	5017590	Bahasa Persia tidaklah sulit.		
+414180	7153089	Dia adalah pria yang sangat dingin.		
+414180	7839409	Seperti itulah dia, orang yang dingin.		
+420006	4972754	Aku memelukmu		
+420006	4972756	Aku memeluk kalian.		
+429669	4793917	Kelas berapa Tom?		
+429669	4977093	Tom kelas berapa?		
+430547	7666791	Aku menyekakmat lawanku menggunakan kedua bentengku.		OK
+430547	7666792	Aku menyekakmat lawanku dengan kedua bentengku.		
+433639	5196261	Aku butuh informasi lagi.		
+433639	5196268	Aku ingin lebih banyak informasi.		
+435319	3472503	Karena keretanya penuh, aku berdiri sepanjang jalan menuju Tokyo.		
+435319	4235880	Karena keretanya penuh, saya terus berdiri hingga saya tiba di Kyoto.		
+436571	5213868	Aku sangat senang kau kembali.		
+436571	5213869	Aku senang sekali kamu kembali.		
+442064	5229232	Aku seorang penata buku.		
+442064	5229235	Aku seorang akuntan.		
+455346	4733123	Minggu ini aku mau bawa bekal makan.		
+455346	4733125	Aku pikir aku akan membawa bekal makanan minggu ini.		
+462173	331464	Saya merasa terhormat bisa berjumpa dengan anda.		
+462173	3999586	Sebuah kehormatan bisa bertemu Anda.		
+464990	4447839	Tentu saja aku mengingat adegan itu.		
+464990	4447840	Aku mengingat dengan jelas pemandangan itu.		
+469687	7464005	Aku suka kebudayaan Perancis.		
+469687	7836351	Aku sangat suka budaya Prancis.		
+487207	7664245	Aku akan membantumu pindah ke rumah barumu.		
+487207	7664246	Saya akan membantu Anda pindah ke rumah baru Anda.		
+490544	3290541	Kualitasnya bagus.		OK
+490544	3290543	Dia mempunyai banyak mutu.		literal translation
+490544	3290544	Dia bermutu tinggi.		literal translation
+490544	3290546	Dia berkualitas tinggi.		literal translation
+490544	3290547	Dia penuh dengan kualitas.		
+493125	4755846	Dia berlari sangat cepat sampai-sampai aku tidak bisa mengejarnya.		
+493125	4755847	Dia berlari terlalu cepat sehingga aku tidak dapat mengejarnya.		
+498385	5212238	Aku tidak menyangka Tom hadir dalam rapat.		
+498385	5212240	Aku sama sekali tidak menyangka kalau Tom hadir dalam rapat.		
+531689	5321435	Berapa nomor sepatunya?		
+531689	5321437	Berapa ukuran sepatunya?		
+532923	4712583	Berapa lama saya bisa terlindung dari pasir kuning, yang mana ukurannya lebih kecil daripada serbuk sari dengan menggunakan masker? Pasir itu sepertinya lebih menganggu ketimbang serbuk sari.		
+532923	4712593	Seberapa baik masker menahan debu pasir kuning, yang mana ukurannya lebih kecil daripada serbuk sari? Aku pikir pasir itu lebih mengganggu ketimbang serbuk sari.		
+535065	5843892	Kita mendapat masalah yang besar.		
+535065	5843896	Kami mendapat masalah besar.		
+538308	5257364	Kamu yakin itu cukup?		
+538308	5257365	Apa kamu pikir itu cukup?		
+579986	4793905	Kita tinggalkan saja dia.		
+579986	4793906	Kita buang saja dia.		
+590263	4959558	Di mana kamu telah belajar menembak?		
+590263	4959560	Di mana kamu belajar menembak?		
+597575	4731779	Kakakmu akan menunjukkannya padamu.		
+597575	4731780	Kakakmu akan memberitahumu.		
+607742	7153011	Pabrik ini juga beroperasi pada malam hari.		
+607742	7842031	Pabrik ini beroperasi meskipun di malam hari.		
+617297	4515578	Rumah itu dicat dengan bantuan tukang cat.		
+617297	4515579	Rumah itu dicat oleh seorang profesional.		
+619795	1034283	Tamu memiliki mata yang tajam.		
+619795	1034286	Tamu duduk beberapa menit, tetapi melihat semuanya.		
+630648	4568607	Awasi bayinya sebentar.		
+630648	4568612	Jaga bayinya sebentar.		
+663045	5854249	Permainan ini benar-benar membosankan.		
+663045	5854251	Permainan ini sungguh membosankan.		
+665320	5889030	Bagaimana cara saya mendaur ulang tempurung kelapa?		
+665320	5889032	Bagaimana cara saya mempergunakan kembali tempurung kelapa?		
+680748	7664276	Apa cara terbaik melakukan itu?		
+680748	7664277	Apa cara terbaik untuk melakukan itu?		
+785216	5387198	Sekarang saya tahu rahasia-rahasiamu.		
+785216	5387203	Sekarang saya tahu rahasiamu.		
+831887	4897578	Apakah kamu mau makan malam dengan saya besok, di rumah saya?		
+831887	4897579	Kamu mau makan malam denganku besok, di rumahku?		
+890189	4924466	Kepada dia.		
+890189	4924468	Kepada kalian.		

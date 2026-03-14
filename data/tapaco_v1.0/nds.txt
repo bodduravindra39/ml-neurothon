@@ -1,0 +1,2633 @@
+0	807915	Ik harr Smacht.		
+0	810610	Mien Maag grummelt.		
+0	818541	Ik heff düchtig Hunger.		
+0	828303	Mien Strott föhlt sik dröög an.		
+0	837584	He harr Smacht.		
+0	842794	Ik drink keen Alkohol.		
+0	847392	Ik will wat Water drinken.		
+0	848282	Ik will dat opeten.		
+0	873111	Ik harr veel Hunger.		
+0	894996	Ik kann keen Alkohool drinken.		
+0	896420	Ik bün hungerig.		
+0	905107	Ik heff Hunger.		
+0	926412	Ik heff en dröög Slunk.		
+0	932929	Ik harr geern wat to drinken.		
+0	1018246	Ik heff bilütten Hunger.		
+0	1037224	Ik bün nu dörtig.		
+0	1086117	Ik will nu wat to drinken.		
+0	1099359	Ik eet jüst.		
+0	1117135	Ik will nu wat drinken.		
+0	1159609	Ik will eten.		
+0	2415262	Ik heff Schmacht.		
+5	811154	Wi hebbt Maandag.		
+5	825637	Vondaag is Maandag.		
+10	799763	Snackst du Engelsch?		
+10	888131	Snackst du jüst Engelsch?		
+10	905234	Kann he Engelsch?		
+10	929730	Snackt he Engelsch?		
+10	1109541	Kannst du Engelsch?		
+13	896477	Ik föhl mi wat mööd.		
+13	946582	Ik bün en beten mööd.		
+13	1182918	Ik lööv, ik bün bloot kaputt.		
+40	857629	Dat is Vörjohr.		
+40	930921	Bald kummt dat Vörjohr.		
+40	951864	Dat Vörjohr kummt neger.		
+40	1019917	Dat duurt nich mehr lang bet to ’t Vörjohr.		
+50	825462	Worüm büst du gnatterig?		
+50	828265	Worüm büst du so wöterig?		
+50	878564	Wat maakt di so trurig?		
+50	899991	Worüm is he füünsch?		
+50	900006	Worüm büst du trurig?		
+50	929526	Worüm is he mucksch?		
+50	1035351	Wat hett ehr so füünsch maakt?		
+50	1099255	Worüm büst du denn so fuchtig?		
+50	1100326	Worüm sünd ji so füünsch?		
+50	1241641	Wat büst du so gnatterig?		
+56	823922	Ik seh en Book.		
+56	826944	Ik lees jüst en Book.		
+56	829440	Ik gah to Foot na School.		
+56	837569	Ik bün Student.		
+56	845062	Ik söök na en Arbeidssteed.		
+56	857211	Ik heff en Book leest.		
+56	883664	Ik gah na Arbeid.		
+56	883695	Ik heff nu keen Tied.		
+56	885946	Ik lehr.		
+56	897607	Ik söök Arbeid.		
+56	906459	Ik gah arbeiden.		
+56	930543	Ik heff opstunns veel to doon.		
+56	932904	Ik gah na School.		
+56	1058674	Ik heff dat Book leest.		
+56	1231262	Mi sünd de Hannen bunnen.		
+63	947762	Nachtens sünd all Katten grau.		
+63	1002101	Bi Nacht sünd all Katten gries.		
+68	1010610	Dat deit nich weh.		
+68	1109444	Ik bün nich dumm.		
+75	799749	Ik snack keen Japaansch.		
+75	861205	He snackt Engelsch.		
+75	1008187	He kann Japaansch snacken.		
+84	1355279	Ik wahn in de Neegd von’n Diek.		
+84	2792026	Ik wahn in’e Neeg vun’n Diek.		
+88	679731	Dat is mien Dochter.	335	
+88	791267	He is mien Fründ.		
+88	836743	Du büst mien Fründ.		
+88	947663	Se is en Fründin von mi.		
+118	820176	Wo lang büst du bleven?		
+118	1006811	Wo lang büst du hier wesen?		
+118	1037112	Wo lang bliffst du?		
+118	1124569	Wo lang wullt du hierblieven?		
+129	1217231	Marie is Tom sien Froo.		
+129	1450304	Mary is Tom sien Fro.		
+159	803427	Dat is hitt vondaag.		
+159	837731	De Hitt vondaag is gresig.		
+159	883597	Vondaag is dat hitt.		
+159	890157	Dat is önnig warm vondaag.		
+159	890273	Vondaag is dat temlich hitt.		
+159	911602	Dat is gresig hitt vondaag.		
+159	1099482	Dat is temlich hitt vondaag.		
+162	929345	He rööp luud üm Hülp.		
+162	1560642	He hett na Hülp schreet.		
+171	865101	Du arbeidst toveel.		
+171	876356	Se sünd nich bang vör swore Arbeid.		
+171	930641	Ji arbeidt toveel.		
+175	807988	Tom müss vondaag nich na School gahn.		
+175	1071366	Tom mutt vondaag nich na School.		
+197	900319	’Keen hest du en Breev schreven?		
+197	1130321	’Keen hest du den Breev an schreven?		
+198	842862	De Deern weer bang vör Hunnen.		
+198	897809	He is vör ’n Hund bang.		
+198	1016331	Se is bang vör Hunnen.		
+203	809200	Ik heff lang op ehr töövt.		
+203	1002182	Ik heff mien heel Leven lang op ehr töövt.		
+204	811110	Miene Frünn hebbt mi to ’n Eten nödigt.		
+204	1156824	Mien Fründ hett mi to ’n Eten inlaadt.		
+212	828275	Lichter seggt as daan.		
+212	847107	En Verspreken reckt nich.		
+273	898973	He steiht froh op.		
+273	905029	He is dat wennt, froh optostahn.		
+340	807985	Se snackt meist keen Engelsch.		
+340	911434	He snackt en beten Engelsch.		
+347	820032	Dor keem nüms.		
+347	1021438	Is nüms kamen.		
+355	878905	Ik deed ook geern wat seggen.		
+355	911408	Ik will mit di wat besnacken.		
+355	961898	Köönt wi mitenanner snacken?		
+355	1018353	Köönt wi snacken?		
+355	1034135	Köönt wi küern?		
+355	1034136	Köönt wi praten?		
+355	1071484	Ik mutt wat mit di besnacken.		
+355	2820573	Ik heff wat mit di to bekören.		
+356	836821	Wo smeckt disse Supp?		
+356	3013531	Hett de Supp smeckt?		
+377	751060	Du büst bannig dapper.		
+377	751063	Ji bünt bannig dapper.		
+391	1121004	Water is wichtig.		
+391	1121005	De See is groot.		
+414	833979	Dat weer gresig koold güstern.		
+414	841604	Güstern weer dat koold.		
+414	848313	Dat weer güstern koold.		
+429	896373	Wat hest du güstern daan?		
+429	1002267	Wat hebbt ji güstern maakt?		
+456	873353	’Keen hett dat seggt?		
+456	1124398	’Keen hest du dat von lehrt?		
+468	800541	De Tied flüggt.		
+468	878567	De Tied vergeiht to gau.		
+468	1124336	De Tied warrt knapp.		
+493	843351	He is dree Maal in Frankriek wesen.		
+493	928038	He weer dree Maal in Frankriek.		
+497	890177	Hest du wat to schrieven dorbi?		
+497	1002276	Hest du Bleestickens?		
+497	1115222	Hest du en Bleesticken?		
+537	803395	Dat regent.		
+537	839502	Dat hett dat Regen anfungen.		
+537	839511	Dat warrt regen.		
+537	857632	Dat gütt.		
+537	908225	Dat hett anfungen to sneen.		
+537	1008155	Güstern avend hett dat regent.		
+537	1016327	Dat füng an to sneen.		
+537	1032830	Buten regent dat.		
+537	1629739	Dat füng an bannig to plästern.		
+537	3147481	Et plästert.		
+537	6122219	Et is an plästern.		
+537	6122220	Et was an plästern.		
+549	1051336	Hest du ropen?		
+549	4884532	Hest du mi anropen?		
+582	799940	Ik kenn ehren Naam nich.		
+582	800054	Mi fallt sien Naam jüst nich in.		
+582	807902	Ik kann mi nich mehr op ehrn Naam besinnen.		
+582	845231	Ik heff ehren Naam jüst vergeten.		
+582	847412	Ik kann mi nich op sien Naam besinnen.		
+582	857103	Ik heff sien Naam vergeten.		
+582	857105	Ik heff ehren Naam vergeten.		
+582	985039	Ik heff jemehr Naams vergeten.		
+582	1006807	Ik heff den Naam vergeten.		
+582	1032872	Ik weet sien Naam nich mehr.		
+582	1034016	Ik kenn sien Naam nich.		
+582	1034271	Ik heff sien Naam tohoop vergeten.		
+582	1099496	Opstunns kann ik mi nich op ehren Naam besinnen.		
+595	955333	Ik nehm dat Book.		
+595	955334	Ik nehm en Book.		
+599	799388	Dat Baby slöppt.		
+599	845189	Dat Baby slööp.		
+599	1010587	Dat Baby slöppt noch.		
+630	800155	Wi kennt ehr nich.		
+630	857061	Wi kennt em nich.		
+659	799793	Woneem wahnt dien Opa?		
+659	1090559	Woneem leevt dien Opa?		
+680	955305	’Keen tahlt?		
+680	1083595	’Keen schall dat betahlen?		
+692	872832	Den Mund wied apen maken.		
+692	1021464	Do dien Mund wied apen.		
+713	939729	Mien Telefoon weer kaputt.		
+713	1101666	Mien Mobieltje geiht nich.		
+727	839524	Ik heff in de vergangen dree Daag nix eten.		
+727	848290	Ik heff dree Daag nix mehr eten.		
+729	932413	Ik heff jüst duuscht.		
+729	932931	Ik kaam jüst ut de Duusch.		
+729	1078099	Ik heff mi jüst duuscht.		
+744	946093	Ik will noch en Beer.		
+744	1044254	Ik will en nee Beer.		
+768	843814	Magst du lever Wittwien oder Roodwien?		
+768	1035332	Wat wullt du lever, Wittwien oder Roodwien?		
+771	816324	Wi hefft twe Blagen.		
+771	861374	Wi hebbt twee Kinner.		
+824	1008075	Ik heff hoog Fever.		
+824	1037137	Ik heff Fever.		
+824	1101731	Ik heff mi verköhlt.		
+824	2897418	Ik heff mi en beten verkeuhlt.		
+896	679727	Ick häb en Dochter.	335	
+896	849326	Ik heff en Dochter.		
+915	800640	Ik will di dit Book geven.		
+915	897678	Ik geev di en Book.		
+915	908235	Ik will di dat Book geven.		
+924	842513	De Mann hett mien Handtasch stahlen.		
+924	1117527	Een hett mien Tasch stahlen.		
+961	809984	Dat is vondaag winnig.		
+961	911588	Dat is winnig vondaag.		
+988	2783313	Weer Tom dor?		
+988	2783315	Was Tom dor?		
+1033	2783623	De lüttste Eerddeel is Australien.		
+1033	2783624	De lüttste Kontinent is Australien.		
+1067	1131798	Nüms snackt mit mi.		
+1067	1131799	Nüms praat mit mi.		
+1067	1131800	Nüms küert mit mi.		
+1301	927529	Een Spraak is nienich noog.		
+1301	947681	En enkelte Spraak reckt nich.		
+1301	1047001	Een Tung is nie noog.		
+1308	807916	Wullt du Tee oder Kaffe?		
+1308	837555	Wullt du Kaffe oder Tee?		
+1308	837558	Wat magst du lever, Tee oder Kaffe?		
+1317	742526	Du büs ümmer to late.		
+1317	843287	Du büst alltied to laat.		
+1317	1103973	Se kaamt jümmer to laat.		
+1321	823979	Mien Arbeid is trech.		
+1321	849384	Ik heff daan, wat ik kunn.		
+1321	886000	Ik heff mien Arbeid al trech.		
+1321	1000910	Mien Wark is daan.		
+1323	857617	Hebbt ji allens leest?		
+1323	1002300	Hest du dat ganz leest?		
+1327	876502	De Laag deed slechter warrn.		
+1327	1038328	De Laag is slechter worrn.		
+1434	828340	Smöken is in dit Rebeed verbaden.		
+1434	857148	He smöökt nich.		
+1434	857150	Se smöökt nich.		
+1434	857554	Dat is verbaden, hier to smöken.		
+1434	894856	Hier warrt nich smöökt.		
+1487	905108	En Hund lööp de Katt achterher.		
+1487	946070	En Hund deed en Katt jagen.		
+1487	1048665	De Hund lööp na de Katt.		
+1509	820047	Dien Naam steiht bavenan op de List.		
+1509	1089140	Ehr Naam steiht ganz baven op de List.		
+1525	807927	Willkamen op de Websteed von ’t Tatoeba-Projekt.		
+1525	837564	Willkamen bi Tatoeba.		
+1525	5084995	Willkommen bei Tatoeba.		
+1538	963398	Mudder maakt en Koken.		
+1538	975636	Mama maakt jüst en Koken.		
+1573	3016267	Verstaht se, wat he vertellt?		
+1573	3016269	Versteihst du, wat he seggt?		
+1605	841596	Vondaag is en nationalen Festdag.		
+1605	1012744	Ik arbeid vondaag nich.		
+1639	969452	Ik heff vonavend gorkeen Lust to lehren.		
+1639	1173353	Vondaag is mi nich na Lehren tomood.		
+1659	833667	’Keen sien Auto is dat?		
+1659	1071459	’Keen höört dit Auto to?		
+1661	861285	Ehr Hoor is lang.		
+1661	1023414	Se hett lang Hoor.		
+1707	803385	Worüm weent ji?		
+1707	803386	Worüm weenst du?		
+1707	828250	Worüm hest du weent?		
+1707	1051307	Worüm roorst du?		
+1707	1051308	Worüm blarrst du?		
+1737	803409	Dor is en Appel op ’n Disch.		
+1737	911465	Op dat Pult liggt en Appel.		
+1740	930552	He hett en Weltreis maakt.		
+1740	1016465	He möök en Weltreis.		
+1786	865281	Smöökst du?		
+1786	1034371	Smöökt ji?		
+1852	877714	Katten köönt Water nich lieden.		
+1852	930935	Katten sünd vör Water bang.		
+1852	1036893	Katten möögt keen Water.		
+1854	820172	Worüm fraagst du?		
+1854	896416	Un worüm fraagst du?		
+1854	1037178	Worüm fraagst du dat?		
+1856	823980	Wannehr büst du trüggkamen?		
+1856	841522	Wannehr is he trüggkamen?		
+1856	845191	Wannehr kummt he?		
+1856	861783	Wannehr is he wedderkamen?		
+1856	897691	Wannehr kummst du trügg?		
+1856	946385	Wo schall ik mit anfangen?		
+1856	1018286	Wannehr geihst du loos?		
+1856	1019834	Wannehr föhrst du loos?		
+1856	1120923	Wannehr geihst du na Huus?		
+1859	810788	Een steiht achter de Wand.		
+1859	1051331	Dor steiht een achter de Müür.		
+1887	742437	Mien Vader smaikt.		
+1887	777860	Mien Vader smöket.		
+1893	803413	Laat uns trügggahn.		
+1893	820228	Worüm gaht wi nich nahuus?		
+1893	1153452	Wi gaht na Huus.		
+1899	897825	Disse Klock geiht nich.		
+1899	1156790	Disse Klock is kaputt.		
+1915	1117034	Vadder, wat deist du?		
+1915	2973316	Wat deist du Pa?		
+1924	922946	Ik wasch jüst af.		
+1924	1085563	Ik maak den Afwasch.		
+1930	804872	Vondaag reckt dat.		
+1930	1117505	Dat is noog vör vondaag.		
+1930	1124322	Dat weer ’t vondaag.		
+1930	1200546	Dat reckt för vondaag.		
+1930	1231331	Vondaag nich mehr!		
+1963	836831	Beter as nix.		
+1963	897557	Twee Köpp sünd beter as een.		
+1963	905582	Beter wat as nix.		
+1963	917844	Geiht de Sünn, kummt de Maand vör.		
+1963	932375	En halv Brood is beter as gornix.		
+1963	1035681	Man kann sien Koken nich gliektiedig behollen un opeten.		
+1963	1101671	Beter wat as gornix.		
+1963	1131873	Dat is beter as nix.		
+1964	808035	Een is nienich to oold to Lehren.		
+1964	949538	Lever laat as nie!		
+1964	1077904	Nüms is to oold to ’n Lehren.		
+1993	975517	Du süst trurig ut.		
+1993	1071382	Du süst kregel ut.		
+1993	1086057	Se sütt trurig ut.		
+2036	807995	Mien Vader hett mi dat Book köfft.		
+2036	900341	Papa hett mi en poor Böker köfft.		
+2036	1037159	Papa hett Böker för mi köfft.		
+2070	1358344	He drünk en Beer.		
+2070	1358346	He drünk Beer.		
+2142	800559	Mi dücht, dat warrt regen.		
+2142	857969	Ik bün bang, dat dat Regen warrt.		
+2142	889092	Villicht regent dat.		
+2142	926458	Sütt ut, as wenn dat to regen anfangt.		
+2143	694807	Wult ji en Köpken Kofi?		
+2143	800749	Wullt du en Köppken Kaffe?		
+2143	826899	Ik will en Kaffe drinken.		
+2143	828197	Ik harr nix gegen en Köppken Koffie.		
+2143	835336	Ik harr geern en Kaffe.		
+2143	857034	Ik will Kaffe.		
+2143	857650	Kann ik en Tass Kaffe hebben?		
+2143	926545	Drinkst du en Kaffe?		
+2143	1037174	Ik will geern en Köppken Koffie.		
+2143	1037175	Ik will geern en Tass Kaffe.		
+2143	1101545	Wullt du noch en Tass Tee?		
+2143	1170047	Drinkst du Kaffe?		
+2143	1217166	Ik will en Tass Kaffe drinken.		
+2159	847329	De Krant köst nix.		
+2159	847331	Dat Daagbladd köst nix.		
+2159	878980	Dit Bladd köst nix.		
+2211	843767	Du musst mehr lehren.		
+2211	940673	Du musst mehr arbeiden.		
+2215	889909	Ik duusch mi jüst.		
+2215	930909	Ik wasch mi.		
+2216	848370	Wasch dien Fööt.		
+2216	929204	Wasch di de Fööt.		
+2232	799757	He warrt bald Vader.		
+2232	847521	Se verwacht en Kind.		
+2232	928060	Se kriggt en Baby.		
+2248	873397	Ik eet en Gurk.		
+2248	927485	He hett den Appel opeten.		
+2248	946528	Ik eet jüst en Appel.		
+2248	969687	He hett den helen Appel opeten.		
+2248	1038334	Ik will en Mango eten.		
+2248	1099353	Ik eet en Appel.		
+2248	1114649	Wi eet Appels.		
+2251	899020	In ’n Winter sünd de Daag körter.		
+2251	1032933	In ’n Winter warrt dat fröh düüster.		
+2251	1083350	Winterdaag gaht froh toenn.		
+2252	896402	Dat Enn is nah.		
+2252	896403	Dat Enn is neeg.		
+2258	811131	Dat Radio geiht nich.		
+2258	1012792	Dat Radio is kaputt.		
+2273	1034148	Stööv dat Reck af.		
+2273	1159619	Wisch den Stoff von ’t Regaal.		
+2286	845082	De Heven verdüüster sik.		
+2286	908189	Dat weer Nacht.		
+2286	911477	Dat warrt düüster buten.		
+2296	836803	’Keen sien Book is dat?		
+2296	843865	’Keen hett dit Book schreven?		
+2296	845266	’Keen is de Schriever von dit Book?		
+2296	988383	’Keen höört dat Book to?		
+2328	883525	Wat för ’n Tied eet ji to Avend?		
+2328	1032932	Wannehr gifft dat Avendeten?		
+2393	930923	Dat is nu Harvst.		
+2393	949641	De Harvst steiht vör de Döör.		
+2395	810977	Keih geevt uns Melk.		
+2395	942123	Keih geevt Melk.		
+2399	829468	De Appels sünd riep.		
+2399	946378	De Appel is riep.		
+2452	799261	Ik bün nee hier.		
+2452	804914	Ik bün en Butenlandschen.		
+2452	896437	Ik bün en Frömmen hier.		
+2452	955359	Ik kenn disse Gegend nich good.		
+2467	808865	Kann ik mit Kreditkoort betahlen?		
+2467	899176	Kann ik mit mien Kreditkoort betahlen?		
+2467	932417	Nehmt se Visa-Koorten?		
+2467	1109463	Kann ik mit Koort betahlen?		
+2494	843069	Ik gah duuschen.		
+2494	926656	Ik baad.		
+2504	1032863	He harr to doon.		
+2504	2888695	Se harr veel to doon.		
+2517	878804	Wat för ’n Dag hebbt wi vondaag?		
+2517	922938	Wat för en Wekendag hebbt wi vondaag?		
+2517	1130272	Wettst du, wat för en Dag dat is?		
+2674	949454	Ünnerschriev hier.		
+2674	1106504	Schriev dien Naam hier ünnen hen.		
+2688	803444	De Wind weiht.		
+2688	940700	Wo dull dat blaast!		
+2688	940701	Wo dull dat weiht!		
+2688	1071600	Dat weiht.		
+2702	947831	Uns is dat Benzin utgahn.		
+2702	1016379	Wi harrn keen Benzin mehr.		
+2717	810712	Dat is mien Broder.		
+2717	837675	He is mien jüngst Broder.		
+2717	911478	He is mien öllern Broder.		
+2717	930571	Dat sünd mien Bröder.		
+2717	938830	Se is mien Süster.		
+2717	946262	Dat is miene Süster.		
+2717	1016381	Dat sünd miene Bröder.		
+2893	849330	Dat Book höört mi to.		
+2893	927506	All disse Böker sünd mien.		
+2893	1000949	Dat is mien Book.		
+2893	1008170	All disse Böker höört mi to.		
+2893	1034266	Dat sünd miene Böker.		
+2893	1117570	Dat sünd allens miene Böker.		
+2949	651663	Nu häb ick Tied.		
+2949	800032	Ik bün en free Mann.		
+2949	810893	Ik heff jüst nix to doon.		
+2949	860912	Ik bün en Mann ahn Froo.		
+2949	868103	He fehlt mi man.		
+2949	883706	Ik bün free.		
+2949	1009505	Ik heff nu free.		
+2951	835306	Dat Auto höört mi to.		
+2951	894705	Ik heff en Auto.		
+2951	946553	Dat is mien Fohrrad.		
+2951	1019734	Hier is mien Rad.		
+2961	800033	Miene Öllern sünd all beid dood.		
+2961	1109525	Miene Öllern sünd dood.		
+2962	808889	He is von Beroop Dokter.		
+2962	810677	He is Schoolmeester.		
+2962	835313	Du büst en Dokter.		
+2962	836752	Se is Dokter.		
+2962	949621	Se is Doktersch.		
+2970	814992	Ik bün dat wennt, froh optokamen.		
+2970	1035489	Ik waak froh op.		
+2992	800746	Wo oold büst du?		
+2992	849329	Wo oold is he?		
+2992	1133392	Woveel Johr büst du oold?		
+3000	751067	Mien Naam is Hopkins.		
+3000	751070	Ik heet Hopkins.		
+3004	810660	Glöövst du an Godd?		
+3004	878936	Glöövt ji an Godd?		
+3004	1016337	Glöövst du an en Godd?		
+3005	800061	Ik heff keen Tied för di.		
+3005	810371	Ik heff för di keen Tied.		
+3017	810370	Worüm wullt du dit Book köpen?		
+3017	1090600	Worüm wüllt ji dat Book köpen?		
+3020	810348	Ik bün nich mehr bang.		
+3020	946265	Ik bün gornich bang.		
+3024	969689	Woveel Schrievers hest du?		
+3024	1012730	Woveel Bleestickens hest du?		
+3084	803433	Ik kaam wedder.		
+3084	820057	Ik bliev vondaag tohuus.		
+3084	839529	Ik gah trügg.		
+3084	847576	Ik bün trüggkamen.		
+3084	857543	Vondaag bliev ik tohuus.		
+3084	896463	Ik bün dor wedder.		
+3084	922956	Ik bün tohuus.		
+3084	1037207	Ik kaam trügg.		
+3084	1170010	Ik bün in ’n Huus.		
+3087	849339	De Vagels singt.		
+3087	1051364	De Vagels süngen.		
+3090	946022	Geev den Vagel Foder!		
+3090	1131884	Foder den Vagel!		
+3094	842788	En Vagel hett Flünk.		
+3094	842789	En Vagel hett Flögels.		
+3140	1103404	He süppt toveel.		
+3140	1159351	He drinkt toveel Alkohol.		
+3191	873113	Eet man wat du wullt.		
+3191	1074800	Ji köönt allens eten, wat ji wüllt.		
+3191	1074801	Du kannst allens eten, wat du wullt.		
+3206	799941	Dat is nödig, de Regeln to folgen.		
+3206	1076019	Wi mööt uns jümmer na de Regeln richten.		
+3223	840710	Helsinki is de Hööftstadt vun Finnland.		
+3223	841524	Helsinki is de Höövdstad von Finnland.		
+3227	883589	De Hund is in ’t Huus.		
+3227	975482	De Hund is in ’n Huus.		
+3316	839547	De Snee is smulten.		
+3316	927456	Dat Ies smült.		
+3316	1037106	De Snee is weg.		
+3324	1019619	Se hebbt en groot Huus.		
+3324	1100253	Ehr Huus is groot.		
+3326	811062	Ik heff Koppwehdaag.		
+3326	885873	Ik heff dull Koppwehdaag.		
+3326	1083756	He hett Koppwehdaag.		
+3326	1133410	He harr Koppwehdaag.		
+3336	889923	Ik bün jüst hier ankamen.		
+3336	976677	Ik bün jüst ankamen.		
+3356	887931	Se hett em en Book geven.		
+3356	887952	Se geev em en Book.		
+3356	1167971	He gaff ehr en Book.		
+3372	1018241	Ik bün Börger von de USA.		
+3372	1087631	Ik bün Amerikaansch.		
+3379	911306	Dien Vader is temlich groot.		
+3379	1117558	Dien Vader is groot.		
+3385	929279	Geev mi den Slötel.		
+3385	1109503	Bring den Slötel mit.		
+3401	1087628	Mien Naam is Yamada.		
+3401	1103943	Ik heet Yamada.		
+3409	808861	Ik bün von Beroop Polizist.		
+3409	808862	Ik bün ’n Udel.		
+3409	808863	Ik bün Schandarm.		
+3410	949391	Ik bün en Jung.		
+3410	1034057	Ik bün en Persoon.		
+3410	1083769	Ik bün jung.		
+3410	1130395	Ik bün en Mann.		
+3421	810679	Ik bün ut Kolumbien.		
+3421	810680	Ik bün ut Columbia.		
+3423	828381	Ik bün keen Schöler.		
+3423	828382	Ik bün keen Student.		
+3428	799526	He deed bilütten oold warrn.		
+3428	848304	He is oold.		
+3428	1156836	Se is oold.		
+3461	837599	Snackt man nich so gau.		
+3461	857203	Kannst du en beten langsamer snacken?		
+3461	948031	Küer langsamer, ik bidd di.		
+3461	1109622	Köönt ji en beten suutjer snacken?		
+3465	825389	Ik hööp, du warrst bald wedder sund.		
+3465	1131996	Ik hööp, dat du flugs wedder gesund warrst.		
+3522	1359217	Man seggt, dat he temlich riek is.		
+3522	2751265	He schall bannig riek sien.		
+3540	799936	Is nich allens Gold wat blinkt.		
+3540	809180	En Boort maakt noch keen Filosoof.		
+3540	843186	Nich allens wat glinstert is en Demant.		
+3540	894903	En Boord maakt noch keen Philosoof.		
+3540	1032429	Is nich allens Gold, wat glänzt.		
+3547	2801145	Ick seeg dat scheen.		
+3547	2801303	Ick heff dat scheen seen.		
+3590	807726	He arbeidt in ’e Bank.		
+3590	809111	He arbeidt bi en Bank.		
+3590	857128	He arbeidt bi de Bank.		
+3608	842854	De Mann hett Brood eten.		
+3608	845172	De Maan eet Brood.		
+3608	857084	De Mann itt Brood.		
+3608	883618	De Jung itt Brood.		
+3608	894950	De Mann hett dat Brood eten.		
+3611	841129	Room is nich an een Dag boot worrn.		
+3611	1090581	Ook de längste Reis fangt mit een Schridd an.		
+3611	2897393	Köln un Aachen wörren nich op een Dag buut.		
+3658	811049	Ik kann miene Navers nich utstahn.		
+3658	847571	Ik kann mien Navers nich utstahn.		
+3662	848409	Ik bün jümmer hungerig.		
+3662	1032447	Ik heff jümmer noch Smacht.		
+3687	1019623	Ik bün nich an ’t Eten.		
+3687	1019626	Ik eet nich.		
+3716	811169	He is temlich gau.		
+3716	878817	He hett Knööv as en Peerd.		
+3716	5233744	Dat is to snell.		
+3722	1046991	He hett dit Book schreven, as he twintig Johr oold weer.		
+3722	1117126	He hett dit Book mit twintig Johr schreven.		
+3757	825452	Du büst jümmer bloot an ’t Murren.		
+3757	1071332	Jümmer hest du wat to quarken.		
+3769	1010726	Woneem kann ik en Stadplaan köpen?		
+3769	1032497	Woneem kann ik en Ticket köpen?		
+3780	811187	Weer de Film good?		
+3780	1012807	Wo hett di de Film gefallen?		
+3780	3324651	Hett jo de Film gefallen?		
+3791	835632	Dat Huus höört mi to.		
+3791	955281	Dat is mien Huus.		
+3819	861113	Hest du dat sülvs maakt?		
+3819	1009447	Du hest dat allens alleen boot?		
+3819	1022672	Hest du dat för di alleen maakt?		
+3827	888115	Ik heff em al Johren nich sehn.		
+3827	897644	Dat is vör lange Tied passeert.		
+3912	1009520	Ik kann den Larm nich uthollen.		
+3912	1010719	Ik holl dissen Larm nich ut.		
+3985	857178	Bruukst du Geld?		
+3985	1038332	Wullt du Geld?		
+4040	841512	De See is störmsch.		
+4040	841513	De See is ruug.		
+4047	807728	Ik bün Bäcker.		
+4047	883564	Ik kann de Hiit nich af.		
+4064	5765703	Wi köönt em nicht helpen.		
+4064	5765705	Wi köönt ehr nich helpen.		
+4112	811148	Dat gifft veel Eerdbevens in Japan.		
+4112	835284	Dat gifft veel Eerdbeven in Japan.		
+4138	818554	Du schusst man dat Smöken opgeven.		
+4138	843629	Holl op mit Smöken.		
+4138	861020	Du musst mit dat Smöken ophören.		
+4150	843038	Ik heff kene Süster.		
+4150	946461	Ik heff keen jüngere Süster.		
+4150	2758512	Ik heff keen Süster.		
+4176	810318	Se deed gau snacken.		
+4176	845237	Se snack gau.		
+4176	1035702	Se snackt temlich gau.		
+4176	1106505	He snackt gau.		
+4176	1471701	He quatert gau.		
+4288	848308	Dröff ik dat Telefoon bruken?		
+4288	861008	Dröff ik dien Telefoon bruken?		
+4305	810800	Achter ’t Huus is en Goorn.		
+4305	932644	De Goorn is achter ’t Huus.		
+4385	873095	Dat kannst du nich bewiesen.		
+4385	897697	Du kannst dat nich bewiesen.		
+4415	890162	De Bus keem teihn Minuten to laat an.		
+4415	1048685	De Bus is teihn Minuten to laat ankamen.		
+4475	809207	He is jüstso oold as ik.		
+4475	896565	He is so groot as ik.		
+4475	899143	He hett mien Öller.		
+4475	930796	Du büst jüstso groot as ik.		
+4475	985036	Wi hebbt dat sülve Öller.		
+4483	800738	Ik bruuk en Breevmark.		
+4483	836776	Ik mutt en poor Breevmarken köpen gahn.		
+4484	825608	Stöört di dat, wenn ik dat Finster apendo?		
+4484	836615	Hest du dor wat gegen, wenn ik dat finster apendo?		
+4484	927639	Kann ik dat Finster apenmaken?		
+4535	818515	Mien Bleesticken is von mien Disch dalfullen.		
+4535	1016485	Mien Bleesticken füll von de Dischkant.		
+4599	639336	Ick häbbe vandage viël to doon.		
+4599	842858	Ik heff vondaag to doon.		
+4599	917818	Vondaag heff ik veel to doon.		
+4599	947642	Ik heff vondaag veel vör.		
+4605	1099358	Ik heff eten.		
+4605	1133439	Laat uns eten gahn.		
+4630	932195	Dröff ik smöken?		
+4630	1148845	Stöört di dat, wenn ik smöök?		
+4649	1053935	Büst du trech mit diene Huusopgaven?		
+4649	1078119	Hest du dien Huusopgaven al maakt?		
+4713	841664	Worüm sünd ji utneiht?		
+4713	899918	Worüm is he weglopen?		
+4713	899990	Worüm büst du weglopen?		
+4754	941594	Sing uns noch en Leed!		
+4754	941627	Sing en anner Leed för uns!		
+4789	896602	Köönt ji den Mann op dit Foto kennen?		
+4789	1077882	Kannst du de Persoon in dit Bild kennen?		
+4830	809394	He snackt good Engelsch.		
+4830	1077881	De Deern snackt temlich good Engelsch.		
+4840	833967	Ik will nu nix to Avend eten.		
+4840	941744	Ik heff nu keen Hunger.		
+4867	845356	Wi hebbt noog Tied.		
+4867	947682	Wi hebbt veel Tied.		
+4867	1032944	Wi hebbt noch veel Tied.		
+4867	1114582	Wi sünd free!		
+4926	764585	Düssen Disk is ut Holt maakt.		
+4926	951811	Disse Schrievdisch is von Holt maakt.		
+4926	1002227	Disse Disch is ut Holt.		
+5137	809143	Du büst en goden Kock.		
+5137	823894	He kann good kaken.		
+5140	836822	Dat is mien CD.		
+5140	1010617	Dat sünd miene CDs.		
+5162	928039	De Padd dweelt hier.		
+5162	975653	Hier tweelt de Weg.		
+5180	890194	Dat is noch to froh, üm optostahn.		
+5180	898976	Dat is to froh üm optokamen.		
+5246	1116943	Drinkst du Alkohool?		
+5246	1121035	Drinkst du Wien?		
+5258	847612	Sien Vader weer en Schandarm.		
+5258	1044242	Sien Vader weer Schandarm.		
+5281	950099	Mien Broder is Preester worrn.		
+5281	1148879	Mien Broder is Pastoor worrn.		
+5293	1101278	Wi hebbt över di snackt.		
+5293	1101279	Wi hebbt över jo snackt.		
+5346	835091	Wo faken büst du dor?		
+5346	975607	Büst du dor faken wesen?		
+5424	908121	Loop so gau dat geiht.		
+5424	914735	Loop so gau as du kannst.		
+5425	976782	He dröög en blaue Jack.		
+5425	1217159	He driggt en blauen Mantel.		
+5511	807911	Hest du di al de Hannen wuschen?		
+5511	810741	Sünd dien Hannen rein?		
+5517	873356	China is en groot Land.		
+5517	1008103	China is en bannig groot Land.		
+5558	861166	Ik wahn mit mien Unkel tohoop.		
+5558	1085652	Ik wahn bi mien Unkel.		
+5581	830262	Wannehr schall de Welt an ehr Enn kamen?		
+5581	885840	Wannehr is de Apokalyps?		
+5616	949599	Mi maakt Swemmen Spaaß.		
+5616	1035680	Ik swemm geern.		
+5619	932213	Se kann teihn Spraken snacken.		
+5619	1071468	He snackt teihn Spraken.		
+5709	828230	Dat is nich alle Daag Sünndag.		
+5709	835163	Is nich jeden Dag Sünndag.		
+5709	842924	Is nich all Daag Sünndag.		
+5716	800086	Ik sett mi dale neven se.		
+5716	843760	Ik seet blangen em.		
+5737	829431	Sünd ji mööd?		
+5737	1034081	Büst du mööd?		
+5760	839546	Ik heff allens seggt.		
+5760	861522	Dat gifft nix mehr to seggen.		
+5760	874110	Dor segg ik nix to.		
+5793	1044073	Ik deed di geern küssen.		
+5793	1044074	Ik will di küssen.		
+5795	939028	Op jeden Fall geiht di dat nix an.		
+5795	1073245	Dat geiht di op jeden Fall nix an.		
+5809	750302	Häs du aal Meddag gieden?		
+5809	975537	Hebbt ji al eten?		
+5809	1016462	Hebbt ji al Avenbrood eten?		
+5809	1103986	Hest du al fröhstückt?		
+5809	3516892	Hest du al Middag äten?		
+5814	946354	Wat harrst du?		
+5814	1009532	Wat hest du in ’e Hand?		
+5814	1130658	Wat is dat, wat du in diene Hand hest?		
+5816	810445	Ik heff disse Nacht good slapen.		
+5816	911476	Ik heff good slapen vonnacht.		
+5816	931040	Ik heff vergangen Nacht good slapen.		
+5839	1087491	Mi dücht, ji sünd to wied gahn.		
+5839	1133550	Mi dücht, du büst to wied gahn.		
+5864	861073	Ik heff wat in de Slaapkamer höört.		
+5864	5664734	Wi hebbt Stimmen in de Stuuv hört.		
+5864	5664740	Wi hebbt en Stimm in de Slaapkamer hört.		
+5869	955326	Leevt disse Fisch noch?		
+5869	961912	Leevt de Fisch noch?		
+5869	1008121	Is de Fisch noch lebennig?		
+5876	829469	Du büst an ’e Reeg.		
+5876	1002265	Nu sünd ji an ’e Reeg.		
+5929	679726	He is mien Vader.	335	
+5929	890142	Dat höört mien Vader to.		
+5929	1099396	Du büst mien Vader.		
+5966	799392	Disse Laden verköfft Dagbläder un Tiedschriften.		
+5966	940721	De Laden verköfft Daagbläder un Tiedschriften.		
+5980	860976	He maakt dat Finster op.		
+5980	1008161	Köönt ji dat Finster apen maken?		
+5980	1018347	Maak dat Finster apen.		
+5991	826904	Snackt ji mit mi?		
+5991	1035383	Snackst du mit mi?		
+5992	828378	Dat heff ik vergeten.		
+5992	929320	Ik kann mi nich besinnen.		
+6031	897779	Snackst du Latien?		
+6031	1071402	Snackt ji Latiensch?		
+6034	839441	Mi deit de Schuller weh.		
+6034	899860	Mien Schuller deit mi weh.		
+6034	929468	Ik heff mi den Arm braken.		
+6092	820217	Morgen schall he op ’n Maand lannen.		
+6092	1010608	Morgen lannt he op ’n Maand.		
+6093	806166	Seht wi uns morgen?		
+6093	899145	Wüllt wi uns morgen drepen?		
+6129	894757	Mi gefallt Frömdspraken!		
+6129	905262	Ik mag Spraken!		
+6151	849319	Dat is vondaag temlich koold.		
+6151	1037218	Dat is frisch vondaag.		
+6151	1117538	Vondaag is dat temlich koold.		
+6268	899979	Worüm is se güstern nich kamen?		
+6268	1148888	Worüm büst du güstern nich kamen?		
+6292	976686	De Lichten sünd ut.		
+6292	1099840	De Lichten güngen ut.		
+6524	849324	Ik kenn ehr Adress.		
+6524	1032837	Ik kenn sien Adress.		
+6525	761413	Is düt een Stroom?		
+6525	809185	Is dat en Stroom?		
+6569	976683	Du büst noch jung.		
+6569	1002239	Ji sünd noch jung.		
+6614	932484	Kann ik dit eten?		
+6614	1048734	Kann ik nu mit Eten anfangen?		
+6636	800649	Vör Godd sünd all Minschen egaal.		
+6636	1087482	All Minschen sünd gliek vör Godd.		
+6705	811083	As se de Naricht hören deed, is se bleek worrn.		
+6705	899034	Se deed bleek warrn, as se de Naricht hören deed.		
+6876	835074	Ik heff en Wöörbook.		
+6876	847116	Wi hebbt noch en Reken apen.		
+6876	1117525	Ik will mit di snacken.		
+7023	811074	He is ehr Fründ.		
+7023	857132	He is sien Fründ.		
+7023	857135	Se is sien Fründin.		
+7023	857136	Se is ehr Fründin.		
+7023	1010569	He is en Fründ von em.		
+7067	978269	Nüms weer tohuus.		
+7067	1008071	Dor weer nüms in ’t Huus.		
+7109	825412	Ik leng na Sellschop.		
+7109	980799	Ik bruuk een, mit den ik snacken kann.		
+7190	861105	Hunger is de beste Sooß.		
+7190	967412	Hunger kennt keen Gesetten.		
+7229	848335	Ik weet nix von ehr.		
+7229	894887	Ik weet dor nix von af.		
+7229	897812	Ik weet nix över ehr.		
+7229	3542321	Ik weet nix.		
+7232	836731	Slöppt he?		
+7232	1010572	Slöppt se?		
+7232	5775185	Slöppst du?		
+7319	799924	Du harrst ehr de Wohrheit vertellen schullt.		
+7319	842982	Du schusst ehr de Wohrheid seggen.		
+7319	941639	Du schusst em de Wohrheid seggen.		
+7319	2993097	Du harrst de Wohrheit seggen schullt.		
+7436	848302	Wo laat steihst du op?		
+7436	1035377	Wannehr sünd ji vonmorgen opstahn?		
+7436	1077547	Wo laat steihst du normaal op?		
+7521	988326	Dood?		
+7521	1121087	Büst du dood?		
+7602	839421	Ik heff kene Lust, dissen Satz to översetten.		
+7602	906469	Ik kann dissen Satz nich översetten.		
+7683	843334	Frankriek hett en Grenz mit Italien.		
+7683	929717	Frankriek grenzt an Italien.		
+7874	845303	Ik bün grötter as du.		
+7874	1009529	Ik bün beter as du.		
+7888	694909	Häs du mi laiw?		
+7888	751119	Hest du mi leef?		
+7946	811456	He seet op en Bank.		
+7946	1038341	Se seet op de Bank.		
+8009	878824	He versöch sik sülvs ümtobringen.		
+8009	1009468	Se hett versöcht, ehr sülvs ümtobringen.		
+8246	898950	Wenn man toveel itt, warrt man dick.		
+8246	930519	Wenn een toveel itt, warrt een dick.		
+8258	818505	Dit Huus höört em.		
+8258	947678	Dat is ehr Huus.		
+8258	963433	In dit Huus wahn ik.		
+8258	975493	Dat is joon Huus.		
+8258	1115216	Dit is dat Huus, in dat he leevt.		
+8279	1030416	Ik heff Opa dissen Breev tostüürt.		
+8279	1071609	Ik heff Opa dossen Breev tostüürt.		
+8291	905012	Ik kann mien Slötel nich finnen.		
+8291	2782563	Ik kann miene Slötels nich finnen.		
+8298	861015	Nööm mi Ishmael.		
+8298	1135083	Nööm mi Ismael.		
+8327	808885	De Hüüs sünd groot.		
+8327	6381887	Düt Huus is groot.		
+8415	799943	Jedereen mag em hebben.		
+8415	878959	All hebbt ehr geern.		
+8439	878812	Se leest geern Böker.		
+8439	926541	Se leest geern.		
+8471	825396	Wat ’n smucke Bloom!		
+8471	842792	Wat en mooie Bloom!		
+8471	889981	Wat för en staatsche Bloom!		
+8471	905093	Wat för en schöne Bloom!		
+8471	906556	Wat för smucke Blomen!		
+8471	1086131	Wat för en smucke Bloom.		
+8471	1117001	Wo smuck disse Bloom is!		
+8483	807860	Is dat franzöösch?		
+8483	843354	Is dat ut Frankriek?		
+8483	932486	Is dit Fransch?		
+8483	939093	Is dat Fransch?		
+8681	810667	Hest du twee Reekners?		
+8681	837636	Hest du nich twee Computers?		
+8713	1088952	Wo kummt dien Fründ her?		
+8713	1176053	Woneem is dien Fründ von af?		
+8775	823719	Slaap good, Timmy.		
+8775	845306	Gode Nacht, Timmy.		
+8777	897858	Vondaag bün ik na ’n Dokter gahn.		
+8777	1008171	Vondaag weer ik bi ’n Dokter.		
+8778	861208	De Döör is von sülvs apen gahn.		
+8778	1117026	De Döör deed automaatsch apengahn.		
+8778	1803767	De Döör güng apen.		
+8954	905209	Ik heff den Slötel verloren.		
+8954	940627	Ik heff mien Slötel vergeten.		
+8954	1124308	Ik heff miene Slötels verloren.		
+8963	799370	He hett veel Geld togeven.		
+8963	1106533	He deed Geld bistüren.		
+9059	897664	Ik bün Muslim.		
+9059	1006830	Ik bün Moslem.		
+9142	843622	Wi sünd hungerig.		
+9142	1090535	Wi hebbt Hunger.		
+9148	949619	Wi sünd nu nich mehr in Gefohr.		
+9148	1021714	Wi sünd buten Gefohr.		
+9182	905105	Ik mutt in ’e Stad föhren.		
+9182	1032465	Ik will na de Stad gahn.		
+9201	890276	Breng mi en Glas Water.		
+9201	1101694	Kann ik en Glas Water hebben?		
+9206	837242	Dat Woord stammt ut dat Latiensche.		
+9206	947683	Dit Woord kummt ut dat Latiensche.		
+9385	803435	Bring em rin.		
+9385	1037213	Bring em na binnen.		
+9395	825552	Dat spöökt in dat Huus.		
+9395	926622	In ’t Huus spöökt dat.		
+9441	802920	Vergeet de Fohrkoort nich.		
+9441	1037183	Vergeet de Koort nich.		
+9443	803405	Kannst du di besinnen?		
+9443	847284	Besinnst du di?		
+9443	1037193	Weetst du noch?		
+9443	1037209	Kennst du mi noch?		
+9452	803426	Nu weet ik wedder.		
+9452	1037205	Nu weet ik dat wedder.		
+9457	803429	Ik gah nich trügg.		
+9457	1109647	Ik gah dor nich hen trügg.		
+9459	803434	Fehlt nix.		
+9459	975624	Ik heff nix to verleren.		
+9461	803439	Dat höört mien Broder to.		
+9461	809158	Dat is von mien Broder.		
+9463	803437	Maak dat Licht an. Ik kann nix sehn.		
+9463	1037214	Do dat Licht an. Ik seh nix.		
+9465	803442	Wies mi noch en Bispeel.		
+9465	917846	Wies mi en anner Bispeel.		
+9470	818490	Du musst dien Opgaven doon.		
+9470	932106	Du musst die Huusopgaven trechmaken.		
+9510	857960	Dat gifft keen Katt.		
+9510	899031	Dor weer nüms.		
+9510	917862	He weer alleen.		
+9510	1016334	Dor weer nüms dor.		
+9510	1217125	Wied un sied weer nüms to sehn.		
+9533	836635	He is knapp ’n Dood utraakt.		
+9533	896615	He is man knapp ’n Dood utknepen.		
+9559	1032884	’Keen helpt mi?		
+9559	1103938	’Keen kann mi helpen?		
+9575	799946	De Regen hett fiev Daag wohrt.		
+9575	1168000	Dat hett fiev Daag lang regent.		
+9584	833973	Dat weer en Hunnert-Dollar-Schien.		
+9584	1008074	Dat weer en Hunnerd-Dollar-Schien.		
+9618	856960	En Unkel von mi is Dokter.		
+9618	975428	Mien Vader is en Dokter.		
+9620	911404	Se güng na ’n Laden.		
+9620	927894	He weer in ’n Laden.		
+9627	819063	De Leevd maakt een blind.		
+9627	1000908	Leevd is blind.		
+9685	926655	Ik glööv nich, dat he kummt.		
+9685	938987	Villicht kummt se nich.		
+9741	820029	’Keen söcht, de schall finnen.		
+9741	897615	Söök un du schasst finnen.		
+9745	800564	’Keen hett dissen Breev schreven?		
+9745	896593	’Keen sien Breev is dat hier?		
+9745	929300	’Keen hett den Breev schreven?		
+9750	857259	’Keen hett disse Riemels schreven?		
+9750	865051	’Keen hett dit Gedicht schreven?		
+9750	873040	’Keen hett disse Gedichten schreven?		
+9756	801196	Wannehr sünd wi dor?		
+9756	911596	Wannehr kaamt wi an?		
+9756	969418	Sünd wi bald dor?		
+9768	1016373	Wannehr hest du ehr kennenlehrt?		
+9768	1032864	Wannehr hest du ehr dat eerste Maal drapen?		
+9785	837989	Ik kenn dien Vörnaam.		
+9785	857295	Ik weet, wat dien Naam is.		
+9785	1032803	Ik kenn dien Naam.		
+9785	1037121	Ik weet nix von em, bloots sien Naam.		
+9823	896435	Ik heff vör en halv Johr mit Smöken ophöört.		
+9823	1156821	Ik heff vör söss Maand mit Smöken ophöört.		
+9840	887657	Se is klöker as he.		
+9840	897730	He is klöker as se.		
+9871	825371	Treckt joon Schoh ut.		
+9871	836832	Treck dien Schoh ut.		
+9871	1077527	Treck diene Schoh ut.		
+9883	847388	Bet toern Week!		
+9883	940695	Wi seht uns toern Week!		
+9884	800603	Ik draap em morgen.		
+9884	930616	Ik besöök em morgen.		
+9884	1021512	Ik will em morgen besöken.		
+9884	1021513	Ik will ehr morgen besöken.		
+9910	861422	Worüm hett he dat daan?		
+9910	878573	Worüm hett he sowat daan?		
+9916	847379	Wo lang is disse Brügg?		
+9916	849316	Wo lang is de Brügg?		
+9928	811193	Twölv is en even Tall.		
+9928	930482	Twölv is en lieke Tall.		
+9931	926724	Kannst du dat finnen?		
+9931	965406	Kannst du ehr finnen?		
+9938	899909	Worüm is he hier?		
+9938	1106622	Worüm is se hier?		
+9940	899969	Worüm sünd ji alleen?		
+9940	905237	Worüm büst du alleen?		
+9951	800712	Dat warrt elk Dag hitter un hitter.		
+9951	845228	Dat warrt jeden Dag warmer.		
+9951	930795	Dat warrt von Dag to Dag hitter.		
+10009	842949	De Köningin schall lang leven!		
+10009	848310	Lang schall de Köningin leven!		
+10012	660307	Wao is mien Bril?		
+10012	799968	Woneem is mien Brill?		
+10022	841154	De Born is dröögfullen.		
+10022	841155	De Pütt is dröögfullen.		
+10022	841156	De Sood is dröögfullen.		
+10022	1114621	De Born is dröög.		
+10022	1159620	Dat gifft keen Water in ’n Born.		
+10081	759550	Se ween.		
+10081	857992	He deed opmaal loospruuschen.		
+10081	894863	Se smüüster.		
+10081	929253	He füng an to wenen.		
+10081	1034263	He lach.		
+10102	842141	Ik heff em sülvs sehn.		
+10102	1083612	Ik heff dat sülvs sehn.		
+10105	825605	He graavt sien egen Graff.		
+10105	911574	He schüffelt sik sien egen Graff.		
+10145	883699	Un wo is dat good för?		
+10145	932626	Un wo schall dat för good wesen?		
+10168	1106578	Mi doot jümmer de Been weh.		
+10168	1106579	Ik heff jümmer noch Wehdaag in ’e Been.		
+10176	861532	Dat Book is würklich oold!		
+10176	1016432	Dit is en heel oold Book.		
+10176	1044223	Dat is en temlich oold Book.		
+10206	811256	De Jung bleev still stahn.		
+10206	927907	De Jung sweeg.		
+10214	857336	Du snackst toveel.		
+10214	926512	Ji snackt toveel.		
+10214	926513	Se snackt toveel.		
+10217	905095	Ik snack elk Dag Engelsch.		
+10217	1018311	Ik snack jeden Dag engelsch.		
+10248	856965	Güstern heff ik jem hulpen.		
+10248	897838	Güstern heff ik em hulpen.		
+10287	894803	’Keen A seggt, mutt ook B seggen.		
+10287	949627	Dat Speel is ut!		
+10296	839639	Disse Appel is sööt.		
+10296	929552	De Appel smeckt sööt.		
+10317	857125	Dat is ehr Auto.		
+10317	857126	Dat is sien Auto.		
+10341	843785	Dat is to warm.		
+10341	895184	Dat is to hitt.		
+10401	1077865	He dröög jümmer blaue Hemmen.		
+10401	1223384	He driggt alltied blaue Hemmen.		
+10401	1223385	He hett altied en blau Hemd an.		
+10420	810922	Nich all Vagels köönt flegen.		
+10420	897630	Nich all Vagels fleegt.		
+10634	812007	Ik weet nich mäer, wat ik doon schall.		
+10634	905142	Ik weet nich, wat ik nu doon schall.		
+10698	827056	Woveel Stünnen Slaap bruukst du?		
+10698	845177	Wobeel Stünnen Slaap hest du nödig?		
+10721	899862	De Laden is an ’n Sünndag to.		
+10721	951804	De Laden is sünndaags dicht.		
+10752	2973309	Sam, wat deist du?		
+10752	2973311	Sam, wat büst du an't Doon?		
+10757	818476	He hett mi fraagt, em to helpen.		
+10757	857647	Se beed mi üm Hülp.		
+10757	927644	He hett mi üm Hülp beden.		
+10769	857529	Hebbt ji al dat Bladd von vondaag leest?		
+10769	1131740	Hest du dat Daagbladd vondaag leest?		
+10809	896484	Anter op de Fraag.		
+10809	897649	Du musst op de Fraag antern.		
+10809	1037203	Anter de Fraag.		
+10837	883532	Woveel Jungs gifft dat in joon Klass?		
+10837	890226	Woveel Jungs sünd in dien Klass?		
+10868	951788	Laat uns tohuus blieven, wenn dat morgen regent.		
+10868	1182917	Wenn dat morgen regent, bliev ik eenfach tohuus.		
+10876	926668	Is he en Dokter?		
+10876	932700	Büst du Dokter?		
+10878	825623	Op ’n Weg na Huus heff ik en Hund drapen.		
+10878	841616	Op ’n Weg na Huus drööp ik opmaal en Hund.		
+10942	865209	Se smüüstert jümmer.		
+10942	929522	He lacht jümmer.		
+10950	888070	Woans kummt dat, dat ji jo kennt?		
+10950	929542	Woans hest du ehr kennenlehrt?		
+10950	1124307	Wo kennt ji jo von?		
+10950	1170116	Wo kennst du em von?		
+10950	1228595	Woneem hebbt ji jo kennenlehrt?		
+10952	800753	Muiriel is nu 20 Johr oold.		
+10952	861562	Muiriel is twintig.		
+10952	905155	Muiriel is nu twintig Johr oold.		
+10953	820149	Dat köst 30 Euro.		
+10953	940737	Dat maakt dörtig Euro.		
+10956	820159	Dat weer mien Satz!		
+10956	836780	Disse Satz höört mi.		
+10964	820216	Keeneen versteiht mi.		
+10964	847349	Nüms kann em begriepen.		
+10964	1090598	Nüms deed dat verstahn.		
+10970	820251	Hest du mi misst?		
+10970	1016375	Hest du mi vermisst?		
+10979	811053	Hey, kiek dor, en Aap mit dree Köpp!		
+10979	861075	Hey, kiek, en dreeköppten Aap!		
+10986	799925	Laat di de Hoor snieden.		
+10986	873014	Du schusst di de Hoor snieden laten.		
+10986	895185	Gah na ’n Putzbüdel.		
+11016	731301	Woneem is dien School?		
+11016	1087438	Op wat för en Gymnasium büst du?		
+11044	833466	Dat Water is nich to drinken.		
+11044	932430	Dat is keen Drinkwater.		
+11128	800154	Elk Nacht lüüster ik Radio.		
+11128	824006	Ik höör elk Nacht Radio.		
+11133	848333	Legg dat Gewehr op ’n Disch.		
+11133	946048	Legg de Pistool op ’n Disch.		
+11153	837605	Is dat joon Book?		
+11153	857281	Is dat dien Book?		
+11172	878875	Veel dusend Minschen sünd vör Hunger storven.		
+11172	911691	Dusende Minschen sünd verhungert.		
+11190	651664	Hol dinen Sabbel un luster to.		
+11190	894716	Swieg un lüüster, Jung!		
+11190	897721	Wees still, Jung, un lüüster!		
+11190	932436	Wees still un höör to.		
+11190	1133469	Höör op to quasen un höör to.		
+11190	1217191	Wees still un lüüster.		
+11249	849400	He kennt mi nich.		
+11249	1019632	He weet nich, ’keen ik bün.		
+11250	841545	Worüm eet ji keen Grööntüüg?		
+11250	899885	Worüm ittst du keen Grööntüüg?		
+11291	811211	Mi gefallt dien Auto.		
+11291	911432	Ehr Auto gefallt mi.		
+11291	949549	Ehr Wagen gefallt mi.		
+11320	843720	Mien Unkel geev em en Geschenk.		
+11320	897673	Mien Unkel hett mi en Geschenk geven.		
+11337	822892	Ik mutt na de Bank gahn.		
+11337	1012802	Ik gah na de Bank.		
+11802	835151	Kann ik dien Wöörbook bruken?		
+11802	835689	Lehnst du mi dien Wöörbook?		
+11802	947841	Kannst du mi dien Wöörbook lehnen?		
+11889	946515	Wat hebbt ji Paula seggt?		
+11889	949623	Wat hest du Paula seggt?		
+11899	847710	Wo lang speelst du al Football?		
+11899	1159618	Wo lang hest du Football speelt?		
+11969	848306	New York is en grote Stad.		
+11969	988342	New York is en Grootstad.		
+11987	896591	Wat hest du güstern Avend maakt?		
+11987	1021491	Wat hest du vergangen Nacht daan?		
+11999	809147	Vör lang Tied weer hier en Brügg.		
+11999	1051301	Vör lange Tied hett dat hier maal en Brügg geven.		
+12002	836794	Dat hett vergangen Johr veel Snee geven.		
+12002	883700	Vörig Johr weer dor veel Snee.		
+12002	1009477	Vergangen Johr hett dat veel Snee geven.		
+12005	828311	Wat plaanst du för dat Wekenenn?		
+12005	926660	Wat hest du dit Wekenenn vör?		
+12011	847441	Disse Schoh sünd von ehr.		
+12011	861246	Disse Schoh höört mi to.		
+12066	932909	Vergangen Nacht harr ik en snaakschen Droom.		
+12066	951721	Ik heff vergangen Nacht en grappigen Droom hadd.		
+12070	878993	Vergangen Nacht harr ik en legen Droom.		
+12070	905388	Ik harr vergangen Nacht en gresigen Droom.		
+12272	900565	He drinkt den Kaffe ahn Sucker.		
+12272	908185	He drinkt sien Kaffe geern ahn Sucker.		
+12297	911689	Se plätt ehr Hemmen.		
+12297	911690	Se plätt sien Hemmen.		
+12297	1083814	Se hett siene Hemmen plätt.		
+12413	842261	Dat hett dit Johr en Barg Regen geven.		
+12413	955308	Dit Johr hett dat veel regent.		
+12466	835174	Betty hett em ümbröcht.		
+12466	900326	Betty hett ehr ümbröcht.		
+12469	800022	Woveel Böker hett he?		
+12469	828188	Woveel Böker besitt he?		
+12469	834117	Woveel Böker hest du?		
+12469	1104551	Woveel Böker hest du denn?!		
+12478	836626	Dat is mien Kantoor.		
+12478	927607	Dit is mien Schrievdisch.		
+12536	800755	Ik weer in de Bargen.		
+12536	820143	Ik weer in ’e Bargen.		
+12536	905152	Ik weer op ’n Barg.		
+12571	679737	Ick häb dulle Tanpine.		
+12571	807788	Mi kellt de Kusen.		
+12571	807789	Ik heff dull Tähnwehdaag.		
+12571	928063	Ik heff Tähnwehdaag.		
+12571	938998	Ik heff gresig Tähnwehdaag.		
+12571	1148941	Mien Tähn deit weh.		
+12624	803354	Wat is dor för ’n Weder?		
+12624	820301	Wo is dat Weder?		
+12626	865284	He stell mi en Fraag.		
+12626	930716	Se hett mi wat fraagt.		
+12627	965416	De Zitronen sünd suur.		
+12627	1083749	De Zitroon is suur.		
+12716	803357	Schriffst du jüst en Breev?		
+12716	890234	Schriffst du en Breev?		
+12936	905032	Wi sünd blied.		
+12936	1103985	Dat köönt wi maken.		
+12937	811031	Se is uns Naversch.		
+12937	825429	He wahnt blangen uns.		
+12937	835252	Se leevt in de Neegd.		
+12973	889927	Dat is dien Hund.		
+12973	1008131	Dat is joon Hund.		
+12973	1032937	Disse Hund höört di to.		
+13045	905057	Hebbt ji Angst hatt?		
+13045	5719804	Sünd ji Brüer?		
+13105	811092	He kummt ut Frankriek.		
+13105	843350	Se stammt ut Frankriek.		
+13139	965403	Harr ik di dat nich seggt?		
+13139	1071335	Wat heff ik di seggt?		
+13142	905007	Hest du en Plaan?		
+13142	905228	Hebbt ji en Stadplaan?		
+13142	905229	Hebbt ji en Landkoort?		
+13142	905230	Hebbt ji en Koort?		
+13205	828247	He hett all sien Geld verloren.		
+13205	1109588	He hett sien Geld tohoop verloren.		
+13226	837627	Du büst mi in ’n Weg.		
+13226	856926	Du büst mi in ’e Mööt.		
+13245	839621	De Sommer is vörbi.		
+13245	847089	De Sommer is toenn.		
+13248	857614	Kennst du sien Broder?		
+13248	928080	Kennst du sien öllern Broder?		
+13360	800583	Wüllt wi man föfftaihn maken!		
+13360	1023379	Laat uns verpuusten.		
+13360	1038346	Laat uns kort verpuusten.		
+13361	820296	Dat is miene Muuschi.		
+13361	1255118	Dat is mien Kutt.		
+13361	1255119	Dat is mien Katt.		
+13361	1255120	Dat is mien Puus.		
+13361	1255121	Dat is mien Puns.		
+13361	1255122	Dat is mien Fots.		
+13361	1255123	Dat is mien Möös.		
+13362	845353	Dit Hemd mutt plätt warrn.		
+13362	1032846	Dat Hemd mutt maal plätt warrn.		
+13391	905393	Gefallt di San Francisco?		
+13391	1032861	Gefallt jo San Francisco?		
+13515	900054	För mi is dat keen Probleem.		
+13515	1007437	Ik heff dor keen Probleem mit.		
+13530	807754	Se sünd mit ’t Auto na ’n Bahnhoff föhrt.		
+13530	1103781	Se föhren mit dat Auto na ’n Bahnhoff.		
+13562	799726	Woneem is de Bahnhoff?		
+13562	836598	Woneem is de Busbahnhoff?		
+13566	905495	Ik bring em di morgen.		
+13566	905496	Ik bring ehr di morgen.		
+13566	905498	Ik bring di dat morgen.		
+13578	865156	Ik snack keen Düütsch.		
+13578	911715	Ik verstah keen Düütsch.		
+13578	3228560	Ik schnak kien Düütsch.		
+13604	849385	Hest du ehr drapen?		
+13604	861097	Hest du em drapen?		
+13604	932203	Hest du em al kennenlehrt?		
+13675	908140	Dat hett em sien Arbeid köst.		
+13675	941669	Dorüm hett he sien Arbeid verloren.		
+13694	829368	Ik heff ehr Telefoonnummer opschreven.		
+13694	938925	Ik heff sien Telefoonnummer opschreven.		
+13727	899931	Worüm höörst du mi nich to?		
+13727	905251	Worüm höörst du nich op mi?		
+13749	932954	Ik kiek mi geern Films an.		
+13749	1037226	Ik will den Film sehn.		
+13749	1087545	Ik will dissen Film geern sehn.		
+13763	908223	Jo, dat kummt von Tied to Tied vör.		
+13763	930700	Jo, dat passeert af un to.		
+13781	810950	De Katt hett mi kratzt.		
+13781	951847	Mi hett en Katt kleit.		
+13871	1021520	Laat mi starven.		
+13871	6467301	Ik will starven.		
+14193	890275	He hett al eten.		
+14193	1008066	Du hest al eten.		
+14193	1117143	Se hebbt al eten.		
+14218	929624	Mien Droom is dat, Füürwehrfroo to wesen.		
+14218	1034388	Mien Droom is dat Füürwehrfroo to warrn.		
+14320	875059	Wat maakst du sünndaags?		
+14320	1151382	Wat hest du Sünndag vör?		
+14413	808871	Se hett den Breev tweireten.		
+14413	932717	Se hett den Breev in dusend Stücken reten.		
+14493	849341	Teihn Johr sünd rümgahn na sien Dood.		
+14493	3986977	Dat is teihn Johr her, dat he dootbleven is.		
+14574	847505	He kann good föhren.		
+14574	847506	He kann good rieden.		
+14606	938966	Se is nich bang vör ’n Dood.		
+14606	1130656	He weer vör ’n Dood nich bang.		
+14680	810320	Ik sitt allen tohuus.		
+14680	1008190	Ik sitt alleen tohuus.		
+14699	1000947	De Katt fritt.		
+14699	1083567	De Katt itt jüst.		
+14833	872973	Woneem in Öösterriek büst du opwussen?		
+14833	872976	Woneem in Öösterriek sünd ji opwussen?		
+14838	900002	Worüm kummst du so froh?		
+14838	900039	Worüm büst du hier so tiedig herkamen?		
+14982	843005	Pass op, wat du deist!		
+14982	843844	Passt op, wat ji doot!		
+15269	825399	Se müch em nich.		
+15269	911453	Se veracht em.		
+15284	1016417	He lüggt nie.		
+15284	1176045	He lüggt nich.		
+15334	1085575	Fröher weer allens beter.		
+15334	1090614	Fröher weer allens veel beter.		
+15413	929254	Ik höör Musik.		
+15413	1009519	Ik höör jüst Musik.		
+15489	818486	Gah beter na ’n Dokter.		
+15489	861415	Du schusst di beter von en Dokter ünnersöken laten.		
+15489	940672	Du schusst na en Dokter gahn.		
+15673	820151	Ik kann so ’n Leven nich leven.		
+15673	917809	Ik kann so nich leven.		
+15673	1035435	So kann ik nich leven.		
+15753	823928	Vondaag is Saterdag.		
+15753	823929	Vondaag is Sünnavend.		
+15753	847402	Vondaag hebbt wi Saterdag.		
+15753	847403	Vondaag hebbt wi Sünnavend.		
+15753	847405	Vondaag is dat Saterdag.		
+15753	847407	Vondaag is dat Sünnavend.		
+15759	845305	Ut de Wunn lööp Blood.		
+15759	1086018	Sien Wunn blöddt.		
+15761	829349	Ik heff dit Fohrtüüg köfft.		
+15761	873244	Ik heff dat Auto köfft.		
+15761	885995	Ik heff dit Auto köfft.		
+15854	799373	Wi löpen in ’n Park.		
+15854	928050	Wi löpen üm ’n Park rüm.		
+16012	905242	Se bruukt dat.		
+16012	905244	Ji bruukt dat.		
+16012	955320	Du bruukst dit.		
+16964	723686	Do et süms.		
+16964	906562	Du musst dat sülvs doon.		
+16964	941745	Maak dat sülvs!		
+16964	2731844	Maak dat sülvst!		
+17198	895200	Vergeet nich, dissen Breev loostostüren.		
+17198	941751	Vergeet nich, den Breev wegtostüren.		
+17227	932126	Wi speelt elk Sünnavend Football.		
+17227	932127	Wi speelt elk Saterdag Football.		
+17227	1073231	Elk Saterdag speelt wi Football.		
+17294	927890	Disse Romaan hett dree Kapittels.		
+17294	963574	Disse Romaan besteiht ut dree Delen.		
+17375	828209	Se hett veel Frünn in Hongkong.		
+17375	929296	Se hett veel Frünnen in Hongkong.		
+17453	1058640	Vör een, de bloot en Hamer in sien Warktüügkist hett, sütt elk Probleem ut as en Nagel.		
+17453	1130655	För den, de bloot en Hamer in ’e Warktüügkist hett, seht all Probleems as Nagels ut.		
+17464	820027	Ik tööv al stünnenlang.		
+17464	1109656	Ik tööv al Stünnen.		
+17522	803397	De Film hett 2 Stünnen duurt.		
+17522	833645	De Film hett twee Stünnen duurt.		
+17529	949452	Hebbt ji Drinkgeld geven?		
+17529	1087265	Hest du en Drinkgeld dorlaten?		
+17962	847338	Versöök noch wedder.		
+17962	857306	Do dat noch ees wedder.		
+17962	1035330	Versöök dat noch eens wedder.		
+17962	1168304	Do dat noch wedder.		
+17968	815567	De Ünnerricht fangt halvig negen an.		
+17968	2839203	School begünnt üm half 9.		
+18015	930929	Ji sünd ansmeert worrn.		
+18015	1482421	Se hebbt di narrt.		
+18021	808014	Woans warrt disse Vagel nöömt?		
+18021	883626	Wat för en Soort Vagel is dit?		
+18042	865304	He deed uns anlegen.		
+18042	1087514	He hett uns anlagen.		
+18119	969429	Ik bün en Linken.		
+18119	969434	Ik bün en Linkspoot.		
+18124	885930	Ik speel geern Baseball.		
+18124	905513	Ik speel geern Basketball.		
+18186	861626	Mutt ik in ’t Krankenhuus blieven?		
+18186	905054	Mutt ik na Krankenhuus?		
+18297	838093	Dat is dat Book, dat du söcht hest.		
+18297	2801275	Hier liggt dat Book, wat du söchst.		
+18418	825363	De Deern liekt ehr Moder.		
+18418	845267	De Deern sütt ut as ehr Moder.		
+18420	811059	He is een Kopp grötter as ik.		
+18420	843017	He is grötter as ik.		
+18420	845232	Se is veel grötter as ik.		
+18539	949542	Ik kann dat alleen.		
+18539	1077918	Ik kann dat sülvs maken!		
+18604	829508	Wat för ’n Nettkieker bruukst du?		
+18604	1135116	Wat för en Nettkieker bruukst du?		
+19039	951865	Ik heff mien Brill verloren.		
+19039	1010714	Ik kann mien Brill nich finnen.		
+19185	926678	Dröff ik dat anproven?		
+19185	2869804	Dröff ik dat hier anproberen?		
+19691	848364	Sünndag kummt na Sünnavend.		
+19691	848365	Sünndag kummt na Saterdag.		
+19692	1051320	Na ’n Sünndag kummt de Maandag.		
+19692	1109673	Na Sünndag kummt Maandag.		
+19707	905705	Sett dien Hoot op!		
+19707	1022724	Sett dien Mütz op.		
+19741	840383	He singt geern in de Baadwann.		
+19741	929736	He singt geern bi ’t Baden.		
+19868	889091	Villicht sneet dat.		
+19868	946432	Dat kann angahn, dat dat sneet.		
+19914	873357	Dat is en neet Book.		
+19914	928093	Dit Book is en nee Book.		
+19914	1008080	Dat Book is nee.		
+19917	878947	He hett sien Verspreken braken.		
+19917	1076111	Se kunn ehr Verspreken nich hollen.		
+19970	828221	Ik weet, woneem he wahnt.		
+19970	1088938	Ik weet, woneem du wahnst.		
+19985	807852	Wüllt ji riek warrn?		
+19985	895176	Wullt du riek wesen?		
+20172	839991	Se is neeschierig, ’keen ehr de Blomen tostüürt hett.		
+20172	860880	Se is neeschierig, ’keen de Blomen schickt harr.		
+20218	694797	Wult ji nao en Köpken Kofi?		
+20218	843768	Wullt du noch en Tass Kaffe drinken?		
+20427	835093	Ik ween elk Kehr, wenn ik dit Leed höör.		
+20427	1034375	Jümmer wenn ik dit Leed höör, mutt ik wenen.		
+20700	800117	Se hett mi ehr neet Auto wiest.		
+20700	1071674	He hett mi sien neet Auto wiest.		
+21573	827043	Krinten sünd inschrumpelt Wiendruven.		
+21573	946585	Krinten sünd opdröögt Wiendruven.		
+24218	887882	Se hett em küsst.		
+24218	887895	Se küsst em.		
+25124	839550	He is ut Georgia.		
+25124	839551	He is ut Georgien.		
+25124	1100300	Sien Vaderland is Georgien.		
+25166	847495	Du studeerst Engelsch.		
+25166	1231299	Ji lehrt Engelsch.		
+25324	2785155	Wat hett dat mit di to doon?		
+25324	2792204	Wat geiht di dat an?		
+25355	845234	De Sowjetunion schall leven!		
+25355	883659	Lang schall de Sowjetunion leven!		
+25372	929753	Bruukst du de Slötels?		
+25372	975439	Bruukst du Slötels?		
+26343	3041052	Woveel Stünnen hest du düsse Week arbeidt?		
+26343	3041053	Woveel Stünnen hebbt ji düsse Week arbeidt?		
+27216	799164	Vergeht Se nich Ehr Geld!		
+27216	799279	Dat ji joon Geld man nich vergeet.		
+27777	800551	Se snücker de ganze Nacht.		
+27777	1109488	Ik heff de ganze Nacht weent.		
+27777	1170042	Se hett de hele Nacht roort.		
+27803	841643	Wannehr kummt dien ne’en Romaan rut?		
+27803	1101669	Wannehr kummt sien ne’en Romaan rut?		
+27818	835685	De Jäger hett ’n Voss doodschaten.		
+27818	1083767	De Jäger hett en Voss schaten.		
+27954	819083	Miene Süster is en Slickermuul.		
+27954	1038349	Miene Süster mag Snökerkraam.		
+27963	807795	Mien Süster duuscht elk Morgen.		
+27963	1012829	Miene grote Süster duuscht elk Dag.		
+27992	861018	He is bloot en Kind.		
+27992	885837	Se is man en Kind.		
+28023	819104	Ik bün Klock teihn wedder dor.		
+28023	946350	Klock teihn kaam ik na Huus.		
+28023	955342	Ik bün Klock teihn trügg.		
+28037	877713	Ik heff dat Book schreven.		
+28037	878996	Ik heff anfungen, en Book to schrieven.		
+28037	951887	Ik heff anfungen, dat Book to lesen.		
+28079	814990	Dat gifft meist keen Böker.		
+28079	1038366	Se hebbt wenig Böker.		
+28100	946576	De Aap keem dal.		
+28100	946577	De Aap keem raf.		
+28100	946579	De Aap keem rünner.		
+28100	1006808	De Aap füll von ’n Boom.		
+28133	821671	Deit mi leed, ik heff di lang töven laten.		
+28133	939014	Deit mi leed, dat du so lang töven hest müsst.		
+28133	1076092	Deit mi leed, dat ik di so lang heff töven laten.		
+28247	861307	’Keen hett dat Finster tweibraken?		
+28247	1044100	’Keen hett dit Finster tweibraken?		
+28296	1109475	Ik schell en Appelsien för di.		
+28296	1109477	Ik schell di en Appelsien.		
+28376	820181	Ik fraag di vondaag nix mehr.		
+28376	905146	Vondaag will ik keen Fragen mehr stellen.		
+28386	1037150	Ik mutt di en dumme Fraag stellen.		
+28386	1077895	Ik heff dor en dumme Fraag.		
+28632	949407	Ik bün na Paris gahn.		
+28632	1099364	Ik bün in Paris.		
+28770	887947	Se geev em en Geschenk.		
+28770	911416	Se hett em en Geschenk geven.		
+28824	847599	He is mien besten Fründ.		
+28824	932153	Se is mien beste Fründin.		
+28929	2772057	Wat schriffst du?		
+28929	2772059	Wat schrieft ji?		
+28998	759552	Wüsst du dat nich?		
+28998	965390	Hest du dat nich wüsst?		
+29034	845074	Vader holl op to drinken.		
+29034	883476	Mien Vader deed ophören sik to besupen.		
+29273	872927	Woveel Spraken snackt ji?		
+29273	872928	Woveel Spraken snackst du?		
+29365	1130260	Ik schall en Ne’e köpen.		
+29365	1130261	Ik kööp en Ne’e.		
+29378	939024	Kannst du rieden?		
+29378	1100005	Kannst du en Peerd rieden?		
+29411	1114697	He is dien Söhn.		
+29411	1116917	He is joon Söhn.		
+29424	800545	De Kark is op de anner Stratensied.		
+29424	938821	De Kark is glieks an de anner Kant von de Straat.		
+29445	825341	Borgst du mi dien Stift?		
+29445	835691	Lehnst du mi dien Bleesticken?		
+29673	860918	Ik heff jümmer en Wöörbook bi ’e Hand.		
+29673	860927	Heff jümmer dien Wöörbook bi ’e Hand.		
+29704	842838	Gifft dat in ’e Neegd en Telefoon?		
+29704	1217144	Woneem gifft dat hier en Telefoon?		
+29780	818478	Ik heff datsülve Probleem as du.		
+29780	2811398	Ik harr dat glieke Problem as du.		
+29781	842855	Woveel hest du för em betahlt?		
+29781	843016	Woveel hest du dor för betahlt?		
+29923	836816	Ik heff en Poor Schoh köfft.		
+29923	889084	Se hett en Poor Stevel köfft.		
+30042	929516	Du blöddst an ’e Nees.		
+30042	951697	Ehr Nees blödd.		
+30042	951698	Sien Nees blödd.		
+30106	820279	Se hett en dick Jüdder.		
+30106	820280	Se hett en groot Tittwark.		
+30106	900041	Se hett grote Titten.		
+30113	857172	De Dezember hett 31 Daag.		
+30113	1117065	De Dezember hett eenundörtig Daag.		
+30188	3035456	Ik bruuk Water.		
+30188	3035457	Ik bruuk en beten Water.		
+30202	799657	Dat is buten düüster.		
+30202	810736	Dat is buten ganz düüster.		
+30235	820200	De König güng an dissen Morgen op Jacht.		
+30235	976726	De König is vonmorgen jagen gahn.		
+30253	809431	Ik heet Farshad.		
+30253	848338	Mien Naam is Farshad.		
+30297	1038331	Dit Book is över Steerns.		
+30297	1104538	Dit Book hannelt von Steerns.		
+30297	1124565	Dat is en Book över Steerns.		
+30349	849314	Loop ich so hart.		
+30349	857378	Loop nich so hart.		
+30461	873077	Opmaal bleev uns Tog stahn.		
+30461	927600	Uns Tog höll opmaal an.		
+30661	1021482	Wo lang kennt ji jo al?		
+30661	1021483	Wo lang kennst du em al?		
+30804	841514	Water warrt fast, wenn dat freert.		
+30804	1034363	Wenn Water freert, warrt dat Ies.		
+30896	809118	Ik mag geern Appels.		
+30896	829360	Ik geern Appels.		
+30896	1170168	Ik eet geern Appels.		
+30926	809438	Hest du Kinner?		
+30926	857244	Hest du en Kind?		
+30926	967497	Hebbt ji Kinner?		
+30926	1151377	Hett he Kinner?		
+30940	843341	He weer in Frankriek.		
+30940	965342	He is na Frankriek gahn.		
+31082	836781	Se tütt sik jümmer swart an.		
+31082	837633	Se driggt jümmer swart.		
+31162	975506	Fröher hett Iesland to Däänmark höört.		
+31162	1030415	Iesland hett maal to Däänmark höört.		
+31162	1168311	Iesland hett fröher to Däänmark tohöört.		
+31182	1359390	Dat kann nich Mary wesen. Se is jüst in’t Krankenhuus.		
+31182	2792058	Dat kann nich Ria sien. De liggt doch to Tied in’t Krankenhuus.		
+31385	878892	He deed en Bild von en Hund malen.		
+31385	1109494	He hett en Hund maalt.		
+31392	839974	Nee, ik heff dat nich schreven.		
+31392	926336	Nee, se weer dat nich.		
+31392	1058686	Nee, ik bün nich gahn.		
+31512	938992	De Appels dor sünd groot.		
+31512	946367	Disse Appels sünd groot.		
+31570	975462	Toeerst Frankriek, denn de Irak.		
+31570	1034096	Eerst Frankriek, denn Irak.		
+31701	825636	Dusende Frömme besöökt Japan elk Johr.		
+31701	926973	Elk Johr besöökt Dusende Butenlanners Japan.		
+31705	800734	Wannehr geihst du trügg na Japan?		
+31705	800737	Wannehr gaht ji trügg na Japan?		
+31744	843259	Schall de Sünn morgen schienen?		
+31744	878813	Schall dat morgen Sünn geven?		
+31763	828285	Fred vertellt jümmer Lögen.		
+31763	828286	Fred lüggt man jümmer.		
+31866	835858	Se füll de Ledder dal.		
+31866	847566	Se füll von de Trepp.		
+31940	843975	Dat Dack leekt.		
+31940	857304	Dat Dack is leck.		
+32049	833498	Woneem ittst du vondaag to Middag?		
+32049	833499	Woneem eet ji vondaag to Middag?		
+32102	835054	Mien Fründin danst good.		
+32102	975450	Mien besten Fründ danst temlich good.		
+32306	857155	Woveel köst en Beer?		
+32306	929323	Woveel köst dat Beer?		
+32390	841542	De Wind hett önnig weiht an den Dag.		
+32390	950093	An den Dag weer dat temlich störmsch.		
+32473	849302	Ik heff mi in ’n Finger sneden.		
+32473	917806	Ik heff mi jüst sneden.		
+32540	750296	Düsse Steen was sau swaor, dat ik em nich upbuörn kunne.		
+32540	888374	Düsse Steen weer so swoor, dat ik em nich lüchten kunn.		
+32606	897689	Worüm hest du Blomen köfft?		
+32606	1035449	Worüm hebbt ji blomen köfft?		
+32606	1077866	Worüm hest du en Bloom köfft?		
+32791	836631	Ik heff veel Platten.		
+32791	836632	Ik heff veel Platen.		
+32925	878590	De Krieg weer toenn.		
+32925	878591	De Krieg güng toenn.		
+32940	2924259	Ik heff mi antogen.		
+32940	2924260	Ik toog mi an.		
+32941	2924231	He toog sik an.		
+32941	2924233	Du hest di antogen.		
+32941	2924240	Ji hebbt jo antogen.		
+32941	2924253	Se hett sik antogen.		
+32941	2924278	Ji togen jo an.		
+32941	2924279	Se togen sik an.		
+33087	1083774	Gifft dat hier ümto en Avtheek?		
+33087	1083775	Gifft dat hier ümto keen Avtheek?		
+33191	1803790	Gah suutje.		
+33191	1803792	Gah suttje.		
+33253	897848	He is ut China trüggkamen.		
+33253	1109666	He keem ut China trügg.		
+33363	899148	He kummt ook nich.		
+33363	1106510	He keem ook nich.		
+33483	927883	Föhr den Wagen in ’e Garaasch.		
+33483	1103984	Stell dat Auto in ’e Garaasch.		
+33511	932216	Ik wull, ik weer jung.		
+33511	941595	Wenn ik man jünger weer.		
+33511	1016367	Wenn ik jünger weer...		
+33572	835616	Ji sünd Düütsche, nech?		
+33572	835618	Du büst en Düütschen, nech?		
+33573	940686	De Eerste Weltkrieg deed 1914 utbreken.		
+33573	951680	De Eerste Weltkrieg füng 1914 an.		
+33603	842931	Wullt du noch en beten Tee?		
+33603	847537	Wullt du noch wat Tee?		
+33724	1115141	He snackt Engelsch beter as ik.		
+33724	1182868	Sien Engelsch is beter as mien.		
+33826	905221	He deed sik dalsetten, üm en Geschicht to lesen.		
+33826	905249	He hett sik hensett, üm en Book to lesen.		
+33840	883526	He leevt buten de Stad.		
+33840	1021715	Se wahnt in en Dörp.		
+33919	651673	Du büs en laigen Jungen.		
+33919	905112	Na, du büst aver en Slüngel.		
+33932	887960	Se hett em narrt.		
+33932	955315	Se hett em foppt.		
+33998	879010	De Feern sünd vörbi.		
+33998	949504	De Paus is toenn.		
+34114	897585	Ik söök mien Brill.		
+34114	1032466	Ik kiek na mien Brill.		
+34240	2776397	Tom hett sik in’n Woold verlopen.		
+34240	2776398	Tom verleep sik in’n Woold.		
+34243	803356	Wat hest du för ’n Bloodgrupp?		
+34243	877711	Wat is dien Bloodgrupp?		
+34384	835853	De Disko is leddig.		
+34384	835854	De Kist is leddig.		
+34384	835855	De Doos is leddig.		
+34384	835856	De Kassen is leddig.		
+34384	835857	De Schachtel is leddig.		
+34384	1085765	De Tank is leddig.		
+34384	1116910	Dat Fatt is leddig.		
+34519	828241	De Supp is hitt.		
+34519	1109482	De Supp is to hitt.		
+34859	967499	Roop mi an, wenn du wat finnst.		
+34859	967500	Roop mi an, wenn ji wat finnt.		
+35172	807863	De Polizist was duune.		
+35172	978240	De Schandarm weer duun.		
+35179	809120	Miniröck sünd ut ’e Mood kamen.		
+35179	1223367	Miniröck sünd ut de Mood kamen.		
+35185	926687	Güstern hett dat regent.		
+35185	969405	Dat hett güstern dull regent.		
+35185	1159603	Güstern hett dat veel regent.		
+35185	6122228	Güstern het dat plästert.		
+35223	843620	De Gardien füng Füür.		
+35223	897554	De Vörhang hett Füür fungen.		
+35307	872824	De Akku is leddig.		
+35307	1009457	De Batterie is leddig.		
+35711	837594	Hebbt ji Appels?		
+35711	1071473	Hest du Appels?		
+35989	897824	He is en olen Fründ von mi.		
+35989	1016358	Dat is mien olen Fründ.		
+36087	899069	Wat för en Krankheid heff ik?		
+36087	946346	Wat is dat för een Krankheid?		
+36144	800594	Dat gifft mehr Water as nödig is.		
+36144	911575	Dat gifft veel mehr Water as nödig.		
+36598	896427	Wladiwostok is en Stad in Russland.		
+36598	1034357	Wladiwostok is en russ’sche Stad.		
+36716	932698	He is Swiezer.		
+36716	1076050	Se is in de Swiez boren.		
+36751	807727	Dat is dat Huus, in dat ik boren bün.		
+36751	819065	In dit Huus bün ik boren.		
+36875	887870	Se hett em liek in ’t Oog keken.		
+36875	911775	Se keek em in ’t Gesicht.		
+36875	1016401	He keek ehr deep in de Ogen.		
+37041	800129	Ik mag Brommelberen.		
+37041	834107	Ik mag Brummelbeern.		
+37069	857299	Kannst keen Eierkoken maken, ahn en poor Eier tweitobreken.		
+37069	1083758	Dat gifft keen Rosen ahn Doornen.		
+37109	908212	Ik kenn ehr nich un will ehr ook nich kennenlehren.		
+37109	1231343	Ik weet dat nich un will dat ook nich weten.		
+37164	941736	Küsst mi.		
+37164	1071542	Geev mi en Söten!		
+37168	988213	Vondaag is mien Geboortsdag.		
+37168	3050436	Vundaag is mien Geboortsdag		
+37237	940630	De Tee is warm.		
+37237	940631	De Tee is heet.		
+37237	940632	De Tee is hitt.		
+37237	946113	De Tee is kakendig heet.		
+37385	1036857	Wenn ik Tied harr, kunn ik di helpen.		
+37385	1077526	Wenn ik dor Tied to harr, deed ik di helpen.		
+37401	1035701	De Deern, de güntsied steiht, is Maria.		
+37401	2737017	De Deern, de dor steiht, is Ria.		
+37513	820035	Bald bleiht de Maiklocken.		
+37513	1286673	Bald blöht de Maiklocken.		
+37547	926970	He güng stahn.		
+37547	926971	He stünn op.		
+37547	1135513	Se staht op.		
+37547	1152957	Se stünn op.		
+37957	839351	Ik will lever arm as riek wesen.		
+37957	940678	Ik bün lever arm as riek.		
+37990	1085827	He kann sik dat nich tügen, en ne’en Wagen to köpen.		
+37990	1117014	Se hett nich dat Geld för en neet Auto.		
+38124	890198	De Froo leest Engelsch.		
+38124	1109518	Disse Froo kann engelsch lesen.		
+38176	878810	De Ketel stöömt.		
+38176	1133459	De Teeketel kaakt.		
+38301	804981	Kate is mit ’n Bus na Huus kamen.		
+38301	840377	Katja is mit ’n Buss na Huus kamen.		
+38313	894822	Du singst de ganze Tied.		
+38313	1034380	Du singst jümmer.		
+38511	818551	Yoda sien Grammatik lehrt du hest.		
+38511	897667	Grammatik lehrt bi Yoda du hest!		
+38611	930649	De Laden verköfft Aavt un Grööntüüg.		
+38611	1124355	De Laden verköfft Grööntüüg.		
+39299	849350	Ik bün en groten Fan von Golf.		
+39299	949428	Ik bün en groten Golffan.		
+39401	955284	Sünd ji op Facebook?		
+39401	1016441	Büst du bi Facebook anmellt?		
+39401	1071587	Büst du op Facebook?		
+39427	1101282	Du schusst mehr eten.		
+39427	1101283	Ji schullen mehr eten.		
+39446	833421	He füng dat Singen an.		
+39446	890084	Se füng an to singen.		
+39456	939013	Wat deist du morgen?		
+39456	1016447	Wat maakst du morgen?		
+39458	857069	Wat bedüüdt „Tatoeba“?		
+39458	894947	Wat bedüüdt dat Woord „Tatoeba“?		
+39545	809202	Wi löpen langs ’n Stroom.		
+39545	837734	Wi möken en Spazeergang langs ’n Stroom.		
+39570	879020	De Hund deit di nix.		
+39570	1009513	Disse Hund bitt nich.		
+39593	894882	Du hest dat Book al leest?		
+39593	981041	Hest du dat Book toenn leest?		
+39704	811080	Hest du dien Fründ de Naricht al vertellt?		
+39704	861242	Hest du aö dien Frünnen de Naricht vertellt?		
+39723	873350	Wat för en Film hest du keken?		
+39723	873351	Wat för en Film hebbt ji keken?		
+39826	847625	Mien Oog is opswullen.		
+39826	1231264	Mien Oog is answullen.		
+39875	835532	Ik heff em dat wenige Geld geven, dat ik bi mi harr.		
+39875	861165	Dat beten Geld, wat ik bi mi harr, heff ik ehr geven.		
+40195	1023351	He gefüll ehr von Anfang an.		
+40195	1023352	Se müch em von Anfang an.		
+40216	939065	He hett dree öllere Süstern.		
+40216	1086024	He hett dree grote Süstern.		
+40353	899164	Ik heff de Schachtel apen maakt. Se weer leddig.		
+40353	1010607	Ik heff de leddige Doos funnen.		
+40353	1016396	Ik heff de Kist apen maakt. De weer leddig.		
+40477	807903	Welk glöövt an Godd, welk annere doot dat nich.		
+40477	2801172	Wölke Minschen gelöövt an Gott un annere doot nich.		
+40505	828408	He deed snacken, as wenn he allens wüss.		
+40505	946573	He snackt, as wenn he allens weet.		
+40550	843104	Wat hebbt ji vondaag maakt?		
+40550	865186	Wat hest du vondaag maakt?		
+40550	930710	Wat schöölt wi vondaag doon?		
+40550	1008047	Wat maakst du vondaag?		
+40550	1021539	Wat hett se vondaag daan?		
+40550	1135087	Wat maakt ji vondaag?		
+40587	833451	Ik will dat sülvs sehn.		
+40587	951726	Ik will dat mit egen Ogen sehn.		
+40717	857324	De Froo wascht ehr Gesicht.		
+40717	885355	De Froo wüsch sik dat Gesicht.		
+40717	1109516	De Froo wascht sik dat Gesicht.		
+40755	967398	Sodraad he mi sehn deed, lööp he weg.		
+40755	1117566	Glieks as he mi to sehn kreeg, lööp he weg.		
+40933	894791	Ik bün jüst eerst na Huus kamen.		
+40933	908164	Ik bün jüst eerst trüggkamen.		
+40933	961957	Ik bün jüst trüggkamen.		
+41045	824020	Disse CD is von mien Söhn.		
+41045	1006854	Disse CD höört mien Söhn to.		
+41069	978272	Kennst du dat würklich nich?		
+41069	978273	Kennst du em würklich nich?		
+41070	1217150	Bi soveel Schandaal kann ’n nich lehren.		
+41070	1217151	Bi so en Larm kann ’n nich lehren.		
+41260	845184	Ik bruuk keen Brill mehr.		
+41260	929729	Ik mutt keen Brill mehr dragen.		
+41373	825475	Ik kann nich mehr töven.		
+41373	897816	Ik kann nich länger töven.		
+41461	873043	Op ’n Tuun sitt twee Kinner.		
+41461	895004	Twee Kinner sitt baven op ’n Tuun.		
+41492	878821	Af un to gah ik na de Bibliothek.		
+41492	1131880	Ik gah kuum in Bökereen.		
+41600	1058654	Mary un John kunnen all beid nich swemmen.		
+41600	1133515	Mary kann nich swemmen un John ook nich.		
+41823	842259	Wi hebbt dat schafft, dör ’n Stroom to swemmen.		
+41823	927897	Dat is uns glückt, över den Stroom to swemmen.		
+41825	857670	He leevt in en unbannig groot Huus.		
+41825	1100095	Se wahnt in en groot Huus.		
+41826	745040	Mien Broer liäwt up en lütken Duorpe.		
+41826	808005	Mien Broder leevt in en lütt Dörp.		
+41831	969392	Ik bün sünndaags nich tohuus.		
+41831	3706185	Sünndags bün ik nich to Huus.		
+41989	835297	Se harr ehren Hoot verloren, hett em aver gau wedderfunnen.		
+41989	1151380	Se hett ehren Hoot verloren, em aver foorts wedderfunnen.		
+42003	799335	He snackt Russ’sch.		
+42003	811090	Se kann Russ’sch snacken.		
+42003	861039	Se snackt russ’sch.		
+42184	857074	Dat Gesett gellt för elkeen egaalweg.		
+42184	932140	All Minschen sünd vör dat Gesett egaal.		
+42441	911726	Kannst du dit Radels lösen?		
+42441	1101548	Köönt ji dat Radels lösen?		
+43119	1130281	Ik versuup!		
+43119	1130282	Ik verdrink!		
+43538	805160	Dat weer temlich koold güstern avend.		
+43538	836732	Dat weer önnig koold güstern avend.		
+43614	825619	Disse Stohl is för mi to sied.		
+43614	1241635	Disse Stohl is to sied för mi.		
+43668	839572	Dröff ik en Bild von di maken?		
+43668	1002292	Dröff ik en Foto von jo maken?		
+43891	824009	Herr Wang kummt ut China.		
+43891	836787	Herr Wang is en Chinees.		
+43987	807782	Dat engelsche Alfabeet hett 26 Bookstaven.		
+43987	835598	Dat engelsche Alphabet hett 26 Bookstaven.		
+43987	883692	Dat engelsche Alphabeet tellt 26 Bookstaven.		
+44717	1237767	He nöhm toveel Hau op sien Fork.		
+44717	1243342	He wull en to groten Boom mit sien Biel ümmaken.		
+44717	1243343	He hett toveel Hau op sien Gavel nahmen.		
+44782	806185	Disse Hall hett Platz för 2.000 Lüüd.		
+44782	861662	In dissen Höörsaal passt tweedusend Minschen.		
+44782	900427	In disse Hall gaht tweedusend Lüüd rin.		
+44882	805135	Worüm kummst du nich mit mi dansen?		
+44882	805138	Hest du Lust, mit mi to dansen?		
+44994	857245	Ik weet noch, wat he seggt hett.		
+44994	857246	Ik weet noch, wat du seggt hest.		
+45365	3571949	Wi eet faken rauhen Fisch.		
+45365	3571950	Wi eet oft rauhen Fisch.		
+45414	877743	Ik bün so hungerig, dat ik en Peerd eten kunn.		
+45414	1019775	Ik heff so ’n Smacht, ik kunn en ganz Peerd freten.		
+45575	810796	He sitt achter Tralljen.		
+45575	911719	He brummt.		
+45707	887897	Se helpt em.		
+45707	897781	He helpt ehr.		
+45972	951867	Du bruukst dat nich to eten.		
+45972	1090582	Se mutt dat nich eten.		
+45996	839501	De Aptiet kummt mit dat Eten.		
+45996	1085692	De Aptiet kummt bi ’t Eten.		
+45996	1120954	Wo mehr een hett, wo mehr will een hebben.		
+46053	799485	Se dreeg en snaakschen Hoot.		
+46053	975457	Se harr en Hoot op, de roor utsehn deed.		
+46064	1217201	Wi harrn en Barg Möbel.		
+46064	1223376	Wi harrn veel Möbels.		
+46066	868109	Dat hett dull regent vergangen Nacht.		
+46066	932636	Vergangen Nacht hett dat dull regent.		
+46409	951863	Wat hett Jane daan?		
+46409	1046938	Wat hett Jean maakt?		
+46415	848382	Ik mag Eier nich geern.		
+46415	1002128	Ik mag keen Eier.		
+46750	814960	He kann hart lopen.		
+46750	839517	He is gau.		
+46758	1085570	De Döör geiht nich apen.		
+46758	1176043	De Döör will nich opgahn.		
+46760	694834	Düsse Blome rükt söte.		
+46760	843635	Disse Bloom rückt good.		
+46801	2993047	Ik heff sien Adreß vergeten.		
+46801	2993048	Ik heff ehr Adreß vergeten.		
+46839	899063	En Katteker deed sik in ’e Telgen versteken.		
+46839	899064	En Katteker deed sik mank de Telgen versteken.		
+46942	984957	He hett dat ut Jux seggt.		
+46942	1016475	Se seed dat ut Spaaß.		
+47121	884952	Sütt ut, as wenn de Hund wat to freten hebben will.		
+47121	932111	De Hund sütt hungerig ut.		
+47178	847365	Worüm köffst du so ’n düür Wöörbook?		
+47178	899914	Worüm hest du so en düür Wöörbook köfft?		
+47181	929587	Ik geev di wat to drinken ut.		
+47181	1109634	Laat mi di wat to Drinken utgeven.		
+47439	819980	Maak dat Tau fast an ’n Boom.		
+47439	885991	Maak dat Tau an ’n Boom fast.		
+47520	847586	Wi kunnen nix sehn as Mist.		
+47520	988361	Wi segen nix as Daak.		
+47633	900368	Maakst du de Döör apen?		
+47633	905355	Maakt di dat wat, wenn ik de Döör apen maak?		
+47633	975467	Stöört di dat, wenn ik de Döör apen do?		
+48073	949634	Ik bün Engelsch-Lehrer.		
+48073	955282	He lehrt Engelsch.		
+48534	905259	Ik heff em bet nu to eerst een Maal drapen.		
+48534	1087520	Ik heff em bloot een Maal drapen.		
+48607	896605	He deed ehr drücken.		
+48607	1021470	He hett ehr drückt.		
+48755	887957	Se möök em sitten.		
+48755	955318	Se hett em Teken geven sitten to gahn.		
+48784	856935	In de Leevd un in ’n Krieg is allens verlöövt.		
+48784	1008132	Macht geiht vör Recht.		
+48810	897805	Ik weer noch nie in Europa.		
+48810	1046997	Ik bün noch nie in Europa wesen.		
+48938	820041	Ann hett keen Süster.		
+48938	976717	Anne hett kene Süster.		
+49067	857254	He hett twee Katten, een is witt un een swart.		
+49067	926594	He hett twee Katten kregen, een is witt, een is swart.		
+49133	1023345	Mien Goorn is lütt.		
+49133	1077921	Ik heff bloot en lütten Goorn.		
+49277	969412	Wi sünd al meist dor.		
+49277	978233	Wi sünd glieks dor.		
+49302	847279	Nüms deed op em achten.		
+49302	861286	Nüms kickt na ehr.		
+49449	929761	Ik heff vergeten em vondaag antoropen.		
+49449	1101676	Ik heff vondaag vergeten, em antoropen.		
+49538	825477	En Schendarm fröög de Deerns, wat dat Auto jem tohören deed.		
+49538	896471	De Schandarm fröög de Deerns: „Is dat joon Auto?“		
+49542	939000	Vondaag weiht en kolen Wind.		
+49542	1006823	De Wind is vondaag koold.		
+49624	1153020	Ik speel en Speel mit miene Süster.		
+49624	2869827	Ik speel wat mit mien Süster.		
+49657	798483	Ik kööm, ik seh, ik wunn.		
+49657	1087296	Ik keem, ik seeg, ik heff wunnen.		
+49739	810917	Mi hett en Imm staken.		
+49739	861198	En Imm hett mi staken.		
+49950	811048	Ik heff mien Naverslüüd to ’n Avendeten inlaadt.		
+49950	930767	Ik heff mien Navers to ’t Avendeten inlaadt.		
+50038	806186	De Jung snackt as en grootwussen Minsch.		
+50038	847421	De Jung praat as wenn he en Vullwussenen is.		
+50357	826901	Wahnst du alleen?		
+50357	941739	Wahnt ji alleen?		
+50365	967439	Wohrschienlich hett een de Döör apen laten.		
+50365	1053955	Een mutt de Döör apen laten hebben.		
+50423	887887	Se hett em op de Back küsst.		
+50423	932927	He geev ehr en Kuss op de Back.		
+50423	2735350	Se küßte em up’e Wangen.		
+50506	885900	He hett en Dochter.		
+50506	932918	He harr en Dochter.		
+50506	932919	He harr een Dochter.		
+50614	818556	De Fungene is freelaten worrn.		
+50614	825376	Se hebbt den Fungenen freelaten.		
+50656	890071	Ehr Töhn blöddt.		
+50656	940648	Sien Töhn blöddt.		
+50656	951674	Sien Finger blöddt.		
+51075	940688	Dat Hotel liggt op en lütten Barg.		
+51075	1034193	Dat Hotel steiht op en Barg.		
+51111	860952	He leevt alleen.		
+51111	860953	Se leevt alleen.		
+51419	839449	Büst du em nudetied ees in ’e Mööt kamen?		
+51419	1086069	Hest du ehr jüst eerst kennenlehrt?		
+51462	932492	Se wahnt dichtbi.		
+51462	949436	Se wahnt in de Neegd.		
+51587	929438	Em Wulv lett sik nich tähmen.		
+51587	951767	En Wulv kann nich tähmt warrn.		
+51587	975597	En Wulv kann nicht tähmt warrn.		
+51597	878855	Se deed mien Idee tostimmen.		
+51597	897743	He hett mien Vörslag annahmen.		
+51598	963399	Jessica deed en Leed singen.		
+51598	3861572	Jessica sung en Leed.		
+51866	845429	He hett lang in Iesland leevt.		
+51866	1010625	He hett al lang in Iesland wahnt.		
+51965	799490	Ik heff nich veel Böker.		
+51965	1077860	Ik heff en poor Böker.		
+52010	847490	Wees still un lüüster na mi.		
+52010	879002	Weest still un lüüstert.		
+52019	932172	Dat weer stockdüüster.		
+52019	1071460	Dat weer stickendüüster.		
+52019	1071640	Dat weer pickdüüster.		
+52044	911613	Ik heff mi heesch snackt.		
+52044	939097	Ik heff telefoneert.		
+52215	1006756	He singt geern.		
+52215	1100216	Se singt geern.		
+52356	2773191	Worüm hest du Düütsch lehrt?		
+52356	2773195	Worüm hebbt ji Düütsch lehrt?		
+52565	900400	Se köfft jümmer Melk.		
+52565	1088961	Se köfft noch jümmer Melk.		
+53075	839543	Ik bün en netten Keerl.		
+53075	1159613	Ik bün en goden Jung.		
+53745	1021717	Disse Mahltied is noog för dree Personen.		
+53745	1536029	Dit Eten reckt för dree Lüüd.		
+54121	897656	Worüm weerst du güstern nich in ’e School?		
+54121	899929	Worüm hest du güstern in ’n Ünnerricht fehlt?		
+54220	857030	Güstern weer ’t hitt.		
+54220	1087258	Güstern weer dat warm.		
+54394	845359	He hett sik ümbrocht.		
+54394	861038	He hett sik sülvs ümbröcht.		
+54523	842863	Wenn he de Wohrheid wüss, deed he uns dat seggen.		
+54523	1083351	Wenn he dat weten deed, harr he uns dat seggt.		
+55171	873047	De Deern springt.		
+55171	926715	De Deern hüppt.		
+55834	837495	Ik mag Tee lever as Kaffe.		
+55834	894724	Ik heff lever Tee as Koffie.		
+55892	932701	Wo hoog is disse Barg?		
+55892	1021465	Wo hoog is de Barg?		
+55985	911314	Dor is en groot Lock in ’e Wand.		
+55985	929257	In ’e Wand is en groot Lock.		
+56290	842271	Hest du veel Frünn?		
+56290	1099498	Hebbt ji veel Frünn?		
+56905	883594	Disse Appelsien smeckt lecker.		
+56905	951637	Disse Appelsien smeckt temlich good.		
+58334	928032	Snack dor mit em nich över.		
+58334	1090886	Segg ehr dor nix von.		
+58339	835164	Se müss mehr as een Stünn töven.		
+58339	967430	Se leet mi över een Stünn töven.		
+58755	2759901	Wo sünd siene Daagbläder?		
+58755	2759902	Wo sünd ehr Daagbläder?		
+60047	2924227	Tom toog sik an.		
+60047	2924255	Tom hett sik antogen.		
+60048	2924223	Ria toog sik an.		
+60048	2924225	Ria hett sik antogen.		
+60049	2924208	Wi hebbt us antogen.		
+60049	2924277	Wi togen us an.		
+60148	825345	Ik bün gresig bang vör Snaken.		
+60148	837697	Ik bün hellschen bang vör Snaken.		
+61146	818545	Ik will en Poor Skisteveln köpen.		
+61146	1006855	Ik will Skisteveln köpen.		
+61324	811135	Ik heff keen Koppwehdaag mehr.		
+61324	1032412	Mien Koppwehdaag is weg.		
+61324	1032413	Mien Kopp deit nich mehr weh.		
+61395	951775	Smorgens drink ik jümmer en Tass Kaffe.		
+61395	1034250	Smorgens drink ik alltied en Köppken Koffie.		
+63290	843352	Ik heff di dull misst, as du in Frankriek weerst.		
+63290	939007	Ji hebbt mi echt fehlt, as ji in Frankriek wesen sünd.		
+63344	917808	Ik heff mi mit dat Mest in ’n Finger sneden.		
+63344	1058672	Ik heff mi mit en Mest in mien Finger sneden.		
+63624	975621	Diene korten Hoor staht di good.		
+63624	1012871	Du süst good ut mit korte Hoor.		
+63992	857081	Tom is grötter as ik.		
+63992	908108	Tom is öller as ik.		
+64205	930618	’Keen nehm ik denn?		
+64205	1087540	’Keen schall ik wählen?		
+64264	843344	Dat is twee Maand her, dat he na Frankriek gahn is.		
+64264	975656	Twee Maand sünd dat nu al, dat he na Frankriek trocken is.		
+64373	911441	Ik heff em vör dree Johr sehn.		
+64373	1130314	Ik heff ehr vör dree Johr de eerste Kehr drapen.		
+64791	2348540	He is mit Ria na Boston föhrt.		
+64791	2348541	He föhr mit Ria na Boston.		
+66110	932222	Elk Döör in ’t Huus is afslaten.		
+66110	1148890	All Dören von dat Huus sünd dicht.		
+66118	809902	He deed mit toe Ogen Musik hören.		
+66118	833613	He deed mit slaten Ogen to de Musiek lüüstern.		
+67305	1010711	He hett den sülven Fehler twee Maal maakt.		
+67305	1117567	He hett twee Maal densülven Fehler maakt.		
+67616	836624	He is twee Toll grötter as ik.		
+67616	836625	He is fiev Zentimeter grötter as ik.		
+67650	981028	Ik heff smöökt, as ik jung weer.		
+67650	1156855	As ik jung weer, heff ik smöökt.		
+67796	930506	As wat arbeidt dien Vader?		
+67796	1133543	Wat maakt dien Vader?		
+67796	2803088	Wat deit diene Vader?		
+67796	2803091	Wat maakt diene Vader?		
+67856	828205	Wat maakt joon öllere Süster jüst?		
+67856	961913	Wat maakt dien Süster nu?		
+67979	820002	Dat is hier dat hele Johr dör koold.		
+67979	1117021	Hier is dat dat ganze Johr över temlich koold.		
+68014	926698	Se hett föhlt, wo ehr Kneen bevert hebbt.		
+68014	1120919	Se kunn föhlen, wo ehr Kneen beven deden.		
+68643	1090578	Ji schöölt jo dor an wennen.		
+68643	1090579	Se schöölt sik dor an wennen.		
+68666	803360	Du schusst man den Bus mit de Nummer 5 nehmen.		
+68666	980830	Du schusst de Fiev nehmen.		
+69289	857251	Ik speel faken Volleyball.		
+69289	908153	Ik speel veel Volleyball.		
+69445	826885	Uns Schoolmeester is kamen.		
+69445	835872	Dor kummt uns Lehrer.		
+69544	847309	Tulpen schöölt gau blöhen.		
+69544	857380	De Tulpen blöht bald.		
+69710	799648	Dat is en Fasaan.		
+69710	932385	Dat is en Fassaan.		
+70116	949502	Wullt du noch wat mehr Sooß?		
+70116	951730	Wullt du noch wat Sooß?		
+70279	828185	He güng blangen ehr sitten.		
+70279	887828	Se deed blangen em sitten.		
+70279	976685	He deed sik blangen ehr setten.		
+70279	1103959	Se sitt bi em.		
+70510	823881	Ik heff em vörig Week betahlt.		
+70510	1034267	Ik heff em vörige Week betahlt.		
+71007	845084	För en Stutenmaand in Kanada bruukt een veel Geld.		
+71007	927595	Honnigmaand in Kanada köst veel Geld.		
+71245	809089	He hett mi noch keen Antwoord geven.		
+71245	839381	He hett op mien Breev noch nich antert.		
+71245	1115201	He hett noch nich op mien Breev antert.		
+71617	1077852	He drinkt jümmer sienen swarten Kaffe.		
+71617	1114589	He drinkt sien Kaffe jümmer swart.		
+71872	824735	Ik lööv, ik heff mien Slötels verloren.		
+71872	1104542	Ik lööv, ik heff de Slötels vergeten.		
+72013	811096	Ik heff mien Autoslötel verloren.		
+72013	2761409	Ik heff miene Autoslötels verloren.		
+72255	955294	Woveel sünd ji?		
+72255	955295	Woveel sünd dat?		
+72255	955296	Woveel von jo sünd dor?		
+73328	887695	Se will em küssen.		
+73328	961853	He will ehr küssen.		
+74599	842496	Dat gifft mehr Deerns as Jungs in disse School.		
+74599	1008079	Dor sünd mehr Deerns as Jungs in ’e School.		
+74727	1032438	Joon Fööt sünd smuddelig.		
+74727	1071338	Se hebbt smuddelige Fööt.		
+74735	2773202	Woneem hest du Düütsch lehrt?		
+74735	2773204	Woneem hebbt ji Düütsch lehrt?		
+74892	6462842	He hett jo en Book schickt.		
+74892	6462843	He hett di en Book schickt.		
+74897	820102	Se röppt mi hen un wenn maal an.		
+74897	868111	Se röppt mi af un to an.		
+74956	889944	Se striddt sik jümmer mit ehr Öllern.		
+74956	1030428	Se hett sik jümmer mit ehr Öllern streden.		
+75243	799366	Vör veel Johren stünn hier en Slott.		
+75243	799369	Vör veel Johren geev dat hier en Borg.		
+77889	897601	He hett anfungen, en Arbeid to söken.		
+77889	1032804	He hett anfungen, sik na Arbeid ümtokieken.		
+78149	835070	Ik heff ne’e Möbel bestellt.		
+78149	976671	Ik heff ne’e Möbels bestellt.		
+80093	932134	Mien Vader snackt nich würklich veel.		
+80093	1803794	Mien Vader seggt nix.		
+80093	1803796	Mien Vader swiggt.		
+80271	845073	Wohre Keerls drinkt Tee.		
+80271	857966	Echte Mannslüüd drinkt Tee.		
+80996	845235	Mien Huus liekt dien.		
+80996	878983	Mien Huus is as dien.		
+81460	845091	Ik heff noch nie in en Fleger seten.		
+81460	939076	Ik bün noch nie in en Fleger wesen.		
+81474	848383	Ik söök en Geschenk för mien Moder.		
+81474	905192	Ik söök för mien Moder en Geschenk.		
+81843	897752	Harr ik düssen Fleger nahmen, denn schull ik nu woll nich mehr leven.		
+81843	941650	Harr ik dissen Fleger nahmen, denn schull ik nu dood wesen.		
+82053	911428	Se hebbt för dat rode Krüüz spennt.		
+82053	946518	Se hebbt Geld an dat Rode Krüüz spennt.		
+82083	847377	De Weeg staht vull mit Autos.		
+82083	1002091	De Straten sünd vull mit Autos.		
+82087	865159	Se hett en grote Kamer för sik alleen.		
+82087	1120972	Se hett en groot Kamer ganz för sik alleen.		
+82149	873344	Ik seh dat Huus.		
+82149	873345	Ik seh en Huus.		
+82149	905115	Ik kiek op dat Huus.		
+83133	800218	Schall ik di en Taxi ropen?		
+83133	1044220	Wullt du, dat ik di en Taxi roop?		
+83293	865189	Laat uns hier langs gahn.		
+83293	898988	Laat uns dissen Weg gahn.		
+83515	1022683	Dat Kind lett, as wenn dat slöppt.		
+83515	1036943	Dat lett as wenn he toslapen is.		
+83964	810931	Kannst du mi dat Flegen lehren?		
+83964	835671	Köönt ji mi dat Stehlen lehren?		
+84007	889075	Oh, dat Enn hett mi nich gefullen.		
+84007	927495	Ach, dat Enn gefüll mi gornich.		
+84008	939092	He keem dör ’t Finster rin.		
+84008	1051343	He is dör dat Finster rinstegen.		
+84008	1131771	He keem dör dat Finster rin.		
+84011	897567	Wi drinkt uns Tee mit Sucker.		
+84011	898966	Wi drinkt us Tee mit Sucker.		
+84023	1018301	Ik heff ehr en langen Breev schreven.		
+84023	2766813	Ik heff em en langen Breef schreven.		
+84371	930481	Ik heff em na mi tohuus inlaadt.		
+84371	961909	Ik heff em to mi na Huus inlaadt.		
+86026	939095	Ji mööt en beten fröher opstahn.		
+86026	1032917	Du musst wat fröher opstahn.		
+87100	828266	Woveel hett de Brill köst?		
+87100	1021550	Woveel köst disse Brillen?		
+87292	1109530	Woveel sünd doodbleven?		
+87292	1231361	Woveel Lüüd sünd doodbleven?		
+87531	1120945	Worüm studeerst du Franzöösch?		
+87531	2737118	Worüm lehrst du Franzöösch?		
+89003	2813385	Ik heff gistern mit em snackt.		
+89003	2813386	Ik heff gistern mit ehr snackt.		
+90039	837635	De Straat is slibberig.		
+90039	856921	De Straat is glitschig.		
+90116	911451	Tee ahn Ies.		
+90116	911452	Tee sünner Ies.		
+90133	911310	Höör wieder to.		
+90133	911311	Bliev op ’n Kiewiev.		
+90594	835088	He luurt op en Telefoonanroop.		
+90594	978234	He töövt op mien Anroop.		
+90625	932600	Hest du Koppwehdaag?		
+90625	961831	Deit di dien Kopp weh?		
+90639	829388	Du höörst di an as Eco.		
+90639	829389	Du snackst as Eco.		
+91014	1103915	As ik lütt weer, harr ik en lütten Hund.		
+91014	1109624	Ik harr en lütten Hund as ik lütt weer.		
+91603	873420	Woveel Bröder hest du?		
+91603	1035417	Woveel Bröder hebbt ji?		
+91603	1182915	Woveel Kinner sünd ji?		
+91739	816322	Hes du mien Vadder sehn?		
+91739	978239	Hest du mien Vader sehn?		
+92225	835312	Maak dat Finster dicht, Jim.		
+92225	1114576	Jim, sluut dat Finster.		
+92452	1035504	Uns Mannschop winnt jüst.		
+92452	1116930	Uns Mannschop winnt.		
+93870	889913	Hest du di vondaag duuscht?		
+93870	926339	Hest du vondaag duuscht?		
+94300	853122	Ik heff de Schieterigge.		
+94300	896442	Ik heff de Schieteree.		
+94300	896444	Ik heff en Schetter.		
+94418	1133424	Nu is se an ’e Reeg.		
+94418	1133425	Nu is he an ’e Reeg.		
+94763	835247	He is keen goden Minsch.		
+94763	967408	Se is keen gode Person.		
+94773	807794	He is meist jüstso groot as se.		
+94773	932212	He und se sünd lieker groot.		
+94836	926720	Mien Papa is jüst nich tohuus.		
+94836	927880	Mien Vader is opstunns nich tohuus.		
+98351	940633	Büst du vör oder gegen uns Plaan?		
+98351	1117090	Büst du för oder gegen dat Projekt?		
+100057	975504	Verwessel nich en Komeet mit en Asteroid.		
+100057	1170059	Verwessel nich Kometen un Asteroiden.		
+100804	2802844	Wat hest du Tom seggt?		
+100804	2802847	Wat hebbt ji Tom seggt?		
+100916	679730	Dat is mien Moder.	335	
+100916	1071669	Dat is miene Moder.		
+101194	856997	Ik mag Schokoladenies!		
+101194	927496	Ik eet geern Schokoladenies.		
+102929	1085933	Se schellt Kartuffeln.		
+102929	1159376	Se schellt de Kartuffeln.		
+106967	900644	Ik mag Fisch lever as Fleesch.		
+106967	2790442	Ik ett lever Fisch as Fleesch.		
+108078	900402	Speel nich mit ehr Geföhlen.		
+108078	951857	Du schusst nich mit sien Geföhlen spelen.		
+108723	800549	Ik heff de Froo gornich kennt.		
+108723	896610	Ik heff disse Froo gornich kennt.		
+109172	929250	Ik glööv, se is 40 Johr oold.		
+109172	1217183	Ik taxeer ehr op 40 Johr.		
+109368	1021440	Ik kann nich noch mehr Beer drinken.		
+109368	1130262	Ik kann keen Beer mehr drinken.		
+111009	907445	Tom leed sik op ’n Rügg.		
+111009	1246669	Tom leeg op ’n Rügg.		
+112041	810947	Katten speelt geern in de Sünn.		
+112041	843260	Katten speelt geern in ’e Sünn.		
+115319	831680	Wi hebbt veel Tied verloren.		
+115319	1124379	Wi hebbt en Barg Tied verschenkt.		
+116281	820243	Woveel köst de Büx?		
+116281	895010	Woveel köst disse Büx?		
+117609	2871673	Ik heff dat Bild funnen, dat Tom söcht hett.		
+117609	2871679	Tom, ik heff dat Bild funnen, dat du söcht hest.		
+118125	911418	Ik verstah nich, woans en Deern nich lesbisch wesen kann.		
+118125	941598	Ik verstah dat nich, worüm Deerns nich all Lesben sünd.		
+118204	1083480	Worüm doot ji mi dat an?		
+118204	1083482	Worüm deist du mi dat an?		
+118692	883627	Se weet nich, wat se seggen schall.		
+118692	1116931	He weet nich, wat he seggt.		
+119349	887884	Se hett em op ’n Vörkopp küsst.		
+119349	887885	Se hett em op de Steern küsst.		
+119921	967432	In de Supp fehlt noch en beten Solt.		
+119921	969409	Disse Supp bruukt en beten mehr Solt.		
+120276	845149	He pack mi bi mien Kraag.		
+120276	860901	He pack mi an ’n Kraag.		
+120276	905080	He kreeg mi bi ’n Kanthaak.		
+120516	930788	Joon Dochter is keen Deern mehr.		
+120516	1099500	Diene Dochter is keen Kind mehr.		
+120699	878955	He weer vergangen Week krank.		
+120699	1133450	Vergangen Week weer he krank.		
+121964	834125	Dor weer anners nüms op de Straat.		
+121964	1034034	Op de Straat weer keen Minsch.		
+122035	7334621	Tom hett twee Söhns.		
+122035	7334629	Tom hett twee Kinner.		
+122132	837683	Woveel Säck hest du?		
+122132	837685	Woveel Taschen hebbt ji?		
+122132	837687	Woveel Büdels hest du?		
+122197	750292	Et hät en lange Niërsen.		
+122197	865277	Se hett en grote Nees.		
+122702	857792	Ik verbeed di to smöken.		
+122702	885872	Dat Smöken verbeed ik di!		
+123099	837248	He mutt de Baas wesen.		
+123099	837249	He mutt de Schoolbaas wesen.		
+123099	837250	He mutt de Rekter wesen.		
+123118	942134	Ehr Hoor is heel kort.		
+123118	1086026	Se hett temlich kort Hoor.		
+123152	800582	Kannst du Klock negen vörbikamen?		
+123152	5223803	Kannst du üm negen kamen?		
+123360	823952	Ik gah in ’n Goorn.		
+123360	941626	Gah in ’n Park.		
+123564	820046	De Rhien formt de Grenz twüschen Frankriek un Düütschland.		
+123564	843208	De Rhien is de Grenz, de Frankriek un Düütschland vonenanner scheedt.		
+123564	930926	De Rhien is de Grenz twischen Frankriek un Düütschland.		
+124282	843851	Wo warrt joon Achternaam bookstaveert?		
+124282	1074817	Wo warrt dien Tonaam schreven?		
+124282	3019966	Wo schrifft man Ehr Achternaam?		
+124294	975468	Ik fang vonavend an.		
+124294	975469	Ik fang vonnamiddag an.		
+124403	1000953	Ik bruuk Frünnen.		
+124403	1083527	Ik bruuk Frünn.		
+124424	1021538	Ik heff een schreen höört.		
+124424	1124363	Ik heff een grölen höört.		
+124653	899049	Wo oold is de Hund?		
+124653	1217145	Wo oold is disse Hund?		
+126032	911773	Ik bün Antonio.		
+126032	1117123	Ik bün Anton.		
+126780	750311	Kien Minske kann twehunnert Jaor liäwen.		
+126780	819989	Nüms kann tweehunnert Johr leven.		
+126924	888483	De Arbeid is meist trech.		
+126924	930480	De Arbeid is al meist trech.		
+126982	809150	He is mit ’t Taxi na Kawogoe föhrt.		
+126982	820091	Ik bün mit ’t Taxi na Kawagoe föhrt.		
+127239	833989	He is jüst ankamen.		
+127239	835171	He is jüst trüggkamen.		
+127239	949427	He is jüst na Huus kamen.		
+128677	842545	Se hett Blomen in ehr Hand.		
+128677	955353	Se hett Blomen in ’e Hand.		
+128677	1217269	Se hett en Bloom in ’e Hand.		
+128831	800758	Rubén is Vader von dree Kinner.		
+128831	1151393	Ruben hett dree Söhns.		
+129003	845360	He hett nich veel Geld.		
+129003	1035482	He hett en beten Geld.		
+129051	843644	Schenant an ’t Giggeln deed se dat Kondoom hooghollen.		
+129051	1008135	Se deed en beten schoo giggeln un en Kondoom wiesen.		
+129236	946462	In ’n Goorn sünd vele Blomen.		
+129236	1083773	Dor sünd veel Blomen in ’n Goorn.		
+129276	810472	Ik heff Water in ’n Ammel gaten.		
+129276	1008151	He deed den Ammel mit Water vullmaken.		
+129505	835179	Poggen sünd bang vör Snaken.		
+129505	896603	Poggen sünd vör Snaken bang.		
+129578	1803773	Laat ehr snacken!		
+129578	1803776	Laat jem snacken!		
+129578	1803777	Laat em snacken!		
+129621	804973	Miene Aapkatt is weglopen.		
+129621	963573	Mien Aap is weglopen!		
+129921	865312	De Vagel deed na Sebbers söken.		
+129921	1021422	De Vagel söch na Kevers.		
+131170	799345	Ik lehr jüst twee Frömdspraken.		
+131170	1085995	Ik lehr twee Frömdspraken.		
+131608	940621	Ik weer dwungen an ’n Sünndag to arbeiden.		
+131608	940622	Ik müss an ’n Sünndag arbeiden.		
+132127	938958	Du weetst dat beter as ik.		
+132127	1000907	Dat weetst du beter as ik.		
+134313	887816	Se schell em ut.		
+134313	1138088	Se schüll em ut.		
+134611	843806	Ik heff en Allergie gegen Pollen.		
+134611	949417	Ik heff Haufever.		
+134853	861728	All harrn dat swoor.		
+134853	908054	Wi harrn all keen lichte Tied.		
+134925	889079	De Vagels flögen na ’n Süden.		
+134925	1006806	De Vagels fleegt na ’n Süden.		
+135491	804928	Disse Jung is plietsch.		
+135491	804929	De Jung hett wat in ’n Bregen.		
+135491	804930	De Jung is klook.		
+136633	980826	Hest du en Föhn mitnahmen?		
+136633	1089131	Hest du en Föön mitnahmen?		
+136693	888026	Dor weren toveel Lüüd.		
+136693	911436	Dor weren veel Lüüd.		
+136973	2790529	Se snackt söven Spraken.		
+136973	2790533	Se sprickt söven Spraken.		
+137023	820093	Disse Stohl is von Plastik.		
+137023	820094	Disse Stohl is ut Plastik.		
+137182	833656	Dor liggt en See oosten von ’t Dörp.		
+137182	1099493	Dat gifft en See oosten von dat Dörp.		
+137502	947649	He slööp glieks to.		
+137502	1103977	He slööp foorts to.		
+138054	820227	Dat fangt nich vör halvig negen an.		
+138054	861343	Dat geiht eerst halvig negen loos.		
+138054	2839227	Dat begünnt nich vör half negen.		
+138205	800581	De Klocken von de Kark lüüdt.		
+138205	2801235	De Karkklocken lüüdt.		
+138522	1116978	Se warrt Yotchan nöömt.		
+138522	1116980	De Lüüd nöömt ehr Yotchan.		
+138915	843265	In ’n Vergliek to de Sünn is de Eer lütt.		
+138915	1089124	De Eer is lütter as de Sünn.		
+139006	799962	He freit sik dor al op.		
+139006	967426	He freit sik dor över.		
+139894	810344	He is alltiet rechttiedig.		
+139894	818523	He is jümmer niep mit de Tied.		
+140607	810927	Oh, du flüggst morgen!		
+140607	810928	Oh, du föhrst morgen!		
+140607	810930	Oh, du geihst morgen!		
+141161	946444	Bliev doch noch en beten.		
+141161	1010724	Bliev en Stoot.		
+141263	887684	Se weer dumm noog, em to löven.		
+141263	1173342	Se weer so dumm un hett dat löövt.		
+141292	857322	Disse Koken is temlich sööt.		
+141292	1100256	Disse Koken smeckt to sööt.		
+141760	873016	Is dat elk Dag so hitt?		
+141760	905261	Is dat jeden Dag so hitt?		
+141935	922930	He hett sien Beer utdrunken un noch een bestellt.		
+141935	980837	He drünk een Beer ut un bestell glieks noch een.		
+142479	799706	Wi denkt, dat wi dör dat Slimmste dör sünd.		
+142479	1130271	Wi denkt, dat dat slimmste vörbi is.		
+143306	899906	Worüm schient de Maand nachtens?		
+143306	940685	Worüm lücht de Maand in ’e Nacht?		
+143487	1034241	Ik bruuk en Kuffer. Lehnst du mi een?		
+143487	1035344	Ik bruuk en Tasch. Kannst du mi een lehnen?		
+143693	938973	Bring noch en poor Stöhl mit!		
+143693	938974	Bring noch twee, dree Stöhl mit!		
+143865	833503	Jim deed sik mellen.		
+143865	845230	Jim böhr sien Hand hoog.		
+143991	842544	Disse Hoot is to lütt för mi.		
+143991	897634	Disse Hoot is mi en beten to lütt.		
+144047	926557	Ken hett sik blangen mi sett.		
+144047	1021710	Ken deed sik blangen mi setten.		
+144196	1100081	He is in ’n Graven fullen.		
+144196	1100082	He is in ’n Sloot fullen.		
+144196	1100084	He is in ’e Grüpp fullen.		
+144206	807910	He hett sik en Exküüs utdacht.		
+144206	1021552	He deed sik en Exküüs utdenken.		
+144276	837596	Dat Drepen fangt Klock dree an.		
+144276	1077911	Dat Kind deed en Katt straken.		
+144531	845159	Dat weer en kolen Sommer dit Johr.		
+144531	1100232	Dit Johr is de Sommer koold.		
+144856	833977	Wenn du dat Programm nich hest, denn kannst du dat nu dalladen.		
+144856	1071524	Wenn du de Software nich hest, kannst du ehr nu dalladen.		
+146124	969726	Hool de Vaas in beid Hannen.		
+146124	1016382	Holl de Vaas mit beide Hannen fast.		
+147149	5687863	Worüm büst du to Huus?		
+147149	5687871	Worüm sünd ji to Huus?		
+147699	927898	Dat Füür is utgahn.		
+147699	980824	Dat Füür güng ut.		
+148076	911583	Laat uns den Wiehnachtsboom hier opstellen.		
+148076	975532	Laat uns den Wiehnachtsboom dor henstellen.		
+148252	1120996	Ik will Sex mit ehr hebben.		
+148252	1120997	Ik will Sex mit em hebben.		
+149104	926406	As ik dat höört heff, is mi de Spraak wegbleven.		
+149104	976667	Dat hett mi verblüfft.		
+149218	818542	Mudder sütt jung ut för ehr Öller.		
+149218	1124587	För ehr Öller sütt miene Moder noch jung ut.		
+150345	807980	Mien Naver hett sien Huus kumplett reneveert.		
+150345	811033	Mien Naversch hett ehr Huus kumplett reneveert.		
+151709	929385	Güstern bün ik Klock teihn slapen gahn.		
+151709	1114706	Ik bün güstern Klock teihn na Bedd gahn.		
+151951	1803793	Dat is nich dat, wo ik na söök.		
+151951	4946810	Dat is nich dat, wat ik söök.		
+152347	845366	Wies mi, woneem du Wehdaag hest.		
+152347	1104496	Wies mi, woneem dat weh deit.		
+152351	809104	Ik will en Auto hebben, man ik heff keen Geld üm een to köpen.		
+152351	1130246	Ik will en Auto köpen, man ik heff dor keen Geld för.		
+152568	842850	De Froo is meist doov.		
+152568	842851	De Froo höört meist nix mehr.		
+152692	803407	Du musst di dor nich för schamen.		
+152692	1037191	Du bruukst di nich schamen.		
+152695	803355	Dat is glieks achter de Eck.		
+152695	922899	Glieks üm ’e Eck!		
+152997	865184	He seet op ’t Bedd.		
+152997	898990	He deed sik op dat Bedd setten.		
+152997	898991	He seet op dat Bedd.		
+153010	809173	Se driggt en Hoot.		
+153010	848387	He hett en Hoot op.		
+153217	799479	Dat Vörjohr is rüm un de Sommer fangt nu an.		
+153217	848285	Dat Vörjohr is vörbi un de Sommer fangt an.		
+153804	833520	Laat jo nich faatkriegen.		
+153804	833521	Laat di nich faatkriegen.		
+154787	1030424	In wat för en Öller harrst du dien eerste Fründin?		
+154787	1044088	Wo oold weerst du, as du dien eerste Fründin harrst?		
+154885	1021709	In Wuddeln sitt veel Vitamin A.		
+154885	1101726	In Wuddeln is veel Vitamin A in.		
+155317	847545	Vader hett mi na sien Tante nöömt.		
+155317	984869	Mien Vader hett mi den Vörnaam von sien Tante geven.		
+155588	810702	Dat Huus is hunnert Meter hoog.		
+155588	861128	Dat Gebüüd is hunnerd Meter hoog.		
+155589	810697	De Haavk hett en Muus fungen.		
+155589	967434	De Haavk füng en Muus.		
+156131	896553	Kannst du mi wat Geld geven?		
+156131	976658	Kannst du mi Geld geven?		
+156242	839479	De Deern deed ehr Ogen dicht un höör ’n Pastoor to.		
+156242	1099467	De Deern möök de Ogen dicht un deed ’n Pastoor tohören.		
+156309	842531	Du hest ölven Buddel Beer hatt!		
+156309	1130253	Du hest ölven Buddels Beer binnen!		
+156388	799342	He hett mi beden, em dat Solt to geven.		
+156388	1109649	He hett mi üm dat Solt beden.		
+156486	845210	He hett mien Portmaneet nich klaut.		
+156486	872846	He hett mien Geldbüdel nich stahlen.		
+156594	1071537	Reckt dusend Yen?		
+156594	1231300	Sünd dusend Yen noog?		
+156761	818521	Ik mag Sachiko mehr as Akiko.		
+156761	1116983	Ik heff Sachiko lever as Akiko.		
+156869	809156	Tokamen Maand gah ik na Paris.		
+156869	888047	Ik gah tokamen Maand na Paris.		
+156896	849318	Woveel Spegelplaten hest du?		
+156896	961932	Woveel CDs hest du?		
+156903	861028	De Mörder hett sien Verbreken tostahn.		
+156903	1173339	De Möörder hett dat Verbreken tostahn.		
+157130	927876	Weren dien Öllern tohuus?		
+157130	2770145	Weren joon Öllern to Huus?		
+157309	930505	Wi sünd to ’n Swemmen an ’n Strand föhrt.		
+157309	947760	Wi sünd na ’n Strand gahn, üm to swemmen.		
+157404	806157	Siene Froo hett Tweeschen hatt, twee Jungs.		
+157404	1051299	Siene Froo hett Tweeschen kregen.		
+157899	2794646	Se kann wieder swemmen as ik.		
+157899	2794647	Se kann wieder swimmen as ik.		
+157900	799938	Se geiht tokamen Week na Frankriek.		
+157900	843345	Se geiht toern Week na Frankriek.		
+157908	894941	Ik leev in Kanton.		
+157908	894943	Ik leev in Canton.		
+157908	946021	Ik wahn in Kanton.		
+158422	833514	In ’n Korv sünd en poor Appels.		
+158422	1023428	Dor sünd en poor Appels in ’n Korv.		
+158467	7330907	Schall ik di dat verkloren?		
+158467	7330910	Schall ik jo dat verkloren?		
+159418	887969	Se wull nich, dat he doodblifft.		
+159418	1255129	Se hett sien Dood nich wullt.		
+159785	899988	Ik wull geern weten, worüm as mi de Lüüd angluupt harrn.		
+159785	899995	Ik weer neeschierig, worüm as de Lüüd mi anglupen deden.		
+160025	825550	Ik glööv, ik fang mit en Buddel Beer an.		
+160025	1090567	Laat uns mit Beer anfangen.		
+160072	845070	Geev ehr dat nich.		
+160072	845071	Geev em dat nich.		
+160188	1117027	De Supp, de ik harr, weer so hitt, dat ik ehr nich drinken kunn.		
+160188	1226662	Mien Supp weer so hitt, dat ik ehr nich eten kunn.		
+160330	833650	De Pries von Eerdööl is an ’t Stiegen.		
+160330	833651	De Pries von Eerdööl stiggt.		
+160417	1359230	Ik heff fröher op’n Dörp wahnt.		
+160417	2792037	Ik heff fröher op’n Dörpe wahnt.		
+160553	808231	De Tokumst was fröher ok beter.		
+160553	932077	Ook de Tokumst weer fröher beter.		
+160784	946410	Wi sünd acht Lüüd.		
+160784	1009528	Wi sünd alltohoop acht.		
+160917	861161	Se sütt jümmer bleek ut.		
+160917	963576	Se sütt alltied bleek ut.		
+161365	873341	Ik seh sien Huus.		
+161365	873342	Ik seh dien Huus.		
+162754	2794560	In’n Wagen sünd en Fro un twee Hunnen to sehn.		
+162754	2794563	Ik seh en Fro un twee Hunnen in’n Wagen.		
+162968	842865	Dat sneet dor.		
+162968	976649	Dor sneet dat.		
+163886	873364	De ole Trapper kennt den Sheriff.		
+163886	873365	De Sheriff kennt den olen Trapper.		
+165678	833435	Op ’n Hoff speelt Kinner.		
+165678	1090624	De Jungs un Deerns speelt in ’n Goorn.		
+165678	2765728	Jungs un Deerns speelt in’n Goorn.		
+166209	922902	Büst du toslapen, Tom?		
+166209	949604	Slöppst du, Tom?		
+166601	762862	Use Nauberske was al weer bi n Frisör!		
+166601	811036	Uns Naversch weer al wedder bi ’n Putzbüdel.		
+167705	6164766	Wann büst du dat leste Mool bi dien Öllern wäsen?		
+167705	6164919	Wann büst du dat leste mal bi usen Öllern wäsen?		
+170633	825645	Disse Ruup schall woll en smucken Botterlicker warrn.		
+170633	951859	Ut disse Rupp warrt maal en smucken Botterlicker.		
+172669	946487	De Deern hett Peer geern.		
+172669	1159292	De Deern mag Peer.		
+172669	1167997	De Deern mag geern Peer.		
+172878	811089	Elkeen Android is en Roboter.		
+172878	1117041	En Android is en Soort Roboter.		
+172913	826942	Talent alleen langt nich.		
+172913	1090644	Talent alleen reckt nich.		
+176120	865181	Ehr Oog rechts is blind.		
+176120	898992	Ehr Oog rechts weer blind.		
+177006	975614	In ’n Harvst treckt veel Vagels na Süden.		
+177006	1090550	In ’t Najohr fleegt veel Vagels na ’n Süden.		
+177324	873349	’Keen sien Eten is dit hier?		
+177324	905233	’Keen höört dat Eten hier to?		
+180246	890078	As ik jung weer, kunn ik noch gauer swemmen.		
+180246	1085678	Ik kunn gauer swemmen as ik jünger weer.		
+181264	980815	Tööv bet morgen.		
+181264	984818	Wacht bet morgen.		
+181696	865121	Du schasst nich in ’n Diek swemmen.		
+181696	865124	Swemm nich in ’n Diek.		
+182146	1010579	He hett ehr en Hund köfft.		
+182146	1077885	He hett em en Hund köfft.		
+183539	1121057	Ik heff en Granaatappel.		
+183539	1121085	Ik heff en Granaat.		
+183597	832490	Dat Ies is so dick, dat een dorop gahn kann.		
+183597	837668	Dat Ies is dick noog, üm dor op to lopen.		
+184047	809399	Wiehnachten fallt dit Johr op en Sünndag.		
+184047	963558	Dit Johr fallt Wiehnachten op en Sünndag.		
+184470	6939438	Woveel Tassen Tee drinkst du an’n Dag?		
+184470	6939439	Woveel Tassen Tee drinkt ji an’n Dag?		
+185120	887944	Se geev em en beten Eten.		
+185120	5155325	Se hett em wat to eten geven.		
+186086	7345925	Ik sla vör, dat du di mol mit Tom ünnerhöllst		
+186086	7345929	Ik sla vör, dat ji jo mol mit Tom ünnerhoolt.		
+187525	946510	Töven bringt nix.		
+187525	1016350	Dat bringt nix to töven.		
+188129	911320	Mama! Hector argert mi!		
+188129	911321	Mama! Hector brüüdt mi!		
+188149	1002298	Buten is dat noch hell.		
+188149	1006837	Dat is noch hell buten.		
+188150	1006836	Ik heff dissen Sommer twee Kilo tonahmen.		
+188150	1115228	Dissen Sommer heff ik twee Kilo tonahmen.		
+188190	799634	Schall ik tokamen Sünndag kamen?		
+188190	1006825	Schall ik toern Sünndag kamen?		
+188296	965395	Suni speelt.		
+188296	1009545	Suni speelt jüst.		
+188343	1009521	En Voss keem dor langs.		
+188343	1018294	De Voss keem langs ’n Weg.		
+188348	1009514	Vör 200 Johr is Mozart doodbleven.		
+188348	1083755	Mozart is vör 200 Johr doodbleven.		
+188549	1021494	Ik kann jo nich noog laven.		
+188549	1021495	Ik kann di nich noog laven.		
+188778	932669	Ik schall tokamen Week na Tokyo föhren.		
+188778	1009443	Ik mutt tokamen Week na Tokyo.		
+188923	883590	Du un Brenda, ji sünd nich hungerig.		
+188923	1021476	Du un Brenda hebbt keen Hunger.		
+188924	955363	In ’n Sommer eet ik geern kolen Kartuffelsalaat.		
+188924	1021479	Ik eet geern kolen Kartuffelsalaat in ’n Sommer.		
+188963	873377	In elk Immen kann dat man een Immenmoor geven.		
+188963	1030433	In en Immenkorv kann ’r man een Immenmoor wesen.		
+189807	1077537	Hest du dat sümms utklamüsert?		
+189807	1083589	Hest du dat sülvs utklookt?		
+190287	939025	He seet dor un hett Piep smöökt.		
+190287	1090539	He seet dor en Piep to smöken.		
+190342	1091678	He kümmt dor nich op.		
+190342	1099295	He kummt dor nich rut.		
+190651	963562	Se hett mi angluupt.		
+190651	963563	Se hett mi dat Fischogen-Objektiv geven.		
+190795	1109491	Ik heff en Holtdisch.		
+190795	1223375	Ik heff en hölten Disch.		
+190861	847322	Sien Moder un Süster weren süük.		
+190861	1109452	Siene Moder un Süster weren krank.		
+190915	842987	Dat Kind hett ’n Besöker en Bloom anbaden.		
+190915	1114614	De junge Deern hett ’n Gast en Bloom geven.		
+191051	1099393	Dat is en Schipp.		
+191051	1099394	Dat is en Boot.		
+191114	988386	Dat Tähnkellen hett mi von ’t Slapen afhollen.		
+191114	1114540	Ik kunn mit mien Tähnpien nich slapen.		
+191240	1124333	Ik kann dat nich utsluten.		
+191240	1130280	Da kann ik nich utsluten.		
+191365	1138096	De Stevel von ’n Soldaat bleev in ’n Modder sitten.		
+191365	1152954	De Steveln von ’n Soldaten bleven in ’n Mudd steken.		
+191387	950132	Dat Leven is veel to kort för en lang Gesicht.		
+191387	1152977	Dat Leven is to kort üm sik to argern.		
+193465	847429	Wi hebbt den Romaan von dat Japaansche in ’t Engelsche översett.		
+193465	1226666	Wi hebbt den Romaan ut dat Japaansche na ’t Engelsche översett.		
+194466	825643	Se hebbt sik dat Foto von mi as lütt Jung ankeken un lacht.		
+194466	1241630	Se hett sik dat Foto von mi as lütt Buttjer ankeken un hett lacht.		
+194467	1241626	Ik mag Bottermelk.		
+194467	1241628	Ik mag Karnmelk.		
+194575	828223	Ik heff ehr swemmen sehn.		
+194575	828224	Ik heff em swemmen sehn.		
+195422	835267	Hest du Haruki Murakami sien Book leest?		
+195422	1261260	Hest du dat Book von Haruki Murakami leest?		
+195657	939087	Wies mi, woneem Puerto Rico op de Koort liggt.		
+195657	1261263	Wies mi op de Koort, woneem Puerto Rico liggt.		
+195823	799489	He mag kene Appelsienen.		
+195823	961848	He mag keen Appelsienen.		
+196297	820018	Mi maakt dat blied, wenn ik Geld för Böker utgeven kann.		
+196297	940663	Ik geev geern Geld för Böker ut.		
+196409	810811	De Vereenigten Staten sünd en heel groot Land.		
+196409	865318	De Verenigten Staten sünd en groot Land.		
+196447	810725	De Ogen sünd grötter as de Mund.		
+196447	940674	Sien Ogen sünd grötter as sien Maag.		
+196646	800708	De Pracher harr man een Hund.		
+196646	1023399	De Pracher harr bloot en Hund.		
+198677	835277	Se deed de Eier kaken.		
+198677	939003	Se hett de Eier kaakt.		
+198678	887891	Se hett em düchtig peddt.		
+198678	906458	Se hett em vördull peddt.		
+199892	978250	He mag keen Jökelee.		
+199892	978251	He versteiht keen Spaaß.		
+213289	4926450	He is en niggeligen Minschen.		
+213289	4926452	He is en Niggelpriem.		
+218227	811055	Sett ehr keen Grappen in ’n Kopp.		
+218227	845254	Sett em keen Nücken in ’n Kopp.		
+224258	5226129	Tom hett se noch mal küßt.		
+224258	5226137	Tom hett se noch mal en Söten geven.		
+251433	2801197	Drinken oder nich drinken - dat is de Fraag.		
+251433	2801198	Drinken of niet drinken - dat is de vraag.		
+256746	4022675	Ik will nich mit ehr speelen.		
+256746	4022680	Ik will nich mit em speelen.		
+257868	2756997	Ik wull di helpen.		
+257868	2756999	Ik wull jo helpen.		
+259429	2775660	Wi mööt ehr helpen.		
+259429	2775664	Wi mööt em helpen.		
+259709	2780166	Ik maak toveel Tippfehlers.		
+259709	2780168	Ik mook toveel Tippfehlers.		
+259814	2781709	Wo wören diene Öllern?		
+259814	2781710	Wo weren diene Öllern?		
+270733	3039891	Ik heff nüms, wo ik mit snacken kann.		
+270733	3039892	Ik heff nüms to’n Snacken.		
+270784	3041057	Wi bruukt dien Geld nich.		
+270784	3041058	Wi bruukt joon Geld nich.		
+270784	3041059	Wi bruukt Ehr Geld nich.		
+270837	797944	Wi hefft nu veel to doon.		
+270837	3042215	We hebbt grade teemlich veel to doon.		
+270837	3042219	Wi hebbt grade teemlich wat üm’e Hand.		
+288992	3482949	Se hett sich en niggen Polter köfft.		
+288992	5731561	Se köff en niggen polter.		
+292061	835524	Jill is plietsch un ook smuck.		
+292061	835526	Jill is nich bloot nüüdlich, man ook plietsch.		
+308120	828388	Ik schick ehr na Kalifornien.		
+308120	940682	Ik stüür em na Kalifornien.		
+308132	861697	He tuuster mi wat to.		
+308132	967466	He tuuster mi wat in ’t Ohr.		
+308658	800692	De Pohl hett en Dörmeter von 100 Meter.		
+308658	865113	De Diek hett en Dörmeter von hunnerd Meter.		
+310609	885862	Anner Lüüd ehr Fehlers sünd gode Lehrmeesters.		
+310609	885880	Lehr von anner Lüüd jemehr Fehlers.		
+312229	946041	De Köhers bröchen de Kudd bieen.		
+312229	1109549	De Köhers dreven en Hood Keih tohoop.		
+312233	930764	Bob deed Preester warrn.		
+312233	930765	Bob deed Pastoor warrn.		
+316615	950127	Wat mööt, dat mööt.		
+316615	4890581	Wat mutt, dat mutt!		
+319401	2801274	Hier liggt dat Book, dat du söchst.		
+319401	5021930	Hier liggt dat Bauk, wat du sochst.		
+319493	847333	De Minschen ut Colombia snackt Spaansch.		
+319493	847335	De Minschen ut Kolumbien snackt Spaansch.		
+322889	5234865	Ik will dien Geld nich.		
+322889	5234866	Ik will joon Geld nich.		
+330390	899868	Dat Museum is von Klock negen morgens af an apen.		
+330390	975581	Dat Museum maakt Klock negen op.		
+332385	5687933	Hest du sehn, woans se di ankeken hett?		
+332385	5687935	Hebbt ji sehn, woans se jo ankeken hett?		
+332860	865146	Güstern hebbt wi snackt.		
+332860	865192	Wi hebbt güstern snackt.		
+333010	5711621	Tom is al jümmer anners as de anneren Kinner wäsen.		
+333010	5711807	Tom hett sik al jümmer vun’e annern Kinner ünnerscheeden.		
+334112	5770279	Hest du dat Schild nich läsen?		
+334112	5770280	Hebbt ji das Schild nich läsen?		
+340239	807851	Een Meter hett hunnert Zentimeter.		
+340239	926399	Een Meter sünd hunnerd Zentimeter.		
+341110	942130	Woveel Spraken kannst du flott snacken?		
+341110	1117025	Woveel Spraken köönt ji good snacken?		
+343486	828330	Ik harr mi vörstellt, dat mien eersten Kuss wat romantischer wesen schull.		
+343486	1133436	Ik harr mi mien eersten Kuss romantischer vörstellt.		
+350473	639519	Wat de Buer nich kinnt, dat fret he nich.		proverb
+350473	1583414	Wat de Buer nich kennt, dat frett he nich.		
+350473	5245085	Wat de Bur nich kennt, dat frett hei nich.		
+350615	6401088	Hest du veel drunken?		
+350615	6401089	Hebbt ji veel drunken?		
+377704	7284950	Hett se en Broer?		
+377704	7284982	Hett he en Broer?		
+378914	7330327	Ik heff mit dien Öllern över dien Bedrägen snackt.		
+378914	7330392	Ik heff mit joon Öllern över joon Bedrägen snackt.		
+379436	7340079	Tom will weten, worüm du dat doon hest.		
+379436	7340080	Tom will weten, worüm ji dat doon hebbt.		
+379658	7345933	Ik sla vör, dat ji jo mol mit Ria ünnerhoolt.		
+379658	7345935	Ik sla vör, dat du di mol mit Ria ünnerhöllst.		
+388341	1016455	De Kamer is hitt.		
+388341	1016457	De Kamer is heet.		
+390298	1087268	Vondaag eet wi Gröönkohl.		
+390298	1087270	Vondaag eet wi Bruunkohl.		
+394286	857274	Wenn du en Eerdkrüper den Steert afsniddst, denn wasst he wedder na.		
+394286	927475	Sniddst du en Eerdkrüper den Steert af, wasst he na.		
+397107	847358	Se hett so mooie Ogen.		
+397107	1002136	Se hett so smucke Ogen.		
+400876	797842	Nu isset in ’n Dutt.		
+400876	799446	Nu is ’t hen.		
+401885	806831	He maakt geern ut en Mügg en Elefant.		
+401885	828251	He maakt geern en Barg ut en Mollhümpel.		
+401968	762841	Wat hefft jou all weer vorn Schiet maket!		
+401968	809359	Jümmer maakst du son Narrnkraam!		
+402038	810588	Iesland hett vele Vulkaans.		
+402038	899865	Iesland hett veel Vulkaans.		
+402315	908238	Köönt ji mi en Koort von joon Straat teken?		
+402315	985012	Kannst du mi en Koort von diene Straat teken?		
+402438	841564	Du büst so groot as mien Süster.		
+402438	985042	Se sünd so groot as miene Süster.		
+402647	833470	Is vondaag al Sünnavend?		
+402647	833471	Is vondaag al Saterdag?		
+402806	837587	He deed bi de Inders leven.		
+402806	837589	He deed bi de Indianers leven.		
+402942	841472	Dao kümp Claudia met de Schuwkaorn.		
+402942	841491	Dor kummt Claudia mit de Schuuvkoor.		
+403203	742540	Waorüm givs du mi nich, wat ik häbben wil?		
+403203	751133	Worüm giffst du mi nich, wat ik hebben will?		
+404009	905014	Büst du nich rutgahn?		
+404009	905015	Büst du nich utgahn?		
+404120	911328	Se weer good antagen.		
+404120	926619	Se weer schick antagen.		
+405646	938859	He hett sik antagen un is na buten gahn.		
+405646	940641	He hett sik antrocken un is rutgahn.		
+406143	949544	Dat is liekers jümmer noch wohr.		
+406143	949545	Liekers is dat wohr.		
+406962	969411	Wo wiest du op?		
+406962	984909	Wo hest du op henwiest?		
+407115	1002290	Ik heff jüst en Falafel eten.		
+407115	1100310	Ik heff jüst Falafel eten.		

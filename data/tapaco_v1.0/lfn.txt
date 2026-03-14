@@ -1,0 +1,2313 @@
+50	5622286	Perce tu es temosa?		
+50	5622289	Перке ту ес темоса?		
+56	5489530	Me pasea a la scola.		
+56	5489532	Ме пасеа а ла скола.		
+56	5506105	Me leje un libro.		
+56	5506106	Me es lejente un libro.		
+68	5272632	El no es malada.		
+68	5595829	Ме но ес малада.		
+118	5462725	De cuando tu es asi?		
+118	5462729	Де куандо ту ес аси?		
+159	5472710	Lo es calda oji.		
+159	5472712	Ло ес калда ожи.		
+314	5477329	Esce tu sabe gida?		
+314	5477330	Esce vos sabe gida?		
+314	5477331	Еске ту сабе гида?		
+314	5477332	Еске вос сабе гида?		
+391	5477844	La acua es importante.		
+391	5477845	Ла акуа ес импортанте.		
+537	5616804	Lo ia pluve ier a note.		
+537	5616806	Ло иа плуве иер а ноте.		
+571	5309722	Spele tuа nom, per favore.		
+571	5546122	Спеле туа ном, пер фаворе.		
+691	5477333	De ci esta jornal dial es?		
+691	5477336	Де ки еста жорнал диал ес?		
+854	5465229	El ama musica.		
+854	5465233	Ел ама мусика.		
+854	5465241	Me saborea musica.		
+854	5465244	Ме сабореа мусика.		
+854	5465247	Me ama musica.		
+854	5465248	Ме ама мусика.		
+854	5465264	Me gusta musica.		
+854	5465266	Musica plase me.		
+854	5465269	Ме густа мусика.		
+854	5465271	Мусика пласе ме.		
+858	5600918	Tu ia salva mea vive.		
+858	5600919	Ту иа салва меа виве.		
+886	5467908	Esta roba ajusta a tu como un ganto.		
+886	5467911	Еста роба ажуста а ту комо ун ганто.		
+1301	6621290	Un lingua sola va sufisi nunca.		
+1301	6621291	Ун лингуа сола ва суфиси нунка.		
+1421	5453072	Lo es fria ala an en estate.		
+1421	5453074	Ло ес фриа ала ан ен естате.		
+1483	5272664	Leje esta libro.		
+1483	5508168	Леже еста либро.		
+1484	6624456	Un, du, tre, cuatro, sinco, ses, sete, oto, nove, des.		
+1484	6624457	Ун, ду, тре, куатро, синко, сес, сете, ото, нове, дес.		
+1579	5477010	Esta peneta es blanca.		
+1579	5477011	Еста пенета ес бланка.		
+1612	5558904	Me ama tua fio.		
+1612	5558905	Ме ама туа фио.		
+1731	5472956	Tom ia fa sua eleje.		
+1731	5472957	Том иа фа суа ележе.		
+1732	5281976	Tom nada aora.		
+1732	5305468	Tom nada.		
+1761	5443957	La site dormi.		
+1761	5443960	Ла сите дорми.		
+1761	6849667	La vila dormi.		
+1786	5622316	Esce el fumi?		
+1786	5622318	Еске ел фуми?		
+1786	5622409	Esce tu fumi?		
+1786	5622411	Еске ту фуми?		
+1787	5588627	Me no fumi.		
+1787	5588629	Ме но фуми.		
+1799	5484860	Cadun ia dansa.		
+1799	5484861	Tota de mundo ia dansa.		
+1799	5484862	Кадун иа данса.		
+1799	5484864	Тота де мундо иа данса.		
+1803	5476810	La tas es plen.		
+1803	5476812	Ла тас ес плен.		
+1806	5477925	Cafe o te?		
+1806	5477928	Кафе о те?		
+1852	5477445	La gatos no gusta acua.		
+1852	5477447	Ла гатос но густа акуа.		
+1855	5461238	De cuando?		
+1855	5461239	Де куандо?		
+1916	5498224	Me proba fa lo cual me pote.		
+1916	5498226	Ме проба фа ло куал ме поте.		
+1920	5477886	Беви ту лете.		
+1920	5477888	Bevi tu lete.		
+1937	5264365	Bonveni a Japan.		
+1937	5264367	Bonveni a Nion.		
+2039	5527881	Multe cultivores ia perde sua cultiverias.		
+2039	5527883	Мулте култиворес иа перде сya култивериас.		
+2043	5535856	Esce esta ave alga sinifia?		
+2043	5535858	Еске еста аве алга синифиа?		
+2143	5268399	Me ta gusta bevi un cafe.		
+2143	5463523	Ме та густа беви ун кафе.		
+2159	5477276	Esta jornal dial custa no cosa.		
+2159	5477278	Еста жорнал диал куста но коса.		
+2194	5408658	Brosi tuа dentes.		
+2194	5408659	Brosi vosa dentes.		
+2194	5408683	Brosi bon tuа dentes.		
+2225	5570711	El scrive libros.		
+2225	5570712	Ел скриве либрос.		
+2591	3772725	Computadores es macinas.	4076	
+2591	5460353	Компутадорес ес макинас.		
+2594	5294394	La mar es blu.		
+2594	5294395	La mar es verde.		
+2949	5484853	Me es um om ci no ave sposa.		
+2949	5484854	Ме ес ун ом ки но аве споса.		
+2951	5477342	Me ave un auto.		
+2951	5477343	Ме аве ун ауто.		
+3038	5532370	Nos compra.		
+3038	5532375	Nos es en la media de compra.		
+3038	5532378	Нос компра.		
+3038	5532381	Нос ес ен ла медиа де компра.		
+3038	5606119	Nos ia compra.		
+3038	5606122	Нос иа компра.		
+3048	5501357	Me fa juna.		
+3048	5501359	Ме фа жуна.		
+3105	5447135	On ia porta rapida el a la ospital.		
+3105	5447145	Он иа порта рапида ел а ла оспитал.		
+3214	5617518	Lo es esta libro.		
+3214	5617520	Ло ес еста либро.		
+3273	6970138	Me pote parla espaniol.		
+3273	6970142	Ме поте парла еспаниол.		
+3351	5525452	El ia adormi a su la arbor.		
+3351	5525456	Ел иа адорми а су ла арбор.		
+3422	5401620	Me es brasilera.		
+3422	5582987	Ме ес брасилера.		
+3430	5468997	Rusia es grande.		
+3430	5469000	Русиа ес гранде.		
+3430	5469006	Rusia es vasta.		
+3430	5469007	Русиа ес васта.		
+3512	5266582	Lundi, martedi, mercurdi, jovedi, venerdi, saturdi, e soldi es la sete dias de la semana.		
+3512	5461201	Лунди, мартеди, меркурди, жоведи, венерди, сатурди, е солди ес ла сете диас де ла семана.		
+3554	6991911	En la comensa, Dio ia crea la sielo e la tera.		
+3554	6991913	Ен ла коменса, Дио иа креа ла сиело е ла тера.		
+3584	5477934	Me prepara cafe.		
+3584	5477937	Me es en la media de prepara cafe.		
+3584	5477940	Ме препара кафе.		
+3584	5477942	Ме ес ен ла медиа де препара кафе.		
+3611	6545024	Roma no ia es construida en un dia.		
+3611	6545025	Рома но иа ес конструида ен ун диа.		
+3640	5276363	Tua roba es multe bela.		
+3640	5478012	Туa роба ес мулте бела.		
+3719	6486674	Cuanto dies on ave en la semana?		
+3719	6486675	Куанто диес он аве ен ла семана?		
+3724	5268393	Me no gusta cafe.		
+3724	5268394	Me no gusta la cafe.		
+3724	5268400	Me no gusta bevi cafe.		
+3724	5463508	Ме но густа кафе.		
+3724	5463510	Ме но густа ла кафе.		
+3724	5463531	Ме но густа беви кафе.		
+3979	5490393	Nos vade a scola en bus.		
+3979	5490396	Нос ваде а скола ен бус.		
+4218	5606970	La responde es coreta.		
+4218	5606971	Ла респонде ес корета.		
+4338	5514046	El porta un anelo valuosa.		
+4338	5514047	Ел порта ун анело валуоса.		
+4484	5382570	Esce me pote abri la fenetra?		
+4484	5549178	Еске ме поте абри ла фенетра?		
+4816	5268908	El es asi?		
+4816	5268910	Esce el es asi?		
+4816	5288713	Tu es asi?		
+4816	5288715	Esce tu es asi?		
+4816	5466279	Еске ел ес аси?		
+4816	5466281	Ел ес аси?		
+4818	5465689	Ta ce nos escuta musica.		
+4818	5465691	Та ке нос ескута мусика.		
+4818	5465782	Nos escuta musica.		
+4818	5465783	Нос ескута мусика.		
+5088	5557260	Do es la supramercato la plu prosima?		
+5088	5557262	До ес ла супрамеркато ла плу просима?		
+5172	5467987	Nos ia vade con pluve ma ia revade con sol.		
+5172	5467989	Нос иа ваде кон плуве ма иа реваде кон сол.		
+5495	4645086	Do es la tua camera?		
+5495	5457872	До ес ла туa камера?		
+5568	5485426	La atomes es en cada cosa.		
+5568	5485430	Ла атомес ес ен када коса.		
+5616	5310993	Me gusta nada.		
+5616	5310994	Nada plase me.		
+5670	5315052	El ia partisipa la juas olimpial.		
+5670	5315053	El ia partisipa la Olimpiales.		
+5723	5477344	Esta om ave un cavalo.		
+5723	5477345	Еста ом аве ун кавало.		
+5854	5467530	Acel libro es peti.		
+5854	5467531	Акел либро ес пети.		
+5980	5382568	Esce tu pote abri la fenetra?		
+5980	5549169	Еске ту поте абри ла фенетра?		
+6033	6957705	Esce tu parla turces?		
+6033	6957706	Еске ту парла туркес?		
+6117	5273589	Alo, Tom. Bon dia.		
+6117	5508235	Ало, Том. Бон диа.		
+6119	5405103	Bon matina, damas e seniores.		
+6119	5550912	Бон матина, дамас е сениорес.		
+6167	5347001	Me ia veni de Xina.		
+6167	5347009	Me reveni de Xina.		
+6167	5347010	Me reveni de Jonguo.		
+6167	5347030	Me es de Xina.		
+6167	5347032	Me es de Jonguo.		
+6463	5577738	Tu rompe mea cor.		
+6463	5577740	Ту ромпе меа кор.		
+6899	5465210	Nos studia musica.		
+6899	5465213	Нос студиа мусика.		
+7034	5284918	Per favore, dise alga cosa.		
+7034	5546117	Пер фаворе, дисе алга коса.		
+7099	5382573	Esce algun pote abri un fenetra?		
+7099	5549181	Еске алгун поте абри ла фенетра?		
+7150	5456529	Per favore, no disputa.		
+7150	5456530	Пер фаворе, но диспута.		
+7232	5401582	Esce tu ia dormi?		
+7232	5608177	Esce tu ancora no dormi?		
+7232	5608182	Еске ту анкора но дорми?		
+7471	5482996	Sesa fumi es difisil.		
+7471	5482998	Сеса фуми ес дифисил.		
+7703	5465838	El ia escuta musica.		
+7703	5465840	Ел иа ескута мусика.		
+7727	5489566	Me ia vade a scola ier.		
+7727	5489567	Ме иа ваде а скола иер.		
+7741	5465778	Me studia musica.		
+7741	5465779	Ме студиа мусика.		
+7759	5530799	Me saborea leje.		
+7759	5530801	Ме сабореа леже.		
+7759	5530806	Леже пласе ме.		
+7759	5530808	Leje plase me.		
+8029	5401624	Me gusta la portuges brasilera.		
+8029	5401625	La portuges brasilera plase me.		
+8044	5558359	Me no parla arabi.		
+8044	5558361	Ме но парла араби.		
+8253	5477112	До ла либро ес?		
+8253	5477115	Do la libro es?		
+8415	5268926	Cadun ia ama lo.		
+8415	5466265	Tota de mundo ia ama lo.		
+8415	5466268	Кадун иа ама ло.		
+8415	5466269	Тота де мундо иа ама ло.		
+8524	5478271	Tom leje un libro de istoria.		
+8524	5478272	Том леже ун либро де историа.		
+8524	5478273	Том ес ен ла медиа де леже ун либро де историа.		
+8524	5478274	Tom es en la media de leje un libro de istoria.		
+9225	6362429	Un otra mundo es posible.		
+9225	6362430	Ун отра мундо ес посибле.		
+9246	5265641	Ta ce nos improvisa.		
+9246	5432909	Та ке нос импровиса.		
+9406	5465089	Tota de mundo gusta musica.		
+9406	5465091	Musica plase tota de mundo.		
+9406	5465092	Cadun gusta musica.		
+9406	5465093	Musica plase cadun.		
+9406	5465094	Кадун густа мусика.		
+9406	5465097	Мусика пласе кадун.		
+9406	5465098	Тота де мундо густа мусика.		
+9406	5465099	Мусика пласе тота де мундо.		
+9443	5382537	Esce tu recorda?		
+9443	5382539	Esce vos recorda?		
+9520	6688703	Me no sabe cuando el va veni asi.		
+9520	6688704	Ме но сабе куандо ел ва вени аси.		
+9629	5465503	Esce cadun ama musica?		
+9629	5465505	Esce tota de mundo ama musica?		
+9629	5465508	Еске кадун ама мусика?		
+9629	5465512	Еске тота де мундо ама мусика?		
+9756	5461253	Cuando nos va ariva?		
+9756	5461254	Куандо нос ва арива?		
+9770	5332860	Cuando tu jua tenis?		
+9770	5332861	Cuando vos jua tenis?		
+10081	5622629	El ia plora.		
+10081	5622640	Ел иа плора.		
+10081	7766139	Los ia plora.		
+10081	7766141	Лос иа плора.		
+10148	5472947	Ave asi la libros de los.		
+10148	5472948	Ave asi sua libros.		
+10148	5472949	Aве аси ла либрос де лос.		
+10148	5472950	Aве аси суа либрос.		
+10237	5613047	Esce tu ave cada cosa?		
+10237	5613050	Еске ту аве када коса?		
+10285	5332781	Esce tu jua tenis?		
+10285	5332782	Esce vos jua tenis?		
+10287	5322807	La gala ia fini.		
+10287	6830028	La dado es lansada ja.		
+10287	6830029	Ла дадо ес лансада жа.		
+10340	5268395	Me gusta la cafe calda.		
+10340	5268396	Me gusta cafe calda.		
+10340	5463513	Ме густа кафе калда.		
+10340	5463516	Ме густа ла кафе калда.		
+10544	5327648	Esce vive es esistente en Marte?		
+10544	5327649	Esce on ave vive en Marte?		
+10548	5476833	Esta es tua clave.		
+10548	5476834	Еста ес туa клаве.		
+10809	5606732	Responde la demanda.		
+10809	5606738	Респонде ла деманда.		
+10841	5485510	Nos aprende par ensenia.		
+10841	5485511	Нос апренде пар енсениа.		
+10842	5461245	Asta cuando?		
+10842	5461246	Аста куандо?		
+10988	5465317	Esce tu ama musica?		
+10988	5465324	Еске ту ама мусика?		
+10988	5465752	Esce tu gusta musica?		
+10988	5465754	Esce vos gusta musica?		
+10988	5465756	Esce la musica plase tu?		
+10988	5465762	Еске ту густа мусика?		
+10988	5465765	Еске вос густа мусика?		
+10988	5465769	Еске ла мусика пласе ту?		
+11007	5506174	Tuа responde es falsa.		
+11007	5506175	Tuа responde es noncoreta.		
+11112	5477103	Cual es tua libro?		
+11112	5477104	Cual libro es la tua?		
+11112	5477106	Куал ес туa либро?		
+11112	5477108	Куал либро ес ла де ту?		
+11124	6886616	Nos come asi.		
+11124	6886618	Нос коме аси.		
+11248	5468016	Me ta vole studia en Paris.		
+11248	5468017	Ме та воле студиа ен Парис.		
+11911	5332866	Do tu jua tenis?		
+11911	5332867	Do vos jua tenis?		
+11918	5459870	Esce tu jua xace?		
+11918	5459874	Esce tu jua a xace?		
+11918	5459878	Еске ту жуа шаке?		
+11918	5459881	Еске ту жуа а шаке?		
+11928	5477090	Esce tu nesesa esta libro?		
+11928	5477095	Еске ту несеса еста либро?		
+11929	5312508	Tu pote abri la fenetra.		
+11929	5549173	Ту поте абри ла фенетра.		
+12100	5271808	Cuando nos va come? Me es fame!		
+12100	5467985	Куандо нос ва коме? Ме ес фаме.		
+12139	5453006	Lo ia aida multe me!		
+12139	5453009	Ло иа аида мулте ме!		
+12749	5382578	Nos pote abri la fenetra.		
+12749	5549185	Нос поте абри ла фенетра.		
+12801	5558829	Me ia vide Tom en la media de dansa con otra xica.		
+12801	5558830	Ме иа виде Том ен ла медиа де данса кон отра шика.		
+12992	6634744	El es un xica.		
+12992	6634745	Ел ес ун шика.		
+13057	5408726	Brosi dial tuа dentes.		
+13057	5408727	Brosi dial vosа dentes.		
+13127	5426979	El ia ateni a fini sua goles.		
+13127	5426980	Ел иа атени а фини суа голес.		
+13152	6607020	En la jardin, on ave multe roja flores.		
+13152	6607021	Ен ла жардин, он аве мулте рожа флорес.		
+13152	6611195	On ave multe roja flores en la jardin.		
+13152	6611198	Он аве мулте рожа флорес ен ла жардин.		
+13173	5347116	Japan es prosima a Xina.		
+13173	5347117	Nion es prosima a Jonguo.		
+13327	5498403	El sabe no cosa sur sua familia.		
+13327	5498404	Ел сабе но коса сур сya фамилиа.		
+13463	5477407	La gato fa miau.		
+13463	5477411	Ла гато фа миау.		
+13463	6607015	La lupo ulula.		
+13463	6607016	Ла лупо улула.		
+13463	6611133	Un lupo ulula.		
+13463	6611135	Ун лупо улула.		
+13779	5456322	Disputa es nonusosa.		
+13779	5456326	Диспута ес нонусоса.		
+13849	5272000	Cuanto esta orolojo custa?		
+13849	6849813	Cuanto la orolojo custa?		
+13871	6168147	Me vole mori.		
+13871	6168148	Ме воле мори.		
+14486	5264459	Me ia sposi mea fia.		
+14486	5428829	Ме иа споси меa фиа.		
+14699	6849639	La gato come.		
+14699	6849774	La can come.		
+14816	5476793	Cuanto enfantes tu ave?		
+14816	5476800	Куанто енфантес ту аве?		
+14937	5262029	Taro ia compra un auto usada en la semana pasada.		
+14937	5460633	Таро иа компра ун ауто усада ен ла семана пасада.		
+14958	5519832	El ia permane nonsposida tota sua vive.		
+14958	5519835	Ел иа пермане нонспосида тота сya виве.		
+14982	5296822	Oserva acel cual tu es fante!		
+14982	5296824	Oserva acel cual vos es fante!		
+15257	5368956	La fortuna es a veses cruel.		
+15257	5368957	A veses la fortuna es cruel.		
+15257	5368960	La fortuna es cruel a alga veses.		
+15413	5465086	Me oia musica.		
+15413	5465087	Ме оиа мусика.		
+15413	5465329	Me escuta musica.		
+15413	5465334	Ме ескута мусика.		
+15655	5494362	Tom no es ami de Maria.		
+15655	5494363	Том но ес ами де Мариа.		
+15739	5427132	Me no es legiste.		
+15739	5427137	Ме но ес легисте.		
+16016	5519711	Tota de la nosa atentas ia fali.		
+16016	5519713	Тота де ла носa атентас иа фали.		
+16192	5495863	No person es fame.		
+16192	5495864	Nun es fame.		
+16192	5495869	Но персон ес фаме.		
+16192	5495870	Нун ес фаме.		
+17393	5348228	Esce tu es ge?		
+17393	5348369	Tu es ge?		
+17957	5477156	Tom pasea lenta.		
+17957	5477157	Том пасеа лента.		
+17965	5265498	Me ia vide el en la media de core.		
+17965	5265499	Me ia vide el corente.		
+18079	5332771	Me gusta tenis.		
+18079	5332773	Tenis plase me.		
+18079	5332798	Me gusta jua tenis.		
+18104	5465532	Betti gusta musica clasica.		
+18104	5465535	Musica clasica plase Betti.		
+18104	5465538	Бетти густа мусика класика.		
+18104	5465543	Мусика класика пласе Бетти.		
+18114	5311179	Nada es fasil.		
+18114	5311183	Flota es fasil.		
+18456	5278507	On ave bon persones en la mundo.		
+18456	5521353	Он аве бон персонес ен ла мундо.		
+18525	5516913	Cadun ave la direto a un nasionalia.		
+18525	5516914	Кадун аве лa дирето а ун насионалиа.		
+18556	5332841	Me gusta multe tenis.		
+18556	5332843	Tenis plase multe me.		
+18563	5463206	Asta cuando tu va resta en Japan?		
+18563	5463209	Аста куандо ту ва реста ен Жапан?		
+19117	5477902	Lete? Zucar?		
+19117	5477906	Лете? Зукар?		
+19408	5570718	Clui tua libro.		
+19408	5570719	Клуи туа либро.		
+19677	5347088	Esta libro trata Xina.		
+19677	5347091	Esta libro trata Jonguo.		
+19677	5347120	Esta libro es sur Xina.		
+19878	5339936	Me ama meа padre.		
+19878	5498442	Me ama mea papa.		
+19878	5498443	Ме ама меa папа.		
+20118	5489527	Vade a scola.		
+20118	5489528	Ваде а скола.		
+20218	5568975	Esce tu vole plu de cafe?		
+20218	5568984	Еске ту воле плу де кафе?		
+20691	6940289	Israel es un "democratia" libraliste raziste.		
+20691	6940291	Исраел ес ун "демократиа" либралисте разисте.		
+20696	6939460	No teme critica Israel.		
+20696	6939462	Но теме критика Исраел.		
+21212	6976422	La filastinis es umanas.		
+21212	6976423	Ла филастинис ес уманас.		
+21246	6541282	Libri Filastin!		
+21246	6541283	Либри Филастин!		
+21414	5596325	Me bevi la cafe.		
+21414	5596326	Ме беви ла кафе.		
+21414	5596327	Ме ес ен ла медиа де беви ла кафе.		
+21414	5596330	Me es en la media de bevi la cafe.		
+22774	7019894	Mea sangue no es plu roja ca la tua.		
+22774	7019896	Меа сангуе но ес плу рожа ка ла туа.		
+22883	6104215	La propria es un fura.		
+22883	6104221	Ла проприа ес ун фура.		
+23273	5700747	La bon faxiste unica es la faxiste morida.		
+23273	5700748	Ла бон фашисте уника ес ла фашисте морида.		
+24245	5519746	Me es triste sin tu tra la dia.		
+24245	5519748	Ме ес тристе син ту тра ла диа.		
+26633	5617620	Me es un coror.		
+26633	5617625	Ме ес ун корор.		
+26755	5478260	La om scrive en arabi.		
+26755	5478261	Ла ом скриве ен араби.		
+26857	5264444	Los ave du fias.		
+26857	5461093	Лос аве ду фиас.		
+27038	5296764	Do tu compra vestes?		
+27038	5296768	Do vos compra vestes?		
+27743	5517038	Cadun ave la direto a la vive, la libria, e la securia de sua person.		
+27743	5517040	Кадун аве ла дирето а ла виве, ла либриа, е ла секуриа де сya персон.		
+27777	5519779	El ia plora sin sesa tra la note.		
+27777	5519781	Ел иа плора син сеса тра ла ноте.		
+28214	6971968	Me ia abri la fenetras.		
+28214	6971970	Ме иа абри ла фенетрас.		
+28331	5281973	La fem nada aora.		
+28331	5310997	El nada aora.		
+28710	5569941	Me gusta jua futbal.		
+28710	5569942	Me gusta jua a futbal.		
+28710	5569943	Ме густа жуа футбал.		
+28710	5569945	Ме густа жуа а футбал.		
+28745	5368919	La persones menti a alga veses.		
+28745	5368921	La persones a veses menti.		
+28745	5368923	A veses la persones menti.		
+29064	5467437	Interlingua es un strumento moderna per comunica internasional.		
+29064	5467444	Интерлингуа ес ун струменто модерна пер комуника интернасионал.		
+29147	5268391	Me gusta cafe.		
+29147	5268392	Me gusta la cafe.		
+29147	5463504	Ме густа кафе.		
+29147	5463505	Ме густа ла кафе.		
+29860	5605633	Me vole un familia.		
+29860	5605636	Ме воле ун фамилиа.		
+30154	5442715	"Perce?" "E perce no?"		
+30154	5442716	"Перке?" "Е перке но?"		
+30171	5532856	Perce me sempre?		
+30171	5532859	Перке ме семпре?		
+30206	5264573	Maria es tua fia?		
+30206	5264576	Maria es tua fia, no?		
+30206	5431709	Мариа ес туa фиа?		
+30207	5264586	Estas es tua fias?		
+30207	5264590	Estas es tua fias, no?		
+30210	5265380	La fia la plu vea de el es sposida.		
+30210	5445672	Ла фиа ла плу веа де ел ес спосида.		
+30210	5461130	Sua fia la plu vea es sposida.		
+30210	5461133	Сya фиа ла плу веа ес спосида.		
+30274	5477337	Do mea jornal dial es?		
+30274	5477338	До меa жорнал диал ес?		
+30309	5617570	Des, des-un, des-du, des-tre, des-cuatro, des-sinco, des-ses, des-sete, des-oto, des-nove, dudes.		
+30309	5617576	Дес, дес-ун, дес-ду, дес-тре, дес-куатро, дес-синко, дес-сес, дес-сете, дес-ото, дес-нове, дудес.		
+30669	5457263	El ia demanda a me esce me gusta matematica.		
+30669	5457269	Ел иа деманда а ме еске ме густа математика.		
+30873	5609113	Nos studia xines.		
+30873	5609120	Нос студиа шинес.		
+30879	5469032	Rusia es plu grande ca Pluto.		
+30879	5469033	Русиа ес плу гранде ка Плуто.		
+30999	5469851	Esta loca es santa.		
+30999	5469852	Еста лока ес санта.		
+31063	5281784	Tom nada en la pisina.		
+31063	5478266	Tom es en la media de nada en la stangeta.		
+31063	5478267	Том нада ен ла стангета.		
+31063	5478268	Том ес ен ла медиа де нада ен ла стангета.		
+31152	5401623	La autor es brasilera.		
+31152	5583102	Ла аутор ес брасилера.		
+31176	5347123	Xina es plu grande ca Japan.		
+31176	5347124	Jonguo es plu grande ca Nion.		
+31191	5519660	Cadun ama me.		
+31191	5519661	Кадун ама ме.		
+31229	5451750	Nos va es ala prosima 2:30.		
+31229	5451758	Нос ва ес ала просима 2:30.		
+31378	5471112	Gatos ia es animales santa en Egipte antica.		
+31378	5471114	La gatos ia es animales santa en Misre antica.		
+31378	5471118	Гатос иа ес анималес санта ен Египте антика.		
+31378	5471119	Ла гатос иа ес анималес санта ен Мисре антика.		
+31448	5469795	Me no ia come ancora la come de matina.		
+31448	5469797	Ме но иа коме анкора ла коме де матина.		
+31603	5489257	Me permane en Italia.		
+31603	5489259	Ме пермане ен Италиа.		
+31628	5477863	La gato bevi lete.		
+31628	5477865	Ла гато беви лете.		
+31666	5477265	Cual jornal dial tu leje?		
+31666	5477267	Куал жорнал диал ту леже?		
+31666	5477271	Куал жорнал диал вос леже?		
+31666	5477272	Cual jornal dial vos leje?		
+32029	5616726	Me no parla turces.		
+32029	5616728	Ме но парла туркес.		
+32106	5478247	Ел скриве ун летера.		
+32106	5478248	Ел ес ен ла медиа де скриве ун летера.		
+32106	5478249	El scrive un letera.		
+32106	5478250	El es en la media de scrive un letera.		
+32114	5427079	El ave dudes enfantes.		
+32114	5427080	Ел аве дудес енфантес.		
+32147	5477848	La acua es clar.		
+32147	5477849	La acua es transparente.		
+32147	5477850	Ла акуа ес клар.		
+32147	5477851	Ла акуа ес транспаренте.		
+32301	5476877	La flor es jala.		
+32301	5476879	Ла флор ес жала.		
+32315	5465494	Vive no esiste sin musica.		
+32315	5465498	Виве но есисте син мусика.		
+32316	5601124	Me ia salva tua vive.		
+32316	5601128	Ме иа салва туа виве.		
+32431	5477129	El ave un maladia de cor.		
+32431	5477131	Ел аве ун маладиа де кор.		
+32434	5373707	El ia fura meа cor.		
+32434	5578250	Tu ia fura mea cor.		
+32434	5578257	Ту иа фура меа кор.		
+32435	5577799	Escuta tua cor.		
+32435	5577803	Escuta vosa cor.		
+32435	5577805	Ескута туа кор.		
+32435	5577807	Ескута воса кор.		
+32445	5477143	Tua nas es corente!		
+32445	5477146	Туa нас ес коренте!		
+32458	5278723	Me ama papilios.		
+32458	5278856	Me gusta papilios.		
+32664	5262637	Tom es tan amable.		
+32664	5505184	Tom es multe amin.		
+32899	5275140	Me nesesa un portasene.		
+32899	5275148	Per favore, dona a me un portasene.		
+32933	5469017	Moscva es la capital de Rusia.		
+32933	5469018	Москва ес ла каритал де Русиа.		
+33008	5427084	La sangue es roja.		
+33008	5427086	Ла сангуе ес рожа.		
+33252	5346997	Bonveni a Xina!		
+33252	5346999	Bonveni a Jonguo!		
+33254	5347014	Esce tu gusta Xina?		
+33254	5347015	Esce tu gusta Jonguo?		
+33256	5347104	El va parti a Xina doman.		
+33256	5347105	El va parti a Jonguo doman.		
+33545	5267377	Dise a me vosa nomes.		
+33545	5444986	Dise vosa nomes a me.		
+33545	5445056	Дисе а ме восa номес.		
+33545	5445057	Дисе восa номес а ме.		
+33742	6072299	La lingua magiar es plu bon ca esperanto.		
+33742	6072310	Ла лингуа магиар ес плу бон ка есперанто.		
+34287	5472380	El no distingui coreta de noncoreta.		
+34287	5472382	Ел но дистингуи корета де нонкорета.		
+34356	5601211	El ia salva la enfante de la foco.		
+34356	5601212	Ел иа салва ла енфанте де ла фоко.		
+35269	5519879	La tempesta ia destrui tota la vila.		
+35269	5519882	Ла темпеста иа деструи тота ла вила.		
+35352	5465728	Esce la musica interesa tu?		
+35352	5465735	Еске ла мусика интереса ту?		
+35487	5347017	Me gusta multe Xina.		
+35487	5347018	Me gusta multe Jonguo.		
+35860	5348407	Tom es o ge o bisesal, me pensa.		
+35860	6086380	Том ес о ге о бисесал, ме пенса.		
+36016	6600328	Putin es un pixeta!		
+36016	6600333	Путин ес ун пишета!		
+36365	5477361	Do la gato es?		
+36365	5477363	До ла гато ес?		
+36431	5574326	Mea color prefereda es blu.		
+36431	5574330	Mea color favoreda es blu.		
+36431	5574332	Меа колор фавореда ес блу.		
+36431	5574335	Меа колор префереда ес блу.		
+36474	6991914	Ta ce la lus esiste!		
+36474	6991918	Та ке ла лус есисте!		
+36599	5469028	Rusia es un pais enorme.		
+36599	5469029	Русиа ес ун паис енорме.		
+37097	5495881	No person es sentante asi.		
+37097	5495884	Но персон ес сентанте аси.		
+37101	5498411	Perce tu no dise alga cosa?		
+37101	5498412	Перке ту но дисе алга коса?		
+37164	5581596	Besa me.		
+37164	5581598	Беса ме.		
+37539	5315045	De do la juas olimpial veni?		
+37539	5315051	Cuales es la orijines de la juas olimpial?		
+37550	5281546	Los compra pan.		
+37550	5281550	Aora los compra pan.		
+37550	5281565	Aora el compra pan.		
+37550	5281568	El compra pan.		
+37550	5281571	Aora tu compra pan.		
+37550	5281602	La fem ia compra pan.		
+37550	5281633	Aora la fem compra pan.		
+37550	5531722	Лос компра пан.		
+37762	5477358	Ci ama me?		
+37762	5477359	Ки ама ме?		
+38399	5476885	La erba es verde.		
+38399	5476886	Ла ерба ес верде.		
+38503	5578324	Mea cor ia es rompeda.		
+38503	5578327	Меа кор иа ес ромпеда.		
+39195	5378140	Nos ia amini bon.		
+39195	5550909	Нос иа амини бон.		
+39748	5382569	Me pote abri la fenetra.		
+39748	5549175	Ме поте абри ла фенетра.		
+39926	5476707	Me regrete ce me ia dise a ty.		
+39926	5476708	Ме регрете ке ме иа дисе а ту.		
+39933	6849772	La can salta.		
+39933	6849773	La can ia salta.		
+40558	5531601	On vende ovos a desduples.		
+40558	5531602	Ovos es vendeda a desduples.		
+40558	5531603	Овос ес вендеда а десдуплес.		
+40558	5531604	Он венде овос а десдуплес.		
+40613	5506083	La libro es blanca.		
+40613	5507522	Ла либро ес бланка.		
+41331	5462931	De cuando tu vive en Tocio?		
+41331	5462935	Де куандо ту виве ен Токио?		
+41508	5368978	Meg irita a alga veses Ken.		
+41508	5368981	A veses Meg irita Ken.		
+41508	5368985	Meg irita Ken a veses.		
+41936	5332805	Esce Kumi continua jua tenis?		
+41936	5332806	Esce Kumi es juante tenis?		
+42802	5477163	Том гида лента.		
+42802	5477165	Tom gida lenta.		
+42853	5526127	Me xerca mea telefon.		
+42853	5526129	Ме шерка меa телефон.		
+42970	5477190	Tom vade sur sua bisicle.		
+42970	5477194	Том ваде сур сya бисикле.		
+43054	5477464	Me boli acua.		
+43054	5477465	Me es bolinte acua.		
+43054	5477466	Me es en la media de boli acua.		
+43054	5477467	Ме боли акуа.		
+43054	5477468	Ме ес болинте акуа.		
+43054	5477469	Ме ес ен ла медиа де боли акуа.		
+43472	5329830	En meа casa, la xef es meа madre.		
+43472	5426987	Ен меа каса, ла шеф ес меа мадре.		
+43523	5449678	Esta no es cual me ia comanda.		
+43523	5449683	Еста но ес куал ме иа команда.		
+43861	6953823	La imperor no porta alga vestes.		
+43861	6953824	Ла имперор но порта алга вестес.		
+44025	6564951	Lo es multe fasil ce on aprende nade.		
+44025	6564953	Ло ес мулте фасил ке он апренде наде.		
+44025	6564954	La aprende de la nade es multe fasil.		
+44025	6564955	Ла апренде де ла наде ес мулте фасил.		
+45047	5461263	Cuando la interval es?		
+45047	5461264	Куандо ла интервал ес?		
+46132	5266408	Grasias per la averti.		
+46132	5266410	Grasias per la avisa.		
+46132	5433212	Грасиас пер ла аверти.		
+46132	5433213	Грасиас пер ла ависа.		
+46832	5266814	Tu oia cosas.		
+46832	5266815	Vos oia cosas.		
+46968	5265460	Esce el es la tuа fia unica?		
+46968	5265461	El es la tua fia unica?		
+47247	6954561	El ia prende alga cosa de en la saco.		
+47247	6954562	Ел иа пренде алга коса де ен ла сако.		
+47683	5379692	Balgarsce es simil a rusce.		
+47683	5379707	Balgarsce es prosima a rusce.		
+49351	5281990	La fem gusta multe coce.		
+49351	5281992	La fem ama coce.		
+49646	5477867	Esce tu ave lete?		
+49646	5477869	Еске ту аве лете?		
+51549	5526635	Tu va abitua pronto a vive asi.		
+51549	5526638	Ту ва абитуа пронто а виве аси.		
+52707	5518171	Non tota ista ovos es fresca.		
+52707	5518174	Нон тота иста овос ес фреска.		
+53599	5311175	Do tu nada?		
+53599	5340154	Do vos nada?		
+54827	5489537	Ме ама еста скола.		
+54827	5489538	Me ama esta scola.		
+55908	5601323	El ia salva la prinsesa.		
+55908	5601326	Ел иа салва ла принсеса.		
+56610	5290538	Me no invia los.		
+56610	5290543	Me no invia la fem.		
+58754	5477239	Do tua jornal dial es?		
+58754	5477244	До туa жорнал диал ес?		
+59086	5434341	Еске ту но сабе ки ме ес?		
+59086	5434344	Esce tu no sabe ci me es?		
+60620	5281552	Aora nos compra pan.		
+60620	5281588	Nos compra pan.		
+60620	5588823	Нос компра пан.		
+60627	5281573	Aora me compra pan.		
+60627	5281576	Me compra pan.		
+60707	5577643	Tu abita en mea cor.		
+60707	5577646	Ту абита ен меа кор.		
+61136	5476855	Dona a me la bal.		
+61136	5476858	Дона а ме ла бал.		
+62163	5465038	La musica es universal.		
+62163	5465045	Ла мусика ес универсал.		
+62267	5340915	Me ia dansa.		
+62267	5340916	Me ia continua dansa.		
+62267	5623473	Me ia es en la media de dansa.		
+62267	5623476	Ме иа ес ен ла медиа де данса.		
+63297	5558817	Esta pupa ave oios grande.		
+63297	5558818	Еста пупа аве оиос гранде.		
+63504	5262674	Tu es nervosa.		
+63504	5262701	Vos es nervosa.		
+63983	5281944	Maria nada multe rapida.		
+63983	5478269	Мариа нада мулте рапида.		
+64376	5462857	De cuando tuа pel es jalin?		
+64376	5462861	Де куандо туа пел ес жалин?		
+64396	5462755	De cuando tu aprende latina?		
+64396	5462759	De cuando tu studia latina?		
+64396	5462765	Де куандо ту апренде латина?		
+64396	5462771	Де куандо ту студиа латина?		
+65101	6837885	Tu odia Tom, no?		
+65101	6837886	Ту одиа Том, но?		
+65224	5477169	El no ave bisicle.		
+65224	5477170	Ел но аве бисикле.		
+66196	5477350	La cavalo core rapida.		
+66196	5477353	Ла кавало коре рапида.		
+66449	5477250	Tom ia compra un jornal dial.		
+66449	5477252	Том иа компра ун жорнал диал.		
+66633	5465942	Tom ia indente sua auto.		
+66633	5465943	Том иа инденте се ауто.		
+66999	5606156	Los ia compra.		
+66999	5606159	Лос иа компра.		
+67921	5578297	Abri tua cor.		
+67921	5578300	Abri vosa cor.		
+67921	5578303	Абри туа кор.		
+67921	5578305	Абри воса кор.		
+68447	5281769	La fem scrive en xines.		
+68447	5478258	Ла фем скриве ен жонгуо.		
+68774	5595850	Esta sala no es grande.		
+68774	5595852	Еста сала но ес гранде.		
+69352	5476982	El dormi ja.		
+69352	5476984	Ел дорми жа.		
+69376	5465216	El comprende musica.		
+69376	5465219	Ел компренде мусика.		
+69458	5568834	Esce tu vole jelo?		
+69458	5568835	Esce vos vole jelo?		
+69458	5568838	Еске ту воле жело?		
+69458	5568840	Еске вос воле жело?		
+69542	5264519	Esce tua fia es asi?		
+69542	5264524	Tua fia es asi, no?		
+69858	5490407	Еске ту иа вале а скола иер?		
+69858	5490409	Esce tu ia vade a scola ier?		
+70321	5328362	Me ia pote aida.		
+70321	5328365	Me ta pote aida.		
+70358	5309419	Un vista tan bela!		
+70358	5406755	Un vista tan merveliosa!		
+70387	5465204	Nos gusta musica.		
+70387	5465205	Musica plase nos.		
+70387	5465206	Нос густа мусика.		
+70387	5465209	Мусика пласе нос.		
+70388	5465276	Los ama musica.		
+70388	5465278	Лос ама мусика.		
+70569	5332853	Tenis es meа sporte favoreda.		
+70569	5546739	Тенис ес меа спорте фавореда.		
+71679	5472914	Perce tu usa sempre camisas blanca?		
+71679	5472915	Перке ту уса семпре камисас бланка?		
+72466	5462695	De cuando Ricardo es sposida?		
+72466	5462700	Де куандо Рикардо ес спосида?		
+72478	5463019	El ia move a Italia a la tempo cuando el ia ave des anios, e el vive ala de alora.		
+72478	5463029	Ел иа мове а Италиа а ла темпо куандо ел иа аве дес аниос, е ел виве ала де алора.		
+74637	5489561	Nos debe vade a scola.		
+74637	5489563	Нос дебе ваде а скола.		
+74850	5293074	La mar grande ia es calma.		
+74850	5294397	La mar ia es calma.		
+75052	5467307	Esce Tom ia dementi?		
+75052	5467312	Еске Том иа дементи?		
+75597	5601353	Tom ia salva me.		
+75597	5601357	Том иа салва ме.		
+75908	5557268	Me ia vade a la supramercato.		
+75908	5557269	Ме иа ваде а ла супрамеркато.		
+75908	5557375	Me ia es en la supramercato.		
+75908	5557376	Ме иа ес ен ла супрамеркато.		
+75958	5456545	Maria ia perde la aposta.		
+75958	5456547	Мариа иа перде ла апоста.		
+76436	5465236	Nos nesesa musica.		
+76436	5465238	Нос несеса мусика.		
+76443	5477453	Nos nesesa acua.		
+76443	5477454	Нос несеса акуа.		
+77043	5588705	Los es en la media de jua a futbal.		
+77043	5588706	Лос ес ен ла медиа де жуа а футбал.		
+77902	5465853	Me gusta la musica de strumentos.		
+77902	5465858	Ме густа ла мусика де струментос.		
+77902	5465861	Ла мусика де струментос пласе ме.		
+77902	5465862	La musica de strumentos plase me.		
+77979	5484379	El ia abri la caxa.		
+77979	5484380	Ел иа абри ла каша.		
+79616	5566393	Tom ia fumi.		
+79616	5566397	Том иа фуми.		
+82149	5566494	Me ia vide la casa.		
+82149	5566496	Ме иа виде ла каса.		
+82737	5477257	Еста ес ун жорнал диал.		
+82737	5477262	Esta es un jornal dial.		
+82815	5307829	Acel ia es un era multe grande.		
+82815	5550918	Акел иа ес ун ера мулте гранде.		
+83517	5527909	Sua padre e madre ia es cultivores.		
+83517	5527910	Сya падре е мадре иа ес култиворес.		
+83591	5477839	La acua es licuida.		
+83591	5477840	Ла акуа ес ликуида.		
+83875	5490362	Me es noiada de la scola.		
+83875	5490364	Ме ес ноиада де ла скола.		
+84025	5465338	Musica nuri nosa imajina.		
+84025	5465340	Ла мусика нури ла носa имажина.		
+84462	5477159	Tom gida secur.		
+84462	5477160	Том гида секур.		
+84980	5467559	Me vole un duple de gantos.		
+84980	5467560	Ме воле ун дупле де гантос.		
+86393	5484252	Nos ia es en la coredor de la nivel du de la ospital.		
+86393	5484253	Нос иа ес ен ла коредор де ла нивел ду де ла оспитал.		
+86404	5617383	Tom abri la fenetra.		
+86404	5617385	Tom es en la media de abri la fenetra.		
+86404	5617386	Том абри ла фенетра.		
+86404	5617389	Том ес ен ла медиа де абри ла фенетра.		
+87092	5401631	El e me es brasilera.		
+87092	5583118	Ел е ме ес брасилера.		
+89061	5311264	El nada en la pisina.		
+89061	5311265	El es nadante en la pisina.		
+89489	5557271	Maria labora en un supramercato.		
+89489	5557272	Мариа лабора ен ун супрамеркато.		
+89552	5477876	Tom ia bevi lete.		
+89552	5477878	Том иа беви лете.		
+89799	5532395	Ci compra?		
+89799	5532398	Ci es en la media de compra?		
+89799	5532401	Ки компра?		
+89799	5532405	Ки ес ен ла медиа де компра?		
+89805	5605801	Mea loca es asi.		
+89805	5605803	Меа лока ес аси.		
+90031	5520163	La stradas ia es vacua.		
+90031	5520167	Ла страдас иа ес вакуа.		
+90161	5465827	Nansi gusta musica.		
+90161	5465829	Musica plase Nansi.		
+90161	5465830	Нанси густа мусика.		
+90161	5465833	Мусика пласе Нанси.		
+90963	5281972	Esce la can nada aora?		
+90963	5311229	Esce la can es nadante?		
+91831	7191571	Nos escuta musica celta.		
+91831	7205684	Нос ескута мусика келта.		
+91835	7019943	Felix ia lasa un bal de pelo en mea sapato.		
+91835	7019949	Фелиш иа ласа ун бал де пело ен меа сапато.		
+91840	6978062	Me pote come vitro; lo no dole me.		
+91840	6978063	Ме поте коме витро; ло но доле ме.		
+91845	6897322	Esce tu es un estrateran?		
+91845	6897324	Еске ту ес ун естратеран?		
+91868	6671648	Tota cosas parteni a tota de mundo.		
+91868	6671650	Тота косас партени а тота де мундо.		
+91874	6540263	Nos no acorda.		
+91874	6540264	Нос но акорда.		
+91874	6597918	Nos es enemis.		
+91874	6597920	Нос ес енемис.		
+92013	5606068	Me ia compra.		
+92013	5606072	Ме иа компра.		
+92052	5490183	Los ia clui acel scola.		
+92052	5490186	Лос иа клуи акел скола.		
+92074	5477340	Trae a me la jornal dial.		
+92074	5477341	Трае а ме ла жорнал диал.		
+93625	5469024	Me es en Rusia.		
+93625	5469025	Ме ес ен Русиа.		
+95199	5456924	Me demanda a me esce tu comprende.		
+95199	5456927	Me vole sabe esce tu comprende.		
+95199	5456932	Ме деманда а ме еске ту компренде.		
+95199	5456936	Ме воле сабе еске ту компренде.		
+97669	5282119	Me viaja frecuente.		
+97669	5282121	Me viaja a multe veses.		
+98521	5282107	Tom coce aora.		
+98521	5282108	Tom coce.		
+99432	5323988	En la sielo, multe stelas sintili.		
+99432	5323993	Multe stelas brilia en la sielo.		
+99933	5498286	Los es identica.		
+99933	5498290	Лос ес идентика.		
+100720	5278802	El ia catura dudes papilios.		
+100720	5279083	El ia catura sirca dudes papilios.		
+102563	5479964	Me ia leje ambos libros.		
+102563	5479966	Ме иа леже амбос либрос.		
+103097	5571298	Tom vole un microscopio.		
+103097	5571301	Том воле ун микроскопио.		
+103173	5448474	Tom desira un poma.		
+103173	5448481	Том десира ун пома.		
+103704	5532884	Tom pote apena come.		
+103704	5532886	Том поте апена коме.		
+104059	5477429	Esce tu come ris a cada dia?		
+104059	5477431	Еске ту коме рис а када диа?		
+104643	5409751	Tom ave un potential grande.		
+104643	5550919	Том аве ун потентиал гранде.		
+106741	5607116	Esta es la responde.		
+106741	5607121	Еста ес ла респонде.		
+108361	5525600	Esque tu ia vide ja un gala de pupetas?		
+108361	5525605	Еске ту иа виде жа ун гала де пупетас?		
+110330	5461236	Cuando?		
+110330	5461237	Куандо?		
+110693	5601364	Salva Tom.		
+110693	5601365	Салва Том.		
+110924	5535921	Tom va cosini.		
+110924	5535924	Том ва косини.		
+112433	5273586	Bon dia, Tom.		
+112433	5508233	Бон диа, Том.		
+113322	5348237	Esta can es ge.		
+113322	6975834	Еста кан ес ге.		
+113331	5476874	Do la sol es?		
+113331	5476875	До ла сол ес?		
+113397	5513666	Escuta la pluve.		
+113397	5513667	Ескута ла плуве.		
+115392	5349340	Contra la pluve el ia sorti.		
+115392	5349480	Contra la tempesta el ia sorti.		
+117489	5467151	Me vole sola tu.		
+117489	5467152	Ме воле сола ту.		
+117647	5472306	El es serta ce el va gania.		
+117647	5472307	Ел ес серта ке ел ва ганиа.		
+119799	5265397	Meа fia ama brincacorda.		
+119799	5464123	Меа фиа ама бринкакорда.		
+120712	5268453	Esta frase conteni sinco parolas.		
+120712	5463564	Еста фрасе контени синко паролас.		
+121174	5484640	Tota de nos pote sonia.		
+121174	5484647	Тота де нос поте сониа.		
+121951	5453126	Ordina alfabetal la parolas.		
+121951	5453129	Ордина алфабетал ла паролас.		
+122654	5605571	Los es un familia.		
+122654	5605573	Лос ес ун фамилиа.		
+122664	5445154	Aprende un lingua stranjer es interesante.		
+122664	5445157	Апренде ун лингуа странжер ес интересанте.		
+124005	5476993	"Me vole vade a casa." "Me ance."		
+124005	5476999	"Ме воле ваде а каса." "Ме анке."		
+124032	5281775	Mea padre nada multe bon.		
+124032	5478262	Ла меа падре нада мулте бон.		
+124611	5568769	La neva refleta la lus ultravioleta.		
+124611	5568770	Ла нева рефлета ла лус ултравиолета.		
+124669	5264496	Me ama la tua fia.		
+124669	5264497	Me ama la fia de el.		
+124669	5461109	Ме ама ла суа фиа.		
+124669	5461111	Me ama la sua fia.		
+124712	5422464	Me oia sona de pasos estra casa.		
+124712	5424874	Ме оиа сона де пасос естра каса.		
+125188	5288729	Esce tu es asi solitar?		
+125188	5288730	Tu es solitar asi?		
+125295	6844327	Miau.		
+125295	6844328	Миау.		
+125408	6937871	Rici se!		
+125408	6937872	Рики се!		
+125408	6937873	Deveni rica!		
+125408	6937875	Девени рика!		
+126505	5465031	La musica uni.		
+126505	5465032	Ла мусика уни.		
+126506	5465864	Un musica tan merveliosa!		
+126506	5465866	Ун мусика тан мервелиоса!		
+127079	5468006	Esce tu sabe la difere entre un microscopio e un telescopio?		
+127079	5468013	Еске ту сабе ла дифере ентре ун микроскопио е ун тедескопио?		
+127677	5532864	El broma sempre.		
+127677	5532865	Ел брома семпре.		
+127709	5266825	Nos ave no atestas.		
+127709	5266826	Nos ave no indicas.		
+127858	5557202	La supramercato es abrida.		
+127858	5557203	Ла супрамеркато ес абрида.		
+128153	5268623	E si alga cosa rompe?		
+128153	5466201	Е си алга коса ромпе?		
+128543	5476883	La sol es jala.		
+128543	5476884	Ла сол ес жала.		
+128923	5278652	On ave multe cosas bon en la mundo.		
+128923	5521359	Он аве мулте косас бон ен ла мундо.		
+130955	5605596	La familia es importante.		
+130955	5605603	Ла фамилиа ес импортанте.		
+131150	6686349	Dona a me sinco dias.		
+131150	6686352	Дона а ме синко диас.		
+131322	5347022	Esce el gusta Xina?		
+131322	5347024	Esce el gusta Jonguo?		
+131986	5335496	En tenis, el es un oposor en bon nivel per me.		
+131986	5550916	Ен тенис, ел ес ун опосор ен бон нивел пер ме.		
+132327	5346987	Me gusta Xina.		
+132327	5346989	Me gusta Jonguo.		
+132678	5315149	Los vole partisipa la juas olimpial.		
+132678	5315150	Los vole partisipa la Olimpiales.		
+133248	5608289	En la museo on no ave animales vivente.		
+133248	5608293	Ен ла мусео он но аве анималес вивенте.		
+133411	5426954	Mea cor es verde e jala.		
+133411	5426956	Меa кор ес верде е жала.		
+133739	5505604	Du femes canta.		
+133739	5505606	Du femes es cantante.		
+134988	5622395	Fumi es proibida seria.		
+134988	5622397	Фуми ес проибида сериа.		
+135112	5456447	La disputa ia fini en combate.		
+135112	5456449	Ла диспута иа фини ен комбате.		
+135382	5467992	Tu ia ave abunda de tempo.		
+135382	5468001	Ту иа аве абунда де темпо.		
+135557	5465197	Composores crea musica.		
+135557	5465200	Компосорес креа мусика.		
+135589	5401621	El es un fem brasilera.		
+135589	5401622	El es un om brasilera.		
+135991	5347036	Xina ave cualias xines.		
+135991	5347038	Jonguo ave cualias jonguo.		
+136559	5532803	Tom ia arde la letera.		
+136559	5532805	Том иа арде ла летера.		
+136922	5264784	La fia de el es un curor.		
+136922	5461137	Сya фиа ес ун курор.		
+136922	5461139	Sua fia es un curor.		
+136998	5401632	Me gusta la clima brasilera.		
+136998	5401633	La clima brasilera plase me.		
+137946	5295507	Er e England es separada par la mar.		
+137946	5295508	Un mar separa Er de England.		
+138214	5479981	La duple ia ave un fio.		
+138214	5479983	Ла дупле иа аве ун фио.		
+140850	5501392	Me nesesa ce tu vade a Boston.		
+140850	5501395	Ме несеса ке ту ваде а Бостон.		
+141964	5622705	Esta matina me ia vide un anjel.		
+141964	5622707	Еста матина ме иа виде ун анжел.		
+142141	5461260	Metal contrae cuando lo es frida.		
+142141	5461261	Метал контрае куандо ло ес фрида.		
+143414	6546833	Perce la polisia es asi?		
+143414	6546834	Перке ла полисиа ес аси?		
+143414	6546836	La polisia es asi perce?		
+143414	6546837	Ла полисиа ес аси перке?		
+144805	5434422	Mea casa es distante.		
+144805	5434425	Меa каса ес дистанте.		
+146491	5478276	La fem gusta leje jornales.		
+146491	5478278	Ел густа леже жорналес.		
+146502	5452085	Me ia dise ja la veria a ty.		
+146502	5452087	Ме иа дисе жа ла вериа а ту.		
+146548	5303519	Ama no mori.		
+146548	5426983	Ама но мори.		
+146550	5498134	Tom no ave mone.		
+146550	5498135	Том но аве моне.		
+148648	5558335	El ia rompe la recordo mundal.		
+148648	5558336	Ел иа ромпе ла рекордо мундал.		
+149358	5526610	La industria ia crese rapida.		
+149358	5526611	Ла индустриа иа кресе рапида.		
+150119	5315092	A cuanto veses Japan ia ospita la juas olimpial?		
+150119	5315093	A cuanto veses Nion ia ospita la Olimpiales?		
+150987	5385524	Lo es un onora alta comensa conose el.		
+150987	5550933	Ло ес ун онора алта коменса коносе ел.		
+151129	5477069	Me ama libros.		
+151129	5477072	Ме ама либрос.		
+151335	5477368	Esta gato es brun.		
+151335	5477370	Еста гато ес брун.		
+151491	5566576	Me clui la porte.		
+151491	5566578	Me es en la media de clui la porte.		
+151491	5566580	Ме клуи ла порте.		
+151491	5566584	Ме ес ен ла медиа де клуи ла порте.		
+152072	5430586	Tom porta peruca.		
+152072	5430587	Tom usa peruca.		
+152072	5430590	Том порта перука.		
+152072	5430595	Том уса перука.		
+152199	5409732	Mea camera ave sola un fenetra.		
+152199	5409734	Meа camera ave un fenetra sola.		
+153288	5532498	Nos es ansiosa.		
+153288	5532501	Нос ес ансиоса.		
+153742	5492614	Engles es un lingua germanica con influe forte de latina.		
+153742	5492623	Енглес ес ун лингуа германика кон инфлуе форте де латина.		
+154632	5465355	La musica deleta la oreas.		
+154632	5465359	Лa мусика делета ла ореас.		
+155497	5272412	Era es umana; pardona es divin.		
+155497	5485356	La era es umana; la pardona es divin.		
+156130	5266349	El ia desira a me susede.		
+156130	5433079	Ел иа десира а ме суседе.		
+156294	5557204	Nos ave un supramercato grande.		
+156294	5557205	Нос аве ун супрамеркато гранде.		
+157009	5557384	Esce on ave un supramercato prosima?		
+157009	5557386	Еске он аве ун супрамеркато просима?		
+158484	5465519	Me gusta musica pop.		
+158484	5465520	Musica pop plase me.		
+158484	5465522	Ме густа мусика поп.		
+158484	5465524	Мусика поп пласе ме.		
+159032	5460099	La difere entre pasada, presente, e futur es no cosa plu ca un ilude estendeda tro multe.		
+159032	5460113	Ла дифере ентре пасада, пресенте, е футур ес но коса плу ка ун илуде естендеда тро мулте.		
+162167	5281721	Tom scrive un libro.		
+162167	5478246	Том скриве ун либро.		
+162323	6685846	Tom es vosa ami.		
+162323	6685847	Tom es tua ami.		
+162323	6685848	Том ес воса ами.		
+162323	6685849	Том ес туа ами.		
+162394	5606988	La responde es no.		
+162394	5606990	Ла респонде ес но.		
+163594	5467979	El ia es sempre en la media de pratica la piano.		
+163594	5467980	Ел иа ес семпре ен ла медиa де пратика ла пиано.		
+163977	5492028	Tom e Maria ia jua a tenis de table.		
+163977	5492031	Том е Мариа иа жуа а тенис де табле.		
+164326	5469721	Me vole vive en la isola Curasau.		
+164326	5469723	Ме воле виве ен ла исола Курасау.		
+165261	5611388	Me vole dona esta a Tom.		
+165261	5611389	Ме воле дона еста а Том.		
+166477	5279037	La eruga cambia se a papilio.		
+166477	5283724	Erugas deveni papilios.		
+166561	5476848	La libros es peti.		
+166561	5476851	Ла либрос ес пети.		
+166615	5469637	Tom ia compra un donada per sua fia.		
+166615	5469639	Том иа компра ун донада пер суа фиа.		
+167083	5268551	Me sabe como la omes es. Los vole sola un cosa.		
+167083	5466202	Ме сабе комо ла омес ес. Лос воле сола ун коса.		
+167192	5449743	Fa un pausa, Tom.		
+167192	5449754	Фа ун пауса, Том.		
+167440	5493180	Lingua es un organisme vivente.		
+167440	5493183	Лингуа ес ун органисме вивенте.		
+167628	6807720	Tom labora per un compania canadian.		
+167628	6807721	Том лабора пер ун компаниа канадиан.		
+167670	5606087	Tu ia compra.		
+167670	5606092	Ту иа компра.		
+167670	5606143	Vos ia compra.		
+167670	5606144	Вос иа компра.		
+167879	5455324	Nos va parti aora.		
+167879	5455325	Нос ва парти аора.		
+169214	5571445	Turces es a punto de deveni la lingua du la plu usada en Tatoeba, suprapasada sola par engles.		
+169214	5571449	Туркес ес а пунто де девени ла лингуа ду ла плу усада ен Татоеба, супрапасада сола пар енглес.		
+170844	5343038	Tota de los espeta.		
+170844	5343040	Tota de los continua espeta.		
+171077	5433259	Me no ave telefon.		
+171077	5433260	Ме но аве телефон.		
+171205	6991916	E Dio ia dise: "Ta ce la lus esiste!" E la lus ia esiste.		
+171205	6991919	Е Дио иа дисе: "Та ке ла лус есисте!" Е ла лус иа есисте.		
+172256	5336050	Me telefoni rara.		
+172256	5336051	Me telefoni a poca veses.		
+172479	5477348	Tom ia cade de sua cavalo.		
+172479	5477349	Том иа каде де сya кавало.		
+172565	5465254	On ia ave musica.		
+172565	5465256	Он иа аве мусика.		
+173073	6977742	Danmarc es un prison.		
+173073	6977745	Данмарк ес ун присон.		
+173994	5335474	Me ave tota fida en gania la max de tenis.		
+173994	5335873	Me es fidante ce me va gania acel max de tenis.		
+174189	6821515	El no es su sore ma su madre.		
+174189	6821516	Ел но ес су соре ма су мадре.		
+174292	5612352	Ier nos ia vade a sinema.		
+174292	5612353	Иер нос иа ваде а синема.		
+174818	5607041	La responde es si.		
+174818	5607044	Ла респонде ес си.		
+175430	5290849	Esce la fem es bela?		
+175430	5290851	El es bela?		
+175430	5290852	Esce el es bela?		
+175434	5467576	Me no es tan vea.		
+175434	5467577	Ме но ес тан веа.		
+175682	5268934	Nos no es rica.		
+175682	5466260	Нос но ес рика.		
+175883	5469940	En Barat, boves fema es animales santa.		
+175883	5469973	Ен Барат, бовес фема ес анималес санта.		
+176522	5427096	En ajunta, me no sabe dansa.		
+176522	5427100	Ен ажунта, ме но сабе данса.		
+176580	5560681	Blasfema es un crimin sin vitim.		
+176580	5560685	Бласфема ес ун кримин син витим.		
+176754	5476865	Me odia la sol.		
+176754	5476868	Ме одиа ла сол.		
+178068	5607022	Me no ia pote responde.		
+178068	5607024	Ме но иа поте респонде.		
+178090	6937883	Tom es multe corta.		
+178090	6937884	Том ес мулте корта.		
+178159	5606260	Prende la medisines.		
+178159	5606263	Пренде ла медисинес.		
+179162	5281735	Esce vos gusta scrive?		
+179162	5478253	Еске вос густа скриве?		
+180286	5430290	Sua nom vera es Tom.		
+180286	5430291	Суа ном вера ес Том.		
+180846	5269768	Usa partes egal de bur e olio.		
+180846	5269769	Usa la mesma cuantias de bur e olio.		
+181208	5266478	Me no va sorti a sera oji.		
+181208	5433270	Ме но ва сорти а сера ожи.		
+181414	6970298	Tom es dependente de eroina.		
+181414	6970299	Том ес депенденте де ероина.		
+181451	5366114	Jira la boton contra la orolojo.		
+181451	5377913	Jira la manico contra la orolojo.		
+181489	5378417	Bon dia, meа brilia de sol.		
+181489	5547239	Бон диа, меа раио де сол.		
+181620	5430605	Tom ia dormi en la auto.		
+181620	5430608	Том иа дорми ен ла ауто.		
+181621	5435090	Tom defende ardente sua opinas.		
+181621	5435099	Том дефенде арденте суа опинас.		
+181621	5435121	Tom defende sua opinas con pasion grande.		
+181621	5435127	Том дефенде суа опинас кон пасион гранде.		
+181630	5430659	Asidentes aveni a cada dia en esta sporte.		
+181630	5430666	Асидентес авени а када диа ен еста спорте.		
+181631	5440357	La orangutanes de Borneo, un spesie perilida seria, pari a un ves en cada oto anios.		
+181631	5440371	Ла орангутанес де Борнео, ун спесие перилида сериа, пари а ун вес ен када ото аниос.		
+181639	5445791	Me es no plu temosa de canes.		
+181639	5445792	Ме ес но плу темоса де канес.		
+181640	5447220	Tom no es comente un poma.		
+181640	5447226	Tom no come un poma.		
+181640	5447249	Том но коме ун пома.		
+181640	5447253	Том но ес коменте ун пома.		
+181641	5446776	No oblida dise esta a Tom.		
+181641	5446781	Но облида дисе еста а Том.		
+181646	6957747	Me aprende turces.		
+181646	6957748	Ме апренде туркес.		
+181651	5463196	Me va resta asi asta cuando el ariva.		
+181651	5463199	Ме ва реста аси аста куандо ел арива.		
+181777	5588670	Me vade a la plaia a multe veses.		
+181777	5588672	Me vade frecuente a la plaia.		
+181777	5588674	Ме ваде фрекуенте а ла плаиа.		
+181777	5588678	Ме ваде а ла плаиа а мулте весес.		
+181879	5332603	Me ia es pintinte.		
+181879	5332634	Me ia pinti continual.		
+181879	5332639	Me ia continua pinti.		
+182062	5742759	Tom es un xoviniste.		
+182062	5742760	Том ес ун шовинисте.		
+182112	6104964	Me xerca Tom. Esce tu ia vide el?		
+182112	6104965	Ме шерка Том. Еске ту иа виде ел?		
+182771	5452115	Tom ia deveni dansor.		
+182771	5452116	Том иа девени дансор.		
+183627	5596822	La mundo es bela!		
+183627	5596824	Ла мундо ес бела!		
+183779	6699748	Fodeda onda de caldia!		
+183779	6699750	Фодеда онда де калдиа!		
+184388	5605726	Tom es como algun de la familia.		
+184388	5605734	Том ес комо алгун де ла фамилиа.		
+184422	6932487	Tom e Mari es poliamial.		
+184422	6932490	Том е Мари ес полиамиал.		
+185035	5490402	Nosа scola comensa a la ora oto.		
+185035	5490403	Носа скола коменса а ла ора ото.		
+185701	6683298	Tom ia es sin defende.		
+185701	6683299	Том иа ес син дефенде.		
+186174	5461251	Cuando la vijila de tota santas es?		
+186174	5461252	Куандо ла вижила де тота сантас ес?		
+186646	5479115	Me ia bevi multe cafe.		
+186646	5479118	Ме иа беви мулте кафе.		
+187252	6704123	El menti como un parla funeral.		
+187252	6704124	Ел менти комо ун парла фунерал.		
+190861	5328113	La madre e sore de el ia es malada.		
+190861	5328120	Se madre e sore ia es malada.		
+192477	5340089	La labora solitar no es diverti.		
+192477	5340092	Labora solitar no es joiosa.		
+193700	5262821	Mone es un bon servor ma un mal senior.		
+193700	5458099	Моне ес ун бон сервор ма ун мал сениор.		
+194930	5577669	No rompe mea cor.		
+194930	5577670	Но ромпе меа кор.		
+199898	6994578	Sua nom real es Lisa.		
+199898	6994580	Суа ном реал ес Лиса.		
+200475	5557198	Un supramercato tan grande!		
+200475	5557199	Ун супрамеркато тан гранде!		
+200845	5409250	Esta xampu veni con un bon brosa de capeles.		
+200845	5550906	Еста шампу вени кон ун бон броса де капелес.		
+201649	5329825	La parla de Tom ia es multe interesante.		
+201649	5426985	Ла парла де Том иа ес мулте интересанте.		
+203333	5466167	La musica es tro forte.		
+203333	5466168	Ла мусика ес тро форте.		
+207455	5516818	La veria es ce me no ia vade a ala.		
+207455	5516819	Ла вериа ес ке ме но иа ваде а ала.		
+207509	5453187	En la plu ospitales on garda la arcivos clinical en ordina alfabetal.		
+207509	5453194	Ен ла плу оспиталес он гарда ла аркивос клиникал ен ордина алфабетал.		
+209869	5281451	Ovo es un selula.		
+209869	5477355	Ово ес ун селула.		
+212140	5301887	Cual es tu favoreda site european?		
+212140	5301888	Cual es tu prefereda site european?		
+214579	5315001	El vide continual la juas olimpial.		
+214579	5315003	El vide continual la Olimpiales.		
+215196	5468021	Si du persones ave la mesma opina, un de los es suprafluente.		
+215196	5468027	Си ду персонес аве ла месма опина, ун де лос ес супрафлуенте.		
+215682	5601106	Me ia salva la gato.		
+215682	5601109	Ме иа салва ла гато.		
+216232	5349322	Vania de vanias; tota es vania.		
+216232	6833250	Ваниа де ваниас; тота ес ваниа.		
+217357	5394942	La rota jigante es meа favoreda.		
+217357	5394944	La rota jigante es mea prefereda.		
+219619	5329833	Me ave bon novas.		
+219619	5427070	Ме аве бон новас.		
+220383	5281706	Asta plu tarda, Marco!		
+220383	5281708	Asta revide, Marco!		
+220383	5478243	Аста ревиде, Марко!		
+220383	5478244	Аста плу тарда, Марко!		
+225131	5526617	Me no pote crede ce el ia fa esta a me.		
+225131	5526618	Ме но поте креде ке ел иа фа еста а ме.		
+232320	5622699	Me ia scrive tre leteras.		
+232320	5622700	Ме иа скриве тре летерас.		
+233391	6687239	Nun ia informa me sur acel.		
+233391	6687241	Нун иа информа ме сур акел.		
+234018	5462914	De cuando Marcus abita asi?		
+234018	5462915	Де куандо Маркус абита аси?		
+234387	5476889	Esta es un filma per persones matur.		
+234387	5476891	Еста ес ун филма пер персонес матур.		
+235062	5525004	Jua en la strada es perilosa.		
+235062	5525007	Жуа ен ла страда ес перилоса.		
+235609	5535944	Ci va cosini?		
+235609	5535948	Ки ва косини?		
+235613	5535967	Nos va esamina.		
+235613	5535973	Нос ва есамина.		
+237540	5601337	Tom ia salva cadun.		
+237540	5601339	Том иа салва кадун.		
+241168	5469057	La tsar ia es la renor de Rusia.		
+241168	5469058	Ла тсар иа ес ла ренор де Русиа.		
+247480	5477008	La pex es cara.		
+247480	5477009	Ла пеш ес кара.		
+252400	5469581	Esta vaso vea es cara per me.		
+252400	5469584	Еста васо веа ес кара пер ме.		
+252599	5281768	La frate scrive.		
+252599	5343629	La frate continua scrive.		
+252752	5611401	La sola lingua vera cual esiste en la mundo es la besa.		
+252752	5611405	Ла сола лингуа вера куал есисте ен ла мундо ес ла беса.		
+253341	5558730	Esta caxa es plen de libros.		
+253341	5558733	Еста каша ес плен де либрос.		
+253694	5431482	Pelicanes ave becos longa.		
+253694	5431486	Пеликанес аве бекос лонга.		
+255658	5524985	Me ia pote apena crede mea oios.		
+255658	5524988	Ме иа поте апена креде меa оиос.		
+255815	5469813	La platos es susia.		
+255815	5469814	Ла платос ес сусиа.		
+261976	5484868	Tom ia dise a Maria ce el es fame.		
+261976	5484869	Том иа дисе а Мариа ке ел ес фаме.		
+263432	5608752	Acel ia dona a me multe plaser.		
+263432	5608754	Акел иа дона а ме мулте пласер.		
+268151	5378350	Tom ia vole deveni un sitizan canadian.		
+268151	5378353	Tom ia vole naturali canadian.		
+268164	6168658	Ta ce nos bevi alga cafe!		
+268164	6168659	Та ке нос беви алга кафе!		
+270081	6981181	Me suposa ce lo no es bon.		
+270081	6981182	Ме супоса ке ло но ес бон.		
+270221	5462709	Де куандо фокос артал есисте?		
+270221	5462710	De cuando focos artal esiste?		
+271845	5457283	Tom ia demanda a me esce me fami.		
+271845	5457286	Том иа деманда а ме еске ме фами.		
+272347	5453136	La nomes es en ordina alfabetal.		
+272347	5453138	Ла номес ес ен ордина алфабетал.		
+272766	5476960	Tom ave un fia adulte.		
+272766	5476962	Том аве ун фиа адулте.		
+275208	5462784	"Me ave un xico de cor." "De cuando?"		
+275208	5462796	"Ме аве ун ами де кор." "Де куандо?"		
+275810	5536039	Maria porta un roba jala.		
+275810	5536042	Мариа порта ун роба жала.		
+276292	7204441	La interede es un conserna seria.		
+276292	7205692	Ла интереде ес ун консерна сериа.		
+277281	5489215	Me vole jua a cartas.		
+277281	5489217	Ме воле жуа а картас.		
+278733	5519853	Nos debe aprende perfeta la poesia intera.		
+278733	5519856	Нос дебе апренде перфета ла поесиа интера.		
+281117	5308115	El parla alga linguas variosa.		
+281117	5558376	Ел парла алга лингуас вариоса.		
+281938	5309610	Cual color tu auto ave?		
+281938	5309611	Cual es la color de tuа auto?		
+281988	5294073	A pos me va deside.		
+281988	5294076	Me va deside a pos.		
+284776	5470295	La rio Ganga es considerada santa par la induistes.		
+284776	5470297	Ла рио Ганга ес консидерада санта пар ла индуистес.		
+285289	5460157	La Tera es plana.		
+285289	5460159	Ла Тера ес плана.		
+287275	5622831	Esta parola ave tre silabas.		
+287275	5622832	Еста парола аве тре силабас.		
+287357	6973483	Me ave sindrom de angusa pos trauma.		
+287357	6973489	Ме аве синдром де ангуса пос траума.		
+289101	5428542	Golf es multe poplal en Japan.		
+289101	5428549	Голф ес мулте поплал ен Жапан.		
+289826	5490375	La scola no ave cada cosa.		
+289826	5490376	Ла скола но аве када коса.		
+290225	5615755	El ia vola de London a Paris.		
+290225	5615757	Ел иа вола де Лондон а Парис.		
+291056	5282109	La fem coce aora.		
+291056	5282111	La fem coce.		
+291056	5282112	La om coce.		
+291056	5282113	La om coce aora.		
+291303	6839438	Esta no es un pipa.		
+291303	6839439	Еста но ес ун пипа.		
+293757	5349058	Contra tota difisilias el ia susede.		
+293757	5352127	Contra alga ostaculos variosa el ia susede.		
+296933	5434314	Esce tu ia sabe ja esta?		
+296933	5434317	Еске ту иа сабе жа еста?		
+296982	5434319	Tu ave un alternativa.		
+296982	5434321	Ту аве ун алтернатива.		
+296994	5434322	Esce tu ia considera otra alternativas?		
+296994	5434323	Еске ту иа консидера отра алтернативас?		
+296997	5434328	Esta auto es plu vea ca me.		
+296997	5434330	Еста ауто ес плу веа ка ме.		
+298186	5558888	Tom ia evade la castel, desemblada como un fem.		
+298186	5558889	Том иа еваде ла кастел, десемблада комо ун фем.		
+298725	5477421	Tom no gusta ovos.		
+298725	5477424	Том но густа овос.		
+299862	5463226	Cuando tu coleri, conta asta des.		
+299862	5463228	Куандо ту колери, конта аста дес.		
+300896	5339895	La clima de Japan es plu blanda ca lo de England.		
+300896	5339903	La clima de Nion es plu blanda ca acel de England.		
+301875	5484619	Tom, esce tu ama ancora me?		
+301875	5484620	Том, еске ту ама анкора ме?		
+302339	5281715	Tom scrive un autobiografia.		
+302339	5478245	Том скриве ун аутобиографиа.		
+302859	5471027	Animales ia es plu santa ca persones per la americanes orijinal.		
+302859	5471034	Анималес иа ес плу санта ка персонес пер ла американес орижинал.		
+305094	6976255	Leje la fodeda manual!		
+305094	6976256	Леже ла фодеда мануал!		
+305609	5281758	Tom gusta scrive.		
+305609	5478254	Том густа скриве.		
+305609	5478255	Скриве пласе Том.		
+305609	5478256	Scrive plase Tom.		
+305613	5281718	Tom scrive multe bon.		
+305613	5478241	Том скриве мулте бон.		
+309462	6941390	La consiensa fa tal nos coardes.		
+309462	6941393	Ла консиенса фа тал нос коардес.		
+312281	5469732	Tuа madre es multe bela!		
+312281	5469733	Туа мадре ес мулте бела!		
+313156	5462819	De cuando tu porta lentetas?		
+313156	5462821	Де куандо ту порта лентетас?		
+313272	5281778	Tom nada a cada dia.		
+313272	5281779	Tom nada dial.		
+313272	5478263	Том нада а када диа.		
+313272	5478264	Том нада диал.		
+313541	5558958	La arania ia texe sua rede delicata en la jardin.		
+313541	5558963	Ла араниа иа теше суа реде деликата ен ла жардин.		
+316987	5469834	Esce esta animal es santa?		
+316987	5469835	Еске еста анимал ес санта?		
+317367	5449624	Nos no nesesa esta cosas.		
+317367	5449630	Нос но несеса еста косас.		
+317625	5476944	Tom ave tre enfantes adulte.		
+317625	5476946	Том аве тре енфантес адулте.		
+317932	5453152	Tota nomes es listada en ordina alfabetal.		
+317932	5453156	Тота номес ес листада ен ордина алфабетал.		
+318185	5368906	Me studia a alga veses!		
+318185	5368908	A veses me studia!		
+320333	5325801	Roberto es un nom brasilera.		
+320333	5583120	Роберто ес ун ном брасилера.		
+321868	5476969	Tota de nos es adulte.		
+321868	5476972	Тота де нос ес адулте.		
+322048	5448650	La deside es fada ja.		
+322048	5448655	Ла десиде ес фада жа.		
+322914	5479667	Los ia proba evade.		
+322914	5479668	Лос иа проба еваде.		
+323907	6699760	Fode tua mama, puta.		
+323907	6699761	Фоде туа мама, пута.		
+324360	5513774	Perce Maria plora tan multe?		
+324360	5513776	Перке Мариа плора тан мулте?		
+324371	5285594	Me espera gania.		
+324371	5285600	Esperante me va gania.		
+324762	5467248	Tom bevi sempre te a matina.		
+324762	5467249	Том беви семпре те а матина.		
+325392	5428580	Mea cavalo ia fuji.		
+325392	5428583	Меa кавало иа фужи.		
+325410	5324772	Me gusta vino roja.		
+325410	5324775	Vino roja plase me.		
+325572	5314185	La vidores ia aplaudi.		
+325572	5314187	La escutores ia aplaudi.		
+325667	5320316	La re ia es un xasor eselente.		
+325667	5550925	Ла ре иа ес ун шасор еселенте.		
+325802	5323474	La manxa grande e roja de Jupiter es un tempesta jigante.		
+325802	5323475	La manxa roja e grande de Jupiter es un tempesta enorme.		
+325907	5327658	Prima, dise a me la bon novas.		
+325907	5550915	Прима, дисе а ме ла бон новас.		
+326053	5331953	Tom no ia pote permete a se vade a la conserta.		
+326053	5331959	Tom no ia ave mone sufisinte per vade a la conserta.		
+326702	5345981	Brasil ospita la Olimpiales.		
+326702	5345985	Brasil ospita la Juas Olimpial.		
+326749	5347159	El ia visita Xina en 1998.		
+326749	5347161	El ia visita Jonguo en 1998.		
+326778	3772719	La xica gusta la musica.	4076	
+326778	5571626	Acel xica gusta acel musica.		
+326778	5571628	Акел шика густа акел мусика.		
+327451	5393897	Sesa es tan sentosa.		
+327451	5393898	Sesa es tan emosiosa.		
+327675	5388612	Espera es no cosa plu ca delude posponeda.		
+327675	5477975	Еспера ес но коса плу ка делуде поспонеда.		
+328143	5422152	Ortensias crese en jardin de los.		
+328143	5422160	Ortensias crese en la jardin de el.		
+328179	5422521	Si la diablo es noncapas, el envia sua sposa.		
+328179	5424795	Си ла диабло ес нонкапас, ел енвиа суа споса.		
+328324	5474642	La moria debe es tan bela. Reclinada sur la tera mol e brun, con la erba brandinte supra nosа testa, escuta la silentia. No plu ier, no doman. Oblida la tempo, oblida la vive, es en pas.		
+328324	5474648	Ла мориа дебе ес тан бела. Реклинада сур ла тера мол е брун, кон ла ерба брандинте супра носа теста, ескута ла силентиа. Но плу иер, но доман. Облида ла темпо, облида ла виве, ес ен пас.		
+328390	5430202	Esce tu ave un sore?		
+328390	5430217	Еске ту аве ун соре?		
+328391	5433245	Ambos omes ia es matada.		
+328391	5433246	Амбос омес иа ес матада.		
+328396	5430560	Tom ia jua bascetbal a cuando el ia es en universia.		
+328396	5430563	Том иа жуа баскетбал а куандо ел иа ес ен универсиа.		
+328398	5430629	Esce tota la sinies es blanca?		
+328398	5430632	Еске тота ла синиес ес бланка?		
+328414	5430302	"Sento Anios de Solitaria" es considerada la labora la plu importante de la leteratur espaniol a pos "Don Cixote".		
+328414	5430304	"Сенто Аниос де Солитариа" ес консидерада ла лабора ла плу импортанте де ла летератур еспаниол а пос "Дон Кишоте".		
+328422	5430502	Tom reserva la plu de sua datos en la nube.		
+328422	5430503	Том ресерва ла плу де суа датос ен ла нубе.		
+328474	5443771	Con ci Tom ia fuji?		
+328474	5443774	Кон ки Том иа фужи?		
+328547	5443439	Ata rapida ance ave vantajes.		
+328547	5443443	Ата рапида анке аве вантажес.		
+328715	5442780	La frate de la fia de me ava ta pote es e me tio e me padre.		
+328715	5442781	Ла фрате де ла фиа де ме ава та поте ес е ме тио е ме падре.		
+328771	5469625	La gato de la visina ama nosa jardin.		
+328771	5469626	Ла гато де ла висина ама носa жардин.		
+328842	5451361	Me es no plu temosa de aranias.		
+328842	5451368	Ме ес но плу темоса де араниас.		
+328846	6957860	Esta es un tradision turces.		
+328846	6957861	Еста ес ун традисион туркес.		
+329068	5469809	Do Tom labora?		
+329068	5469810	До Том лабора?		
+329129	5474608	Tom ia es meа ami sola a acel tempo.		
+329129	5474610	Том иа ес меа ами сола а акел темпо.		
+329140	5471470	Nos ia vinse tre ecipos.		
+329140	5471472	Нос иа винсе тре екипос.		
+329146	5471478	Tom ia es me atendor de bebe.		
+329146	5471504	Том иа ес ме атендор де бебе.		
+329201	5482612	An a la ora de mori, escuta Bach es un cosa merveliosa!		
+329201	5482644	Ан а ла ора де мори, ескута Бах ес ун коса мервелиоса!		
+329237	5487002	La parolas de un om es como acuas profonda, la fonte de sajia es como un flue constante.		
+329237	5487015	Ла паролас де ун ом ес комо акуас профонда, ла фонте де сажиа ес комо ун флуе константе.		
+329238	5487114	Ci escava un caveta va cade a en lo, e ci rola un petra, lo va reveni sur el.		
+329238	5487115	Ки ескава ун кавета ва каде а ен ло, е ки рола ун петра, ло ва ревени сур ел.		
+329247	5527899	Do la fresas es?		
+329247	5527901	До ла фресас ес?		
+329254	5486260	Bon nom es plu bon ca unjente valuosa: e la dia de mori ca la dia de nase.		
+329254	5486265	Бон ном ес плу бон ка унженте валуоса; е ла диа де мори ка ла диа де насе.		
+329348	5489389	A cual eda enfantes gradua de scola?		
+329348	5489390	А куал еда енфантес градуа де скола?		
+329403	5489550	Joan vade a la scola.		
+329403	5489552	Жоан ваде а ла скола.		
+329406	5485515	Tom ia dona la clave de sua aparte a Maria.		
+329406	5485516	Том иа дона ла клаве де суа апарте а Мариа.		
+329468	5447467	Tom no es tan rapida como me.		
+329468	5447471	Том но ес тан рапида комо ме.		
+329865	5530196	Cada pais ave un capital.		
+329865	5530198	Када паис аве ун капитал.		
+330498	5532354	Lo es un miraculo ce Tom es vivente ancora.		
+330498	5532358	Ло ес ун миракуло ке Том ес вивенте анкора.		
+330936	5607872	Tom no es un bon ensenior.		
+330936	5607876	Том но ес ун бон енсениор.		
+335420	6611125	Me revade a la sinagoga.		
+335420	6611126	Ме реваде а ла синагога.		
+336451	5463004	De cuando me ia es peti, me ama vade a mar con me familia.		
+336451	5463006	Де куандо ме иа ес пети, ме ама ваде а мар кон ме фамилиа.		
+337190	5534086	Me desira desclavi tuа secretas.		
+337190	5534089	Ме десира десклави туа секретас.		
+337608	5447851	Acel stranjer parla japanes como si lo es sua lingua propre.		
+337608	5447865	Акел странжер парла жапанес комо си ло ес суа лингуа пропре.		
+337616	5596303	Ma me scrive lo.		
+337616	5596305	Ма ме скриве ло.		
+340072	5572856	Me pensa ce me ia rompe mea braso.		
+340072	5572857	Ме пенса ке ме иа ромпе меа брасо.		
+341892	5408933	La braso de el ia tanje la mea.		
+341892	5408936	Sua braso ia tanje mea braso.		
+345878	5454709	Me ia vide nunca el sirca asi.		
+345878	5454712	Ме иа виде нунка ел сирка аси.		
+347029	6923989	La parola "pansesal" ia deveni resente un alternativa popular per "bisesal."		
+347029	6923990	Ла парола "пансесал" иа девени ресенте ун алтернатива популар пер "бисесал."		
+347032	6923979	Me es asi, me es cuer, abitua a lo.		
+347032	6923980	Ме ес аси, ме ес куер, абитуа а ло.		
+352106	5447512	Tom ia es trovada mor.		
+352106	5447513	Том иа ес тровада мор.		
+352113	5483011	Tom ia crea esta caxa.		
+352113	5483012	Том иа креа еста каша.		
+355109	5481100	Me gusta vive en la campania plu ca vive en la site.		
+355109	5481101	Ме густа виве ен ла кампаниа плу ка виве ен ла сите.		
+355289	5290480	La ovea ia es matada par la lupo.		
+355289	5290481	La lupo ia mata la ovea.		
+356400	6607012	Nos debe respeta lunlotra.		
+356400	6607013	Нос дебе респета лунлотра.		
+356469	6616603	Tom e Meri es antifaxistes.		
+356469	6616604	Том е Мери ес антифашистес.		
+357735	5447623	La nom de la om es Tom Jackson.		
+357735	5447626	Ла ном де ла ом ес Том Жаксон.		
+357977	5493620	Latina es un lingua de la familia indo-europan.		
+357977	5493622	Латина ес ун лингуа де ла фамилиа индо-еуропан.		
+358464	5271258	Nos no oia.		
+358464	5271268	Nos no ia oia.		
+358971	5452109	Tom sabe ce Maria no es asi.		
+358971	5452110	Том сабе ке Мариа но ес аси.		
+359086	5265415	Tom ia dise ce Maria es un bon mama.		
+359086	5431818	Том иа дисе ке Мариа ес ун бон мама.		
+359237	5451723	Tom ia veni a Boston con me.		
+359237	5451726	Том иа вени а Бостон кон ме.		
+359467	5467212	Los ia vide tu.		
+359467	5467215	Los ia vide vos.		
+359467	5467218	Лос иа виде ту.		
+359467	5467219	Лос иа виде вос.		
+359907	5476651	Me vole ce tu escuta.		
+359907	5476653	Ме воле ке ту ескута.		
+361093	6683300	Tom e Meri no vole fa juntada acel.		
+361093	6683301	Том е Мери но воле фа жунтада акел.		
+361387	6696873	Tu ia peta.		
+361387	6696874	Ту иа пета.		
+362241	5430328	Me es contente car me ia aida.		
+362241	5430330	Ме ес контенте кар ме иа аида.		
+364266	6814996	La site ia es completa abandonada.		
+364266	6815000	Ла сите иа ес комплета абандонада.		
+365071	6808294	Me no ia sabe ce Tom es ge.		
+365071	6808296	Ме но иа сабе ке Том ес ге.		
+365297	5449698	Lo de me es plu bon ca lo de tu.		
+365297	5449702	Ло де ме ес плу бон ка ло де ту.		
+365297	5549818	La mea es plu bon ca la tua.		
+365297	5549824	Ла меа ес плу бон ка ла туа.		
+365670	6835239	Me es un vegan, ma mea gato no es.		
+365670	6835242	Ме ес ун веган, ма меа гато но ес.		
+366150	6849839	Tom nunca ia vide cualce lupos, ma el ia pote oia los.		
+366150	6849840	Том нунка иа виде куалке лупос, ма ел иа поте оиа лос.		
+367996	6486942	Me ave un peten lenial.		
+367996	6486943	Ме аве ун петен лениал.		
+368985	6950787	Me odia esta mundo.		
+368985	6976933	Ме одиа еста мундо.		
+370108	5309428	El tufa bon.		
+370108	5550908	Ел туфа бон.		
+370146	5310339	Tom ia porta un masca.		
+370146	5310345	Tom ia usa un masca.		
+370801	6543216	Engles es plen de parolas romanica.		
+370801	6543217	Енглес ес плен де паролас романика.		
+371029	5276500	Tota la plumas de la avia ia es de oro pur.		
+371029	5487356	Тота ла плумас де ла авиа иа ес де оро пур.		
+371960	5559195	La maior ia talia la sinta con un sisor jigante.		
+371960	5559196	Ла маиор иа талиа ла синта кон ун сисор жиганте.		
+371971	7020986	La labora es aora en curso.		
+371971	7020988	Ла лабора ес аора ен курсо.		
+372491	5401647	Cuales es alga bon filmas brasilera?		
+372491	5550913	Куалес ес алга бон филмас брасилера?		
+379948	5435417	Esta libro es dedicada a no person.		
+379948	5435420	Еста либро ес дедикада а но персон.		
+385554	5456599	Tal disputa fatiga me.		
+385554	5456600	Тал диспута фатига ме.		
+391202	5446893	Tom es desinior grafica.		
+391202	5446896	Том ес десиниор графика.		
+391689	6845609	Tom conose la reglas.		
+391689	6845612	Том коносе ла реглас.		
+393887	5532843	Me perde sempre.		
+393887	5532846	Ме перде семпре.		
+398931	5264553	Esce tua fia es sieca?		
+398931	5264557	Tua fia es sieca, no?		
+401892	5469610	Un lampa ia pende supra la table.		
+401892	5469611	Ун лампа иа пенде супра ла табле.		
+402504	5483020	Tom gusta multe avenis de sporte.		
+402504	5483022	Том густа мулте авенис де спорте.		
+404306	5457247	Los ia esamina esce la sala es vacua.		
+404306	5457250	Лос иа есамина еске ла сала ес вакуа.		
+405484	6600162	Me es la madre de un fio de puta.		
+405484	6600165	Ме ес ла мадре де ун фио де пута.		
+406467	5493549	Ci ia descovre Brasil?		
+406467	5493552	Ки иа десковре Брасил?		
+408180	5557972	Mea vive es un contradise.		
+408180	5557973	Меа виве ес ун контрадисе.		
+408428	5493755	La linguaje es la veculo de la pensa.		
+408428	5493756	Ла лингуаже ес ла векуло де ла пенса.		
+408617	5275143	Esce tu ave portasenes?		
+408617	5275144	Esce vos ave portasenes?		
+408845	5434393	Esta es la disionario la plu bon cual on ave en la biblioteca.		
+408845	5434399	Еста ес ла дисионарио ла плу бон куал он аве ен ла библиотека.		
+409282	5430687	Me ia leje la mesaje.		
+409282	5430691	Ме иа леже ла месаже.		
+409294	5430224	Том иа насе ен 2013.		
+409294	5430225	Tom ia nase en 2013.		
+409661	5452092	Nos no ia dise ancora si.		
+409661	5452094	Нос но иа дисе анкора си.		
+409663	5452080	Ambos de nos ia es multe ocupada.		
+409663	5452081	Амбос де нос иа ес мулте окупада.		
+409689	5266421	Tom es multe plu rapida ca me.		
+409689	5433215	Том ес мулте плу рапида ка ме.		
+409711	5447486	Nos ia perde un monton de mone.		
+409711	5447492	Нос иа перде ун монтон де моне.		
+409712	5447778	Nos sabe ce tu dole.		
+409712	5447781	Нос сабе ке ту доле.		
+409713	5447085	Tom ia vide la surie de Maria.		
+409713	5447092	Том иа виде ла сурие де Мариа.		
+409714	5447423	Nos no ia vide Tom tra alga semanas.		
+409714	5447428	Нос но иа виде Том тра алга семанас.		
+409913	5445594	Esta es la auto sur cual me ia parla a tu.		
+409913	5445597	Еста ес ла ауто сур куал ме иа парла а ту.		
+409931	5495776	No person ia pote imajina.		
+409931	5495784	Но персон иа поте имажина.		
+409932	5493664	La vocabulo de un lingua es nonlimitada.		
+409932	5493670	Ла вокабуло де ун лингуа ес нонлимитада.		
+409952	5430722	Maria es un fem pasiente.		
+409952	5430725	Мариа ес ун фем пасиенте.		
+410105	5447886	Tom es un modiste.		
+410105	5447888	Том ес ун модисте.		
+410242	5601156	Salva nos.		
+410242	5601159	Салва нос.		
+410298	5467195	Los ia vide el.		
+410298	5467199	Лос иа виде ел.		
+410413	5476693	Aora Tom no usa cravata.		
+410413	5476694	Tom no es usante cravata.		
+410413	5476695	Аора Том ко уса кравата.		
+410413	5476696	Том но ес усанте кравата.		
+410571	5370797	Me no bonveni tu.		
+410571	5370800	Me no bonveni vos.		
+411481	5465291	Musica es ama.		
+411481	5465293	Мусика ес ама.		
+414800	5458106	Tom ia dise a me ce el ta prefere no vade.		
+414800	5458107	Том иа дисе а ме ке ел та префере но ваде.		
+416109	5526178	Том сабе серта ке Мариа ес ен ла оспитал.		
+416109	5526181	Tom sabe serta ce Maria es en la ospital.		
+418484	5322364	La ecipo de Japan ia gania la medalia orosa de esta concurso.		
+418484	5322365	La ecipo de Nion ia gania la medalia orosa per esta concurso.		
+420058	5279437	Scarabe, papilio, e cucaraxa es insetos.		
+420058	5279439	Scarabes, papilios, e cucaraxas es insetos.		
+420524	5468994	Rusia ia velia.		
+420524	5468995	Русиа иа велиа.		
+421708	5469837	Lo es un direto santa.		
+421708	5469839	Ло ес ун дирето санта.		
+424353	5266632	Tu pote nomi la dias de la semana?		
+424353	5444649	Ту поте номи ла диас де ла семана?		
+424640	5462970	De cuando tu pote senti la moves de la feto?		
+424640	5462972	Де куандо ту поте сенти ла мовес де ла фето?		
+429796	5582959	Menti a Tom no plase a me.		
+429796	5582960	Менти а Том но пласе а ме.		
+429801	5449608	Me vole no plu problemes.		
+429801	5449613	Ме воле но плу проблемес.		
+431624	5264501	La fia de el es malada.		
+431624	5269542	La sua fia es malada.		
+433542	5476666	Me ia vole ce tu sabe.		
+433542	5476667	Ме иа воле ке ту сабе.		
+437773	5558111	Esce tu ia entera alga cosa en acel isola?		
+437773	5558116	Еске ту иа ентера алга коса ен акел исола?		
+440801	5467354	Cual es la mesaje?		
+440801	5467355	Куал ес ла месаже?		
+443280	5290545	On va invia tu.		
+443280	5290546	On va invia vos.		
+443360	5465259	La musica ia sesa.		
+443360	5465260	Ла мусика иа сеса.		
+444726	5457363	Tom es erante completa.		
+444726	5457366	Том ес еранте комплета.		
+444900	5467279	On vijila Tom.		
+444900	5467280	Он вижила Том.		
+445251	5325345	Me no gusta plaia.		
+445251	5325346	Plaia no plase me.		
+445593	5266483	Tom no gusta esta idea.		
+445593	5433278	Esta idea no plaseTom.		
+445593	5433279	Еста идеа но пласе Том.		
+445593	5433280	Том но густа еста идеа.		
+464100	5465416	La musica stimula la sentis.		
+464100	5465419	Ла мусика стимула ла сентис.		
+464844	5467608	Me demanda a me esce Tom jua a tenis.		
+464844	5467610	Me vole sabe esce Tom jua tenis.		
+464844	5467613	Ме воле сабе еске Том жуа тенис.		
+464844	5467616	Ме деманда а ме еске Том жуа а тенис.		
+465863	5265631	Me es sempre fatigada.		
+465863	5432904	Ме ес семпре фатигада.		
+466253	5476678	Tom es un xico multe coleriosa.		
+466253	5476679	Том ес ун шико мулте колериоса.		
+466795	5275133	Doman es la dia D.		
+466795	5275134	Doman es un dia grande.		
+470989	5329840	La xicos ia es juante futbal.		
+470989	5329841	La xicos ia jua futbal.		
+470989	5620481	La xicos ia es en la media de jua futbal.		
+470989	5620482	Ла шикос иа ес ен ла медиа де жуа футбал.		
+473174	5310794	Meа sala ave sola un fenetra.		
+473174	5549203	Mea sala ave un fenetra sola.		
+473174	5549204	Меа сала аве ун фенетра сола.		
+476313	5457124	Me demanda a me esce me debe scrive o telefoni.		
+476313	5457135	Ме деманда а ме еске ме дебе скриве о телефони.		
+477339	5601144	Lo ia salva mea vive.		
+477339	5601146	Ло иа салва меа виве.		
+477698	5558841	Me va dise a tu un secreta cual va cambia tua vive.		
+477698	5558843	Ме ва дисе а ту ун секрета куал ва камбиа туа виве.		
+479963	5283584	Nada es un bon eserse.		
+479963	5550907	Нада ес ун бон есерсе.		
+482280	5484385	Lo es tan simple ce an un enfante pote fa lo.		
+482280	5484386	Ло ес тан симпле ке ан ун енфанте поте фа ло.		
+483794	5272450	Me es brasilera e me aprende japanes.		
+483794	5404531	Me es brasilera e aprende nion.		
+483794	5491104	Ме ес брасилера е ме апренде нион.		
+484844	5595908	Esce la oteles es cara?		
+484844	5595913	Еске ла отелес ес кара?		
+490503	5525519	Me crede ce la puni de mori no es un modo multe produosa de atenta freni la criminalia.		
+490503	5525521	Ме креде ке ла пуни де мори но ес ун модо мулте продуоса де атента френи ла криминалиа.		
+492700	5408163	Tu va es bela portante esta roba brodeda!		
+492700	5552866	Ту ва ес бела усанте еста роба бродеда!		
+499348	5307359	Alga de mundo no gusta canes.		
+499348	5307361	Canes no plase alga de mundo.		
+503867	5467793	Tom ia pone poca troncos plu en la foco.		
+503867	5467797	Том иа поне пока тронкос плу ен ла фоко.		
+516142	5463769	Lo ia aveni a la note de vijila de tota santas.		
+516142	5463772	Ло иа авени а ла ноте де вижила де тота сантас.		
+516234	5469819	Cualce aveni, manteni simple tuа surie.		
+516234	5469821	Куалке авени, мантени симпле туа сурие.		
+519645	5453147	Ordina alfabetal esta lista.		
+519645	5453149	Ордина алфабетал еста листа.		
+529603	5525211	La site brilieta sempre, lampas sustitui la sol. Sua panorama decora la orizon profonda.		
+529603	5525213	Ла сите брилиета семпре, лампас суституи ла сол. Сya панорама декора ла оризон профонда.		
+529752	5434299	La demanda ia es asetada.		
+529752	5434306	Ла деманда иа ес асетада.		
+530073	5431515	Oce, multe bon.		
+530073	5431517	Оке, мулте бон.		
+530643	5605853	Esta anelo de oro ia parteni a mea madre.		
+530643	5605855	Еста анело де ауро иа партени а меа мадре.		
+530967	5532912	Me pensa con meа oios, e con meа oreas, e con meа manos e pedes, e con meа nas e meа boca.		
+530967	5532926	Ме пенса кон меа оиос, е кон меа ореас, е кон меа манос е педес, е кон меа нас е меа бока.		
+536204	6546257	Nos ia baldoni los.		
+536204	6546258	Нос иа балдони лос.		
+536204	6546262	Nos ia dejeta los.		
+536204	6546263	Нос иа дежета лос.		
+536204	6546265	Nos ia desprende los.		
+536204	6546266	Нос иа деспренде лос.		
+536232	5266638	Cual es tuа dia la plu ocupada en la semana?		
+536232	5464131	Куал ес туа диа ла плу окупада ен ла семана?		
+539862	5467265	Revade a la laboreria.		
+539862	5467270	Реваде а ла лаборериа.		
+540705	5484244	Me ia vole sempre es madre.		
+540705	5484246	Ме иа воле семпре ес мадре.		
+548568	5469030	Rusia es la pais propre de la elefantes.		
+548568	5469031	Русиа ес ла паис пропре де ла елефантес.		
+550080	5464769	La musica es un de tal cosas cual fa nos senti alga min sola en la mundo.		
+550080	5464773	Ла мусика ес ун де тал косас куал фа нос сенти алга мин сола ен ла мундо.		
+550686	6957703	Nos parla turces.		
+550686	6957704	Нос парла туркес.		
+551760	5434568	Nos va atera pos un momento a la Airaporto Internasional de Tocio.		
+551760	5434572	Нос ва атера пос ун моменто а ла Аирапорто Интернасионал де Токио.		
+554418	6957827	Esce tu ia parla turces?		
+554418	6957828	Еске ту иа парла туркес?		
+555266	5401626	Me no es brasilera.		
+555266	5583110	Ме но ес брасилера.		
+557871	5532980	Tom ia parla sin pensa.		
+557871	5532986	Том иа парла син пенса.		
+565722	6937891	Tota es barata.		
+565722	6937892	Тота ес барата.		
+568306	3772727	La aira pare umida.	4076	
+568306	5463968	Ла аира паре умида.		
+569375	5434406	Ta ce tu no es tan basa.		
+569375	5434408	Та ке ту но ес тан баса.		
+570886	5467593	Nos ia solve ambos problemes.		
+570886	5467597	Нос иа солве амбос проблемес.		
+583261	5612449	Me ia compra esta per tu.		
+583261	5612452	Ме иа компра еста пер ту.		
+589730	5413971	Perce tu oposa esta?		
+589730	5413972	Perce vos oposa esta?		
+594368	5387900	Los es no plu ca diferente.		
+594368	5387903	Los es no cosa plu ca nonusual.		
+598608	5401636	No tota la brasileras gusta carnaval.		
+598608	5401638	Carnaval no plase tota la brasileras.		
+598745	6923973	Tom identifia se como cuer.		
+598745	6923975	Том идентифиа се комо куер.		
+599128	5463109	Tom no gusta ce Maria scrive frases sur erminos, car el teme ce Maria ta deveni enamada par los, e no ta vole plu ama el.		
+599128	5463118	Том но густа ке Мариа скриве фрасес сур ерминос, кар ел теме ке Мариа та девени енамада пар лос, е но та воле плу ама ел.		
+611192	5613475	Tom no ia vade a la selebra.		
+611192	5613476	Том но иа ваде а ла селебра.		
+612553	5578765	Do es la sposa de Tom?		
+612553	5578777	До ес ла споса де Том?		
+612588	6976143	Tom es un bon padron.		
+612588	6976144	Том ес ун бон падрон.		
+617439	5465555	La musica ia encanta cadun.		
+617439	5465556	La musica ia encanta tota de mundo.		
+617439	5465557	Ла мусика иа енканта кадун.		
+617439	5465559	Ла мусика иа енканта тота де мундо.		
+617449	5465573	La musica ia desapare lenta.		
+617449	5465578	Ла мусика иа десапаре лента.		
+617456	5498465	Tom ia maturi en un visineria de clase media.		
+617456	5498466	Том иа матури ен ун висинериа де класе медиа.		
+617705	5262047	Me va come un ovo sentenio.		@change
+617705	5460555	Me va come un ovo de sento anios.		
+617705	5460580	Ме ва коме ун ово консервада.		
+617705	5460584	Ме ва коме ун ово де сенто аниос.		
+619230	5311296	Tom maneja un otel.		
+619230	5311297	Tom dirije un otel.		
+619893	5530376	Pos la media-jua la ecipo local ia lenti la ritmo de la jua.		
+619893	5530380	Пос ла медиа-жуа ла екипо локал иа ленти ла ритмо де ла жуа.		
+620372	5268018	Tu va parla con me en portuges?		
+620372	5445743	Ту ва парла кон ме ен португес?		
+620953	5388686	Esta no es mera un coaveni.		
+620953	5388689	Esta no es simple un coaveni.		
+620953	5388709	Esta no es un coaveni simple.		
+620953	5388718	Esta no es pur un coaveni.		
+621428	5315240	Esce tu veni a Rio per la juas olimpial?		
+621428	5315242	Esce tu va veni a Rio per la Olimpiales?		
+622014	5364971	Tom es un bon sposo.		
+622014	5550910	Том ес ун бон спосо.		
+622064	5461247	Alora, cuando esata?		
+622064	5461248	Алора, куандо есата?		
+622780	6599427	Fode tu, buco de culo.		
+622780	6599430	Фоде ту, буко де куло.		
+622780	6599431	Fode tu, merda.		
+622780	6599432	Фоде ту, мерда.		
+623882	5498408	La om vea sabe ce el va mori pronto.		
+623882	5498409	Ла ом веа сабе ке ел ва мори пронто.		
+623992	5452101	Tom dise ce el no ia fa acel.		
+623992	5452102	Том дисе ке ел но иа фа акел.		
+626647	5408836	Sua labios ia tanje mea labios.		
+626647	5408870	La labios de el ia tanje la meas.		
+626953	5434377	Me va permete ce vos fa esta.		
+626953	5434381	Ме ва пермете ке вос фа еста.		
+628374	5265655	Perce cadun pensa ce Tom es la padre de la enfante de Maria?		
+628374	5461169	Перке тота де мундо пенса ке Том ес ла падре де ла енфанте де Мариа?		
+628466	5536088	Me ta feri nunca un enfante.		
+628466	5536091	Ме та фери нунка ун енфанте.		
+628541	4840103	La xico gusta pasea longo la strada.		
+628541	5457890	Ла шико густа пасеа лонго ла страда.		
+628545	4840122	La xico gusta pasea sirca la boteca de sombreros.		
+628545	5457975	Ла шико густа пасеа сирка ла ботека де шапонес.		
+628553	5266275	Me ia jubila a tre anios ante aora.		
+628553	5266311	Me ia retira ante tre anios.		
+628596	5261313	La tre omes grande come.		
+628596	5458086	Ла тре омес гранде коме.		
+628596	5550922	La tre omes grande es en media de come.		
+628596	5550923	Ла тре омес гранде ес ен медиа де коме.		
+628597	5261312	Joan core en la site.		
+628597	5458090	Жоан коре ен ла сите.		
+628597	5458091	Жоан ес коренте ен ла сите.		
+628597	5458092	Joan es corente en la site.		
+628605	5261627	Lingua franca nova es libre per la usa de tota.		@change
+628605	5458071	Лингуа франка нова ес либре пер ла уса де тота.		
+628804	5266488	Tom no ia desende de la bus.		
+628804	5433282	Том но иа десенде де ла бус.		
+628805	5266471	Tom ia debe aborte la viaja.		
+628805	5433266	Том иа дебе аборте ла виажа.		
+628806	5266443	Me es multe felis car me reveni.		
+628806	5433220	Ме ес мулте фелис кар ме ревени.		
+628812	5266364	Me ia ariva a la labora.		
+628812	5433264	Ме иа арива а ла лабора.		
+628860	5268577	Me no comprende arte moderna.		
+628860	5463701	Ме не компренде арте модерна.		
+628865	5268558	Me vole esamina la corpo de la vitima.		
+628865	5463692	Ме воле есамина ла корпо де ла витима.		
+628875	5268578	Me ia vole dona un donada a Tom.		
+628875	5463720	Ме иа воле дона ун донада а Том.		
+628882	5268920	Lo es nesesada ce la bebe prende lete bastante.		
+628882	5466275	Ло ес несесада кe ла бебе пренде лете бастанте.		
+628990	5456998	Me vole sabe esce tu ia comprende vera.		
+628990	5457012	Ме воле сабе еске ту иа компренде вера.		
+629098	5274627	Par causa de esperanto, on pote fasil ave multe e bon amis.		
+629098	5516048	Пар кауса де есперанто, он поте фасил аве мулте е бон амис.		
+630048	5302157	Ci no sabe un poca de espaniol?		
+630048	5302161	Ci no sabe alga espaniol?		
+630205	5268358	Felisia es plu importante ca ricia.		
+630205	6849686	La felisia es plu importante ca la ricia.		
+631563	5535906	La influe de la arabi en la espaniol es multe evidente.		
+631563	5535910	Ла инфлуе де ла араби ен ла еспаниол ес мулте евиденте.		
+631751	5370527	Me ia pensa ce Tom es bon.		
+631751	5550911	Ме иа пенса ке Том ес бон.		
+633383	5474589	La oios de Virjinia ia deveni plen de larmas, e el ia asconde sua fas entre sua manos.		
+633383	5474594	Ла оиос де Виржиниа иа девени плен де лармас, е ел иа асконде суа фас ентре суа манос.		
+633383	5550415	La oios de Virjinia ia pleni par larmas, e el ia asconde la fas en la manos.		
+633383	5550419	Ла оиос де Виржиниа иа плени пар лармас, е ел иа асконде ла фас ен ла манос.		
+633470	5424543	On debe brosi la dentes a cada dia.		
+633470	5424689	Oн дебе броси ла дентес а када диа.		
+633598	5430265	Ambos de nos ia es erante.		
+633598	5430271	Амбос де нос иа ес еранте.		
+633631	5432726	Tota umanas nase libre e egal. Los ave razona e consiensa, e debe ata la un a la otra con spirito de fratia.		
+633631	5432755	Тота уманас насе либре е егал. Лос аве разона е консиенса, е дебе ата ла ун а ла отра кон спирито де фратиа.		
+633677	5435297	A retro de la casa on ave un forno de brices per forni pan.		
+633677	5435309	А ретро де ла каса он аве ун форно де брикес пер форни пан.		
+633678	5435356	Tom ia leva sua vitro de vino per oserva la bela color roja contra la lus.		
+633678	5435367	Том иа лева суа витро де вино пер осерва ла бела колор рожа контра ла лус.		
+633679	5435398	Maria no gusta numeros nonreta.		
+633679	5435399	Мариа но густа нумерос нонрета.		
+633681	5435402	No person es capas core tan rapida como Tom.		
+633681	5435405	Но персон ес капас коре тан рапида комо Том.		
+633794	5439482	Tom ia regarda vinsente me e ia dise: "xacemata".		
+633794	5439483	Том иа регарда винсенте ме е иа дисе, "шакемата".		
+633810	5440858	La serisas sola ia resta.		
+633810	5440859	Ла серисас сола иа реста.		
+633815	5440772	Me crede ce la sermonor no ia pote parla "amen".		
+633815	5440774	Ме креде ке ла сермонор но иа поте парла "амен".		
+633817	5440821	Lete vera madral de la enfantor ia es tan plu conveninte per la enfante.		
+633817	5440823	Лете вера мадрал де ла енфантор иа ес тан плу конвенинте пер ла енфанте.		
+633819	5440927	Pos alga semanas, la postor ia es ci ia proba prima.		
+633819	5440928	Пос алга семанас, ла постор иа ес ки иа проба прима.		
+633854	5442732	Plen de petrolio pur, acel lampa peti ia pote permane ensendida tra multe dias.		
+633854	5442736	Плен де петролио пур, акел лампа пети иа поте пермане енсендеда тра мулте диас.		
+633857	5442774	La dulsia de interlingua ia es plu conveninte a me vide poesial.		
+633857	5442775	Ла дулсиа де интерлингуа иа ес плу конвенинте а ме виде поесиал.		
+633861	5443396	La indonesian es longa considerada como la lingua ponte, local.		
+633861	5443402	Ла индонесиан ес лонга консидерада комо ла лингуа понте, локал.		
+633876	5444949	Acel es mea frase des mil en esperanto a Tatoeba.		
+633876	5444950	Акел ес меа фрасе дес мил ен есперанто а Татоеба.		
+633886	5445786	Tom ia mori a lundi en Boston.		
+633886	5445787	Том иа мори а лунди ен Бостон.		
+633887	5445782	La tempesta va dana la recolies.		
+633887	5445783	Ла темпеста ва дана ла реколиес.		
+633889	5445213	Esce tu recorda como tota ia comensa?		
+633889	5445230	Еске ту рекорда комо тота иа коменса?		
+633890	5445776	"Bon" es la antonim de "mal", e "alta" es la antonim de "basa".		
+633890	5445778	"Бон" ес ла антоним де "мал" е "алта" ес ла антоним де "баса".		
+633901	5447045	Tom ia vide Maria suriente.		
+633901	5447052	Том иа виде Мариа суриенте.		
+633905	5264184	Tu es sempre en mea cor.		
+633905	5569295	Вос ес семпре ен меа кор.		
+633920	5448734	Me regrete ce me no ia fida tu.		
+633920	5448735	Ме регрете ке ме но иа фида ту.		
+633923	5448721	Tom ave brasos multe capeletosa.		
+633923	5448724	Том аве брасос мулте капелетоса.		
+633924	5448545	Nos vole ce Tom va es susedosa.		
+633924	5448547	Нос воле ке Том ва ес суседоса.		
+633925	5448512	Tom ave tre xicas de cor.		
+633925	5448513	Том аве тре шикас де кор.		
+633926	5447944	La portes de la asendador ia abri lenta.		
+633926	5447948	Ла портес де ла асендадор иа абри лента.		
+633927	5447924	Tom ia fura mea confeto.		
+633927	5447926	Том иа фура меa конфето.		
+633929	5447896	Nos espera ce vos alia vos a nos.		
+633929	5447898	Нос еспера ке вос алиа вос а нос.		
+633929	5447904	Nos espera ce tu alia tu a nos.		
+633929	5447906	Нос еспера ке ту алиа ту а нос.		
+633930	5446914	La parte la plu difisil ia fini ja.		
+633930	5446916	Ла парте ла плу дифисил иа фини жа.		
+633932	5446904	Me no ia vide la semafor cambia.		
+633932	5446907	Ме но иа виде ла семафор камбиа.		
+633933	5446883	La infeto ia sperde rapida.		
+633933	5446885	Ла инфето иа сперде рапида.		
+633934	5446871	Tom ia dise un broma a me.		
+633934	5446873	Том иа дисе ун брома а ме.		
+633935	5446852	Nos ia sabe ce nos pote fa lo.		
+633935	5446858	Нос иа сабе ке нос поте фа ло.		
+633936	5446838	Tom es biolojiste maral.		
+633936	5446840	Том ес биоложисте марал.		
+633937	5446816	La notas ia es relasada a lundi.		
+633937	5446821	Ла нотас иа ес реласада а лунди.		
+633942	5446705	La furor ia es nunca arestada.		
+633942	5446709	Ла фурор иа ес нунка арестада.		
+633953	5447650	On ia ave luna plen a acel note.		
+633953	5447654	Он иа аве луна плен а акел ноте.		
+633954	5447635	Tom es tro joven per acel.		
+633954	5447636	Том ес тро жовен пер акел.		
+633957	5447610	Esta libro no es multe interesante.		
+633957	5447611	Еста либро но ес мулте интересанте.		
+633958	5447445	On no ia ave arbores sur la isola.		
+633958	5447449	Он но иа аве арборес сур ла исола.		
+633960	5447182	Esta restorante es sempre folida.		
+633960	5447191	Еста ресторанте ес семпре фолида.		
+633964	5452105	La primador en me ofisia es rompeda.		
+633964	5452106	Ла примадор ен ме офисиа ес ромпеда.		
+633967	5448292	Me ia aprende multe rapida franses.		
+633967	5448294	Ме иа апренде мулте рапида франсес.		
+633975	5447318	Tatoeba es la scola de esperanto la plu bon de mundo.		
+633975	5447324	Татоеба ес ла скола де есперанто ла плу бон де мундо.		
+633980	5448278	Me crede seria esta.		
+633980	5448279	Ме креде сериа еста.		
+633982	5448266	On ave plu ca dudes mil spesies conoseda de plantas comable en la mundo.		
+633982	5448269	Он аве плу ка дудес мил спесиес коноседа де плантас комабле ен ла мундо.		
+634064	5451797	Ambos de nos es multe dormosa.		
+634064	5451801	Амбос де нос ес мулте дормоса.		
+634103	5451049	Nos ia dise a Tom ce el no resta a estra asta tarda.		
+634103	5451054	Нос иа дисе а Том ке ел но реста а естра аста тарда.		
+634105	5450901	Tom gusta viaja par bus.		
+634105	5450905	Том густа виажа пар бус.		
+634107	5451025	Tom ave sua auto propre.		
+634107	5451026	Том аве суа ауто пропре.		
+634108	5450980	Nos ia oteni lo cual nos ia merita.		
+634108	5450983	Нос иа отени ло куал нос иа мерита.		
+634109	5450955	Tom abita un casa peti.		
+634109	5450957	Том абита ун каса пети.		
+634135	5451776	Cual tu xerca en meа sala?		
+634135	5451778	Куал ту шерка ен меа сала?		
+634200	5452992	Ta ce nos no fa suposas dutada.		
+634200	5452993	Та ке нос но фа супосас дутада.		
+634203	5453031	Los ia predise un futur briliante per el.		
+634203	5453041	Лос иа предисе ун футур брилианте пер ел.		
+634236	5455297	Nos pensa ce nos sabe do Tom ia es.		
+634236	5455298	Нос пенса ке нос сабе до Том иа ес.		
+634254	5454693	Vade, ta ce nos no destrae Tom de sua labora.		
+634254	5454695	Ваде, та ке нос но дестрае Том де суа лабора.		
+634338	5457472	La fem es ensinta.		
+634338	5457474	Ла фем ес енсинта.		
+634370	5456081	La ditos de pede de Tom es dolosa.		
+634370	5456084	Ла дитос де педе де Том ес долоса.		
+634371	5456152	Un arbor nesesa anios per crese, ma on nesesa sola alga secondos per talia a basa lo.		
+634371	5456159	Ун арбор несеса аниос пер кресе, ма он несеса сола алга секондос пер талиа а баса ло.		
+634402	5459909	Tom ia pasa anios vivente en la stradas de Boston.		
+634402	5459911	Том иа паса аниос вивенте ен ла страдас де Бостон.		
+634403	5459932	La mori negra ia mata ala min un tri de la abitores de Europa entre 1348 e 1350.		
+634403	5459934	Ла мори негра иа мата а ла мин ун три де ла абиторес де Еуропа ентре 1348 е 1350.		
+634404	5460000	Tu ia oblida la lampas de la auto comutada.		
+634404	5460004	Ту иа облида ла лампас де ла ауто комутада.		
+634493	5268346	El ia perde la numeros de telefon de sua amis.		
+634493	5463481	Ел иа перде ла нумерос де телефон де сya амис.		
+634494	5268471	Cual animal es acel?		
+634494	5463586	Куал анимал ес акел?		
+634495	5268479	Cual pinta tu prefere?		
+634495	5463626	Куал пинта ту префере?		
+634496	5268485	Cuanto casas es en tua strada?		
+634496	5463647	Куанто касас ес ен туa страда?		
+634497	5268492	Cada can ave un nom.		
+634497	5463687	Када кан аве ун ном.		
+634499	5463780	La animal ia deveni un lejenda local.		
+634499	5463784	Ла анимал иа девени ун леженда локал.		
+634561	5465126	Fronti la resulta de tuа atas.		
+634561	5465128	Фронти ла ресулта де туа атас.		
+634644	5466892	Tu debe regrete no cosa en esta vive. Lo cual ia aveni es finida – la vive continua.		
+634644	5466906	Ту дебе регрете но коса ен еста виве. Ло куал иа авени ес финида – ла виве континуа.		
+634730	5469667	Papiamentu es un lingua creol.		
+634730	5469671	Папиаменту ес ун лингуа креол.		
+634758	5470973	Esta tera es santa per meа popla.		
+634758	5470977	Еста тера ес санта пер меа попла.		
+634764	5471349	Tom es un de la "icones" santa de Tatoeba. Donce, el es nonviolable.		
+634764	5471350	Том ес ун де ла "иконес" санта де Татоеба. Донке, ел ес нонвиолабле.		
+634801	5472394	La table peti es gris.		
+634801	5472395	Ла табле пети ес грис.		
+634802	5472632	"Dise a me cual tu vole, e me va dona lo a tu", Alexandro la Grande ia dise a Diogeno. " "Me nesesa no cosa", la saja ia responde, "ma si tu vole fa me felis, sesa impedi ce me aseta la lus de sol."		
+634802	5472641	"Дисе а ме куал ту воле, е ме ва дона ло а ту", Алешандро ла Гранде иа дисе а Диогено. "Ме несеса но коса," ла сажа иа респонде, "ма си ту воле фа ме фелис, сеса импеди ке ме асета ла лус де сол."		
+634804	5472570	La orolojo sur la mur de la salon es nonesata.		
+634804	5472572	Ла ороложо сур ла мур де ла салон ес нонесата.		
+634845	5474811	A 13 maio 1888, sclavia ia es abolida ofisial en Brasil.		
+634845	5474814	А 13 маио 1888, склавиа иа ес аболида офисиал ен Брасил.		
+634885	5479031	Aora tu ave cada cosa cual tu nesesa.		
+634885	5479035	Аора ту аве када коса куал ту несеса.		
+634885	5479076	Aora vos ave cada cosa cual vos nesesa.		
+634885	5479084	Аора вос аве када коса куал вос несеса.		
+634894	5479143	Tom ia velia Maria.		
+634894	5479149	Том иа велиа Мариа.		
+634904	5479536	Tom no ia persepi an ce me es ala.		
+634904	5479538	Том но иа персепи ан ке ме ес ала.		
+634940	5480863	Tom ia prende la abitua de core a cada matina.		
+634940	5480864	Том иа пренде ла абитуа де коре а када матина.		
+634972	5481126	Numaticos es fabricada de cauxo artifisial.		
+634972	5481127	Нуматикос ес фабрикада де каушо артифисиал.		
+635005	5482193	La bandera brasilera ave un fondo verde (referente a la foresta tropical) con un rombo jala (cual representa la oro e la ricia de la pais en recursos mineral), de cual en se sentro un disco azul plen de stelas simboli la sielo local (la numero de stelas egali acel de la statos de la federa). La banda tra la sentro conteni un slogan de la pais.		
+635005	5482252	Ла бандера брасилера аве ун фондо верде (референте а ла фореста тропикал) кон ун ромбо жала (куал репресента ла оро е ла рикиа де ла паис ен рекурсос минерал), де куал ен сya сентро ун диско азул плен де стелас симболи ла сиело локал (ла нумеро де стелас егали акел де ла статос де ла федера). Ла банда тра ла сентро контени ун слоган де ла паис.		
+635039	5482840	El es un om de desides rapida.		
+635039	5482841	Ел ес ун ом де десидес рапида.		
+635052	5483083	La vulva es la parte esterna de la vajina.		
+635052	5483084	Ла вулва ес ла парте естерна де ла важина.		
+635094	5484471	Tu no ave la monopolio de cor.		
+635094	5484473	Ту но аве ла монополио де кор.		
+635241	5490423	Alora esta otel ia es un scola.		
+635241	5490426	Алора еста отел иа ес ун скола.		
+635245	5490926	Ante cuando el vade dormi, un programor vera pone du vitros sur la comodeta: la un con acua per bevi en la note, e la otra vacua per la aveni de ce el no sidi.		
+635245	5490935	Анте куандо ел ваде дорми, ун програмор вера поне ду витрос сур ла комодета: ла ун кон акуа пер беви ен ла ноте, е ла отра вакуа пер ла авени де ке ел но сиди.		
+635304	5493198	Xines es un lingua monosilabal.		
+635304	5493202	Шинес ес ун лингуа моносилабал.		
+635306	5493584	Italian es un lingua musical.		
+635306	5493585	Италиан ес ун лингуа мусикал.		
+635307	5493748	La lingua e la palato es la organos de la sensa de sabor.		
+635307	5493749	Ла лингуа е ла палато ес ла органос де ла сенса де сабор.		
+635324	5494327	On ave alga stangetas sur la stradas.		
+635324	5494328	Он аве алга стангетас сур ла страдас.		
+635325	5494332	La xico ia pasea tra la stangetas.		
+635325	5494333	Ла шико иа пасеа тра ла стангетас.		
+635326	5494339	La acua veni de es traeda de la poso.		
+635326	5494340	Ла акуа вени де ес траеда де ла посо.		
+635544	5272581	Surprendente, el es un xico multe bon.		
+635544	5500500	Сурпренденте, ел ес ун шико мулте бон.		
+636072	5312939	Esta utiles, on usa comun.		
+636072	5312948	Esta utiles es in usa comun.		
+636281	5516869	La instrui debe es sin custa, a la min en la scola prima.		
+636281	5516870	Ла инструи дебе ес син куста, а ла мин ен ла скола прима.		
+636297	5623001	Nos ia fa esta en la pasada.		
+636297	5623005	Нос иа фа еста ен ла пасада.		
+636418	5519908	Tota la sua amis lamenta la sua moria.		
+636418	5519914	Тота ла суа амис ламента ла суа мориа.		
+637263	5553595	Cual ora es en Paris aora?		
+637263	5553596	Куал ора ес ен Парис аора?		
+637350	5557981	El es sore de mea padre. El es mea tia.		
+637350	5558047	Ел ес соре де меа падре. Ел ес меа тиа.		
+637368	5558439	La poesia ia es scriveda en espaniol, e a pos traduida a la portuges.		
+637368	5558447	Ла поесиа иа ес скриведа ен еспаниол, е а пос тралуида а ла португес.		
+637569	5570736	Nos es coliente flores.		
+637569	5570737	Нос ес колиенте флорес.		
+637589	5571984	Turces es un lingua multe regulada e lojical.		
+637589	5571991	Туркес ес ун лингуа мулте регулада е ложикал.		
+637704	5578594	Me ia nase en Brasil.		
+637704	5578595	Ме иа насе ен Брасил.		
+637714	5578844	Me ia nase en 1933.		
+637714	5578848	Ме иа насе ен 1933.		
+637782	5584348	Esce esta tren veni de Paris?		
+637782	5584349	Еске еста трен вени де Парис?		
+637858	5586945	En la formi de parolas turces, la encontra e de vocales e de consonantes obedi prinsipes de armonia.		
+637858	5586951	Ен ла форми де паролас туркес, ла енконтра е де вокалес е де консонантес обеди принсипес де армониа.		
+638076	5618527	Me ave otodes-tre anios.		
+638076	5618530	Ме аве отодес-тре аниос.		
+638143	5596263	Roja es un color.		
+638143	5596266	Рожа ес ун колор.		
+638145	5596657	Esce la tapeto es blu o verde?		
+638145	5596660	Еске ла тапето ес блу о верде?		
+638153	5596905	Esce la enfantes es en la scola?		
+638153	5596907	Еске ла енфантес ес ен ла скола?		
+638493	5609430	Tom ia fa lo acaso.		
+638493	5609433	Том иа фа ло акасо.		
+638514	5608033	Esce la nom de Tom es en la lista?		
+638514	5608037	Еске ла ном де Том ес ен ла листа?		
+638590	5609730	Los no ia senta en la plaia.		
+638590	5609731	Лос но иа сента ен ла плаиа.		
+638683	5612228	Esce tu ia espeta nos?		
+638683	5612232	Еске ту иа еспета нос?		
+638684	5612602	Cual cosa tu ia trae per nos?		
+638684	5612606	Куал коса ту иа трае пер нос?		
+638734	5614558	Mea mundo es tu!		
+638734	5614559	Меа мундо ес ту!		
+638786	5617344	Lo es un lingua fea.		
+638786	5617345	Ло ес ун лингуа феа.		
+638823	5606107	El ia compra.		
+638823	5606110	Ел иа компра.		
+672823	5434749	En primavera la denteleones covre la campos.		
+672823	5434754	Ен примавера ла дентелеонес ковре ла кампос.		
+678078	5557417	Maria ia es un person multe bon.		
+678078	5557418	Мариа иа ес ун персон мулте бон.		
+678080	5555893	Con la sinicisme cual distingui el, Tom ia nega tota.		
+678080	5555908	Кон ла синикисме куал дистингуи ел, Том иа нега тота.		
+678081	5553525	Ama es vive a du veses.		
+678081	5553529	Ама ес виве а ду весес.		
+678087	5530186	Cada sitizan ave diretos e obligas.		
+678087	5530187	Када ситизан аве диретос е облигас.		
+678092	5493743	La normandes ia abandona sua lingua propre.		
+678092	5493744	Ла нормандес иа абандона сya лингуа пропре.		
+683997	6976128	Me sujesta ce tu clui la fodeda boca.		
+683997	6976130	Ме сужеста ке ту клуи ла фодеда бока.		
+691362	6935652	Prinsesas no caca.		
+691362	6935653	Принсесас но кака.		
+717914	5608792	Me no ave cualce musica clasica.		
+717914	5608794	Ме но аве куалке мусика класика.		
+718814	5490587	La pigra es sempre povre.		
+718814	5490590	Ла пигра ес семпре повре.		
+733069	6923992	Tu es poliamial?		
+733069	6923993	Ту ес полиамиал?		
+733069	6923995	Esce tu es poliamial?		
+733069	6923996	Еске ту ес полиамиал?		
+758222	6923983	Cueri tota la linguas!		
+758222	6923984	Куери тота ла лингуас!		
+787258	6924003	Cual es poliamia?		
+787258	6924004	Куал ес полиамиа?		
+788021	6943990	Roles sever e nonviolable de jenero ia es fundal de governas autoritariste en tota partes de istoria.		
+788021	6943991	Ролос север е нонвиолабле де женеро иа ес фундал де говернас ауторитаристе ен тота партес де историа.		
+788137	6943806	Cati es un gotica falsa.		
+788137	6943807	Кати ес ун готика фалса.		
+789331	6991894	Anarcistes crede ce sosia pote funsiona par aida mutua.		
+789331	6991895	Анаркистес креде ке сосиа поте фунсиона пар аида мутуа.		
+789332	6977152	Tatoeba es un esemplo de aida mutua.		
+789332	6977155	Татоеба ес ун есемпло де аида мутуа.		
+836802	5268980	On no ave un arbor plu alta ca la tore Eiffel.		
+836802	5466251	Но арбор ес плу алта ка ла торе Eiffel.		
+842624	5336895	La teoria de Esplode Grande ia es proposada en 1927, e on ia crese lo en 1929.		
+842624	5336923	On ia proposa la teoria de la Buma Grande en 1927 e ia crese lo en 1929.		
+870429	5495547	No acusa cualcun.		
+870429	5495548	Acusa nun.		
+870429	5495551	Акуса нун.		
+870429	5495553	Но акуса куалкун.		
+875582	5272413	Era es umana, ma persiste es diablosa.		
+875582	5272415	La era es umana, ma persiste en la era es diablosa!		
+885007	5306411	Me gusta multe vino.		
+885007	5306414	Vino plase multe me.		
+885146	5316023	Me vide do tu es.		
+885146	5316025	Me vide la loca do tu es.		
+885650	5363179	Esce tuа familia es grande?		
+885650	5547082	Еске туа фамилиа ес гранде?		
+886498	5469688	Curasau usa un sistem de scrive fonetical.		
+886498	5469690	Курасау уса ун систем де скриве фонетикал.		
+886499	5469683	Aruba es un isola caribean.		
+886499	5469685	Аруба ес ун исола карибеан.		
+886500	5469676	Papiamentu es lingua ofisial en Aruba.		
+886500	5469679	Папиаменту ес лингуа офисиал ен Аруба.		
+886501	5469662	Papiamentu es un pijin.		
+886501	5469664	Папиаменту ес ун пижин.		
+886502	5469656	Cuanto persones parla papiamentu?		
+886502	5469659	Куанто персонес парла папиаменту?		
+886503	5469651	On parla papiamentu en Aruba, Bonaire, e Curasau.		
+886503	5469654	Он парла папиаменту ен Аруба, Бонаире, е Курасау.		
+886504	5469647	Papiamentu es un lingua bela.		
+886504	5469649	Папиаменту ес ун лингуа бела.		
+886654	5426939	La sirculo es un talia cono.		
+886654	5426943	Ла сиркуло ес ун талиа коно.		
+886715	5435411	Tom bevi tro multe e consensi no plu cual el fa.		
+886715	5435412	Том беви тро мулте е консенси но плу куал ел фа.		
+886716	5434961	Tom gusta sola femes blonde.		
+886716	5434964	Том густа сола фемес блонде.		
+886717	5434933	La come media de soldi es un tempo spesial per asembla tota la familia.		
+886717	5434945	Ла коме медиа де солди ес ун темпо спесиал пер асембла тота ла фамилиа.		
+886724	5435030	No lansa a solo finis de sigareta. La cucaraxas pote contrae canser.		
+886724	5435037	Но ланса а соло финис де сигарета. Ла кукарашас поте контрае кансер.		
+886823	5442750	Me desinia un paceta.		
+886823	5442752	Ме десиниа ун пакета.		
+887006	5459894	La colores pote stimula emosias.		
+887006	5459898	Ла колорес поте стимула емосиас.		
+887123	5269613	Me ave tre frates e cuatro sores.		
+887123	5467117	Ме аве тре фратес е куатро сорес.		
+887127	5269129	Me va destrui la mur con un colpa sola.		
+887127	5467147	Ме ва деструи ла мур кон ун колпа сола.		
+887167	5469573	La gato va rompe la vaso.		
+887167	5469576	Ла гато ва ромпе ла васо.		
+887177	5472558	La cortina es jala.		
+887177	5472562	Ла кортина ес жала.		
+887183	5472553	Esce la cortina es pal?		
+887183	5472555	Еске ла кортина ес пал?		
+887184	5472529	Ла радио ес веа.		
+887184	5472530	La radio es vea.		
+887185	5472526	La radio es blu.		
+887185	5472527	Ла радио ес блу.		
+887186	5472468	Ла ламас де ла вентадор ес жала.		
+887186	5472469	La lamas de la ventador es jala.		
+887187	5472462	La ventador ave tre lamas.		
+887187	5472464	Ла вентадор аве тре ламас.		
+887188	5472452	Radiadores es nesesada en inverno.		
+887188	5472455	Радиадорес ес несесада ен инверно.		
+887189	5472442	Radiadores consuma multe enerjia.		
+887189	5472446	Рaдиадорес консума мулте енержиа.		
+887190	5472447	Ла телефон ес верде.		
+887190	5472449	La telefon es verde.		
+887191	5472434	La telefon verde es sur un table peti.		
+887191	5472436	Ла телефон верде ес сур ун табле пети.		
+887192	5472426	Sola un pex vive en la acueria.		
+887192	5472429	Сола ун пеш виве ен ла акуериа.		
+887193	5472412	Sur la peti table gris on ave un acueria.		
+887193	5472415	Сур ла пети табле грис он аве ун акуериа.		
+887202	5471414	La mus teme la gato.		
+887202	5471415	Ла мус теме ла гато.		
+887217	5469868	Mecca es la site santa de islam.		
+887217	5469873	Мекка ес ла сите санта де ислам.		
+887279	5476745	Esta parola no es usada multe en portuges de Brasil.		
+887279	5476753	Еста парола но ес усада мулте ен португес де Брасил.		
+887293	5482858	En esta parce, on no permete nada en la lageta, e reclina se sur la erba.		
+887293	5482859	Ен еста парке, он но пермете нада ен ла лагета, е реклина се сур ла ерба.		
+887380	5484571	La gol de la projeta Tatoeba es la tradui de cada frase a en cada lingua, e no la cumula de multe frases.		
+887380	5484580	Ла гол де ла прожета Татоеба ес ла традуи де када фрасе а ен када лингуа, е но ла кумула де мулте фрасес.		
+887383	5484523	Me ia oblida prende la pil per aida recorda.		
+887383	5484525	Ме иа облида пренде ла пил пер аида рекорда.		
+887396	5484490	Me es la vive e la lus de mundo.		
+887396	5484492	Ме ес ла виве е ла лус де мундо.		
+887560	5489777	Esta scola es ventida bon.		
+887560	5489779	Еста скола ес вентида бон.		
+887561	5489979	Dafne va abri un scola.		
+887561	5489982	Дафне ва абри ун скола.		
+887568	5490222	La scola fa ce la enfantes comunica la un con la otras.		
+887568	5490224	Ла скола фа ке ла енфантес комуника ла ун кон ла отрас.		
+887578	5490479	Multe persones notable es graduada de esta scola.		
+887578	5490481	Мулте персонес нотабле ес градуада де еста скола.		
+887579	5490518	La secreta gardada la plu bon es acel cual a no person es revelada.		
+887579	5490522	Ла секрета гардада ла плу бон ес акел куал а но персон ес ревелада.		
+887580	5490667	Ci sposi se, nesesa un casa.		
+887580	5490669	Ки споси се, несеса ун каса.		
+887961	5525026	La madre canta per adormi la enfante.		
+887961	5525027	Ла мадре канта пер адорми ла енфанте.		
+888088	5534117	Me no conose el ci me ia es en lo cual me es oji.		
+888088	5534122	Ме но коносе ел ки ме иа ес ен ло куал ме ес ожи.		
+905319	5426923	La antijenes es protenas cual pote es trovada en la selulas roja de sangue.		
+905319	5426925	Ла антиженес ес протенас куал поте ес тровада ен ла селулас рожа де сангуе.		
+912906	5442720	No malspende tu tempo con acel vea disputosa e de mal umor.		
+912906	5442722	Но малспенде ту темпо кон акел веа диспутоса е де мал умор.		
+927221	5557196	Maria vade compra en la supramercato.		
+927221	5557197	Мариа ваде компра ен ла супрамеркато.		
+931165	5499946	Cuando un area es nonconoseda, lo debe es esplorada. Jeografistes e jeolojistes studia la cualias natural de la area, e a esta modo los fa esploras.		
+931165	5499951	Куандо ун ареа ес нонконоседа, ло дебе ес есплорада. Жеографистес е жеоложистес студиа ла куалиас натурал де ла ареа, е а еста модо лос фа есплорас.		
+931215	5532465	Esce un ami plu prosima ca un frate esiste?		
+931215	5532469	Еске ун ами плу просима ка ун фрате есисте?		
+931216	5534724	Un xica ia gida un capra a come a pasto a la borda de la strada.		
+931216	5534726	Ун шика иа гида ун капра а коме а пасто а ла борда де ла страда.		
+956489	5268998	Me ia encontra no person en la parce.		
+956489	5466207	Me ia encontra nun en la parce.		
+956489	5466208	Ме иа енконтра нун ен ла парке.		
+956889	5342962	Un inonda major en Louisiana.		
+956889	5550927	Ун инонда мажор ен Лоуисиана.		
+957118	5459744	On va prosede un presidente brasilera pasada sur froda.		
+957118	5459746	Он ва проседе ун пресиденте брасилера пасада сур фрода.		
+957119	5459751	Luiz Inácio Lula da Silva, la presidente pasada de Brasil, va es prosededa sur acusas de froda e blanci de mone a Petrobras, la compania nasional de petrolio.		
+957119	5459754	Luiz Inácio Lula da Silva, ла пресиденте пасада де Брасил, ва ес проседеда сур акусас де фрода е бланки де моне а Петробрас, ла компаниа насионал де петролио.		
+957120	5459772	Avocatos prosedente dise ce el ia aseta 3,7 milion reales ($1,11 milion) de sobornas en relata con un scema de du mil miliones de dolares.		
+957120	5459773	Авокатос проседенте дисе ке ел иа асета 3,7 милион реалес ($1,11 милион) де соборнас ен релата кон ун скема де ду мил милионес де доларес.		
+957121	5459775	Lula, ci ave 70 anios, ia es ja acusada en agosto sur impedis de investigas. El nega ce el ia fa mal, e dise ce la acusas es political motivada.		
+957121	5459779	Lula, ки аве 70 аниос, иа ес жа акусада ен агосто сур импедис де инвестигас. Ел нега ке ел иа фа мал, е дисе ке ла акусас ес политикал мотивада.		

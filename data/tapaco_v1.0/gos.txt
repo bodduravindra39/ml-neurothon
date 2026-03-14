@@ -1,0 +1,279 @@
+0	8005075	k Eet.		
+0	8005077	k Drink.		
+40	7545810	't Is lìnte.	8574	
+40	7545811	't Is veujoar.	8574	
+40	7833339	t Is sikkom lìnte.		
+56	7874456	k Lees.		
+56	8005083	k Leer.		
+616	8004599	Hai sprak.		
+616	8006355	Zai proatte.		
+1104	8025408	Zai haar geliek.		
+1104	8025412	Joe haren geliek.		
+1104	8025413	Haarst geliek.		
+1104	8025415	Doe haarst geliek.		
+1786	8004616	Smookst doe?		
+1786	8005790	Smookt zai?		
+2143	7882117	k Wil kovvie.		
+2143	7882119	Drinkst doe kovvie?		
+2143	7882120	Wilst doe kovvie?		
+2143	7882167	Drinkt hai kovvie?		
+2512	7879194	Neem n autobus.		
+2512	7879195	Neem autobus.		
+2574	8003407	Tom helpt zien kollegoas.		
+2574	8003421	Tom is zien kollegoas aan t helpen.		
+3370	7831338	k Kin runnen.		
+3370	7831355	k Kin lopen.		
+3370	7831357	k Kin goan.		
+3370	7838975	Hai kin runnen.		
+3370	7838977	Hai kin lopen.		
+3428	7908548	Doe bist old.		
+3428	7908549	Joe binnen old.		
+3714	7883857	Knienen hollen van worrels.		
+3714	7883859	Knienen eten geern worrels.		
+3724	7882125	k Hoat kovvie.		
+3724	7882172	k Drink gain kovvie.		
+4176	7831057	Hai spreekt hail gaauw.		
+4176	7831058	Hai spreekt bekjegaauw.		
+4218	7545845	Dien antwoord is juust.	8574	
+4218	7545846	Dien antwoord is goud.	8574	
+4538	7831622	Doe zigst ter hail muide oet.		
+4538	7831624	Joe zain der hail muide oet.		
+4605	8004884	Doe atst.		
+4605	8005798	Zai atten.		
+5190	7879827	Zai is aachte.		
+5190	7879828	Zai is aacht joar old.		
+5343	8004371	Bestoat hai?		
+5343	8005777	Bestoat zai?		
+5780	7832060	t Wintert.		
+5780	7832062	t Wordt winter.		
+5780	7832065	Winter kommt.		
+5992	7831462	k Kin t mie nait heugen.		
+5992	7831947	Wie vergatten.		
+6029	7884225	Spreekst doe Kataloans?		
+6029	8005746	Spreken joe Kataloans?		
+6034	8006532	k Heb pien in scholders.		
+6034	8006533	k Heb pien aan scholders.		
+6197	7881981	Zai spreekt Duuts.		
+6197	7881989	Hai spreekt Duuts.		
+7222	7536700	Wie hebben aaier.	8574	
+7222	7928021	Wie eten aaier.		
+7222	7928022	Wie atten aaier.		
+7222	7928023	Wie hebben aaier eten.		
+7785	7838957	Hai kin zwemmen.		
+7785	7838976	Hai kin vlaigen.		
+8579	8006505	k Wil n stuk pampier.		
+8579	8006513	k Heb wat pampier neudeg.		
+9335	7879200	Doar komt autobus.		
+9335	7879203	Hier is autobus.		
+9335	7879204	Hier is bus.		
+9335	7879205	Hier komt bus.		
+9335	7879260	Bus komt.		
+10081	7879759	Zai lagde.		
+10081	7879822	Zai schraait.		
+10081	7879823	Zai liept.		
+10081	8004326	Hai lagde.		
+10334	7831330	k Kin springen.		
+10334	7831336	k Kin vlaigen.		
+10359	7832014	Kin k dien pèn broeken?		
+10359	7832015	Kin k joen pèn broeken?		
+11247	7874696	Hou wied?		
+11247	7874697	Hou wied vot?		
+11915	7547493	Kiekst doe kiekkaast?	8574	
+11915	7547495	Kieken joe kiekkaast?	8574	
+12106	7303620	Woarom kwamst doe nait?	8574	
+12106	7303621	Woarom kwammen joe nait?	8574	
+12107	7303676	Wat hest kòcht?	8574	
+12107	7303680	Wat het kòcht?	8574	
+12107	7303681	Wat hebben joe kòcht?	8574	
+12274	7831329	k Kin zwemmen.		
+12274	7831362	k Kin winnen.		
+13338	7881881	Hai speult beter pioano as k.		
+13338	7881887	Hai kin beter pioanospelen as k.		
+13925	7881817	Dien boksem is voel.		
+13925	7881818	Dien boksem is soeterg.		
+15245	7915968	Schrief dit aan.		
+15245	8006503	Zet dat op pampier.		
+18120	7874840	Dat is tuut.		
+18120	7874843	Dat vlaais is tuut.		
+18294	7832074	k Vervoarde veurege moand.		
+18294	7832077	k Bin veurege moand vervoaren.		
+19892	7832045	Hai liekt bliede.		
+19892	7832047	Hai liekt gelukkeg.		
+25410	7845047	Bloume is rood.		
+25410	7845050	Dizze bloume is rood.		
+25425	8004531	Hai smookte.		
+25425	8004714	Doe smooktest.		
+28331	8004552	Hai zwom.		
+28331	8005794	Zai zwom.		
+28331	8006345	Zai zwemt.		
+29273	7877443	Houveul toalen spreken joe?		
+29273	7877445	Houveul toalen spreekst doe?		
+30344	7999875	t Leven is muilek.		
+30344	8025399	t Leven is stoer.		
+32712	8005855	Ien haarst valen bloadjen of.		
+32712	8005857	Bloadjen valen saars òf.		
+33056	7882109	Moak kovvie.		
+33056	7882132	Moak wat kovvie.		
+35232	8006510	Der is gain wc-pampier!		
+35232	8006511	Dit is gain wc-pampier.		
+35741	8022220	Goan joe mit traain?		
+35741	8022222	Goast mit traain?		
+37035	7831959	Bist doe vernuimd?		
+37035	7831972	Binnen joe vernuimd?		
+37041	7906306	k Hol van brommels.		
+37041	7906307	k Hol van brummels.		
+40257	8008643	Doe bist n vraauw.		
+40257	8008644	Joe binnen n vraauw.		
+42695	8004554	Hai las.		
+42695	8005795	Zai las.		
+43007	7831982	Tom zwitte.		
+43007	7831983	Tom het zwit.		
+44830	7915944	Wenneer goast doe noar Uropa?		
+44830	7915947	Wenneer goan joe noar Uropa?		
+49998	7877440	Houveul köst koamer?		
+49998	7877447	Houveul köst n koamer?		
+51691	7832082	k Mag dit laid nait.		
+51691	7832086	k Mag dit verske nait.		
+60761	7877464	Hest doe gezwister?		
+60761	7877466	Hest doe bruiers en zusters?		
+62306	7881762	k Gruide.		
+62306	7881766	k Gruide op.		
+62365	8004850	Doe zonkst.		
+62365	8005084	k Zonk.		
+62924	7875741	Doe hielst van sukkeloa.		
+62924	7875743	Joe hielen van sukkeloa.		
+62974	8004409	Hai leerde.		
+62974	8004855	Doe leerdest.		
+62991	8004415	Hai wachtte.		
+62991	8004842	Doe wachttest.		
+62991	8005781	Zai wachtte.		
+63074	8004828	Doe zongst.		
+63074	8005792	Zai zong.		
+63122	8004740	Doe heurdest.		
+63122	8004748	Doe luusterdest.		
+63122	8004777	Doe begreepst.		
+67070	7881439	Doe was aan t gappen.		
+67070	8004422	Hai vloog.		
+67070	8004429	Hai stool.		
+67070	8004861	Doe vloogst.		
+67070	8004866	Doe stoolst.		
+67074	8005784	Zai vlogen.		
+67074	8005786	Zai stolen.		
+79285	8004539	Hai opende.		
+79285	8005791	Zai opende.		
+79502	7841054	Doe verkòcht koelkasten.		
+79502	7841066	Doe was koelkasten aan t verkopen.		
+83272	7890991	Zai is aan t taiken.		
+83272	7890993	Zai taikent.		
+83272	8004440	Hai schrieft.		
+83690	7875723	k Eet sukkeloa.		
+83690	7875755	k Zel sukkeloa eten.		
+84576	7831352	k Kin zingen.		
+84576	7831459	k Kin goud zingen.		
+84576	7838959	Hai kin zingen.		
+89465	7882106	Drink kovvie.		
+89465	7882153	Zai drinken kovvie.		
+89465	7882156	Hai drinkt kovvie.		
+89465	7882157	Zai drinkt kovvie.		
+91603	7877432	Houveul bruiers hest doe?		
+91603	7877436	Houveul zusters hebben joe?		
+95163	7855748	Doe kòcht n pappegoai.		
+95163	7855749	Joe kòchten n pappegoai.		
+95602	7883828	Hai hoat worrels.		
+95602	7883829	Zai hoat worrels.		
+95602	7883875	Zai holt nait van worrels.		
+96132	7845051	Dizze bloume is swaart.		
+96132	7908555	Dizze bloume is swart.		
+98899	7881738	Wie gruien.		
+98899	7881743	Wie binnen aan t gruien.		
+100924	7881985	Doe spreekst Duuts.		
+100924	7881988	Joe spreken Duuts.		
+122288	7877386	Mary wil n dezain aaier.		
+122288	7877387	Marie het n dezain aaier neudeg.		
+129936	7883764	Is dit joen wien?		
+129936	7883800	Is dit dien wien?		
+130034	7999872	k Kin muilek oamen.		
+130034	8025398	k Kin stoer oamen.		
+131138	8006496	Kinnen joe mie n pampieren puutje geven?		
+131138	8006504	Mag k n pampieren tas?		
+131138	8006522	Zol k n pampieren puut hebben maggen.		
+139473	7879206	Doar goat ons autobus.		
+139473	7879207	Doar goat ons bus.		
+139473	7879229	Doar is ons bus.		
+144677	7874855	Kenst doe dizze noaberschop.		
+144677	7874856	Kennen joe dizze noaberschop.		
+145307	7835474	k Kin n kikker nait van n porre onderschaaiden.		
+145307	7835475	k Kin n kikker en n porre nait oetnander holden.		
+146187	7884165	Visk smoakte as solm.		
+146187	7884166	Visk smoakte noar solm.		
+146187	7884178	Visk smoakte as laks.		
+146187	7884180	Visk smoakte noar laks.		
+149751	8003621	Hest n geroazie?		
+149751	8003625	Hebben joe n geroazie?		
+150971	7879057	Holst doe van eerbaaien?		
+150971	7879064	Holden joe van eerbaaien?		
+160014	7303696	Woar binnen d'olders?	8574	Oldambtsters - Gronings
+160014	8006494	Woar binnen ollu?		
+160609	7875679	Bruiers!		
+160609	7877461	Laive gezwister!		
+160609	7877467	Laive bruiers en zusters!		
+168492	7999867	Fraans is muilek.		
+168492	8025395	Fraans is stoer.		
+174714	7884149	Breng mie edik en eulie, asjeblieft		
+174714	7884157	Breng mie asjeblieft edik en eulie.		
+175434	7908552	Doe bist nait old.		
+175434	7908553	Joe binnen nait old.		
+175434	7908556	k Bin nait old.		
+178168	7831350	k Kin oetleggen.		
+178168	7831506	k Kin aal oetleggen.		
+187355	7884163	Holst doe van solm?		
+187355	7884176	Holst doe van laks?		
+203350	7999869	t Binnen muileke tieden.		
+203350	8025396	t Binnen stoere tieden.		
+228267	8006537	Hai won lötterij.		
+228267	8006538	Hai het lötterij wonnen.		
+237516	7879264	Bus is stokkend!		
+237516	7879267	Bus is noar knoppen!		
+266477	7879242	Tom zaag bus.		
+266477	7879244	Tom zaag autobus.		
+295734	7841069	Tom keek in koelkaast.		
+295734	7841070	Tom het in koelkaast keken.		
+308891	7881983	Bist doe Duuts?		
+308891	7881984	Binnen joe Duuts?		
+312613	7831341	Kin k schraaien?		
+312613	7831342	Kin k liepen?		
+317947	7890849	Wie binnen aan t taiken.		
+317947	7890853	Wie taiken.		
+335748	7879249	Neem toukommende bus.		
+335748	7879250	Neem toukommende autobus.		
+339190	7879251	Tom kwam mit bus.		
+339190	7879254	Tom kwam mit autobus.		
+341329	7841073	Hou old is dien koelkaast?		
+341329	7841074	Hou old is joen koelkaast?		
+342441	7891228	k Bin joen keunenk.		
+342441	7891231	k Bin dien keunenk.		
+386258	7536604	k Woon ien Stad.	8574	
+386258	7536609	k Woon ien de Stad.	8574	
+386258	7536615	k Woon ien Grunnen.	8574	
+386449	7879273	Hai komt mit bus.		
+386449	7879274	Hai komt mit autobus.		
+440506	7546214	Doe bist mien faveriet.	8574	
+440506	7546218	Joe binnen mien faveriet.	8574	
+484695	7547485	Aine het mien poaskaai eten.	8574	
+484695	7547486	Aine at mien poaskaai.	8574	
+554707	7879269	Is bus stokkend?		
+554707	7879271	Is autobus stokkend?		
+658914	7879279	k Zaag bus.		
+658914	7879280	k Zaag autobus.		
+678383	7891245	Hai is dien keunenk.		
+678383	7891249	Hai is joen keunenk.		
+757480	7884234	Spreekst doe Jiddisj?		
+757480	8005763	Spreken joe Jiddisj.		
+776358	7879091	k At joen eerbaaien.		
+776358	7879093	k At dien eerbaaien.		
+785732	7884228	Spreekst doe Galizjoans?		
+785732	8005766	Spreken joe Galizjoans?		
+805078	7845054	Dizze bloume is sangen.		
+805078	7845055	Dizze bloume is paars.		
+825024	7536627	k Bin n Stadjer.	8574	
+825024	7536630	k Bin n Grunneger.	8574	

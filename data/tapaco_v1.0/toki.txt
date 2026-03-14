@@ -1,0 +1,3738 @@
+0	658469	mi moku.		
+0	1722792	mi moku ala e telo nasa.		
+0	1722926	mi ken ala moku e telo nasa.		
+0	4378620	mi wile moku.		
+0	4518809	mi wile moku e ijo moku.		
+0	4543067	mi wile alasa e moku.		
+0	4562169	mi wile mute moku.		
+0	5914738	mi kama wile moku.		
+0	5992083	mi moku ala la mi moli.		
+0	7256202	mi ken moku la ni li pona tawa mi.		
+0	7776733	mi wile moku a!		
+0	7842244	insa mi li kalama.		
+10	1529611	sina toki ala toki e toki Inli?		
+10	4648560	ona li sona ala sona e toki Inli?		
+10	4648562	ona li sona e toki Inli anu seme?		
+10	7312288	sina ken kepeken e toki Inli?		
+10	7312312	sina mute o ken ala ken kepeken e toki Inli?		
+22	4923293	mije sama mi li lukin e ilo sitelen tawa.		
+22	7799946	mije sama lili mi li lukin e ilo pi sitelen tawa.		
+43	4643419	tenpo pini la sina tawa ma Mesiko anu seme?		
+43	7545873	tenpo pini la sina lon ala lon ma Mesiko?		
+50	1902526	jan li pilin monsuta tan seme?		
+50	2622351	ona li pilin ike tan seme?		
+50	4950153	mije ni li pilin utala tan seme?		
+50	4957502	tan seme la sina pilin monsuta?		
+56	930763	mi jan pi kama sona.		
+56	1723448	mi pali.		
+56	1855936	mi wile pali.		
+56	3351389	mi lukin e lipu sitelen.		
+56	4624402	tenpo kama la mi kama sona.		
+56	5457985	tenpo ni la mi pali.		
+56	6768116	mi lukin kama jo e pali lon tomo esun.		
+56	6872656	mi lukin e sitelen pi lipu lili.		
+56	7580243	mi lukin e sitelen lipu.		
+56	7778335	mi lukin jo e ma pali.		
+64	4417481	ali li kama pona li tawa pona.		
+64	7115060	jan li kama jo e mani la tenpo wawa mute la mani li weka.		
+75	659297	mi toki ala e toki Nijon.		
+75	1731347	ona li ken kepeken e toki Nijon.		
+75	4708754	ona li ken toki lon toki Nijon.		
+76	643126	soweli li moli.		
+76	3851509	soweli li kama moli.		
+76	4584675	soweli Kane li moli.		
+87	2143999	ona li lawa pona e ma.		
+87	2796672	ona li jan lawa pona.		
+88	641089	ni li jan lili meli mi.		
+88	2356154	ni li jan pona mi.		
+88	4833902	sina jan olin meli mi.		
+118	2099609	sina wile awen tawa seme mute tenpo?		@change
+118	4514314	tenpo seme la sina wile awen?		
+118	4588823	sina wile awen lon tenpo seme?		
+118	7080297	tawa tenpo seme la sina awen lon ni?		
+118	7808800	sina awen lon tenpo pi suli seme?		
+159	4622097	tenpo suno ni, la kon li seli mute.		
+159	7808600	tenpo suno ni la, seli lili li lon anu seme?		
+159	7867134	tenpo suno ni la, seli li ike.		
+167	4528813	ni li soweli mi.		
+167	4586016	soweli Kane ni li mi.		
+183	4839497	o open e lupa suli.		
+183	6172055	o open.		
+212	1725509	toki li sama ala e pali.		
+212	4802711	toki en pali li sama ala.		
+212	6914789	tan toki tawa pali li lon poka suli mute.		
+212	6914790	tawa toki li kiwen ala. taso tawa pali li kiwen.		
+281	1729231	tenpo pini mute mute la jan Pel li pali e ilo toki sin.		
+281	4711535	jan Pelu li pali e ilo toki nanpa wan lon tenpo pini.		
+340	1720652	ona li ken lili taso toki kepeken toki Inli.		
+340	6838274	ona li sona toki pi lili taso lon toki Inli.		
+345	1725837	ona li jo e mani mute. taso ona li pilin pona ala.		
+345	4790084	mani li pana ala e pilin pona.		
+345	7093513	mani taso li lawa ala e pona nasa.		
+345	7792650	sina ken ala esun e pilin pona.		
+355	3352527	mi wile toki e ijo tawa sina.		
+355	6962641	mi ken toki tawa sina lon tenpo lili anu seme?		
+355	7713784	mi ken toki e ni tawa sina mute la ni li pona tawa mi.		
+419	4696398	tenpo ala la mi pilin ala e sina.		
+419	4698209	tenpo ale la sina lon lawa mi.		
+419	4698210	tenpo ale la mi awen e sina lon lawa mi.		
+444	4790135	sitelen seme li pona mute tawa sina? sitelen ante li pona lili tawa sina.		
+444	6700657	toki sewi seme li pona mute tawa sina?		
+447	4914791	meli ni li olin e mije ni.		
+447	7868045	ona meli li pona tawa ona mije.		
+456	2355729	jan seme li toki e ni tawa sina?		
+456	5070824	jan seme li pana e sona ni tawa sina?		
+534	6862349	o kama jo e pan suwi pi wile sina.		
+534	7948164	sina o kama jo e lili pi suwi sike pan.		
+537	4510628	telo li kama tan sewi.		
+537	4647206	tenpo suno ni la telo li kama.		
+537	4773408	telo sewi li kama.		
+537	6171346	telo sewi li anpa.		
+537	6171366	tenpo pini la ko lete sewi li kama anpa.		
+537	6172077	telo sewi li lon.		
+537	6887537	ko lete li kama tan sewi lon tenpo pi ni a.		
+537	6950273	telo sewi li tawa anpa sama linja.		
+537	7786408	tenpo lili pini poka la telo pi kon sewi li kama.		
+537	7816602	telo wawa pi kon sewi li poki e mi lon pini pi tenpo suno.		
+582	2176426	mi sona ala e nimi pi ona mute.		
+582	4695355	mi pilin ala e nimi ona.		
+582	7287542	mi weka e nimi sina lon sona mi.		
+582	7528976	mi ken ala lukin e nimi pi meli ni lon sona mi.		
+631	4698922	ni li open pona.		
+631	6628836	ni li sitelen pona ala.		
+631	6628839	ni li sitelen ike.		
+691	5028282	lipu ni li lipu pi jan seme?		
+691	5028283	jan seme li jo e lipu ni?		
+714	4543650	sina wile ala wile open e ilo suno?		
+714	6171436	o pini e suno.		
+714	6485415	pona sina o ken ala ken open e suno?		
+714	7800053	o open e suno.		
+729	4654263	tenpo lili pini la mi telo e sijelo mi.		
+729	7948191	tenpo pini la mi telo e mi.		
+787	4897265	ona li jo lili li sama soweli Muso pi tomo sewi.		
+787	7866552	ona li jo e mani ala.		
+813	4734223	moku pi kon nasa seli li moli.		
+813	7830392	sina kepeken kon nasa la ni li ike tawa sijelo sina.		
+885	6864354	mun li tawa lon nasin sike pi poka ale ma.		
+885	7865128	mun li tawa sike e ma.		
+896	3080365	mi jo e jan pona.		
+896	4771214	mi jo e jan lili mije.		
+914	2970121	toki! mi wile jo e ilo pona moku.		
+914	6885372	pona sina o pana e sin Salo tawa mi.		
+914	7837208	sina ken ala ken tawa e sin walo tawa mi?		
+953	7079561	mi jo e sitelen sona.		
+953	7079582	mi jo e sitelen sona lon tenpo pini.		
+1030	2333233	sina pilin ala pilin monsuta tan moli?		
+1030	4548719	sina pilin monsuta tan moli anu seme?		
+1112	6894150	ni li kama kin ala nasa tawa mi.		
+1112	7826332	ona li sin ala tawa mi.		
+1301	4717065	toki wan li pona lili. toki mute li pona mute.		
+1301	4829433	sina sona e toki wan taso, la sina sona lili.		
+1321	3357646	mi pini e pali.		
+1321	7768390	pali mi li pini.		
+1433	3091157	jan ala li ken tawa lon telo ni.		
+1433	6054302	o tawa ala lon telo!		
+1433	7782440	lon ni la, sina ken ala tawa lon telo.		
+1434	4734018	ona li moku ala e kon nasa seli.		
+1434	4734232	sina wile ala moku e kon nasa seli lon ni.		
+1434	6172130	ken ala la moku e kon nasa seli.		
+1434	6332574	o moku ala e kon seli lon ni.		
+1434	7256357	lon ni la o kepeken ala kon nasa.		
+1434	7974066	sina ken ala uta e palisa seli lon ni, meli o.		
+1464	2245092	o lukin sin e ona.		
+1464	4882803	o lukin sin.		
+1484	640550	wan, tu, tu wan, tu tu, luka, luka wan, luka tu, luka tu wan, luka tu tu, luka luka.		
+1484	1195452	wan, tu, tu wan, tu tu, tu tu wan, tu tu tu, tu tu tu wan, tu tu tu tu, tu tu tu tu wan, tu tu tu tu tu.		
+1529	7792652	sina wile pali lon tenpo pona.		
+1529	7928310	o weka ala e ken ni.		
+1539	4681828	mama meli mi li lon seme?		
+1539	6443134	lon seme li mama meli mi?		
+1539	7874976	mama meli li lon seme?		
+1544	4828298	soweli Katu li alasa e soweli Muso.		
+1544	6056424	soweli mu "miau" li kama jo luka e soweli mu "pip".		
+1545	4871473	ona li olin e soweli Katu.		
+1545	6056320	meli ni li olin e soweli mu "miau".		
+1548	4561292	meli lili kepeken len sewi laso li jan lili meli mi.		
+1548	5234820	mi mama pi meli pi len laso.		
+1589	4871493	pali sina li pona ala pona tawa sina?		
+1589	4871497	pali sina li pona tawa sina anu seme?		
+1605	4763027	esun ni li open ala lon tenpo suno ni.		
+1605	5071405	tenpo suno ni la mi pali ala.		
+1621	4603346	mi wile lape ala.		
+1621	6636154	mi wile ala lape.		
+1621	7729205	mi lape ala.		
+1659	4799785	ni li tomo tawa pi jan seme?		
+1659	6487912	jan seme li jo e tomo tawa ni?		
+1665	4868393	linja tomo tawa li kama.		
+1665	4915359	linja tomo tawa li lon ni.		
+1680	4833319	sina sona e ona.		
+1680	6852518	ona li sona a e ni.		
+1694	1529612	sina toki ala toki e toki Kanse?		
+1694	4768820	sina toki lon toki Kanse anu seme?		
+1729	2059340	jan Ton li ken tawa wawa.		
+1729	4756767	jan Ton li tawa wawa kepeken noka.		
+1730	6333244	tenpo pini la jan Ton li lape.		
+1730	7105007	jan Ton li kama lape.		
+1733	4871524	jan Ton li pilin pona sin.		
+1733	6880610	jan Ton li pini pilin utala.		
+1758	4876880	ona li noka e lupa.		
+1758	4876882	meli ni li utala e lupa kepeken noka anpa.		
+1758	7703405	ona li kalama pi ilo kalama lon lupa tomo.		
+1774	4926376	jan Mewi li awen lon tomo telo lon tenpo pi suli mute.		
+1774	4926378	tenpo pi suli mute la jan Mewi li lon tomo telo.		
+1856	1719471	tenpo seme la sina tawa tomo sina?		
+1856	4715100	sina tawa weka lon tenpo seme?		
+1856	4916204	nasin seme la mi open?		
+1856	4944562	mi mute li tawa lon tenpo seme?		
+1856	6682198	tenpo seme la ona li kama?		
+1856	6682199	tenpo seme la sina kama?		
+1856	6682201	open seme la ona?		
+1856	7817163	mi ken open kepeken seme?		
+1858	6387839	selo tomo li ken kute.		
+1858	6688219	sinpin tomo li jo kin e nena kute.		
+1868	4615088	mi lukin mute.		
+1868	6174793	mi lukin mute pi sitelen nimi.		
+1881	4695376	mi weka ala tan lawa.		
+1881	4696759	mi mute o awen e ona lon lawa pi mi mute.		
+1881	4696889	mi jo e ona lon lawa mi.		
+1881	4696891	tenpo kama la mi jo kin e ona lon lawa mi.		
+1881	4696892	ona li awen lon lawa pi mi mute.		
+1893	4682794	mi mute li tawa tomo.		
+1893	6532823	tan seme la mi mute li tawa ala lon tomo mi?		
+1893	6737958	mi o tawa insa tomo.		
+1963	2102710	jan li wile alasa e soweli tu la ona li kama jo e ala.		
+1963	2349486	jan mute li wan la ona li kama wawa.		
+1963	3081224	o pali e ijo wan taso.		
+1963	3279047	tenpo sama la sina ken ala jo e pan suwi li ken ala moku kin e ona.		
+1963	4750166	lili li pona. ala li ike.		
+1963	5929972	jan suli li pakala suli.		
+1963	5929978	ijo wan jo li pona mute. ijo tu pi ken jo li pona lili.		
+1963	6380146	jan li ken ala e ni: soweli li mu "mu" li pana esun en moku e telo walo ona.		
+1963	6751108	pona la waso lon luka la pona lili la waso luka luka lon kon.		
+1963	6876300	tawa poka pi ijo ala la ni li pona.		
+1963	6878108	tenpo sama la jan li ken ala pali tawa mije tu.		
+1963	6910988	anu li mute ike la tan ni li kama e ike.		
+1963	6931712	jan ala li ken pali e ijo ni tawa jan lawa tu.		
+1963	6933340	suno li weka la mun li pona kin.		
+1993	2259417	kalama sina li nasa kute.		
+1993	4675709	mi kute e sina, la mi pilin e ni: sina nasa.		
+1993	6682316	sina lukin lon anpa.		
+1993	6844271	sina pilin ike tawa lukin.		
+2038	2109695	jan Ton li moku.		
+2038	3938497	jan Tom li moku.		
+2038	7788876	tenpo pini la, jan Ton li moku.		
+2142	4732006	mi pilin e ni: telo sewi li kama.		
+2142	4803075	tenpo lili kama li pini la telo sewi li kama.		
+2142	6103323	ken la telo sewi li kama.		
+2142	6103325	ken la telo li kama tan sewi.		
+2142	6171382	tenpo kama la telo sewi mute li anpa.		
+2143	1907162	o pana e telo pi sona wawa tawa mi.		
+2143	2024269	o pana e telo wawa tawa mi!		
+2143	2296217	sina wile ala wile moku e telo sin?		
+2143	4602085	sina moku ala moku e telo kasi seli?		
+2143	4619563	mi wile moku e telo pimeja seli lon poki.		
+2143	4684713	mi wile e poki pi telo Kape.		
+2143	6041339	pona sina o pana e telo pimeja seli tawa mi.		
+2143	7830381	o pana e poki pi telo pimeja seli Kape tawa mi.		
+2164	5901152	o pana ala!		
+2164	6055691	o kepeken ala e ilo moli!		
+2215	6333250	mi kepeken e ilo telo sewi.		
+2215	6333896	mi telo e mi.		
+2219	7788075	mi wile toki tawa jan Sokano.		
+2219	7951721	mi ken toki tawa jan Son la ni li pona tawa mi.		
+2231	6465605	sina ken anu e ijo wan.		
+2231	6628512	sina ken anu e wan.		
+2231	6628513	sina mute li ken anu e wan tan ni.		
+2248	4824693	mi moku e kili Piwa.		
+2248	7774012	mi moku e kili jelo pi ma Nijon.		
+2259	6900189	ilo poki lete li pakala.		
+2259	7877120	poki lete mi li pakala.		
+2271	5139197	mi ken ala ken luka e ona?		
+2271	6587664	mi ken luka e ona anu seme?		
+2271	6587694	ken mi luka kin e ni anu seme?		
+2274	7933259	mi telo e supa.		
+2274	7933260	mi pona e supa.		
+2286	4914649	tenpo suno ni la kon sewi li pimeja walo.		
+2286	6171379	tenpo pini la pimeja li lon kama.		
+2286	6171415	tenpo pini la tenpo pimeja li lon.		
+2286	7468348	pimeja li kama.		
+2286	7796241	tenpo suno ni la kon walo mute li lon sewi.		
+2296	6859105	jan seme li sitelen e lipu ni?		
+2296	7318620	lipu sona ni li pi jan seme?		
+2296	7426746	lipu ni li ijo pi jan seme?		
+2297	3994159	jan seme li pali e sona ni?		
+2297	6986306	tan jan seme li kama e sitelen sona ni?		
+2297	7079579	ni li sitelen sona pi jan seme?		
+2328	6610200	tenpo moku li seme?		
+2328	7818939	tenpo seme la moku li kama lon supa?		
+2393	4884514	tenpo Waton li lon ni.		
+2393	4884515	tenpo Waton li kama.		
+2393	4884563	tenpo kama lili la tenpo Waton li kama.		
+2393	6058517	tenpo ni la lipu li lon anpa.		
+2393	7828730	tenpo ni la, ona li tenpo pi kama lete.		
+2400	4915170	ijo Sokolato li jo e pilin uta suwi.		
+2400	7773997	moku suwi pimeja li suwi.		
+2401	4915296	ijo ni li jo e pilin uta suwi.		
+2401	6055622	tenpo pini la ona li suwi.		
+2448	6610025	poki seme li jo sina?		
+2448	8025011	poki seme li ijo sina?		
+2494	4733099	mi telo e sama.		
+2494	7694134	mi lon insa e poki telo.		
+2494	7694135	mi insa lon poki telo.		
+2494	7764670	mi telo e mi lon poki telo.		
+2504	1726201	tenpo ali la ona li pali.		
+2504	4901491	tenpo ale la mije ni li pali.		
+2504	7951729	linja pi ilo toki li pini.		
+2512	4627029	o tawa kepeken tomo tawa pi jan mute.		
+2512	8024934	o kepeken e tomo tawa kulupu.		
+2517	6610026	tenpo suno seme li tenpo suno ni?		
+2517	6610201	tenpo pi nanpa seme li tenpo ni?		
+2517	7445683	tenpo suno seme li lon?		
+2575	4882694	moku Pisa li pona tawa mi.		
+2575	4902373	mi olin e pan sike.		
+2575	6173759	mi olin e moku pan sike pi Italija.		
+2585	671412	mi mute li jan.		
+2585	671414	mi mute li mije.		
+2588	3938517	mije li wile lukin mije.		
+2588	3938518	lukin mije li pona tawa mije.		
+2637	6326524	linja nimi ni li lawa e seme?		
+2637	6670550	linja nimi li wile lawa kin e seme?		
+2665	5412591	mi tawa poka telo.		
+2665	5412592	mi tawa poka pi telo suli.		
+2688	670047	kon li kon.		simple sentence;less than 8 words
+2688	6172054	kon sewi li pali.		
+2688	6971038	kon tawa li tawa.		
+2689	4602964	sina pana ala pana e mani?		
+2689	4602966	sina pana e mani anu seme?		
+2689	4602968	sina wile ala wile pana e mani?		
+2717	4923301	ona mute li jan sama mi.		
+2717	4923309	ni li mije sama mi.		
+2717	4926741	mije ni li jan sama mi, li lili. mi suli.		
+2717	4927149	ona mute li meli sama mi.		
+2717	4931669	ona li meli sama mi, li suli. mi lili.		
+2717	7783178	ona li jan seme mi.		
+2847	4695261	o pilin ala e mi.		
+2847	6056020	o tawa e mi tan lawa!		
+2863	2971122	jan Tom li pilin pona ala pona?		
+2863	4816061	jan Ton li pona ala pona?		
+2863	4816062	jan Ton li pona anu seme?		
+2893	4720373	lipu sona ni li mi.		
+2893	6602634	lipu ali ni li jo mi.		
+2893	7783501	mi jo e ali pi lipu ni.		
+2893	7828576	mi jo e lipu ni.		
+2894	7530773	jan Ton li weka ala e wile ona.		
+2894	7864953	jan Ton li tawa ala.		
+2894	7864955	jan Ton li kepeken ala noka ona.		
+2909	4573513	jan Ton li wile ala moku.		
+2909	7461728	jan Ton li wile mute moku ala.		
+2909	7810240	jan Ton li moku ala.		
+2949	2342842	mi wile pali e ijo la mi ken pali e ni.		
+2949	4727815	mi jan wan taso.		
+2949	5991819	mi ken pali e wile mi.		
+2949	5991820	mi lawa mi.		
+2949	5991823	mi lawa e mi.		
+2949	5991824	mi jan lawa mi.		
+2949	6101268	tomo mi li tomo pi mi taso.		
+2949	6692153	mi wile lukin e jan ala.		
+2949	7828710	mi mije pi meli ala.		
+2951	2405732	mi jo e tomo tawa.		
+2951	3147740	ni li tomo tawa mi.		
+2951	6707357	sike tu ni li ijo mi.		
+2951	7826273	ni li ilo tawa mi pi sike tu.		
+2956	7868351	tenpo pini la, mi olin e ona. tenpo ni la, mi olin ala e ona.		
+2956	7965553	ni li pona ala sin tawa mi.		
+2962	1860883	ona li pana e sona.		
+2962	2969987	sina li jan pi kama suli.		
+2962	7809784	sina mute li jan pi pana sona.		
+3004	3678353	sina pilin ala pilin e ni: jan sewi li lon?		
+3004	4917192	toki sina la nasin sewi lon li lon anu seme?		
+3004	6932641	sina sona insa e ni anu seme: jan sewi li lon?		
+3017	6700473	tan seme la sina wile jo esun e lipu ni?		
+3017	6828408	sina wile alasa esun e lipu sona ni tan seme?		
+3019	7771110	ona li tomo lon tomo poka mi.		
+3019	7771115	mije ni li jan pi tomo poka mi.		
+3025	6381454	sike lukin li ilo lukin sama tan suno insa.		
+3025	6878241	jan li lupa tawa pilin e ni: jan li kepeken e lupa lukin pi sike lukin.		
+3084	1097570	tenpo kama la mi kama sin tawa ma ni.		
+3084	1121303	mi lon tomo.		
+3084	1720108	tenpo suno ni la mi awen lon tomo mi.		
+3084	4430542	mi lon sin.		
+3084	6565208	mi kama sin.		
+3201	6983851	sina o weka ala tan sona sina e lawa ni.		
+3201	6983854	o lukin lon sona sina e lawa ni.		
+3206	4700554	jan li wile kute e nasin.		
+3206	5139189	sina wile pali lon nasin.		
+3206	6983847	lawa li toki e ni la jan li wile pali e ni.		
+3206	7810108	mi mute li wile kute e lawa.		
+3273	5409665	mi ken kepeken toki Epanja.		
+3273	6864683	mi toki kepeken toki Epanja		
+3284	673441	tenpo lili la mije li kama sona.		
+3284	6851194	ona li kama sona lon tenpo lili.		
+3317	4672746	noka anpa tu mi li pilin ike.		
+3317	5071362	pini pi noka mi li pakala.		
+3317	6596948	noka mi li pilin pakala.		
+3317	6880402	mi ken pilin kepeken noka mi.		
+3321	4791080	mije lili li pana e kiwen.		
+3321	6446810	mije lili li tawa weka lon sewi e kiwen.		
+3325	3081356	mama mi li wile pakala.		
+3325	6617907	mama meli mi li pilin utala.		
+3326	3497818	lawa ona li pakala.		
+3326	4897156	mi ike lawa.		
+3326	6056259	lawa mi li pilin ike.		
+3336	4790259	mi kama lon tenpo ni kin.		
+3336	7742073	mi kama lon ni lon tenpo lili pini poka.		
+3372	1795775	mi jan Mewika.		
+3372	6864695	mi tan ma Mewika.		
+3400	5292049	nimi mi li jan Sak.		
+3400	7884533	nimi mi li Se.		
+3410	1720150	mi jan.		
+3410	5390079	mi mije.		
+3465	7818260	o kama pona lon tenpo lili!		
+3465	7952185	ken ni li pona tawa mi: sijelo ona li kama pona lon tenpo lili.		
+3519	4539848	tenpo suno ni li tenpo suno nanpa luka tu pi tenpo esun.		
+3519	4873585	tenpo suno ni li ijo Tominko.		
+3540	6864558	tawa lukin taso la toki li akesi ala.		
+3540	6887443	linja lon sinpin lawa li pini tawa suli. taso sona li kama ala.		
+3541	4923894	mije sama sina li lon seme?		
+3541	4924678	mije sama sina li seme?		
+3545	2302177	sina ken ala ken kepeken e toki Losi?		
+3545	4709094	sina toki ala toki lon toki Losi?		
+3545	4709098	sina toki lon toki Losi anu seme?		
+3549	3462119	lon ala lon? mi wile sona e ni.		
+3549	3535077	mi wile moli ala moli?		
+3549	4523276	lon anu lon ala: ni li seme.		
+3601	4711421	nasin seme jan li wile toki e nimi ni?		
+3601	4914590	nasin seme la sina toki e nimi ni?		
+3601	7069289	nasin seme la jan li toki e nimi?		
+3602	6486806	mi mute li wile tawa lon ni seme?		
+3602	6610016	mi tu li tawa lon nasin seme?		
+3608	4945051	mije lili ni li moku e pan.		
+3608	6886627	tenpo pini la mije li moku e pan Pano.		
+3613	665468	soweli lili li jo e nena kute suli.		
+3613	7810492	soweli pi kute suli li jo e kute suli.		
+3625	6533244	mi sona e ali.		
+3625	7312279	mi sona e ale.		
+3647	2402657	suno li pona tawa mi.		
+3647	4922321	mi olin e suno.		
+3688	4778199	o pali e pona ni: sina pilin ala e kasi kule.		
+3688	6586126	pona sina o luka ala e kasi kule.		
+3691	4554688	ali mi li pona mute tawa mi.		
+3691	4554690	mi olin e ali mi.		
+3716	3574300	ona li wawa mute.	7024	
+3716	3578089	ona li wawa sama soweli Sewalo.		
+3718	4547752	kalama musi sina li pona.		
+3718	4719480	ona li jo e kalama pi pona kute.		
+3770	6307398	seme li musi tawa jan ni?		
+3770	6488073	tan ijo seme la sina kalama pona uta?		
+3770	6700779	sina pona uta lili pi ijo seme?		
+3770	7361925	tan seme la sina mute li pona uta?		
+3770	7361926	tan seme la sina pona uta?		
+3780	1419657	sitelen tawa li pona ala pona tawa sina?		
+3780	7789051	sitelen tawa ni li pona anu ike tawa sina?		
+3780	7867730	sina lukin e sitelen tawa lon tenpo pini la sitelen tawa li pona ala pona tawa sina?		
+3791	642098	mi jo e tomo ni.		
+3791	5139148	ni li tomo mi.		
+3791	6704361	tomo ni li ijo mi.		
+3797	6864680	mi o musi.		
+3797	6962644	mi o tawa musi.		
+3819	4535360	sina taso li pali ala pali e ona?		
+3819	4536194	sina taso li pali e ona anu seme?		
+3826	4868473	ko lete li kama lon tenpo pimeja pini ale.		
+3826	7805939	ko lete pi kon sewi li kama lon tenpo pimeja ale.		
+3827	4717076	tenpo suli la mi toki ala tawa sina a!		
+3827	4940807	ijo ni li kama lon sinpin pi tenpo suli pini.		
+3827	6882367	ni li kama lon kama pi tenpo suli pini ni.		
+3842	6482877	tenpo suno pi open mute la waso ni li kama jo e pipi.		
+3842	6909386	jan ale li pona pi mute ale tawa ona.		
+3842	6921780	jan li lon monsi pi jan ale la soweli Unto li pakala uta e ona!		
+3848	614702	kili li tawa anpa poka kasi.		proverb
+3848	640906	jan lili li sama mama ona.		
+3848	4922898	kili Pomo li kama anpa lon poka pi kasi suli.		
+3848	4997428	kasi li ike la kili li ike.		
+3848	6617933	mama mije li lon la mije lili ona li lon kin.		
+3848	7125327	kili Pomo li tawa anpa ala poka suli tan palisa kasi suli.		
+3959	2298951	sina pilin e ni tan seme?		
+3959	6601403	tan seme la sina pilin e ni?		
+3960	1882810	mi jo e mije.		
+3960	6056305	jan olin en mi li kama wan.		
+3960	7816315	mi jo e meli.		
+4064	2264556	mi ken ala pona e ni.		
+4064	6630126	mi ken ala ante e ona tawa pona.		
+4120	2242428	tenpo ante la jan li ante.		
+4120	6878140	tomo ante la jan ante.		
+4120	6878162	tenpo ante la nasin ante.		
+4138	4734186	o pini e moku pi kon nasa seli.		
+4138	6365994	o ona mute li wile pini kepeken e ilo nasa pi kon seli.		
+4138	6866946	sina o pini e kon nasa.		
+4288	4744216	mi ken ala ken kepeken ilo toki sina?		
+4288	4744222	sina ken ala ken e ni: mi kepeken ilo toki sina?		
+4291	6471726	o wile sona ala e ni tan mi la mi toki lon ala.		
+4291	6934786	mi sona ala e ni la ni li sama tawa mi.		
+4380	643158	nasin ni li pona tawa ali.		
+4380	6994225	jan li ken kepeken e lawa ni tawa ale.		
+4460	6682210	ona mute li wawa sama e mi mute.		
+4460	7834886	ona mute en mi mute li wawa sama.		
+4475	4854744	mi en sina li suli sama.		
+4475	7766184	ona en mi li jan pi tenpo sama.		
+4475	7867010	ona en mi li jo e tenpo sama.		
+4484	4882655	mi ken ala ken open e lupa lili?		
+4484	6397314	mi open e lupa lukin la ni li ike ala ike tawa sina?		
+4599	641005	tenpo suno ni la mi pali mute.		
+4599	7552862	tenpo suno ni la mi wile pali mute tawa pini.		
+4649	4899161	sina pini ala pini e pali tomo sina?		
+4649	4899162	sina pilin e pali tomo sina anu seme?		
+4688	2306423	o open ala e pilin sina.		
+4688	4621048	o ken ala e ni: jan li lukin e pilin sina.		
+4713	4773999	sina tawa weka tan seme?		
+4713	4774001	tan seme la sina tawa weka?		
+4750	1720248	ona li jo kin e mani.		
+4750	7787308	ona li jo e mani pi lili ala.		
+4811	2969984	tenpo sina wile kama la o kama!		
+4811	6487998	sina ken la o kama.		
+4816	3081251	sina lon ala lon tomo sina?		
+4816	4553874	tenpo ni la sina lon sin tomo sina anu seme?		
+4816	4902089	sina lon ni anu seme?		
+4864	4991347	ni li ike ala ike tawa sina: mi open e ilo pi sitelen tawa?		
+4864	6704740	pona sina o open e ilo sitelen tawa.		
+4983	6458543	ni li pakala ala la o pona ala kin e ni.		
+4983	6710370	ijo li pakala ala, la o pona ala e ona.		
+5130	657460	pali musi li pona ala pona tawa sina?		
+5130	4581130	pali musi li pona tawa sina anu seme?		
+5130	4908258	pali musi li jo e pona namako tawa sina anu seme?		
+5154	4847151	ale li lon ala poka ala telo.		
+5154	6882053	telo ala la lon ala.		
+5154	6893026	telo li lon ala la ale li moli.		
+5154	7805966	telo ala la, mi mute li ken ala lon.		
+5246	7050048	sina moku ala moku e telo nasa?		
+5246	7281956	tenpo pini la sina nasa ala nasa pi telo nasa?		
+5366	4872609	o tawa poka pi luka wawa.		
+5366	4872815	o tawa lon nasin pi luka wawa.		
+5366	7818300	o tawa lon luka pini.		
+5483	4540200	sina moku la o toki ala.		
+5483	4905929	mi moku e ijo, la mi ken ala kute, mi ken ala toki.		
+5510	4619617	tenpo lili lili la mi lukin e ona.		
+5510	4775784	mi lukin ala e ona lon tenpo mute.		
+5510	6769002	mi lukin e ona lon tenpo pi mute ala.		
+5511	4694324	sina weka ala weka e jaki tan luka sina?		
+5511	7008914	sina telo ala telo e luka sina?		
+5562	4742550	soweli li pona tawa ona.		
+5562	6173769	ona meli li olin e soweli ale.		
+5562	6717361	ona li olin e soweli.		
+5654	6400506	sina tawa weka la o kepeken e ilo tawa lupa li pini.		
+5654	6566463	sina tawa lon ma la o pini e lupa.		
+5691	5070795	mi kama jo e ijo tawa ona.		
+5691	7868043	mi jo e ijo tawa sina.		
+5737	663981	sina wile ala wile lape?		
+5737	7312298	sina pilin ala pilin lape?		
+5747	4691800	ona li meli tan ma Tosi.		
+5747	4691807	ona li mije tan ma Tosi.		
+5779	4839517	pilin mi li pakala.		
+5779	6055593	tenpo ni la mi sitelen lawa li weka.		
+5814	7834834	sina jo e seme lon luka sina?		
+5814	7836195	seme li lon luka sina?		
+5929	1882727	ni li mije mama mi.		
+5929	5906454	sina mama mije mi.		
+5929	6729928	ona li mama mi.		
+5980	6630169	o open e lupa lukin.		
+5980	7477333	pona, sina ken ala ken open e lipu lukin?		
+5991	4800736	sina toki tawa mi anu seme?		
+5991	4800737	sina toki ala toki tawa mi?		
+5992	5222067	sina lon ala lawa mi.		
+5992	7774576	mi ken ala lukin e sina lon sona mi.		
+5992	7869497	tenpo ni la ona li kama ala lon sona mi.		
+6018	1529618	sina toki ala toki e toki Epelanto?		
+6018	4876363	sina toki lon toki Epelanto anu seme?		
+6018	6947790	sina ken ala ken kepeken toki Epelanto?		
+6021	4949801	sina toki ala toki kepeken toki Maketonija?		
+6021	4949802	sina toki lon toki Maketonija anu seme?		
+6034	1728820	luka mi li pakala.		
+6034	4675755	nena kute mi li pilin ike.		
+6091	6397467	mi kama sin e ni la tenpo kama ni la mi kepeken ilo toki tawa sina.		
+6091	6397468	mi kama sin la tenpo suno kama la mi kepeken ilo toki tawa ona.		
+6151	7797805	tenpo suno ni la, lete lili li lon.		
+6151	7837189	tenpo suno ni la lete pi mute a li lon.		
+6184	909877	lon la sina sona e musi tawa, ni li lon ala lon ?		
+6184	4547670	sina ken tawa musi anu seme?		
+6302	4042126	mi wile ala toki e ona.		
+6302	7866330	mi wile ala toki tan ni.		
+6307	1720215	o lukin e anpa pi lipu ni.		
+6307	6558099	sina o lukin e pini tan lipu.		
+6321	6384651	mi jo ala e anu.		
+6321	7918956	mi ken ala pali ante.		
+6332	2312274	mi wile ala moku mute.		
+6332	5236158	mi wile moku mute ala.		
+6365	3388007	ken la sina jan Ton.		
+6365	4624181	sina jan Ton anu seme?		
+6365	6177177	ijo in li ijo sina ala sina?		
+6365	6301091	ni li jan ala jan Ton?		
+6365	6626790	ijo ni li jo sina anu seme?		
+6385	6690353	o mi kama jo e sina.		
+6385	6702614	mi kama tan ni la sina.		
+6686	4753119	tenpo ali la mi jo e sina lon lawa mi.		
+6686	5898804	tenpo ali la sina lon pilin mi.		
+6814	1739465	jan sewi Alako li suli kin!		
+6814	4601393	jan sewi li suli.		
+6814	6174941	mama sewi li ali.		
+6814	6631535	Sewi li suli.		@change
+6876	1839191	mi wile toki tawa ona.		
+6876	6387772	mi tu li jo e utala. mi wile toki tawa sina.		
+6876	7868497	mi en sina li wile toki.		
+6938	6401587	mi pali e ike la sina pona e ike mi.		
+6938	6404736	ike li lon la o lawa e ike tawa pona.		
+6977	4901875	ijo ni li kon.		
+6977	4901931	pona sina la o awen e kon.		
+6977	7552789	sina mute o toki ala e ona tawa jan ante.		
+6977	7808478	o toki ala tawa jan.		
+6977	7816937	o awen len e ona.		
+6979	4583359	jan Ton li kama jo.		
+6979	6055698	tenpo pini la jan Ton li kama jo e pini pona utala.		
+6984	4706914	jan Ton li toki lon ala.		
+6984	4706916	toki pi jan Ton li lon ala.		
+6984	7645517	jan Ton li kepeken ala e toki lon.		
+6985	2969874	jan Tom li pilin seme?		
+6985	4815205	jan Ton li sama seme?		
+7020	4863257	mi wile kama wan poka sina.		
+7020	4863264	mi wile e ni: sina kama meli mi.		
+7137	2972560	o pona e jan ante!		
+7137	6055718	o olin e jan ante.		
+7229	7797733	mi sona ala e ona.		
+7229	7798158	mi ken ala lukin e sona ni: jan ni li seme.		
+7229	7867133	mi sona e ijo ala lon tenpo ni.		
+7264	4785416	lipu li lon supa.		
+7264	4962270	lipu li lon supa sitelen mi.		
+7344	4939395	mije ni li kute ala.		
+7344	6595644	sina kute ala.		
+7344	7092795	sina kute ala tawa ni!		
+7381	7817672	toki ni li wile ala: ona li toki pona.		
+7381	7818297	mi wile ala toki e ni: ona li toki lon.		
+7444	4719464	sina poka ala mi tan seme?		
+7444	7523465	tan seme la sina tawa weka tan mi?		
+7545	4662306	mi olin kin e toki Nijon.		
+7545	4662310	toki Nijon li pona mute kin tawa mi.		
+7676	1120817	jan li moku.		
+7676	4945057	jan li moku e ijo.		
+7776	4716688	suno li lon.		
+7776	4874918	suno li suno.		
+7777	6715781	mi wile e kiwen sitelen.		
+7777	6715784	mi wile e ilo sitelen.		
+7840	3501597	ona li jo lili e mani. taso ona li pilin pona.		
+7840	7052134	ona li jan pi mani lili. taso ona li pilin pona mute.		
+7846	4710340	sina kama e lipu sona anu seme?		
+7846	4710341	sina kama ala kama e lipu sona?		
+7846	6626762	sina jo ala jo e lipu?		
+7888	3355171	sina olin ala olin e mi?		
+7888	3850354	mi pona ala pona tawa sina?		
+7986	4552570	mi kalama musi.		
+7986	6055730	mi kalama uta musi.		
+7988	6626749	mi moku e sike kasi Ananaso.		
+7988	6626750	mi moku e kili Ananaso.		
+8001	2732109	sina kipisi e mi mute la mi mute li pana ala pana e telo sijelo loje?		
+8001	6400541	ona mute li pakala e mi mute la mi mute li tawa telo loje ala anu seme?		
+8073	4702416	mi wile toki ala e ijo.		
+8073	4702421	mi wile toki e ala.		
+8136	4873593	mi jan Tawi.		
+8136	6120109	mi jan pi ma Tawi.		
+8205	7792675	ilo pali en ilo alasa li sitelen e nasin pi mani sama.		
+8205	7844879	sitelen "☭" li sitelen pi nasin pi mani sama.		
+8235	4758165	mi wile tawa ma ali.		
+8235	6994337	mi wile kepeken ilo tawa telo tawa ni: mi tawa sike lon sike ma.		
+8258	7819397	ona li jo e tomo ni.		
+8258	7933727	tomo ni li jo ona.		
+8298	6612492	mi jan Imae la o nimi e mi.		
+8298	7870024	o pana e nimi Isamaja tawa mi.		
+8335	2346209	jan Lusi li kama tan ma Mewika.		
+8335	4532623	jan Lusi li jan Mewika.		
+8335	6617244	jan Lusi li jan pi ma Mewika.		
+8471	3938397	kasi li pona.		
+8471	4759059	kasi kule li pona lukin.		
+8474	6602674	linja lawa sina li kule seme?		
+8474	6700658	kule seme pi linja lawa sina?		
+8511	4882709	jan seme li kalama wawa?		
+8511	6055814	seme li mu?		
+8618	4848627	pona sina la o pana e lipu sina pi tawa ma ante.		
+8618	6612425	pona sina o lukin e lipu pi nimi en nanpa tawa mi.		
+8618	6684108	ken ala ken la mi lukin e lipu sina pi nimi en nanpa?		
+8636	4140582	jan Susan li pali pona e moku.		
+8636	6669126	jan Susan li ken seli moku pona.		
+8640	3857213	mi lili mute.		
+8640	6710239	mi lili pi mute ike.		
+8801	4722648	mi jo e meli sama tu wan.		
+8801	4888597	mi jo e mije tu wan pi mama sama.		
+8801	4888599	mi jo e jan sama meli tu wan.		
+8861	6384672	mi jo ala jo e anu ante?		
+8861	6465706	mi ken ala ken anu?		
+8888	4777618	soweli Lupo li moku ala e soweli Lupo.		
+8888	6923080	waso Kolo li pakala ala e waso Kolo ante.		
+8899	7223650	tenpo pini la sina moli ala moli e jan Mawi?		
+8899	7223660	ona mute li moli ala moli e jan Mawi lon tenpo pini?		
+9103	4897013	wile li kama lon.		
+9103	7805277	sitelen insa ona li kama lon.		
+9110	3474809	mi wile pana e sona tawa jan mute.		
+9110	6852504	mi wile pana e sona.		
+9168	6601387	tan seme la sina kepeken toki lon?		
+9168	7050253	tan seme la sina toki lon ala tawa mi lon tenpo pini?		
+9182	1022193	mi wile tawa ma tomo.		
+9182	7825191	mi wile tawa lon insa pi ma tomo.		
+9201	1703364	o pana e telo nasa tawa mi.		
+9201	1719933	o pana e telo tawa mi!		
+9201	4619543	o pana e telo lon poki tawa mi. pona!		
+9201	4684072	o pana tawa mi e telo lon poki. pona!		
+9201	4706311	sina ken ala ken pana e telo tawa mi? pona!		
+9201	7791250	o pana e poki mi pi telo moku tawa mi.		
+9227	4819860	jan Ton li lon ala lon tomo?		
+9227	4819865	jan Ton li lon tomo anu seme?		
+9261	4633208	ilo ni pi sitelen toki li pi jan seme?		
+9261	4844504	jan seme li jo e ilo sitelen ni?		
+9265	6704365	tomo ni en ma ni li ijo mi.		
+9265	6704902	ma ni en tomo ni li ijo mi a!		
+9271	4868831	ma li lili.		
+9271	4868834	ma li ma tomo lili.		
+9290	4823691	sina ken ala ken lukin e ante?		
+9290	4823703	sina lukin ala lukin e ante?		
+9290	4823705	sina lukin e ante anu seme?		
+9335	4528760	tomo tawa pi jan ale li kama.		
+9335	6557193	tenpo lili la tomo tawa kulupu li kama.		
+9335	7808801	tomo tawa suli li kama.		
+9359	4833965	mi lukin e mije luka.		
+9359	4833973	mi lukin e mije tu tu wan.		
+9363	2620613	mi jo e jan sama wan.		
+9363	4834879	mi jo e meli sama wan taso.		
+9363	4923198	mi jo e mije sama wan.		
+9363	4924906	mi jo e mije sama suli. mi lili.		
+9397	6860789	jan li wile kute e mama.		
+9397	7815235	sina wile kute e mama sina.		
+9435	5965811	o pini e oko sina.		
+9435	5965815	o pini e lukin sina.		
+9435	6895326	o pini e sike lukin.		
+9441	4696333	o pilin e lipu.		
+9441	4834245	o awen e lipu poka sina.		
+9443	6864651	sina awen sona anu seme?		
+9443	7458875	sina ken ala ken lukin e meli ni lon sona sina?		
+9452	4702546	tenpo ni la ona li lon lawa mi.		
+9452	7909720	tenpo ni la mi lukin e ni lon sona mi.		
+9465	6591133	o lukin e sama ijo ante tawa mi.		
+9465	7788893	o pana e lukin ante tawa mi.		
+9465	7813806	o pana e wan sama ante tawa lukin mi.		
+9486	1723517	jan ike li anpa e ona.		
+9486	4922901	ona mute li pini ike e utala.		
+9510	1725254	jan ala li lon.		
+9510	6886713	tenpo ni la jan ala li lon ni.		
+9511	3501514	jan ala li wile e utala.		
+9511	7779789	utala wawa li pona tawa jan ala.		
+9557	6369346	sina wile mute pana e pona tawa meli ni.		
+9557	7703527	mi mute li wile pana e pona tawa ona mute ni.		
+9629	1863394	kalama musi li pona tawa jan ali ala ali?		
+9629	4544781	jan ale li olin ala olin e kalama musi?		
+9629	4544784	jan ali li olin e kalama musi anu seme?		
+9637	4908233	mi olin e lipu olin.		
+9637	4908234	lipu olin li pona mute tawa mi a!		
+9694	658766	tenpo ni la mi ken ala pali.		
+9694	4713695	mi pini ala.		
+9694	4863484	mi pini ala kin.		
+9694	4959517	mi wile ala pini.		
+9720	3357519	o lukin e sitelen!		
+9720	7982170	pona sina o lukin e sitelen ni.		
+9761	4901598	sina kama sona lon tenpo seme?		
+9761	6299826	sina pali lon tenpo seme?		
+9761	6299827	tenpo seme la sina pali?		
+9761	6682208	tenpo seme la sina kepeken noka?		
+9768	3938401	tenpo seme la sina lukin e ona?		
+9768	3938406	tenpo seme la meli li lukin e mije?		
+9768	3938407	tenpo seme la ona li kama lon e ona?		
+9886	6613998	mi kepeken e ona.		
+9886	7815071	mi kepeken ona.		
+9925	6784977	len lawa ni li mani seme?		
+9925	7115513	len lawa li mani seme?		
+9951	7806808	tenpo suno al la, seli li suli mute.		
+9951	7867224	tenpo suno li kama seli mute.		
+9968	4825765	jan mute seme?		
+9968	6602349	jan li mute seme?		
+9979	4630804	mi lukin ala e ilo mi pi awen mani.		
+9979	7828596	mi weka e poki mani mi.		
+9998	4857860	sina jo ala jo e lipu mani?		
+9998	4857861	sina jo e lipu mani anu seme?		
+10081	4811330	mi open kin pana e telo oko.		
+10081	4887109	ona li open e pana pi telo oko.		
+10081	6885350	ona li wan telo pi pilin ike.		
+10081	7792561	ona li toki wawa.		
+10084	4864128	o pini e ilo pi sitelen tawa.		
+10084	6853599	o lili e kalama pi sitelen tawa.		
+10085	6589581	tenpo pini la ilo tenpo li awen.		
+10085	7965531	ilo tenpo li pini lon tenpo pini.		
+10088	4901604	mi ken ala ken pana e monsi mi lon supa?		
+10088	6947618	mi ken ala ken kepeken supa monsi?		
+10151	1729176	o pakala ala e kasi.		
+10151	4834093	o anpa ala e kasi suli ni.		
+10176	4677199	lipu sona ni li ijo pi tenpo suli mute.		
+10176	6616029	lipu ni li tenpo suli mute.		
+10187	7793353	o sewi e luka sina pi poka pilin.		
+10187	7827519	o tawa sewi e luka open sina.		
+10201	4878574	sina tawa ala tawa poka jan Ton?		
+10201	4878575	sina tawa poka jan Ton anu seme?		
+10209	6864685	mi toki kepeken toki Inli		
+10209	6864704	mi ken toki kepeken toki Sonko.		
+10287	7872876	ona li lon e sama kulupu.		
+10287	7911632	poki musi nanpa li tawa lon anpa!		
+10304	6310441	kili li lon supa.		
+10304	6374609	kili Oanko lon supa moku.		
+10305	4938465	mi ken ala ken moku e kili Olanse ni?		
+10305	4938466	mi ken moku e kili Olanse anu seme?		
+10349	4584669	tenpo mute la soweli Kane li ike mute tawa soweli Katu.		
+10349	6975752	tan kepeken lawa la soweli Unto li ike tawa soweli Kato.		
+10548	7920900	ni li ilo open pi meli ni.		
+10548	7960102	ilo open sina li lon ni.		
+10558	4537449	ma li sike.		
+10558	5530928	ma li tawa sike.		
+10671	6610075	sina wile e seme la supa lape ni anu supa lape ni?		
+10671	6610082	supa lape seme li pona tawa sina?		
+10764	6715281	toki, jan Mimi o! sina pilin seme?		
+10764	7815104	jan Mimi o toki a! sina pilin e seme?		
+10813	4861485	ni li sitelen sin pi kepeken suno anu seme?		
+10813	6534624	sitelen ni li sin anu seme?		
+10842	4699773	tenpo seme la ni li kama pini?		
+10842	4699774	ni li pini lon tenpo seme?		
+10845	2760329	ni li tan pi pilin utala ona.		
+10845	6596913	tan ni la ona li kama pilin utala.		
+10861	4687475	mi lon poka ni.		
+10861	6101231	tomo mi li lon poka ni.		
+10861	6630100	mi tomo lon ni.		
+10942	6322339	ona mute o pana e pona uta.		
+10942	7115463	sina o pona uta lili sin.		
+10942	7115464	sina mute o pona nasa uta lili sin.		
+10952	3938374	tenpo ni la jan Muriel li luka luka luka luka.		
+10952	4513073	tenpo luka luka luka luka la jan Muwije li sike e suno.		
+10952	6469827	jan Muwie li tenpo sike pi luka luka luka luka.		
+10957	617406	a! o lukin e pipi kule!		
+10957	4580031	o lukin a! pipi Papilon!		
+10959	4615522	mi toki taso!		
+10959	6692135	mi toki kin taso.		
+10964	3647527	ni li nasa tawa jan ali.		
+10964	5906462	jan ala li sona e ona.		
+10995	3354747	ona li jo e lipu sitelen mute.		
+10995	6862366	sina jo e lipu mute.		
+11016	7281726	tomo sona pi sina mute li lon seme?		
+11016	7281728	tomo sona sina li lon seme?		
+11020	4957437	wile sina li pona mute tawa mi.		
+11020	4957442	toki mi la wile sina li pona mute.		
+11020	7079717	sitelen sona ona li pona mute.		
+11047	6956844	nasin ala la mi kama pali e ni.		
+11047	7839714	mi ken ala!		
+11047	7847277	mi ken ala pali e ona.		
+11047	7858323	ken mi li lili ike tawa pali ni.		
+11148	6980366	tenpo ni li tenpo mi.		
+11148	7271041	tenpo ni la mi kama.		
+11148	7477537	mi kama lon linja!		
+11177	4744262	ona li tawa weka lon tenpo seme?		
+11177	4744263	tenpo seme la ona li tawa weka?		
+11242	1728751	jan mute li pilin e ni: mi nasa.		
+11242	4897038	toki pi jan mute la mi nasa.		
+11296	4916531	meli ni li sona ala sona e sina?		
+11296	4916533	meli ni li sona e sina anu seme?		
+11297	665952	mi wile e ni: sina toki e lon tawa mi.		
+11297	4557967	mi wile e ni: tenpo pini la sina toki e ijo tawa mi: ni li lon.		
+11298	1843720	o pana e suwi tawa mi kin.		
+11298	6894065	sina o pana e lili taso pi suwi lete tawa mi.		
+11336	3279023	ali kon li jo e mun.		
+11336	4892104	mun lili mute li lon sewi.		
+11379	4771953	kon Witoken en kon Osiken li pali e telo.		
+11379	7141750	telo li jo e wan Witoken e wan Osiken.		
+11515	6862405	mi mani e soweli.		
+11515	7789297	mi lawa e soweli.		
+11751	1725497	jan pi mani mute li ike tawa mi.		
+11751	4676501	jan li jo mute, la ona li ike tawa mi.		
+11758	1720551	ona li ken ala unpa.		
+11758	7053922	ona li sona ala e ijo tan unpa.		
+11843	6404682	ko lete li anpa la ni li sama tawa mi.		
+11843	6550983	ko lete li tawa ala tawa anpa? la ni li sama tawa mi.		
+11847	4654199	sina telo ala telo e tomo tawa?		
+11847	4654200	sina telo e tomo tawa anu seme?		
+11942	4944559	sina pali ala pali e ijo?		
+11942	4944560	sina pali e ijo anu seme?		
+11946	1722891	oko tu mi li loje.		
+11946	6596930	sike lukin mi li pilin pakala.		
+12005	3476096	tenpo suno kama pi pali ala la sina wile pali e seme?		
+12005	6299844	sina wile pali e seme lon tenpo suno pi esun ala?		
+12011	6602597	selo noka anpa li jo mi.		
+12011	6602605	selo noka li jo mi.		
+12011	6838285	len noka ni li ijo ona.		
+12038	4548218	mi kute e kalama ala.		
+12038	4692424	mi kute ala.		
+12038	4755702	mi kute e ala.		
+12038	4978312	mi kute ala e kalama.		
+12066	1419647	tenpo pimeja pini la pini la mi lape nasa.		
+12066	4713736	tenpo pimeja pini la mi lukin e sitelen nasa lon lape mi.		
+12077	6600185	sina ike e ona tawa seme?		
+12077	6601424	tan seme la sina ike e ona?		
+12139	4976910	ona li pona mute tawa mi.		
+12139	7072146	ona li kepeken mute.		
+12158	6911302	mi mute li ken ala kepeken e toki Kanze.		
+12158	6992593	mi tu li ken ala e toki Kanze.		
+12394	1883765	nasin pona li mute.		
+12394	6488179	nasin ali li lawa lon ma tomo Lone.		
+12394	7985538	nasin ali li lawa lon pini wan.		
+12420	6617729	o pana e pona tawa jan Tone.		
+12420	6617733	o lawa mama e jan Ton.		
+12473	1728226	mi kepeken e ilo Firefox.		
+12473	4707474	mi pali kepeken ilo Pajaposi.		
+12473	6056351	mi kepeken e ilo Piwepoks pi ilo sona.		
+12536	1703366	mi lon nena.		
+12536	4617988	tenpo pini la mi lon nena.		
+12536	7283002	mi poka lili lon nena suli ni.		
+12609	4723105	o lukin e ilo sitelen ma.		
+12609	4723109	o lukin e sitelen ma.		
+12631	2306257	sina ken ala ken kama?		
+12631	4525939	sina ken kama anu seme?		
+12784	6364283	sina o pini e uta sina, mi ken ala lon nasin mi.		
+12784	6365973	o kalama ala. sina ike lon nasin mi.		
+12789	4724105	moli li pona tawa mi. pana sama li ike tawa mi.		
+12789	5601342	mi mute li utala li moli la ni li ike lili. mi mute li moli ala li anpa la ni li ike mute.		
+12876	6397107	sina lon nasin tawa la o lukin.		
+12876	6864571	sina tawa poka ante nasin, la o lukin.		
+12904	6670476	nimi ni li jo e lawa tu.		
+12904	7834609	nimi ni li toki e ijo tu.		
+12916	4584659	soweli Kane li walo.		
+12916	7487486	soweli Unto ni li walo.		
+12936	2373630	mi mute li wawa li pilin pona.		
+12936	5299579	mi mute li pilin pona.		
+12937	6101243	tomo ona li lon poka pi tomo mi.		
+12937	7834732	ona li jan poka pi mi mute.		
+12968	6886662	sina wile ala wile e kili Pomo?		
+12968	7312185	kili Pomo li pona ala pona tawa sina?		
+12973	4584686	ni li soweli Kane sina.		
+12973	6056392	ni li soweli mu "wau wau" sina.		
+12973	7272153	soweli Unto sina li lon ni.		
+12975	4711473	tomo mani li lon poka ni anu seme?		
+12975	6980234	tan lon ni la tomo mani li poka suli anu seme?		
+13026	3354296	len ni li ike tawa mi.		
+13026	4813652	len selo sewi ni li pona ala tawa mi.		
+13213	6872630	ma li tawa lon nasin sike pi poka ale suno.		
+13213	7775325	ma li sike e suno.		
+13224	5076524	jan Ton li open pana e telo oko.		
+13224	6333246	tenpo pini la jan Ton li pana e wan telo pi sike lukin.		
+13224	6333249	tenpo pini la jan Ton li kalama ike uta.		
+13226	4615283	mi ken ala tawa tan ni: sina lon nasin mi.		
+13226	6589464	sina noka lon nasin la o weka lon nasin.		
+13300	4691038	jan lili li weka e len ona li tawa lon telo.		
+13300	4799933	jan lili li tawa lon telo li kepeken len ala.		
+13354	2055938	ona li jo ala jo e mani?		
+13354	7776944	sina jo e mani mute lili anu seme?		
+13371	4906420	o wile e nasa pona tawa mi.		
+13371	4906422	o wile e ni: mi jo e nasa pona.		
+13371	6864535	o pana e pona ni tawa mi: o wan nasa e palisa tu.		
+13462	6307431	sama waso la mi lawa e mi.		
+13462	6840509	mi wile pali e ijo la mi ken kin pali e ona.		
+13463	1134793	soweli li mu.	657	
+13463	4585374	soweli Kane li kalama wawa.		
+13463	4816027	soweli Kane li mu.	657	
+13463	6058682	soweli pi mu "Wau Wau" li mu.		
+13463	6172102	soweli mute li mu.		
+13463	6174867	soweli li mu "wau".		
+13466	1722986	a! mi wile ala lukin e sina.		
+13466	5034102	mi wile e ni: mi lukin ala e sina lon tempo kama.		
+13478	6101432	tomo ona li lon ma tomo Tokijo.		
+13478	6101436	ona li jo e tomo lon ma tomo Tokijo.		
+13559	6591107	o lukin e sama ijo tawa mi.		
+13559	7813805	o toki e wan sama tawa mi.		
+13560	3349202	o toki e nasin tawa mi!		
+13560	6591144	pona sina o lukin e nasin tawa mi.		
+13576	7115457	jan Ton li lon nasin tawa tomo sona. mi lukin e ona.		
+13576	7817366	tenpo ni: mi tawa tomo sona, la mi kama lon poka pi jan Ton.		
+13686	1725241	ona li ken toki kepeken toki Kanse.		
+13686	4708784	ona li toki lon toki Kanse.		
+13686	7756056	ona li toki Kanse.		
+13695	4742898	mi jo e tenpo namako, la mi sitelen e toki pilin.		
+13695	4742899	mi sitelen e toki pilin lon tenpo namako mi.		
+13749	4647282	mi wile lukin e sitelen tawa.		
+13749	4818945	ni li pona tawa mi: mi lukin e sitelen tawa.		
+13749	6909463	mi wile kama lukin e sitelen tawa musi ni.		
+13790	4784697	sina tawa tomo esun anu seme?		
+13790	4784699	sina tawa ala tawa tomo esun?		
+13948	3235937	ona li wile ala tawa poka jan ala.		
+13948	4957526	tawa poka jan ala li monsuta e meli ni.		
+14018	6896730	pilin sina la kama sona e toki Kanse li kiwen ala kiwen?		
+14018	6896767	pilin sina la toki Kanse li kiwen ala kiwen tawa kepeken?		
+14197	6700620	lon seme la lupa tawa?		
+14197	7643839	poka suno seme li walo?		
+14229	4505814	o sona e sina!		
+14229	6620189	o pilin tawa sina.		
+14229	7933442	o pilin e sina sama.		
+14423	3005596	ona li wile ala e mani.		
+14423	4901516	meli ni li wile ala kama jo e mani.		
+14572	2291037	ona li ken ala lawa e tomo tawa.		
+14572	3080332	ona li ken ala tawa kepeken tomo tawa.		
+14572	6453609	sina mute li ken ala kepeken ilo tawa.		
+14580	3354082	mi kama sona lawa e tomo tawa.		
+14580	4504480	mi kama sona tawa ni: mi ken lawa e tomo tawa.		
+14580	4504894	mi kama sona e lawa pi tomo tawa.		
+14699	658575	soweli li moku.		
+14699	6568198	soweli Kato li moku.		
+14871	1722798	mi mute li ken lili anpa e ona.		
+14871	4922999	mi ken lili kama jo e pini pona.		
+14982	5929962	o lukin mute. o pali wan.		
+14982	6534424	tenpo sinpin la sina pali la o kepeken e sona sina.		
+15369	3080035	jan Tom li wile e ni.		
+15369	8002795	jan Ton li wile kin e sina.		
+15429	4924711	o tawa, o pana e pona tawa mije sama sina!		
+15429	6932632	o tawa o pana e pona tawa jan sama sina.		
+15489	740190	sina wile tawa jan pi pona sijelo.		
+15489	6369348	sina wile mute tawa jan pali pi sijelo pona.		
+15560	3081022	o lukin lon anpa pi supa lape.		
+15560	4554635	mi pilin e ni: sina wile lukin e anpa pi supa lape.		
+15617	4773994	jan lili li tawa ala kepeken noka.		
+15617	7533273	jan lili mute Pepo li ken ala kepeken noka lon tenpo ni.		
+15626	4633374	mi pali e pona tawa jan Tonjo.		
+15626	6173796	tenpo pini la mi pona e jan Ton.		
+15628	5124715	pali moku li pona mute tawa jan Ton.		
+15628	6669207	seli moku li pona tawa jan Tone.		
+15628	7423394	jan Ton li seli e moku la ni li pona tawa jan Ton.		
+15677	6400478	mi pini kama suli la mi kama lon jan lawa ma.		
+15677	7809228	tempo ni: mi suli, mi wile jan lawa.		
+15750	3005460	o kama jo e len! ma li lete.		
+15750	7287614	lete li lon ma la sina o kepeken len suli.		
+15965	2306622	mi jan musi li suli.		
+15965	4863547	mi jan musi pi nimi suli.		
+16012	4567779	sina wile e ona.		
+16012	7952155	ona li wile e ni.		
+16081	5951615	mi sona e ni taso: mi sona e ala.		
+16081	6688569	mi sona e wan taso la mi sona ala.		
+16468	7312280	lawa pi kasi kule li pona.		
+16468	7872874	kasi kule li kasi kule.		
+16826	2195613	ante li kama.		
+16826	4091133	ali li kama ante.		
+16826	7961054	ale li kama ante lon tenpo pini.		
+16947	6391263	o sina wile moku mute e kili.		
+16947	6617968	sina o moku e sike kasi mute.		
+16947	6617969	sina o moku e kili mute.		
+16988	1726197	sina pali ala anu seme?		
+16988	7817460	sina wile pali e ijo anu seme?		
+16996	4589904	sina pana ala pana e sona?		
+16996	4589906	sina pana e sona anu seme?		
+17002	4721509	mi toki e ni: sina musi.		
+17002	7487508	sina waso nasa!		
+17053	5929994	ona li lon ma kasi.		
+17053	5932619	ona li lon ma pi kasi suli.		
+17056	5898700	tenpo pini la mi lukin ala e lipu ni.		
+17056	5936182	tenpo pini ala la mi lukin e lipu ni.		
+17263	1704169	mije suli li moli.		
+17263	6054274	pini.		
+17311	1720143	mi ken ala moku e telo mama.		
+17311	4756142	mi ken ala moku e telo walo pi soweli Kawa.		
+17311	7800066	telo walo soweli li ike tawa mi.		
+17343	1720450	ni li tomo pi jan pona mi.		
+17343	4628787	jan pona mi li lon tomo ni.		
+17487	6566493	mi lawa e sina e ni: nasin pali la o lukin wawa.		
+17487	7848400	o lukin, mi pana e nasin pali tawa lukin sina.		
+17527	1529609	sina toki e toki seme lon ma sina?		
+17527	4857455	ma sina la jan li toki kepeken toki seme?		
+17541	6390469	suno insa li wile. taso sijelo li wawa ala.		
+17541	6595602	sona mi li wile. sijelo mi taso li wawa ala.		
+17986	4787241	tenpo suno ali la mi kama jo e ijo sin.		
+17986	7806001	tenpo suno ali la, mi kama sona e ijo sin.		
+17989	4954478	ala. sina pona.		
+17989	6172078	ala. pona sina tan ni.		
+18009	4731994	sina pakala e sama anu seme?		
+18009	4731995	sina pakala ala pakala e sama?		
+18025	7900013	ni li lon anu seme: sina sona ala tawa lon telo?		
+18025	7960992	sina ken ala kin tawa lon telo anu seme?		
+18028	618506	mama o, toki.		
+18028	6054343	mama mije, o toki!		
+18033	4624060	sina tan ma Nijon anu seme?		
+18033	4624073	sina tan ala tan ma Nijon?		
+18033	7432625	ona li jan Nijon anu seme?		
+18042	4567657	sina toki e lon ala tawa mi mute.		
+18042	4567678	sina toki ala e lon tawa mi mute.		
+18043	6021909	pipi jelo li pali e ko suwi.		
+18043	6058523	pipi pi mu "summm..." li pali e ko suwi.		
+18095	4939373	mije ni li olin ala e mi mute.		
+18095	7823800	mi mute li pona ala tawa ona.		
+18159	4627146	mi lukin e ni: jan Ton li walo.		
+18159	4773928	sinpin pi jan Ton li walo.		
+18179	4969413	sina sona ala sona kepeken ilo sona?		
+18179	6600048	sina ken ala ken kepeken e ilo sona?		
+18179	7832618	sina sona kepeken ilo sona anu seme?		
+18410	4943002	jan ali li moli.		
+18410	5087436	tenpo kama la jan ale li moli.		
+18410	5404743	jan li moli.		
+18410	6056154	jan ali li kama moli.		
+18452	4832239	mi wile sona e ni: ona li olin e mi anu seme?		
+18452	4832243	mi wile sona e ni: mi pona tawa ona anu seme?		
+18452	6551136	mi toki tawa mi: ona li olin ala olin e mi?		
+18464	4601498	tenpo ike li kama la ni li mute li wile kama kulupu.		
+18464	4602150	tenpo ala la pakala li kama taso.		
+18670	4910096	jan Ton li wile e ni: jan li toki e ni: ona li pilin utala.		
+18670	5582326	jan Ton li pali e sama pi jan ike. ona li pona kin.		
+19665	1041678	ma Nijon li lon poka ma Anku.		
+19665	7783441	ma Nijon en ma Anku li ma poka.		
+19774	6854412	tomo pali mi li kepeken lipu sona.		
+19774	7984447	esun pi mi mute li kepeken e ilo sona.		
+19892	4601720	sina sama jan pi pilin pona.		
+19892	6844270	sina pilin pona tawa lukin.		
+19892	6887672	tawa lukin la ona li pilin pona.		
+19900	6101322	tenpo pini la jan Ton li jo e tomo lon ni.		
+19900	6101327	tenpo pini la tomo ni li ijo pi jan Ton.		
+19913	4535252	mi ken ala ken kama sin?		
+19913	4535257	mi ken kama sin anu seme?		
+19985	4584006	sina wile ala wile kama jo e mani mute?		
+19985	4653654	sina wile ala wile e ni: sina kama jan pi mani mute?		
+19999	6484037	lon li pona tawa jan Sami.		
+19999	6484671	jan Sami li olin e lon ni.		
+20118	1725009	o tawa tomo sona!		
+20118	6847851	sina mute o tawa lon e tomo sona!		
+20182	6052878	jan ala li wile e ni.		
+20182	7845956	ona li pona tawa jan ala.		
+20290	4567787	ona li pona mute tawa sina.		
+20290	4567791	ona li pona tawa sina.		
+20290	7753484	tenpo kama la meli ni li pona tawa sina.		
+20725	4515592	mi pilin pona tan ni.		
+20725	4744973	tan ni la mi pilin pona.		
+20873	6599265	sina ken ala ken toki?		
+20873	7668984	sina weka ala weka e toki sina?		
+21317	4662345	mi toki e ni tawa ona: mi pali kin e ona.		
+21317	6883755	mi toki suli e ona tawa mije ni.		
+21414	4833140	mi moku e telo Kape.		
+21414	6173784	mi moku e telo pimeja seli pi kasi Kapo.		
+22117	4700582	ona li mije tan ma Sonko.		
+22117	4700586	ona li meli tan ma Sonko.		
+22883	6839448	jan li jo e ijo li kepeken ala e ni la jo ni li ike.		
+22883	6839454	jan li kama jo e mani tan jo la ona li kama jo ike e ni.		
+23260	4742891	sina wile ala wile sona?		
+23260	4742892	sina wile sona anu seme?		
+23273	5741490	jan li olin ike sewi e ma sama li wile e jan lawa wawa li pakala e jan pi wawa ala li moli la ni li pona. jan ni li moli ala la ni li ike.		
+23273	7840371	jan pi nasin wan tan pakala wawa li pona pi nasin ni taso: ona li moli.		
+23612	719102	pilin mute jelo kule ala lape pilin ike wawa.		
+23612	4524159	wawa la pilin pi kule laso jelo li lape. ona li jo e kule ala.		
+23974	7300002	mi mute li pini lukin e jan poka pi mi mute lon nasin.		
+23974	7457529	mi mute li tawa lon nasin. lon ni la mi mute li lukin e jan poka pi mi mute.		
+24249	4693368	mi toki e ni: mi ken.		
+24249	4851301	pilin mi la mi mute li ken pali e ona.		
+24249	4897064	toki mi la mi ken.		
+24412	3005622	mi olin e soweli.		
+24412	4584599	soweli Kane li pona tawa mi.		
+24679	618249	jan Tom o, toki.		
+24679	1734366	jan Ton o! toki!		
+24966	3080323	sina pakala e ale.		
+24966	4551586	sina pakala e ali.		
+25153	4442797	ona li pilin e ni: ali li ken ala kama pona.		
+25153	4921909	meli ni li pini e wile ale pi kama pona.		
+25357	662302	meli ni li pona tawa sina tan seme?		
+25357	1485028	o ken ala ken toki tawa mi e ni: sina olin e ona tan seme?		
+25357	4945390	pona sina la sina olin e meli ni tan seme?		
+25438	1725665	mi lon ni li awen e ni: ona li kama.		
+25438	4687579	mi wile lukin e ona. mi awen lon ni. ona li kama.		
+25662	4567170	ona li lili.		
+25662	4567764	ona mute li lili.		
+26079	6899864	mi pini lukin e selo noka tu tawa ni: mi ken kepeken.		
+26079	6899865	mi pini lukin e selo noka tu ni: ona li pona tawa mi.		
+26677	1893227	ona li jan Inli.		
+26677	7826634	ona li jan pi ma Inli.		
+26772	2797082	sina ken sitelen kepeken toki ali. toki ali li pona sama lon lipu Tatowepa.		
+26772	5236500	sina ken sitelen kepeken toki pi wile sina. lipu Tatojepa la toki ali li sama.		
+27760	5914931	ona li pali ike tan ni: mani li weka tan ona.		
+27760	6540257	tenpo pini la mije ni li jo ala e mani mute la ona li kama pakala.		
+27816	4580584	tenpo ni la pipi Papilon pi kulupu ni li lon ala.		
+27816	4581700	tenpo ni la kulupu ni pi pipi Papilon li lon ala kin.		
+27822	7115365	mi sina la mi kama pali ala e ni.		
+27822	7256234	mi sina la mi wile ala pali e ni.		
+27953	6932665	ona li kalama utala kepeken wawa ale.		
+27953	7066278	ona li kalama uta wawa li ken.		
+27978	6457188	tenpo ni la mi pali ala e ni la tenpo ala la mi kama pali e ni.		
+27978	6941554	ona li tenpo ni anu tenpo ala.		
+28130	5236154	mi tawa pi pona mute ala lon telo.		
+28130	6920019	mi ken lili taso tawa lon telo.		
+28133	6715312	mi pilin ike tan ni: mi awen e sina.		
+28133	6877171	mi pilin ike tan ni: tan mi la sina awen lon weka mi pi tenpo suli.		
+28133	7868069	o weka e ike mi tan ni: sina awen lon tenpo suli.		
+28236	4887099	lipu lili li open.		
+28236	6589517	lupa lukin li open.		
+28411	5929977	lon taso li pona.		
+28411	7758274	lon li pona ale la ijo ante li pona lili taso.		
+28522	1731607	sina kama e ni: mi wile ala moku.		
+28522	7815301	mi wile ala e moku tan sina.		
+28640	641739	ona li lukin e mi.		
+28640	4595398	ona li lukin e oko mi.		
+28702	6700650	kulupu seme li pona mute tawa sina?		
+28702	7868437	kulupu seme li jo e sina?		
+28709	4905705	toki li sin ala.		
+28709	4905706	toki li namako ala.		
+28969	4945420	kulupu sina li pilin seme?		
+28969	6700865	kulupu mama sina li pilin pona ala pona?		
+29071	7047477	mi ken ala ken kepeken supa monsi lon sina?		
+29071	7855742	mi ken lon supa lon poka sina anu seme?		
+29164	4834349	nasin lili sewi li lon seme?		
+29164	5933105	nasin pi sewi telo li lon seme?		
+29310	7887868	mi lon poka pi nasin Temokati.		
+29310	7887869	nasin Temokati li pona tawa mi.		
+29335	6101576	tenpo ni la tomo sina li lon seme?		
+29335	6101577	tenpo ni la sina jo e tomo lon seme?		
+29335	6700490	lon seme la sina mute li kepeken monsi ona?		
+29389	4705230	ni li nasin.		
+29389	6983832	ni li lon e lawa mute.		
+29417	3295465	sina pilin ala pilin kin tu pi sina tu?		
+29417	4799359	sina wile ala wile kin e ni: sina tu e sina tu?		
+29524	6446811	esun li esun.		
+29524	7804838	toki suli li toki suli.		
+29526	6455177	jan li pilin la mama sewi li lawa.		
+29526	7812676	jan li wile; jan sewi li pali.		
+29833	4931958	jan Toma li jo e meli sama. taso mama ona wan taso li mama e jan ni.		
+29833	4932828	jan Ton li jo e meli sama. taso mama wan pi jan ni li mama ala pi jan Ton.		
+29856	4402454	mi meli Kanse.		
+29856	4537780	mi mije Kanse.		
+29932	664114	sina toki ala toki tawa jan pona lon ma Kanata?		
+29932	4557932	tenpo pini la sina toki tawa jan pona lon ma Kanata anu seme?		
+29932	4653755	kepeken ilo toki la sina toki ala toki tawa jan pona sina tan ma Kanata?		
+30042	4836021	nena sinpin ona li pana e telo loje.		
+30042	6886882	telo sijelo loje li kama tan nena sina.		
+30042	7982382	nena kon sina li pana e telo sijelo loje.		
+30211	4689783	jan Ton li suli ala suli?		
+30211	4689784	jan Ton li suli anu seme?		
+30226	4561284	mi olin e toki mi.		
+30226	4561286	toki mi li pona mute tawa mi.		
+30260	2365310	nimi ona li jan Ton.		
+30260	4819855	nimi ona li Ton.		
+30277	4569483	ni li kasi kule pi pona lukin.		
+30277	4570188	kasi kule ni li pona lukin.		
+30289	5537856	jan Ton li awen kin.		
+30289	5538645	jan Ton li pini ala awen.		
+30291	1720212	sina wile lape la o moku ala e telo nasa.		
+30291	6540194	tenpo sinpin la sina tawa lon supa lape la o moku ala e telo nasa jelo.		
+30351	3080362	ona li tawa kepeken sike tu.		
+30351	6055688	tenpo ni la mije ni li tawa kepeken ilo tawa pi sike tu.		
+30381	2797026	pilin lape mi li ike mute.		
+30381	4823274	mi lukin e sitelen ike mute lon lape mi.		
+30381	6056375	tenpo pimeja pini la sitelen lape mi li ike tawa mi.		
+30764	3354399	mi mute li anpa e ona.		
+30764	4922907	mi mute li kama jo e pini pona.		
+30877	6669093	mi seli moku kin.		
+30877	7369236	tenpo ni la mi seli e moku.		
+30926	2070587	sina jo ala jo e jan lili?		
+30926	2405973	sina jo jan lili anu seme?		@change
+30926	3235949	sina mama ala mama e jan?		
+30926	4897020	sina mama ala mama?		
+30998	655617	mi wile kepeken e mani lipu.		
+30998	4707446	mi wile pana e mani kepeken mani lipu.		
+31109	4723114	o lukin e kon sewi.		
+31109	4723130	o lukin e sewi kon.		
+31116	7673062	supa monsi ni li pini ala pini?		
+31116	7673064	supa monsi ni li open ala open?		
+31166	4575774	soweli Simijo li kama sona e pali mute.		
+31166	4899833	soweli Simijo suli li jo e lawa wawa.		
+31166	6058474	soweli pi mu "uuu-aaa-a-a-a" li jo e lawa wawa.		
+31184	2067810	pona! sina seme?		
+31184	4896209	pona! sina jan seme?		
+31267	4950182	mi pali e ala lon tenpo pini ni.		
+31267	4950183	tenpo pini ni la mi pali e ala.		
+31267	4950185	mi pali ala e ijo lon tenpo pini ni.		
+31310	658869	tenpo lili la telo li anpa. o lukin e sewi pimeja.		
+31310	2291041	sewi li kama pimeja. tenpo kama lili la telo li tawa tan sewi.		
+31310	4923091	tenpo lili li pini la telo li kama. o lukin e kon telo pimeja ni.		
+31500	4804411	ma tomo Kopenwaken li ma tomo lawa pi ma Tansi.		
+31500	4804418	ijo Kopenwaken li ma tomo lawa Tansi.		
+31503	2316422	sina jan. mi jan ante!		
+31503	4487349	mi sama ala sina.		
+31503	4533637	mi en sina li ante.		
+31503	4535618	mi en sina li sama ala.		
+31745	4884448	seme li lon insa poki?		
+31745	7874997	seme li lon poki ni?		
+31957	4695414	tenpo ala la mi pilin ala.		
+31957	4696689	tenpo ala la mi mute li pilin ala.		
+31994	4633265	mi wile lukin e ilo mi pi sitelen toki.		
+31994	6768114	mi lukin kama jo e ilo sitelen palisa mi.		
+32067	4927015	mi jo e mije sama. mi tu li kama tawa suno lon tenpo suno sama.		
+32067	4927022	mi jo e mije sama. mi tu li lon insa pi mama meli pi mi tu.		
+32067	4928471	mi jo e meli sama. mama pi mi tu li mama e mi tu lon tenpo sama.		
+32067	7869467	mi jo e jan lili tu pi lukin sama.		
+32261	4695375	o pilin e moli.		
+32261	4720321	o awen lon lawa sina e ni: sina wile moli.		
+32266	6384662	sina jo ala e anu.		
+32266	6465710	ona li ken ala anu.		
+32293	4700754	jan Ton li mije sama mi, li lili. jan sama ante mi li suli.		
+32293	4924637	jan Ton li mije sama mi.		
+32316	4692441	mi ken ala e ni: ale sina li pini.		
+32316	4692442	mi ken ala e ni: sina moli.		
+32316	6044421	mi awen e lon sina.		
+32714	4884605	ni li kama lon tenpo Waton ale.		
+32714	4884606	tenpo Waton ale la ni li kama.		
+32948	4547848	jan ali li sama.		
+32948	4924027	jan ali li jan sama.		
+32969	4691296	toki ona li ike ala ike?		
+32969	4691298	toki ona li ike anu seme?		
+32982	6055727	o weka e jan Ton tan lawa sina.		
+32982	6617809	tan jan Ton la o lawa mama ala.		
+33008	4897450	telo sijelo li loje pimeja.		
+33008	6886881	telo sijelo loje li loje.		
+33320	7487766	telo nasa Wino li ike tawa jan Ton.		
+33320	7487768	jan Ton li wile ala moku e telo nasa Wino.		
+33469	7280354	sina lukin ala lukin e ni: ona li tawa lon ma?		
+33469	7282640	sina mute li weka ala weka e ona tan tomo?		
+33545	6612783	o nimi e nimi sina tawa mi.		
+33545	6613629	toki tawa mi la o nimi sina.		
+33545	7868484	o toki e nimi pi sina mute tawa mi.		
+33671	7666686	mi ken ala ken toki tawa jan Susi?		
+33671	7951858	mi ken toki tawa jan Susi la ni li pona tawa mi.		
+33716	6864569	o pana e ko suwi tawa poka ante.		
+33716	7372868	pona sina o pana e suwi tawa mi.		
+33821	1725425	sina pilin e ni: mi nasa. taso mi sona.		
+33821	7916256	sina pilin e ni: mi jan nasa. taso mi jan nasa ala pi pilin sina.		
+33840	6101249	tomo ona li lon ala ma tomo suli.		
+33840	6101501	tomo ona li lon ma tomo lili.		
+34122	3005561	lipu mute li pona tawa mi.		
+34122	3005571	lipu mute ni li pona mute tawa mi.		
+34243	4619608	kulupu pi telo sijelo loje sina li seme?		
+34243	6700654	sina jo e kulupu seme pi telo sijelo loje?		
+34287	6946977	ona li ken ala kama lukin e ante lon pona, lon ike.		
+34287	7066221	ona li ken tu ala e pona tan ike.		
+34384	2337380	ala li lon poki.		
+34384	6980377	poki li jo e ala.		
+34525	2074255	jan li pilin e ijo la ona li ken toki e ni ali kepeken toki pi ma ante.		
+34525	2074420	jan li ken toki e ali kepeken toki pi ma ante.		
+34614	1725832	mi tu o kalama musi.		
+34614	4901227	sina o kalama musi poka mi.		
+34617	7303365	o kalama musi poka mi.		
+34617	7316145	o kalama musi uta poka mi.		
+34617	7893460	o kalama musi lon poka mi.		
+34824	3081235	jan ni li jo e lape sitelen pona li toki e ni: lape sitelen li pona lukin! jan ni li jo e tenpo kama.		
+34824	4823353	sina sona e ni: sitelen pi pona lukin lon lawa sina li lon, la tenpo kama li sina.		
+35185	6103321	tenpo suno pini la telo li kama tan sewi.		
+35185	6326527	tenpo suno pini la telo sewi mute li anpa.		
+35238	7809965	olin li suli mute. ijo ante li suli lili.		
+35238	7813179	olin li suli pi mute ale.		
+35381	4737827	sina uta ala uta e meli ante?		
+35381	4737828	sina uta e meli ante anu seme?		
+35456	2067808	mi ken musi wawa e utala lon supa pi kule tu.		
+35456	4823120	mi ken musi wawa e ilo musi Sakomate.		
+35912	6882111	sina mute li tawa weka la mi pilin wan taso tan ona.		
+35912	7725124	sina tawa weka, la mi ale li pilin e weka sina.		
+36036	6628830	sitelen ni li lawa e seme?		
+36036	7027327	sitelen ni li lukin e seme?		
+36105	4804443	sina tawa tomo sona nasin seme?		
+36105	4805141	sina kama tomo sona kepeken seme?		
+36135	1720226	wile li pona. taso pali li ike.		
+36135	5929976	wile pona mute li lon nasin pi ma anpa ike.		
+36686	4675514	len Suweta ona li loje laso.		
+36686	4675519	len Suweta ona li laso loje.		
+36752	4915340	telo walo pi soweli Ku li jo e pilin uta sama pilin uta pi kili Limon.		
+36752	6707384	telo mama li jaki.		
+36752	7816452	telo walo li moku ike.		
+36776	4884354	mi toki ala lon toki Potuke.		
+36776	4884357	mi toki ala kepeken toki Potuke.		
+36855	4932846	meli sama mi li olin e tawa musi.		
+36855	4932848	tawa musi li pona tawa meli sama mi.		
+36879	4802104	linja tomo tawa ni li tawa ma seme?		
+36879	6700629	lon ni seme la tomo tawa linja li tawa?		
+36938	3635062	soweli Elepanto li suli mute.		
+36938	4573581	soweli Elepanto li soweli suli mute.		
+36996	2318658	o awen e ona lon ni.		
+36996	6551921	ona li kama sin la o awen lon ni.		
+37069	4885642	tenpo pi kasi kule li pana e kasi kule tawa ni: tenpo Waton li pana e kili.		
+37069	7817416	kasi kule Lose ali li jo e palisa ike lili.		
+37101	4595254	o toki e ijo.		
+37101	6541680	sina toki ala tan seme?		
+37164	2588354	o pilin e uta mi kepeken uta sina.		
+37164	6767008	o uta e mi.		
+37228	6100982	jan Majuko li kama tan tomo.		
+37228	6100983	jan Majuko li tawa tan tomo.		
+37393	1204657	jan ale o kute.		
+37393	4828306	jan ale o toki! pona sina la o kute.		
+37711	2176394	jan seme li meli sina?		
+37711	6744534	jan pona sina li lon seme?		
+38158	4517908	mi ken kepeken e seme?		
+38158	4707480	mi ken pali kepeken seme?		
+38163	4648391	sona sin li pona ala pona?		
+38163	4648392	sona sin li pona anu seme?		
+38349	4653149	ijo uta walo ona li jelo.		
+38349	6120106	kiwen pi uta ona li jelo.		
+38499	4791157	nimi ona li Sowana.		
+38499	4791159	ona li jan Sowana.		
+38592	1719843	utala li ike tawa jan ali.		
+38592	4765860	utala li pakala e jan ale.		
+38659	4862420	pilin mi la sijelo ona li ike.		
+38659	4991332	mi wile e ni: ona li jo ala e ike sijelo.		
+38659	7879808	pilin mi la ona li ike sijelo.		
+39083	3938668	sina mute li pilin ala pilin e ijo?		
+39083	4695326	sina pilin ala anu seme?		
+39095	4584670	soweli Kane sina li seme?		
+39095	6700648	soweli seme pi mu "wau" la jo sina?		
+39399	4937042	sina jo ala jo e tenpo lon sinpin pi tenpo pimeja ni?		
+39399	4942210	sina pali ala pali e ijo lon sinpin pi tenpo pimeja?		
+39399	6947711	tenpo suno ni la sina wile ala wile pali e ijo?		
+39406	7920851	sina jan moku pi soweli ala anu seme?		
+39406	7920853	sina moku ala moku e soweli ala?		
+39414	3780500	o tu e ni.		
+39414	7825699	o wan tu e ona.		
+39419	4876798	sina wile ala wile kin sona?		
+39419	4876799	sina wile kin sona anu seme?		
+39446	5433048	ona li open kalama musi.		
+39446	6055631	tenpo pini la meli ni li open kalama uta musi.		
+39449	4882752	o pini e tawa pi jan Ton.		
+39449	6055804	o jo luka e jan Ton.		
+39485	4283774	pali li ken e ale.		
+39485	4807702	pali jan li ken e ni: jan li ken pali e wile ona.		
+39612	6485410	mi ken ala ken open e ilo poki kalama?		
+39612	6485417	mi open e ilo poki kalama la ni li ike ala ike tawa sina?		
+39656	6947952	tenpo ilo seme la sina pini e tomo esun?		
+39656	7080301	tawa tenpo seme la tomo sina li open?		
+39656	7797743	ona li pini lon tenpo seme?		
+39750	6366002	tenpo ni la o sina pilin pona mute anu seme?		
+39750	6367877	tenpo ni la sina pilin pona anu seme?		
+39957	1719982	ona li ken ala kepeken e toki mi.		
+39957	4709039	ona li toki ala lon toki mi.		
+40140	6600180	sina wile e ni tawa seme?		
+40140	6601220	sina wile e ona tawa seme?		
+40212	5881921	mi mije e sina.		
+40212	6477191	mi kama pali e mije tan sina.		
+40407	1730636	ona li pilin ike li moli.		
+40407	4713712	ona li pilin ike lon tenpo pi moli ona.		
+40407	4713714	tenpo pi moli ona, la ona li pilin pona ala.		
+40546	1725748	mi wile e ni: sina kalama musi.		
+40546	4653739	mi wile e ni: ona li toki wawa e kalama musi.		
+40546	6552028	mi wile la sina kalama musi uta.		
+40901	1472602	ona li jo e tomo tawa.		
+40901	4586279	ona li jo e ilo tawa pi sike tu.		
+40950	6471942	o tenpo wan la e pali la tenpo tu la e musi.		
+40950	7066000	tenpo sinpin la o pali la tenpo monsi la musi.		
+41024	1720839	o pana e len lape tawa mi.		
+41024	8024789	sina ken ala ken tawa e len selo pi supa lape tawa mi?		
+41058	4791105	mi sona ala e ni: ilo tenpo mi li lon seme?		
+41058	4791110	mi kama lukin ala e ilo tenpo mi.		
+41464	7773093	sina tawa ala tawa jan pona sijelo?		
+41464	7819287	sina tawa jan sona pi pona sijelo anu seme?		
+41542	4900559	jan Mewi li jo e lawa wawa, li pona.		
+41542	7781364	jan Mewi li sona li pona.		
+41825	6101612	ona li jo e tomo suli.		
+41825	7552781	ona li tomo lon tomo suli.		
+41931	2344322	sina lukin ala lukin e ni: pipi li pali e len alasa?		
+41931	4581189	pipi Alankin li pali e len alasa. sina lukin e ni anu seme?		
+42184	4920755	mi ali li sama tawa nasin lawa.		
+42184	5047105	jan ali li sama tawa lawa ma.		
+42197	2310176	ona li lon e tomo esun sin.		
+42197	6862246	ona li open e esun sin.		
+42505	4814695	jan Ton li jo e pali ala lon tenpo pini.		
+42505	4814701	jan Ton li jo ala e pali.		
+42646	655613	mi ken ala moku e suwi mute.		
+42646	6044362	mi jan ken ala pi suwi mute.		
+42861	6681277	mi pona e ilo telo pi len pona.		
+42861	6681283	mi pona sin e ilo poki telo pi len pona.		
+43007	4599697	selo pi jan Ton li pana e telo.		
+43007	6172143	tenpo pini la jan Ton li pana e telo sijelo ona.		
+43039	4928495	mi pali ike tawa meli sama mi.		
+43039	6982734	tawa meli sama mi la mi pana e nasa pilin tawa meli sama mi.		
+43062	4698863	mi ante e len mi.		
+43062	7790039	tenpo kama la, mi ante.		
+43291	4884590	telo li kama lon open pi tenpo Waton.		
+43291	4884591	open pi tenpo Waton la telo li kama.		
+43401	4375419	sina ken pali e moku pona anu seme?		
+43401	6669122	sina ken ala ken seli moku pona?		
+43423	2298912	o pana e waso lon telo seli tawa mi.		
+43423	4557579	mi wile e telo seli pi moku waso.		
+43565	5098291	kiwen lete li anpa.		
+43565	6171400	kiwen lete sewi li anpa.		
+43936	6992769	toki Inli li kepeken pona tawa esun.		
+43936	7815064	toki Inli li pona lon esun.		
+43997	1723095	mi wile kepeken e toki Inli anu seme?		
+43997	4709046	mi wile ala wile toki lon toki Inli?		
+44063	4884412	telo li kama. taso mi tawa ma.		
+44063	7796211	telo sewi li anpa la taso mi tawa lon kon sin.		
+44634	4375415	mi lon tomo mi li toki tawa jan sewi.		
+44634	4530617	mi toki tawa sewi lon tomo mi.		
+44868	6600211	sina wile e mani ni tawa seme?		
+44868	6600236	sina wile kepeken e mani tawa seme?		
+44974	4910673	sina sona ala sona e nimi ona?		
+44974	4910678	sina sona e nimi ona anu seme?		
+45100	7115373	sina pini pali kin e pali anu seme?		
+45100	7815121	sina pini ala pini e pali sina?		
+45107	4816818	mi toki la o toki ala.		
+45107	6404684	mi toki la sina ken ala toki.		
+45107	6532892	mi toki la sina o pakala ala e toki mi.		
+45177	6489293	sina mute o tan seme la ona li kepeken ilo toki ala?		
+45177	6489300	tan seme la sina kepeken ilo toki ala?		
+45451	4800932	jan li ken moku e kasi ni.		
+45451	6855464	kasi ni li pona moku.		
+45454	667324	kala ni li moku ike.		
+45454	7837245	sina ken ala moku e kala ni.		
+45724	4549556	ona li musi ala musi tawa sina?		
+45724	4549557	ona li musi tawa sina anu seme?		
+45724	7885983	sina pilin ala pilin ni: ni li musi?		
+46389	2615913	mi wile e suwi lete tu.		
+46389	4828305	pona sina la o pana e suwi lete tu tawa mi.		
+46408	6600161	ona li tawa seme?		
+46408	6601218	ni mute li pona tawa seme?		
+46413	7312231	sina kin li tawa anu seme?		
+46413	7959347	sina mute kin li tawa lon ni anu seme?		
+46696	4790132	sina alasa kin ala alasa e akesi Sikopijo?		
+46696	4790134	sina alasa kin e akesi Sikopijo anu seme?		
+46741	4487367	o awen e tawa sina.		
+46741	7758424	o awen tawa tenpo sina.		
+47121	4492825	mi lukin e ni: soweli li wile moku.		
+47121	4584678	mi pilin e ni: soweli Kane li wile moku.		
+47121	7785363	ken la soweli Unto ni li wile moku.		
+47337	4759554	mi pali e ona tan ni: mi wile.		
+47337	6538612	mi pali tan ni: mi wile e ni.		
+47343	1790964	jan lawa li moli. ni li kama e utala.		
+47343	4766154	moli pi jan lawa li kama e utala.		
+47431	7805908	jan pi sike mute li lape lon noka kasi.		
+47431	7819292	jan pi sike suno mute li lape lon pimeja pi kasi suli.		
+47581	3005080	tenpo suno ale la mi sitelen e lipu.		
+47581	4699755	mi sitelen e lipu toki lon tenpo suno ale lili.		
+47635	2329499	mi o pini e suno anu seme?		
+47635	4925428	mi ken ala ken open e suno?		
+47684	4926951	mi sama mije sama mi.		
+47684	4926954	mije sama mi li sama mi.		
+47945	6552023	mi pilin la ni li lon.		
+47945	6862157	mi pilin pi pilin akesi e ni: ni li lon.		
+48119	6404656	sina sona ike la mi sona ike.		
+48119	7810482	sina toki pakala, la sama la mi a li toki pakala.		
+48619	1722756	mi kute ala e sina. o toki wawa!		
+48619	7833657	sina ken ala ken toki kepeken wawa mute? mi ken ala sona e sina.		
+48784	6929836	olin anu utala la jan li ken pali ale.		
+48784	7815190	wawa li lawa.		
+48796	6715634	o toki tawa ona kepeken ilo toki.		
+48796	7920784	pona o toki ilo e ona mije.		
+48883	7911778	open pi kon jaki ike li kama lon tan lawa kala.		
+48883	7911783	kala li open e kon jaki pi ona sama tan lawa ona.		
+48883	7911787	jan lawa li ike la jan ali li kama ike kin.		
+49148	1722995	meli lili en meli mama ona li sama lukin.		
+49148	4611477	meli li sama kin e mama meli ona.		
+49158	6956195	jan li kama jo e tomo tan esun.		
+49158	7230440	tomo li weka tawa esun.		
+49158	7815063	jan li tan esun e tomo.		
+49351	2239379	ona li pali e moku. ni li pona tawa ona.		
+49351	6056295	meli ni li olin pali e moku seli.		
+49458	2405786	oko sina li lukin pona.		
+49458	6947761	o sike lukin sina li pona lukin.		
+49648	4813484	jan Mewi li meli pi mama mije pi jan Ton. taso mama meli pi jan Ton li jan ante.		
+49648	4818908	meli pi jan Ton li jan lili pi jan Mewi.		
+50237	6634028	o linja e linja pi selo noka sina.		
+50237	6634029	o linja e selo noka sina.		
+50237	6956151	o pona e linja pi len noka sina.		
+50357	6630107	sina taso li tomo anu seme?		
+50357	7884539	sina pi wan taso li awen lon tomo anu seme?		
+50659	4794807	sina lape ala lape pona?		
+50659	4794808	sina lape pona anu seme?		
+50737	4809789	ona li kepeken mani ale ona lon esun ni.		
+50737	4809854	ona li pana e mani sina ali tawa pali ni.		
+50755	4906810	o lape, o awen e nasa pona.		
+50755	5929959	pona ali li kama tawa jan awen.		
+50950	6380193	mije ni li ken toki sewi.		
+50950	6467034	ona li ken sona e ni: toki sewi.		
+51462	6101232	tomo ona li lon poka.		
+51462	6911239	ona mute ni li meli poka.		
+51462	7776942	ona mute li jan poka.		
+51757	4928453	o lukin e pali pi meli sama sina, o pali e sama.		
+51757	7813807	o sama jan sama sina.		
+52038	2355684	sina wawa. mi wawa sama.		
+52038	6682213	mi wawa sama e sina.		
+52113	3080339	tenpo suno tu la telo walo li pona.		
+52113	4756173	tenpo suno tu la telo walo pi soweli Kawa li awen pona.		
+52113	6945668	telo mama li awen pona lon tenpo suno tu.		
+52274	4615021	seli e moku li ike tawa mi.		
+52274	6299790	mi wile ala seli e moku.		
+52274	6669157	mi wile seli moku ala.		
+52302	3355181	mije mama mi li jan mani.		
+52302	7797703	mama mije mi li jan esun.		
+52621	4565665	mi jo ala e pan sin.		
+52621	6391264	ona mute li jo ala e pan.		
+52682	6453664	jan ni li pana e mani tawa kulupu musi la ona li lawa e kalama musi.		
+52682	7874974	mi moku e pan sina la mi kalama musi uta e kalama musi sina.		
+52801	4829076	pilin mi la toki Epelanto li toki pona ala.		
+52801	5647908	mi pilin e ni: toki epelanto li ike.		
+52889	6328616	meli ni li pana ala e lukin tawa mi.		
+52889	6630072	mi sama tawa sina.		
+52964	4882630	mi tawa tomo sona lon tenpo suno ali.		
+52964	4882633	tenpo suno ali la mi tawa tomo sona.		
+53266	658963	mi tawa selo la telo li anpa.		
+53266	4922914	mi tawa tan tomo, la telo li kama anpa.		
+53704	4543496	jan ala li sona e ni: kama li seme?		
+53704	5906459	jan li ken ala sona e ni: tenpo kama la seme li kama.		
+53906	2318157	mi ken lili toki e sitelen sina kepeken toki ante.		
+53906	4779552	jan ken ala sitelen sin e sitelen sina kepeken toki ante. ni li ike mute.		
+54121	1856373	tenpo suno pini la sina lon ala lon tomo sona. tan seme?		
+54121	7842438	tenpo suno pini ni la, sina weka tan tomo sona tan seme?		
+54141	641920	mi lon ala lon nasin pona?		
+54141	4553802	mi lon nasin pona anu seme?		
+54175	2972517	mi mute li open. o!		
+54175	4756338	mi mute o open lon tenpo ni a!		
+54210	658876	sina wile la sina ken kepeken e supa mi.		
+54210	6397105	sina wile e ni la sina ken kepeken e supa sitelen mi.		
+54228	6446004	pona sina o lawa e mi tawa jan Wie.		
+54228	7951796	pona sina o linja e mi tawa jan Waie.		
+54787	6085606	o weka e len lawa tan lawa sina.		
+54787	7790313	sina o weka e len lawa.		
+55231	2176420	ona li pali e ni kepeken nasin seme?		
+55231	6607395	ona li pali seme e ni?		
+55231	7024755	nasin seme la ona li pali e ona?		
+55922	3851635	ona li toki ike lon kalama.		
+55922	4566000	mije li toki e ni: kalama li ike tawa sama.		
+56174	4635538	telo li ken anpa. o jo e selo pi tan telo sewi.		
+56174	4909567	ken la telo li kama. o jo poka sina e ilo awen tan telo sewi.		
+56547	6587782	mi luka ala e ona.		
+56547	6587784	mi luka ala e sina mute.		
+56915	6610112	seme la ni anu ni li pona mute ali tawa sina?		
+56915	6920041	ijo ni seme tan ijo mute li pona pi mute ale tawa sina?		
+56915	7959213	seme li nanpa wan sina tan tu ni?		
+56915	7959216	seme pi tu ni li wile sina?		
+57805	669519	tenpo ni la mije li kama ala kama?		
+57805	1726018	ona li kama ala kama?		
+57814	6962651	sina tawa tomo ona e ona anu seme?		
+57814	7036762	sina lawa ala lawa e mije ni tawa tomo sina?		
+57999	1893544	mi kute ala e sina.		
+57999	6853571	mi ken ala kute e sina.		
+58360	7101255	wile mi la sina mute li pilin pona.		
+58360	7101256	wile mi la sina pilin pona.		
+58630	6404648	ona li kama lon ni la sina toki ala toki tawa mi?		
+58630	6405970	mije ni li kama la sina pana sona sin tawa mi anu seme?		
+59365	3352324	tenpo pini la jan lawa pi ma Nijon li lawa lon ma tomo Kijoto.		
+59365	4804403	ijo Kijoto li ma tomo lawa pi ma Nijon lon tenpo pini.		
+59419	4531129	o sitelen tawa mi.		
+59419	7817405	o sitelen e toki tawa mi.		
+59498	1720145	jan Meku o! toki!		
+59498	6853768	toki, jan Me o! sina seme?		
+59512	4637020	sina pilin monsuta.		
+59512	6055832	sina pilin lon wawa ala.		
+59512	6970944	ona li pilin akesi mute.		
+59530	3388026	ona li pilin monsuta.		
+59530	6055769	ona mute li kama pilin akesi.		
+59621	4801697	telo li weka tan sijelo pi jan Ton.		
+59621	7345238	jan Ton li wile moku e telo.		
+60661	6101615	mi mute li jo e tomo lon ma Mewika.		
+60661	6101617	tomo pi mi mute li lon ma Mewika.		
+60896	6718862	mi lon poka pi telo suli.		
+60896	6886628	mi lon poka telo suli.		
+61183	657064	meli li len e len noka walo.		
+61183	7133462	selo noka ona li walo.		
+61183	7135328	ona li kepeken selo noka walo.		
+61251	1463548	len noka seme li lili mute?		
+61251	4892411	len noka anpa pi lili mute li seme?		
+61602	4926389	sina lon ni kin tan seme?		
+61602	4926391	tan seme la sina lon ni kin?		
+61897	6926970	jan Mewi li toki e ni tawa jan Ton: jan Ton li wile pali e ijo. taso jan Ton li tawa lukin e ni: ona li kama ala sona e ni.		
+61897	7066391	jan Ton li sama pali e ni: jan Mali li wile e ijo tan ona la ona li sona ala e seme.		
+62422	4729126	mi weka e len ali mi.		
+62422	5121277	mi weka e len mi tan sijelo.		
+63536	6387797	jan li pana e pona tawa jan ante la jan ante li wile jo mute sin.		
+63536	6916517	jan li pana e palisa luka tawa jan akesi la jan akesi li wile jo e luka ale.		
+63812	7261263	sina pana e moku seme tawa soweli?		
+63812	7769824	sina kepeken e moku seme tawa soweli Unto sina?		
+63849	7526518	ona li lukin e telo sijelo loje lon jaki sijelo jelo.		
+63849	7526537	meli ni li lukin e telo loje Sanko lon telo jelo Ulino.		
+63852	2294710	mi pona e meli.		
+63852	6174936	mi jan pali pi sijelo pona pi meli.		
+63860	1121327	mi kepeken e ilo.		
+63860	4707472	mi pali kepeken ilo.		
+63860	6614003	mi kepeken kin e ilo.		
+63876	7788804	o ken e ni: kon sin li ken tawa tomo.		
+63876	7788813	o ken e ni: lili pi kon sin li kama lon tomo.		
+63956	2293558	ona li sona kin.		
+63956	2330201	toki ona li musi.		
+63957	6391224	mije li toki lon la ona li wile e ni: soweli Sewalo li ken tawa wawa.		
+63957	6828770	jan ni li toki lon la ona ni li wile kepeken e soweli pi tawa wawa.		
+63961	6679055	sina kute e ni lon seme?		
+63961	6679057	lon seme la sina kute e ni?		
+64355	6333283	tan lon seme?		
+64355	6610000	ona li kama tan poka seme?		
+64944	6591145	jan Tone li wile lukin e ijo tawa sina.		
+64944	6730110	jan Ton li wile pana e ijo tawa lukin sina.		
+65352	4933773	ona li sona pona e ilo sona.		
+65352	6679061	sina sona ala sona la pona sin e ilo sona?		
+65352	6681302	mije ni li ken pona e ilo sona.		
+65452	4900055	mi weka e jaki pi noka mi.		
+65452	6841843	tenpo pini la mi telo e noka anpa mi.		
+65670	4893861	jan Ton li wile ala tawa kepken noka lon tenpo ni.		
+65670	4893864	tenpo ni la jan Ton li wile ala tawa kepeken noka.		
+65772	3091167	ona li wile ala tawa tomo pi kama sona.		
+65772	4531085	tenpo suno ni la ona li wile ala tawa tomo sona.		
+65815	2067918	jan Ton li wile e ni: jan Mewi li lukin e jan lili.		
+65815	4948251	jan Ton li toki tawa jan Mewi, li wile e ni: meli ni li lukin e jan lili.		
+66074	6381585	open e lipu. ni li open e suno insa sina.		
+66074	6381600	open e lipu tawa ni: suno insa sina li kama open.		
+66191	2281006	sina pini ala pini pali e ni?		
+66191	4916194	sina pali ala pali e ijo ni?		
+66191	4916199	sina pali e ijo ni anu seme?		
+66191	7669177	tenpo pini la sina pali ala pali e ona?		
+66197	6682191	ni li lili seme?		
+66197	6682192	lili seme la ona?		
+66252	6483020	mi kepeken ala e selo sina tawa mi.		
+66252	6484695	mi wile e ni: sina pana ala e pona tawa mi.		
+66296	3938413	jan lawa sina li pona. mi kin wile.		
+66296	4550931	jan lawa sina li pona. mi wile e ni: jan lawa mi li sama jan lawa sina.		
+66397	740295	ona li toki ala toki kepeken toki Kanse?		
+66397	4709034	ona li toki lon toki Kanse anu seme?		
+66886	5481144	jan Mali li toki e lon ala tawa mije ona.		
+66886	6894531	jan Mewi li toki akesi tawa mije ona.		
+67227	657207	ni li pona ala lukin e lipu toki.		
+67227	4829386	jan li wile kin lukin e lipu seme? lipu ala.		
+67256	2062268	mi toki e ni tawa ona: "mi wile lukin e lipu sona sina. o pana e ni tawa mi!"		
+67256	4948352	mi toki tawa mije ni, mi wile sona e ni: mi ken ala ken lukin e lipu ona.		
+67272	6981367	suno lili taso tawa lukin e lipu.		
+67272	6981378	suno li lili ike tawa lukin e lipu.		
+67441	4636484	tenpo pini la mi sitelen e lipu toki.		
+67441	4812981	tenpo kama la sina sitelen e lipu toki.		
+67441	7802764	mi sitelen e sitelen toki.		
+67632	6690442	mi wile ala kama moli tawa ni.		
+67632	6692112	mi wile ala weka e lon mi tawa ni.		
+67686	4631737	jan li ken moli kepeken lukin, la mi moli kin.		
+67686	6465372	lukin li ken moli la tenpo ni la mi pini kama moli kin.		
+67796	3081464	mama sina li pali e seme?		
+67796	6682180	pali seme la mama sina?		
+68136	4848519	sina kama sona e toki Kanse anu seme?		
+68136	4848520	sina kama sona ala sona e toki Kanse?		
+68147	4787287	mi toki lili kepeken toki Kanse.		
+68147	4787288	mi toki lili lon toki Kanse.		
+68158	6896747	tenpo kama la mi ken ala kepeken toki Kanse.		
+68158	6896759	tenpo pini la mi ken kepeken ala toki Kanse.		
+68183	3517396	mi wile toki kepeken toki Kanse.		
+68183	4707469	mi wile toki lon toki Kanse.		
+68192	6872621	sama la jan Ton li sona e toki Kanse a.		
+68192	6896743	jan Ton li ken kepeken sin kin toki Kanse.		
+68274	6378260	sina mute li kama kin kama sona e toki Kanse anu seme?		
+68274	6897120	sina open ala open kin kama sona pi toki Kanse?		
+68555	2318615	tenpo li ante la jan li ante.		
+68555	6443123	tenpo li ante la mi mute kin li ante.		
+68613	4724847	mi mute li lawa e tomo tawa.		
+68613	6174917	tenpo kama la mi mute li tawa pi tomo tawa.		
+68866	4792317	poka mama mi lon tomo taso, la mi toki kepeken toki Kanse.		
+68866	6897270	mi en mama tu mi li kepeken toki Kanse taso lon tomo mi.		
+68872	6897239	sina ken kepeken ala kepeken toki Kanse?		
+68872	6897242	sina ken ala ken kepeken toki Kanse?		
+68872	6897246	sina ken kepeken toki Kanse anu seme?		
+68972	6669138	seli e pan linja li pona.		
+68972	6669205	ijo pan li pona tawa seli moku.		
+69131	1730626	tenpo pini mute la jan Smit li lon e tomo sona ni.		
+69131	4560854	tenpo sike mute mute pini la jan Simisi li pali e tomo sona ni.		
+69337	2111083	ma mi li pali mute e suwi walo.		
+69337	7791420	ma pi mi mute li pali e suwi mute.		
+69409	7826665	mi wile pona e ilo pi sitelen tawa.		
+69409	7827047	mi wile e ni: jan li pona e ilo pi sitelen tawa.		
+69416	2972549	ona li tawa wawa weka tan tomo.		
+69416	4586324	wawa la ona li tawa tan tomo.		
+69524	4573334	awen li mi ala mi?		
+69524	4573335	awen li mi anu seme?		
+69996	6388019	sina pali e seme lon nena suli ni?		
+69996	6903797	tan seme la sina lon nena suli ni?		
+70200	7547359	tenpo pini seme la sina moku e kala Salikoko?		
+70200	7792560	sina moku e kala pipi lili lon tenpo seme?		
+70566	5085727	mi ken ala pilin e ali.		
+70566	6044345	mi ken ala lawa e ali.		
+70575	4803217	ijo Lanten li ma tomo lawa pi ma Inli.		
+70575	4809813	ma tomo lawa pi ma Juke li ijo Lanten.		
+70584	2307671	jan Ton li wile ala moku e soweli.		
+70584	6174939	jan Ton li moku ala e soweli, waso, kala.		
+71006	1725248	jan Kanata li kepeken e toki Kanse e toki Inli.		
+71006	4768960	ma Kanata la jan li toki lon toki Inli anu toki Kanse.		
+71006	4768981	jan li toki kepeken toki Inli anu toki Kanse lon ma Kanata.		
+71228	4733096	mije ni li sona e toki Tosi taso.		
+71228	5091855	ona li toki kepeken toki Tosi taso.		
+71510	4655825	musi Pasepolo li pona ala pona tawa sina?		
+71510	4655826	musi Pasepolo li pona tawa sina anu seme?		
+71794	4635540	tenpo ni la o jo e selo pi tan telo sewi, poka sina.		
+71794	4909547	tenpo suno ni la sina wile jo poka sina e ilo awen tan telo sewi.		
+71882	4509439	ona li ilo open.		
+71882	7669345	ni li lon e ilo open.		
+71886	5929961	mani li lawa.		
+71886	6853634	mani li toki wawa.		
+71886	6923106	mani li lawa e sike ma.		
+71996	4630786	mi wile lukin e ilo open mi.		
+71996	6768117	mi lukin kama jo e ilo open mi.		
+72085	6442987	ona li pilin ala sama e kiwen.		
+72085	6565165	pilin ona li sama e kiwen.		
+72810	3357517	sina pona ala e mi. tan seme?		
+72810	7961068	tan seme la sina pana ala e pona tawa mi?		
+72937	2796632	sina jo ala e mije olin tan seme?		
+72937	7858361	tan seme la sina jo ala e jan olin?		
+73291	4572420	mije li wile ala wile lukin e ona?		
+73291	4572421	mije li wile lukin e ona anu seme?		
+73881	3005506	soweli li pana e telo walo kepeken jan Tom.		
+73881	3005509	jan Tom li telo walo e soweli.		
+73881	4756139	jan Ton li kama jo e telo walo tan soweli Kawa.		
+74721	3672038	o pakala ala e ona!		
+74721	6173949	o jaki ala e ona.		
+74721	6917678	o awen e ona.		
+74863	4929231	tenpo pimeja pini la mi awen poka ala lape.		
+74863	7835962	tenpo pimeja ali la, mi lape ala.		
+74953	4619604	mi ken ala ken lukin e ni: sina kama jo e ni lon esun?		
+74953	6591142	sina kama jo esun e seme la o lukin e ni.		
+75196	6386556	ona mute li awen lon anu ona.		
+75196	6386564	mije ni li ante ala e anu ona.		
+75595	4584645	jan Ton li olin e soweli Kane.		
+75595	6174934	jan Ton li olin e soweli mute pi mu "wau".		
+75684	3279043	tenpo ni la sina pali ala pali pini e ona?		
+75684	4581156	tenpo ni la sina pini pali e ona anu seme?		
+75753	4638732	moku kala li pona kin tawa mi.		
+75753	4818931	ni li pona tawa mi: mi kama jo e kala.		
+75753	4820128	mi alasa e kala. ni li pona tawa mi.		
+75908	3081162	mi lon tomo esun.		
+75908	6853804	mi tawa esun suli.		
+75942	4927429	jan Ton li mama e mije.		
+75942	6768318	jan Tone li jo e mije lili.		
+76238	4968266	mi olin e ko lete kin!		
+76238	7826321	ko lete suwi li pona kin tawa mi.		
+76659	6702972	mi pakala e ona.		
+76659	7956386	mi pakala e ni.		
+76765	5898783	sina olin e jan Ton anu seme?		
+76765	6626947	jan Tone li pona tawa sina anu seme?		
+77009	3279002	utala li ike mute tawa mi.		
+77009	6174954	lawa mi la utala ala.		
+79065	6886716	pilin mi li kama sama anpa e pilin ona.		
+79065	6886753	mi pana anpa e pilin mi tawa pilin ona.		
+80236	4673871	sinpin pona lukin taso li suli tawa jan Ton.		
+80236	5903540	jan Ton li wile sona e meli pi pona lukin taso.		
+80638	7694299	ona mute li kama tan lon seme?		
+80638	7694300	tan lon seme la ona mute li kama?		
+80710	7673055	o pali e ona tawa mi.		
+80710	7810159	o pali e ona tan mi.		
+80716	4584603	jan mute li olin e soweli Kane.		
+80716	6173772	jan li olin e soweli mu "wau".		
+80894	3080032	jan Tom li kama moli pi wile moku.		
+80894	6311921	jan Ton li wile moku.		
+80968	4775450	mi pilin pona ale lon ni.		
+80968	4775454	ni la mi pilin pona ale.		
+81601	6628546	mi wile anu e pana pona tawa jan pona mi.		
+81601	6628548	mi wile e pana pona tawa jan olin mi.		
+81912	6215108	nasin sina li lon kon sewi anu lon telo suli?		
+81912	6215113	sina tawa kepeken tomo tawa lon kon anu tomo tawa lon telo suli?		
+82094	4747851	ona li waso anu seme?		
+82094	4747852	ona li waso ala waso?		
+82164	4640806	sina awen ala lon tenpo suli, anu seme?		
+82164	6895637	wile mi la tenpo pini la mi mute li kepeken mute ala pi tenpo sina.		
+82173	3385689	toki Losi li ike pi kama sona.		
+82173	4811357	kama sona pi toki Losi li ike mute.		
+82342	7703376	kute sina li pini tawa toki mi.		
+82342	7703386	sina kute ala e ni: mi toki e seme.		
+82429	4945131	sina jo ala jo e kulupu mama suli?		
+82429	6790592	kulupu mama sina li suli ala suli?		
+82467	4662318	mi jo e lipu sona mi.		
+82467	4662319	lipu sona mi li poka mi.		
+82530	4662325	mi olin e ni: mi alasa e kala poka mama mije mi.		
+82530	4662326	mi alasa e kala poka mama mije, la ni li pona tawa mi.		
+82694	4834351	lukin la nasin lili sewi ni li wawa.		
+82694	5933085	nasin ni pi sewi telo li wawa lukin.		
+82726	4536764	tenpo pini la sina wile lukin e ni.		
+82726	6591137	mi wile lukin e ona meli tawa sina.		
+82726	7933101	tenpo pini la ni li kama la sina lukin kin e ni.		
+82835	3005420	sina mute li moli lili e mi.		
+82835	4699750	sina mute li moli li moli ala e mi.		
+82892	3357527	mi wile jo e tomo tawa.		
+82892	6397275	mi kama jo e tomo tawa la ni li pona.		
+83272	3080377	ona li sitelen.		
+83272	6055850	mije ni li sitelen.		
+83429	2402646	mi pali moku ike.		
+83429	6669124	mi ken seli moku ala.		
+83433	7783241	ona li sin e ali sin.		
+83433	7785520	ale li kama sin tawa ona.		
+83498	641909	o esun e kili.		
+83498	4644887	o kama jo e kili Pomo lon esun. pona!		
+83585	2803992	tenpo ni la meli mi li pali e moku.		
+83585	4791171	meli mi li seli lon tenpo ni.		
+83697	4572139	waso wawa li walo.		
+83697	4572140	waso Akila li walo.		
+83726	6778861	mi kama nasa tan kalama wawa ni.		
+83726	7846923	kalama wawa li nasa e mi.		
+83971	4901108	sina sitelen lon tenpo seme?		
+83971	4901109	tenpo seme la sina sitelen?		
+83973	4711476	nasin seme jan li wile sitelen e ni?		
+83973	7069290	nasin seme la jan li sitelen e ni?		
+84262	4543446	lete li pona tawa mi.		
+84262	6401579	ni li lete la ni li pona tawa mi.		
+84376	1458543	jan meli ni li sama meli pi mama.		
+84376	4673577	meli ni li jan sama pi mama mi.		
+84789	6933736	jan pi nanpa wan li pilin pona la jan pi nanpa tu li pilin ike.		
+84789	7759988	moku ni li pona tawa jan ni. taso ona li ken moli e jan ante.		
+84906	6773195	soweli li pali pi sona insa.		
+84906	7666706	pilin anpa li lawa e soweli.		
+84939	7820161	mi ken ala ken pana e pona ni: sina kama lon len?		
+84939	7820162	sina wile kama lon len la mi ken ala ken pana e pona tawa sina?		
+85056	4678207	pipi li pona ala pona tawa sina?		
+85056	4678208	pipi li pona tawa sina anu seme?		
+85933	4803976	sina wile kepeken pona e mani sina.		
+85933	6600025	sina wile kepeken e mani sina tawa pona.		
+87240	4657902	mi lukin jo e tomo.		
+87240	6101418	mi wile kama jo e tomo.		
+87292	4825767	jan mute seme li moli?		
+87292	6957184	mute seme pi jan moli?		
+87292	6957186	jan moli li mute seme?		
+87498	2374983	mi lon ala lon?		
+87498	4553494	mi lon anu seme?		
+87807	3850310	mi ken ala tawa musi.		
+87807	4546014	mi tawa musi ala.		
+88045	4645844	sina kute ala kute e ijo?		
+88045	4645848	sina kute e ijo anu seme?		
+88099	4684698	jan Ton li pali ala pali lon tenpo suno ni?		
+88099	4684700	tenpo suno ni la jan Ton li pali anu seme?		
+88192	4707128	tenpo suno ale la ona li lawa.		
+88192	4727090	ona li lawa e tomo tawa lon tenpo suno ale.		
+88576	655612	mije li ken ala lukin pona.		
+88576	4533608	lukin ona li ike.		
+88576	4533619	ona li lukin ike.		
+88672	4136499	sina ken pali e pona.		
+88672	6041701	sina ken pana e pona.		
+88875	4857564	ona li ken ala ken kama lon tenpo suno kama?		
+88875	4857565	tenpo suno kama la ona li ken kama anu seme?		
+88911	4616216	sina lukin ala lukin e meli mi?		
+88911	4616217	sina lukin e meli mi anu seme?		
+89078	4820142	mi kepeken telo mute.		
+89078	4969422	mi mute li kepeken telo mute.		
+89330	4603674	tomo sona li open lon tenpo suno kama.		
+89330	4603676	tenpo suno kama, la tomo sona li open.		
+89569	3938496	telo walo mu li lon seme?		
+89569	4756141	telo walo pi soweli Kawa li lon seme?		
+89631	4834370	o tawa lon nasin lili sewi.		
+89631	5933090	o tawa lon nasin pi sewi telo.		
+89631	7715640	o tawa poka ante pi nasin pi supa sewi.		
+89632	4834345	ona li pali e nasin lili sewi.		
+89632	5933182	ona li pali e nasin lon sewi telo.		
+89633	4834346	nasin lili sewi tu li lon.		
+89633	5933094	nasin tu pi sewi telo li lon.		
+89633	5933183	nasin tu li lon sewi telo.		
+89635	4834355	nasin lili sewi li suli.		
+89635	7715641	nasin pi supa sewi li sewi.		
+89699	2290967	ona li esun e waso.		
+89699	6056342	tenpo pini la meli ni li kama jo e waso tan tomo esun.		
+89805	5184595	ma ni li jo e mi.		
+89805	6602593	mi jan pi ma ni.		
+89836	4833098	sina sona ala sona e jan Ton?		
+89836	4833105	sina sona e jan Ton anu seme?		
+89910	7764703	ken la sona ni li pona tawa sina.		
+89910	7764704	ken la sina wile sona e ni.		
+90016	6695016	ni li musi ala musi tawa sina?		
+90016	7024950	sina wile ala wile?		
+90016	7024952	sina wile anu seme?		
+90625	2277737	lawa sina li pilin ike ala ike?		
+90625	4667953	lawa sina li pilin ala pilin ike?		
+90642	707992	sina wile pana e mani tawa lipu toki ni.		
+90642	4952228	sina wile kama jo e lipu ni lon esun.		
+90913	4769868	soweli Kane pona a!		
+90913	6056080	soweli pi mu "wau wau" li pona a!		
+90918	4584656	soweli Kane li lape.		
+90918	6174930	soweli pi mu "wau" li lape.		
+90982	1720832	soweli li pilin nena e palisa.		
+90982	7815022	soweli alasa tomo li pilin e kon palisa.		
+91071	4701386	ale lon ma Tokijo li ijo pi mani mute.		
+91071	7785529	ale pi ma Tokijo li wile e mani mute.		
+91276	6591063	tenpo ali ala la lon li pilin suwi.		
+91276	6933709	lon li sama ala e ijo suwi.		
+91276	6982698	tenpo pini la lon li kiwen pilin.		
+91276	7785515	lon li ike.		
+91369	6597004	mun li tawa sike e suno.		
+91369	6864363	mun tawa li tawa lon nasin sike pi poka ale suno.		
+91726	4898673	mi kama sona e nasin seli.		
+91726	6669128	tenpo pini la mi kama sona e seli moku.		
+91827	7249426	tenpo monsi li lon la o tawa.		
+91827	7894621	ona li tenpo monsi la o tawa.		
+91980	7848434	mi toki e ijo pi lili mute lon toki Kanse.		
+91980	7848440	tenpo pi lili mute la mi toki lon toki Kanse.		
+92241	3080334	ale li suli e ni: pipi pimeja jelo li moku e suwi pipi.		
+92241	6540235	ali li kama suli tan ni: pipi Apelo li moku e suwi pi kasi kule.		
+92331	4799817	sina lon ma Oselija anu seme?		
+92331	4799824	sina lon ala lon ma Oselija?		
+92459	7788839	ilo pi poka seme li lukin e poka lete.		
+92459	7813772	ilo pi poka pi kon sewi li palisa e poka pi weka suno.		
+92613	6880499	ona li lukin e sitelen tawa.		
+92613	7312302	ona li kepeken ilo pi sitelen tawa.		
+93040	4816389	mi pakala e sina anu seme?		
+93040	4816390	mi pakala ala pakala e sina?		
+93298	7916248	tenpo pini la mi pilin e ni: sina olin e mi.		
+93298	7998182	mi pilin e ni: ona li olin e mi.		
+93501	6587687	ken ala la sina luka e ona.		
+93501	6587785	sina ken ala luka e ona.		
+93720	6945684	mi awen lukin ala e ona lon sike mun tu.		
+93720	7066228	mi lukin e ona lon tenpo mun pini tu.		
+94013	6489390	ala tenpo ni anu ala tenpo ali.		
+94013	6489391	tenpo ni ala anu tenpo ali ala.		
+94025	640355	tenpo suno ni li tenpo esun insa. mi lukin e tenpo ni.		
+94025	4685893	ni li tenpo suno Mekesi. mi lukin lon tenpo ni.		
+94030	6971052	tenpo suno ni la kon tawa li tawa lili taso.		
+94030	7867179	tenpo suno ni la, kon tawa li lon lili.		
+94075	3081033	tenpo ni li tenpo mun pi nanpa tu wan li tenpo suno pi nanpa luka luka luka luka luka tu.		
+94075	4627658	ni li tenpo suno pi nanpa mute luka tu pi tenpo mun Malusu.		
+94365	4737772	sina wile ala wile tawa lon tenpo ni?		
+94365	4737773	tenpo ni la sina wile tawa anu seme?		
+94376	4709027	tenpo ni la mi lon ni.		
+94376	4751971	mi lon ni lon tenpo ni.		
+94417	6101606	tenpo ni la ona li jo e tomo lon seme?		
+94417	6101607	tenpo ni la tomo ona li lon seme?		
+94444	4627135	utala li open lon tenpo ni.		
+94444	4627136	tenpo ni la utala li open.		
+94802	4924862	o kama, o jo poka sina e mije sama sina.		
+94802	6566505	o kama poka e mije sama sina.		
+95076	6369547	tan seme la sina ken ala e ni?: mi wile ala ante.		
+95076	6372233	ken la mi ike tawa sina. taso mi wile ala ante.		
+95156	4825043	mi kute pona mute e sina.		
+95156	4866362	mi ken kute pona e sina.		
+95156	4897017	mi kute pi pona mute e ona.		
+95206	6446805	sina kepeken e nanpa ike.		
+95206	6488204	tenpo pini la ona li kepeken e nanpa ike.		
+95206	6638521	sina kepeken nanpa pakala.		
+95206	7951704	mi pilin e ni: sina kepeken e nanpa pakala.		
+95206	7951712	ni li ike tawa sina! sina kepeken nimi pakala.		
+95235	3081379	ona li weka musi e ale.		
+95235	3081385	sina mute li weka musi e ali.		
+95362	4209875	sina kalama musi. ni li pona tawa mi.		
+95362	4901285	nasin pi kalama musi sina li pona mute tawa mi.		
+95858	3498147	jan Jon li wawa pi sona nanpa.		
+95858	4537107	jan San li kepeken sona nanpa, li wawa.		
+95858	4676448	jan San li wawa kepeken sona nanpa.		
+96588	4661745	sina toki ala toki tawa mama sina?		
+96588	4661747	sina toki tawa mama sina anu seme?		
+96613	4884426	toki mi la sina pona tawa ona.		
+96613	4897067	mi toki e ni: sina pona tawa ona.		
+96627	4882638	mi pini ala pini e lape sina?		
+96627	4882642	mi pini e lape sina anu seme?		
+96653	6581721	sina pona mute tawa ona meli.		
+96653	6581722	ona li olin e sina.		
+97457	6841836	o telo e sinpin lawa sina en pona e linja lawa sina.		
+97457	6915244	o telo e sinpin sina o pona e linja sina.		
+97622	6277488	ona mute li lon poka en weka en ma ali.		
+97622	6277490	ona mute li lon ma ali.		
+97622	6284588	ona mute li lon ali.		
+97872	7062793	ona mute li wile ala e pona.		
+97872	7062794	ona mute li wile e ike.		
+98459	6397104	mi toki tawa sina la o noka awen li sike ala.		
+98459	6401625	mi toki tawa sina la o tawa sewi e sina.		
+98507	7786379	mi sona insa e ni: toki ni li ijo pi ijo lon.		
+98507	7791280	mi pilin e ni: toki ni li lon.		
+99393	6700486	sina mute li sona ala sona la mi mute li lon?		
+99393	6700525	sina sona ala sona la mi tu li lon seme?		
+99848	1720349	mi ken ala kepeken e toki Kanse e toki Tosi.		
+99848	4768949	mi ken ala toki kepeken toki Kanse anu toki Tosi.		
+100995	4918225	ma ni la jan ala li ken kepeken nasin sewi pi wile ona.		
+100995	4918227	jan li ken ala kepeken nasin sewi pi wile ona lon ma ni.		
+101175	4691130	mi wile moku e suwi lete.		
+101175	4818909	mi wile e suwi lete.		
+102596	3938498	lipu mute ni li mani tu tu.		
+102596	4591535	sina pana e mani tu tu, la sina kama jo e lipu ni.		
+102741	6907702	pan li lon seme?		
+102741	7357949	lon seme la pan Pano?		
+102814	1148051	jan li lukin sama pipi.		
+102814	4802703	jan mute li sama pipi Pomika.		
+102840	4574222	soweli Elepanto li musi tan ni: pipi Pomika li pilin ike.		
+102840	6910999	walo uta pi jan ante li pilin pakala la mi mute li pilin ala e ni.		
+102944	4512971	jan Ton li pali e ni tan seme?		
+102944	6601425	tan seme la jan Tone li pali e ni?		
+103426	7866298	mi mute li kule e selo tomo lon walo.		
+103426	7866299	mi mute li kepeken e kule walo tawa sinpin tomo.		
+104177	4595270	jan li kalama wawa.		
+104177	6055989	jan li kalama suli uta.		
+104177	6172181	tenpo pini la jan li kalama wawa uta.		
+104187	4882871	jan ale li lukin e sitelen lon lape.		
+104187	6172184	jan ale li sitelen lape.		
+105247	7867732	lipu ni li pana e sitelen sona Pantasio lon sona sina.		
+105247	7867735	sitelen sona Pantasio pi lipu ni li pana e pona tawa sona sina.		
+105489	6326512	ona mute li toki e ni: mi wile pali la mi pali.		
+105489	6333228	mi pali e ni: sina toki e mi.		
+105690	4602078	jan Ton o, sina kama ala kama tan supa lape?		
+105690	4602079	jan Ton o sina kama tan supa lape anu seme?		
+105757	6994316	tenpo lili la pimeja li kama.		
+105757	7786418	tenpo kama poka la pimeja li lon.		
+105948	7247495	tawa moku la kala Moluko li ike tawa jan Ton.		
+105948	7794547	pipi li ike tawa jan Tom.		
+107145	4742415	kiwen Epulo li lon ijo suli walo pi soweli Elepanto.		
+107145	6878488	kiwen uta pi soweli suli ni li kiwen mani.		
+107336	4429296	jan li esun e suwi lete li lon seme?		
+107336	6719392	seme la jan pi lete suwi li lon?		
+107684	641078	tenpo ni la jan sama meli lili mi li ken lukin li ken sona pona e lipu mute.		
+107684	7904871	tenpo ni la meli sama lili mi li ken pona e ni: ona li lukin e lipu.		
+108937	2972174	sina pali seme lon poka ma kasi?		
+108937	4554610	sina pali e seme lon ma kasi ni?		
+109201	7797809	tenpo pini la, ona mute li weka e lipu lili pi sitelen mi.		
+109201	7798104	jan pi nasin lawa li weka e lipu ken mi tan ni: mi ken ala lawa e tomo tawa.		
+109361	6201705	ma kasi li lon ala lon ma tomo ni?		
+109361	6201708	ma tomo ni li jo e ma kasi anu seme?		
+110188	641090	ni li mije ni: tenpo suno pini la mi toki e mije ni.		
+110188	4637795	tenpo lili pini la mi toki e jan. ona li mije ni.		
+110333	6391291	tenpo seme li kama e kasi Tepomo tawa ma Nijon.		
+110333	7826647	kili ma Potato li kama ma Nijon lon tenpo seme?		
+110471	7939218	o weka e ona.		
+110471	7939221	o telo e ona.		
+110471	7939225	o moli e ona.		
+110693	4882765	o ken ala e moli pi jan Ton.		
+110693	6047160	o awen e jan Ton.		
+110707	4882742	o sona e ni: jan Ton li wawa.		
+110707	6172139	sina o pilin e jan Ton.		
+110707	6174905	o sina pilin e Ton.		
+111401	6849470	jan Ton li wile e pona tan mi.		
+111401	6853407	jan Ton li wile e ni: mi mute li pana e pona tawa ona.		
+111799	3580002	mi ken ala kepeken e toki Losi.		
+111799	4708788	mi sona ala e toki Losi.		
+111799	4709065	mi ken ala toki kepeken toki Losi.		
+112006	4848652	lipu mi pi tawa ma ante li ni ala ni?		
+112006	6916621	lipu suli ni pi jan tawa li ijo mi anu seme?		
+112024	3938396	ona li musi.		
+112024	6172171	tenpo pini la mije ni li musi.		
+112223	6365996	sina mute o tan seme la ona li tawa ala lon tomo sona?		
+112223	6367884	sina tawa ala lon tomo sona tan seme?		
+113248	4227451	akesi pi uta suli li moku e soweli.		
+113248	4760820	akesi wawa li moli e soweli li moku e ona.		
+113322	5349077	soweli mije ni li unpa e soweli mije.		
+113322	5349079	soweli meli ni li unpa e soweli meli.		
+113788	4785435	kepeken ala ilo lukin mi, la mi ken ala lukin e ijo.		
+113788	4785493	mi ken ala lukin e ijo kepeken ala e ilo lukin mi.		
+114408	6992653	sewi pi nena suli li selo lon poka ko lete walo.		
+114408	6992654	ko lete walo li selo e sewi lon nena suli.		
+114457	4813485	sina ken ala ken tawa poka telo lon tenpo suno kama?		
+114457	4813486	tenpo suno kama la sina ken tawa poka telo anu seme?		
+114517	4709455	ni li len luka pi jan Ton.		
+114517	6602619	len luka ni pi jan Tone.		
+115006	3354385	tenpo ni la sina wan ala wan?		
+115006	4574445	tenpo ni la sina taso anu seme?		
+115012	6638594	sina pilin lete anu seme?		
+115012	7939309	mi luka e sina la mi pilin e lete sina anu seme?		
+115038	2063875	sina esun e kasi lon seme?		
+115038	4759090	sina kama jo e kasi kule lon esun seme?		
+115075	6718812	sina wile ala kin kama lon tomo anu seme?		
+115075	6718818	sina wile ala wile kin kama lon tomo?		
+115281	4518747	mi wile lape taso.		
+115281	7999300	mi wile e lape taso.		
+115287	4580052	pipi Papilon li lon lili.		
+115287	7785521	pipi li lon tenpo lili		
+115583	4512452	mi toki e ni: ijo li ike.		
+115583	4897026	toki mi la ijo li ike.		
+116119	4820136	jan li ken ala e ni: sina kama jo e kala lon ni.		
+116119	5224082	jan li ken ala alasa e kala lon ni.		
+116121	2615916	jan Mewi en jan Ali li jan pi mama sama.		
+116121	4929172	jan Mewi en jan Lisa li meli sama.		
+116158	4675469	len noka ona li loje laso.		
+116158	4675471	len noka ona li laso loje.		
+116487	4635525	jan Ton li tawa tomo ona. taso jan Malija li lon ni kin.		
+116487	4878573	jan Ton li tawa weka. taso jan Mewi li lon ni kin.		
+117064	6670744	ona li lukin sama la ko lete li anpa.		
+117064	6682318	lukin la ko lete li kama!		
+117064	6682319	ona li lukin sama e ko lete.		
+117635	4672749	sijelo ona li kama ala kama pona?		
+117635	4672750	sijelo ona li kama pona anu seme?		
+118108	7865061	tawa mi la ni li sona sewi pi mute ike.		
+118108	7960089	mi sona ala a!		
+118668	1725806	jan mute li toki e ni: jan Nijon li pali pona.		
+118668	4829439	toki pi jan mute la jan Nijon li pali mute, li pali pona.		
+118803	3671485	sitelen ni li pona tawa toki ante.		
+118803	4779535	jan li ken sitelen sin e sitelen ni kepeken toki ante. ni li pona mute.		
+119141	1725027	jan pona pi jan Ton li kepeken e nimi jan Poki Mani tawa ona.		
+119141	7769558	jan pona pi jan Tomaso li toki: jan Tomaso li mije Poki Mani.		
+119216	4843358	jan Ton li pilin monsuta tan seme?		
+119216	4843359	seme li monsuta e jan Ton?		
+119256	6458373	sina tawa ala la jan Tone o mi tawa ala kin.		
+119256	6465476	jan Tone li tawa ala la mi kin tawa ala.		
+119262	2093814	jan ali li sama ala e jan ante.		
+119262	4655928	jan ali li namako.		
+119269	4702556	ijo sin seme la sina jo lon insa pi poki sina?		
+119269	4767080	sina jo lon poki sina e ijo sin seme?		
+119421	641088	o pana e kon tawa len pi noka pini ni!		
+119421	7128633	o kepeken kon tawa selo noka ni.		
+119691	7973445	mi wile e ni: sina selo e lupa tomo lon ni: sina tawa weka.		
+119691	7982065	sina tawa kon sin la mi wile e ni: sina pini e lupa tomo.		
+121166	4698545	mi awen lon ni lon tenpo esun wan.		
+121166	4698547	tenpo esun wan la mi awen lon ni.		
+121191	4670115	sina moku ala moku e ijo ni?		
+121191	4670116	sina moku e ijo ni anu seme?		
+121519	4409250	mi mute o toki tawa jan sewi.		
+121519	6055870	mi mute o toki sewi.		
+121635	6600177	sina wile sona e seme?		
+121635	7024828	seme la sina wile sona?		
+121761	1734103	jan li wile moku e jan.		
+121761	6688453	jan li sama soweli Lupo tawa jan.		
+122202	4901112	mije ni li suli ala suli?		
+122202	4901115	mije ni li suli anu seme?		
+122274	6405765	meli ni li toki: ala la seme li kama?		
+122274	6486772	meli ni li toki e ni: ala la seme?		
+122321	6690454	tenpo pini la pana pona ala pi mije sama mi la mi anpa moli lon telo.		
+122321	6744779	mije sama mi li pana ala e pona tawa mi la tenpo pini la mi kama moli lon anpa telo.		
+122366	7919231	suwi sike pan li moku pona.		
+122366	7919232	pilin moku pi suwi sike pan li pona.		
+122469	4939294	sina nasa ala nasa lon musi kulupu?		
+122469	4939296	sina nasa lon musi kulupu anu seme?		
+122472	6299847	suwi li pona tawa jan Ton.		
+122472	7115443	suwi Sokolato li pona mute tawa jan Ton.		
+122530	3005524	mi mute li ijo sama kin.		
+122530	3005527	mi mute li jo e ijo sama kin.		
+122530	3005531	mi mute li ijo ante sama.		
+123088	7865736	ona li ken ala ken kalama e ilo Pijano pi kalama musi?		
+123088	7866406	ona li ken ala ken kalama musi kepeken ilo Pijano?		
+123665	4719440	tenpo suno pini la mi musi poka jan Toni.		
+123665	7853851	tenpo suno pini ni la mi en jan Ton li musi.		
+123828	6371336	mun li suno kin.		
+123828	6371382	mun li tawa kin lon sewi.		
+123828	6886532	tenpo ni la mun li pini a kama lon sewi.		
+124072	3091159	tenpo lili lili taso la jan Tom li musi uta.		
+124072	4949814	tenpo lili lili la jan Ton li a a a.		
+124294	4936955	mi open lon sinpin pi tenpo pimeja ni.		
+124294	7813792	mi open lon pini pi tenpo suno ni.		
+124311	3679744	tomo jaki li lon ala lon lon tomo ni?		
+124311	4557803	tomo jaki tawa jan ale li lon tomo ni anu seme?		
+124404	4636468	tenpo pini la mi mute li kama sona e toki Inli.		
+124404	7828606	tenpo pini la, mi mute li kama sona lon toki Inli.		
+124510	4935903	mi toki lon toki Kanse taso.		
+124510	4935904	mi toki kepeken toki Kanse taso.		
+124510	7312026	mi ken kepeken e toki Kanse taso.		
+124674	6708598	mi jo e jan lili mute.		
+124674	7842434	mi mute li jo e jan lili tu wan.		
+124686	4552572	mi mute li kalama musi.		
+124686	6174911	tenpo kama la mi mute li kalama musi uta.		
+124694	4851898	jan ali li lon.		
+124694	7071568	ale li kama lon ni.		
+124927	4566515	ma tomo Pasen li suli.		
+124927	4811967	ijo Pasen li ma tomo suli.		
+124950	4940795	ike ale li mi.		
+124950	4970878	mi taso li ike.		
+124950	6477261	mi taso li pilin ike mute.		
+124950	7758436	ike ale ni li tan mi		
+125710	4841385	ni li telo Wino sina.		
+125710	4841386	telo Wino ni li sina.		
+125724	4927114	jan mute li sona e meli sama mi.		
+125724	4931821	meli sama mi li lili. mi suli. jan mute li sona e ona.		
+126066	4916811	nasin sewi sina li sama nasin sewi pi jan Papa anu seme?		
+126066	4916821	nasin sewi pi jan Papa li lawa e sina anu seme?		
+126145	5953402	mi olin e ma Kanse.		
+126145	6103902	ma Kanse li pona mute tawa mi.		
+126853	4921636	jan pi kulupu mute li toki: nasin sewi li lon. jan sona li toki: nasin sewi li lon ala. jan lawa li toki: mi ken kepeken nasin sewi.		
+126853	5898676	nasin sewi li lon tawa jan nasin li lon ala tawa jan sona li pona kepeken tawa jan lawa.		
+126885	6397306	telo sewi li anpa la ken la ona li kama ala.		
+126885	7799956	telo kama tan sewi la, ona li kama ala.		
+127243	4634336	jan li ken la ona li ken.		
+127243	4634373	jan li ken tan ni: ona li ken.		
+127719	6878023	telo li tawa la telo li pona.		
+127719	6878029	telo li tawa ala li selo e jaki.		
+127779	6923040	sitelen lukin li ken toki mute la nimi li ken toki lili taso.		
+127779	7247286	jan li ken lukin e ni la jan li ken pilin e ni.		
+127786	4671066	sina ken wile e ijo. ni li pona tawa sina.		
+127786	6465682	sina ken kama anu.		
+127786	6465729	sina kama jo e lawa tawa anu.		
+128055	4753572	jan ala li sama sina.		
+128055	6626917	jan ala li lon kin sama sina.		
+128136	4968123	tenpo suli mute tu tu taso lon ilo tenpo li lon tenpo suno.		
+128136	4968141	tenpo suno la tenpo suli 24 taso lon ilo tenpo li lon.		
+128138	4487831	tomo pali Sansun li suli.		
+128138	4968442	ijo Sansun li tomo pali suli.		
+128480	1121331	mi kepeken e poki ni.		
+128480	4707473	mi moku e telo kepeken poki ni.		
+128593	4618043	tenpo mute la mi telo e sama lon tenpo pimeja.		
+128593	6975747	tan kepeken lawa la mi kepeken ilo telo sewi lon tenpo pimeja.		
+128962	4583662	sina kepeken ala kepeken lipu Wisa?		
+128962	4583664	sina kepeken lipu Wisa anu seme?		
+129289	658868	o pini ala e lape ona.		
+129289	2238650	ona o lape.		
+129289	4655831	o ken e ni: ona li lape.		
+129542	4512966	mi sona e ni: jan Ton li pali e ijo.		
+129542	6718829	mi sona la jan Tone li pali e seme.		
+129567	4732616	sina ken ala ken tawa poka mi?		
+129567	4732619	sina ken tawa poka mi anu seme?		
+129589	1120845	ijo li lukin e mi.		
+129589	7109051	jan ni li lukin tawa mi.		
+129646	4698512	jan li kama e mani tan seme?		
+129646	4698513	tan seme la jan li pali e mani?		
+129699	4402484	ona li tawa e lipu toki tawa jan.		
+129699	6173758	tenpo kama pini la meli ni li jan pali pi pana e lipu pana tawa jan mute.		
+130114	4878570	jan Ton li pilin monsuta tan pipi Alankin.		
+130114	4878571	pipi Alankin li monsuta e jan Ton.		
+130283	6532895	mi lon ala la sina o pona.		
+130283	7680690	mi ala lon ni la sina mute o pali ala e ike.		
+130283	7680699	mi ala lon ni la sina o pali e pona taso.		
+130989	618339	toki! ni li mi li jan Nansi.		
+130989	1720513	toki! mi jan Nensi.		
+131079	6886672	mama meli li kama jo e mute seme pi sike waso lon esun?		
+131079	6886675	mute seme pi sike waso la tenpo pini la mama meli li pana mani?		
+131079	7361963	jan Mali li kama jo esun e sike waso pi mute seme?		
+132374	671286	mi pana e tomo tawa sina.		
+132374	4510680	mi pana e tomo tawa: ni li sina.		
+133416	6589595	mi ike ala ike lon nasin sina?		
+133416	6589596	mi ike lon nasin sina mute anu seme?		
+133492	4929406	sina lukin ala lukin e mije?		
+133492	4929407	sina lukin ala e mije anu seme?		
+134447	688063	mi kute ala e kalama lon tomo.		
+134447	4675729	mi kute e kalama ala lon tomo.		
+134567	1367982	soweli tomo pimeja li moku e soweli walo lili.		
+134567	4828296	soweli Katu pimeja li moku e soweli Muso walo.		
+135527	3091172	mi jan musi sina ala.		
+135527	7768371	mi li ilo musi Malioneto sina ala.		
+135527	7768372	mi li lon ala e ilo musi Malioneto sina.		
+135590	4691772	ona li meli tan ma Esalasi.		
+135590	4691779	ona li mije tan ma Esalasi.		
+135972	5078063	tenpo kama lili la mi sona e lon.		
+135972	6557221	tenpo lili la mi mute li sona e lon.		
+136269	618220	seme li wile pana e pona tawa ona?		
+136269	6174732	jan seme li pana e pona tawa meli ni?		
+136346	740208	pilin pi kasi kule Lila li lon ma kasi pi poka tomo mute		
+136346	4774176	jan li ken pilin e kon pi kasi Lila lon ma pi kasi kule ale.		
+136348	740203	ona meli li toki e ni tawa mi : mi li lon ala la moli ala li namako.		
+136348	4908354	meli ni li toki tawa mi e ni: poka ala mi, la ale ni li jo ala pona namako kin tawa ona.		
+136521	7865033	kala ni li lon telo suwi.		
+136521	7866452	kala ni li lon telo pi jaki ala.		
+137221	2294368	jan li ken ala pini e ona.		
+137221	7815231	ona mute li ken ala pini e mije.		
+137423	7528932	telo sewi li pini ala la mi mute li tawa ala lon ma.		
+137423	7758278	telo sewi li pini la mi mute li tawa ma.		
+137458	4790254	sina wile tawa weka la o tawa!		
+137458	6715298	sina wile tawa, la o tawa.		
+137774	657453	ona li lape li kalama mute.		
+137774	6532883	ona li lape la ona li kalama mute.		
+137827	7792698	duplicate please flag		
+137827	7819429	tenpo pini la, jan pimeja en jan walo li utala lon ma tomo. utala ni li kama ike mute.		
+138417	671845	pan suwi ni li pona tawa mi.		
+138417	7919233	suwi sike pan li pona mute.		
+138974	4849365	mi o wawa sin e lipu mi pi tawa ma ante.		
+138974	6628731	mi wile sin e lipu mi pi nimi en nanpa.		
+139127	3357444	ona li kepeken pona e ilo moku.		
+139127	4708778	nasin pona mute la ona li kepeken ilo moku.		
+139132	6469734	tenpo wan pini la meli lili pi pona lukin pi jan ma lawa.		
+139132	6872564	tenpo pini wan la jan lili pi jan lawa li lon.		
+139420	1441312	meli li sitelen pona. meli li pali e pakala lili.		
+139420	2093900	meli li sitelen pona e nimi li pakala e nimi tu anu nimi wan tu taso.		
+140086	7872918	mi sona ala e mije ni.		
+140086	7872920	mije ni li sona ala tawa mi.		
+140434	3080345	ona li pona e sinpin kepeken sitelen.		
+140434	4708772	ona li pana e sitelen lon sinpin.		
+140550	7791438	kon li kama wawa.		
+140550	7817312	kon tawa li kama wawa mute.		
+140885	3081420	nimi ni li ike toki kepeken toki ante.		
+140885	4709282	ni li ike: jan ante e nimi ni tawa toki ante.		
+141075	1728272	meli sama ona tu li pona lukin.		
+141075	4928569	meli sama tu pi mije ni li pona lukin.		
+141305	4876773	jan sitelen ni li sitelen e lipu sin lon tenpo ni.		
+141305	7823802	jan pali pi sitelen toki li pali e lipu sin.		
+141755	6862513	mi kama lon tenpo pi suli ike, la o awen ala lon weka mi.		
+141755	7933468	mi kama lon tenpo monsi ike tan ijo la pona sina o awen e mi.		
+142117	6397394	sina jo e ijo ike la sina sitelen e lipu tawa mi.		
+142117	7806080	tenpo pi sina lon pakala la, sina o toki e mi.		
+142224	7795150	jan ala li sona e lon.		
+142224	7874892	sona sin li kama ala tawa jan.		
+142344	6404743	mi mute pilin wan telo mute la ona li pana wan telo.		
+142344	7754754	jan li pana e telo lukin lon ni: ona li pilin ike.		
+143295	4738202	mi wile e ni: mi jan pi toki pilin.		
+143295	4738204	ni li pona tawa mi: mi kama jan pi toki pilin.		
+143983	4772145	tomo pi jan Ton li jo e tomo lape tu wan.		
+143983	4772146	tomo lape tu wan li lon tomo pi jan Ton.		
+144203	6832022	mi toki ma mama ala.		
+144203	6832023	mi meli ala pi toki ma mama.		
+144665	4752937	sina awen kepeken nasin sewi sina anu seme?		
+144665	4916896	sina awen kepeken ala kepeken nasin sewi sina?		
+144744	5965787	moku li lete.		
+144744	5965789	moku li kama lete.		
+145303	3005652	jan tu ni li pona!		
+145303	4591347	sina tu o, pona!		
+145468	2969877	jan Ton li lon ala lon?		
+145468	4627467	jan Ton li kama ala kama kin?		
+145797	4949781	mi wile sona e ni: tan seme la jan ala li toki e ijo ni tawa mi?		
+145797	4949786	jan ala li toki e ijo ni tawa mi tan seme?		
+146277	2298870	telo en kasi en kiwen li suli tawa jan ali.		
+146277	4896301	telo en ma pi kasi suli mute en kiwen li tan pi mani ma suli tawa jan ale.		
+146763	4899871	toki mi la jan Ton li jo e lawa wawa.		
+146763	7867116	jan Ton li sona lukin.		
+147510	4868820	mi mute li weka sama tan lukin.		
+147510	6918050	mi mute li selo e mi mute.		
+147536	4954522	pona tan ni: sina pana e moku pi tenpo pimeja tawa mi.		
+147536	7843612	o pona tawa sina tan moku.		
+148318	3005562	tenpo kama lili la mi pini e lipu mute ni.		
+148318	4699745	tenpo kama lili li pini, la mi pini e ni: mi lukin e lipu ali ni.		
+148333	6690332	jan ni li nasa lili!		
+148333	6690333	jan ni li musi!		
+148486	6921724	telo sijelo loje li suli la telo li suli lili.		
+148486	7034525	linja pi kulupu mama li wawa. ijo ante li wawa lili taso.		
+148828	5932611	sina ken ala ken alasa e kala?		
+148828	5932612	sina sona ala sona alasa e kala?		
+148857	4695402	mi kama ala weka e sina tan lawa mi.		
+148857	4698172	mi ken ala e ni: mi weka e sina tan lawa mi.		
+149618	6445961	weka e ike mi la mi kepeken nanpa ike.		
+149618	7951717	o weka e ike tan mi. mi kepeken nanpa pakala.		
+149887	4716082	jan Ton li toki tawa jan Malija e ni: mama meli sina li lon seme?		
+149887	4948302	jan Ton li toki tawa jan Mewi, li wile sona e ni: mama meli pi meli ni li lon seme.		
+150221	640614	mi unpa e lupa jaki pi meli olin mi la mi tu li wile telo pona e sama.		
+150221	2969950	mi unpa monsi e jan olin mi. tenpo kama lili ni la mi en ona li telo mute e mi e ona.		
+150380	6667679	tenpo ilo pi luka tu la mi moku pi tenpo suno open.		
+150380	7854248	mi moku lon open pi tenpo suno.		
+150763	4487395	sina pali kepeken ni anu seme?		
+150763	6214305	sina wile pali kepeken ona anu seme?		
+150763	6214318	sina wile ala wile pali kepeken ni?		
+150775	4742504	telo li ken ala kama insa pi ilo tenpo ni.		
+150775	6400386	ni li ilo tenpo. telo li ken ala tawa lon insa.		
+151748	4825275	mi jo ala e telo.		
+151748	4825276	mi jo e telo ala.		
+151912	657048	ni li kulupu pi jan mute lili lon ma.		
+151912	4557277	ma ni la jan mute ante li lon.		
+152272	4702466	sina jo ala jo e nimi musi?		
+152272	4702469	sina jo e nimi musi anu seme?		
+152410	6708521	tenpo musi la sina seme?		
+152410	6708523	tenpo suno musi la sina pali e seme?		
+152799	640951	soweli lili li tawa lon tomo.		
+152799	4586217	soweli Muso li tawa wawa lon tomo lape.		
+153010	6085588	len li lon lawa ona.		
+153010	6085589	ona li jo e lon lawa.		
+153010	6085590	lawa ona li jo e len lawa.		
+153096	6307461	ona li wile pali e ni.		
+153096	6307462	ona li wile awen e ni.		
+153096	6307463	ona li lawa e ni.		
+154687	7426773	jan seme li musi e ilo musi Pino?		
+154687	7916207	tenpo ni la jan seme li kepeken e ilo musi Pijano?		
+154928	4858097	pali li kepeken tenpo Sekulo tu.		
+154928	4858104	pali li awen e tenpo Sekulo tu.		
+154934	4794099	ona li ken ala kalama e ilo musi Kitawa.		
+154934	6047468	mije ni li ken ala kepeken e ilo musi Kitawa.		
+155732	675493	mi mute li pali e ilo tawa ni: mi mute li alasa e soweli.		
+155732	4581044	mi pali e ilo tawa ni: mi alasa e soweli Pokisa.		
+155848	4658513	ona li tawa kin ma Mewika.		
+155848	4658782	lukin la ona li tawa ma Mewika.		
+155922	2277878	mi ken ala tawa tan ni: mi pali.		
+155922	2277880	mi pali li ken ala tawa.		
+155922	6540265	mi pali la mi ken ala tawa.		
+156522	7115567	o pana e ijo tu wan pi kala Salimo.		
+156522	7778504	mi wile e kala mute.		
+156796	3864932	mi lukin e mama mama mi.		
+156796	4647197	mi awen e mama mama mije mi.		
+156970	4601172	mi wile lukin e lipu pi telo nasa.		
+156970	7774008	mi ken ala ken lukin e lipu pi telo nasa?		
+157280	658950	pilin mi li pona.		
+157280	7135372	lon. mi jo e sitelen sona pona.		
+157754	1884968	ona li pana e telo tawa kasi kule.		
+157754	4759064	ona li telo e kasi kule.		
+157928	6399140	lete li kama la sike sijelo li kama pilin pakala.		
+157928	6401617	kon sewi li kama lete la sijelo mi li pilin pakala.		
+158015	6365974	sina mute o sina wile e ijo la toki e mi.		
+158015	6398830	sina wile e ijo la o toki tawa mi.		
+158405	1863376	olin li seme?		
+158405	6974003	olin - seme li ni?		
+159179	7797810	jan Ton li seli mute e kasi ike.		
+159179	7798103	jan Ton li kepeken kon nasa mute.		
+159289	3545100	mi ken ala sitelen kepeken toki Sonke.		
+159289	4709379	mi ken ala sitelen lon toki Sonko.		
+159899	1725760	sina kama sona pona ala pona?		
+159899	3279053	kama sona sina li kama seme?		
+159916	6534442	tenpo sinpin la sina tawa la o toki wawa e mi.		
+159916	6534490	tenpo sinpin la sina kepeken tomo tawa la o kepeken ilo toki tawa mi.		
+159996	617517	meli kin li wile e unpa.		
+159996	1786630	meli mute kin li wile unpa.		
+160449	4933082	meli sama sina li ken ala toki lon toki Inli.		
+160449	4933084	meli sama sina li toki ala kepeken toki Inli.		
+160464	6633984	linja li wawa ala mute.		
+160464	6633985	linja ni lon ni li wawa ala mute.		
+160469	639877	telo lili li weka e telo ale.		
+160469	4685947	telo ale li weka tan telo lili.		
+160581	620729	tenpo li pona e sijelo ike ale.		
+160581	4635175	tenpo li pona e pakala ale.		
+160581	6922896	pakala li lon la tenpo li pana e pona.		
+160782	4673472	sina wile ala wile pali e ijo lon tenpo suno kama?		
+160782	4673476	tenpo suno kama la sina wile pali e ijo anu seme?		
+160875	2796626	oko ona li telo. oko mi kin li telo.		
+160875	4591742	ona li kama pana e telo oko, la mi kin li kama pana e telo oko.		
+161516	4831816	jan pi mute ala li lon poka telo tan ni: telo li kama.		
+161516	6538586	telo sewi li anpa la jan pi nanpa lili li lon poka telo.		
+162608	3005575	tenpo tawa ma la o pini e ilo suno tomo!		
+162608	4573473	sina tawa tan tomo la o pini e suno. pona!		
+162953	3783145	mi mute li lon kin.		
+162953	7758410	mi awen lon.		
+163100	4927332	mi mute li pona lon.		
+163100	7758407	mi pona mute.		
+163210	655621	tenpo lete li pini.		
+163210	7762120	tenpo lete li kama.		
+163395	4916513	ijo ni li suli tan seme?		
+163395	7926621	tan seme la ni li suli?		
+163711	4796169	sina wile ante e ona, la sina ken pali e ni.		
+163711	4796170	wile sina la sina ken ante e ona.		
+164247	4799741	sina wile ala wile uta e mi?		
+164247	4799744	sina wile uta e mi anu seme?		
+164257	7768107	jan seme li wile sin e kipisi wan pi suwi Kuko?		
+164257	7778506	jan seme li wile e pan suwi?		
+164532	4596968	tomo li lon supa nena lili.		
+164532	6849795	tomo li lon sewi nena.		
+164547	7477353	mi wile kepeken e kon.		
+164547	7788809	mi wile e lili pi kon sin.		
+164961	4567729	sina musi lili.		
+164961	4567730	sina mute li musi lili.		
+165308	7982135	mi kama toki lon.		
+165308	7982136	mi kama toki e lon.		
+165520	4892452	waso Kilonsine taso li mama ala e tenpo seli.		
+165520	5929974	pona wan li lon ala e tenpo pona.		
+165520	6944770	taso waso Ilunto wan li sama ala e tenpo seli.		
+165520	7869969	waso wan li ala tenpo pi seli kama.		
+165633	4927339	o lawa tawa mi lon sitelen ma ni.		
+165633	6612084	sina ken ala ken lukin e lipu sitelen ma tawa ni: mi lon seme?		
+165678	4607466	jan lili li musi lon ma pi kasi kule.		
+165678	7434207	jan lili mute li musi lon ma.		
+165943	3851473	o pana e sitelen ma tawa mi.		
+165943	4603347	o pana e lipu ma!		
+166533	4974708	ijo ni li nasa ala nasa?		
+166533	4974709	ijo ni li nasa anu seme?		
+166538	4923029	jan li pakala.		
+166538	4944414	mi jan taso.		
+167102	4534866	o pilin e nena.		
+167102	4535353	o luka e nena.		
+167267	5275129	ona li alasa e sike lili.		
+167267	6173776	meli ni li lukin jo e moku sike kiwen.		
+167267	6175275	ona li alasa e kili kiwen.		
+168217	4692418	jan li kalama mute tan seme?		
+168217	4710313	nasin ni la jan li wile ala wile pali e kalama mute?		
+168217	6369352	jan li wile mute kalama suli anu seme?		
+169344	4546021	sina tawa musi ala tawa musi kin?		
+169344	4546022	sina tawa musi kin anu seme?		
+169974	4887146	mi moli lon tenpo pimeja ni.		
+169974	4887147	tenpo pimeja ni la mi moli.		
+169974	4887148	tenpo pimeja kama la mi moli.		
+170633	4580552	tenpo kama la pipi Oluka ni li kama pipi Papilon li lukin pona.		
+170633	6677104	pipi ni li kama ante tawa e pipi Papilio pona.		
+170749	4570767	kulupu mama pi jan Wan Kolin li jo mani mute mute.		
+170749	7825230	tenpo pini la, kulupu mama Panjon li jo e mani mute.		
+171089	4784935	kin la mi pali e ni anu seme?		
+171089	4784936	kin la mi pali ala pali e ni?		
+171859	6610048	toki musi sina pi olin mute ali li seme?		
+171859	6974014	toki musi lili seme li pona mute tawa sina?		
+172126	6715676	mi sona insa e ni: ike ni li kama ala tan jan Ton.		
+172126	6877183	tawa mi la jan Ton li pana ala e ike.		
+172327	4840059	jan ali o sona e ni.		
+172327	6368333	jan ali li wile li jo e sona ni.		
+172343	6600193	jan pona li kepeken tawa seme?		
+172343	6601228	jan pona li lon ni tawa seme?		
+172611	6610163	kala li olin e telo pona.		
+172611	6610164	telo pona li pona tawa kala.		
+173541	6712133	ni li pona: sina kama.		
+173541	7362012	sina kama lon ni. ni li pona tawa mi!		
+173737	2097383	tenpo pini la kulupu mama ona li olin e mi.		
+173737	2097386	tenpo pini la mi pona tawa kulupu mama ona.		
+173737	4945465	kulupu mama pi mije ni li olin e mi lon tenpo pini.		
+173737	4945470	tenpo pini la mi pona mute tawa kulupu mama pi mije ni.		
+173946	7666716	pilin anpa li lawa e mi.		
+173946	7666719	pilin anpa mi li lawa e mi lon tenpo pini.		
+174485	3465581	ona li ken kepeken e toki Kanse e toki Inli.		
+174485	5075256	ona li sona toki kepeken toki Kanse en toki Inli.		
+175068	2803961	ni li pona, anu seme?		
+175068	4834884	ni li suwi ala anu seme?		
+175359	4884490	soweli Eku li pilin mute.		
+175359	7840610	soweli Eku li soweli pi pilin mute.		
+175390	6399010	jan li kute ala la ni li kama tan.		
+175390	6937498	jan ni li wile ala kute e pona toki la ona li wile kama pilin e lon.		
+175751	6963673	kon sewi li kepeken kalama wawa en seli. telo suli li kepeken telo mute lon sewi. sama la tomo palisa en nena suli. sike telo suli ni ale li jo e walo telo lon sewi ona.		
+175751	7815034	kon sewi li kalama wawa li seli wawa. supa pi telo suli la nena telo li kama sewi sama tomo palisa, sama nena ma. nena telo ale li jo e ko nasa walo lon sewi.		
+176486	6773255	sitelen lape ike li akesi pilin.		
+176486	6773260	sitelen lape ike li pana e pilin akesi.		
+176820	3005350	jan Tom li tawa e tomo.		
+176820	4586380	jan Ton li tawa tomo.		
+176872	7526550	sina mute li selo ala selo e ijo tan mi?		
+176872	7526558	sina selo e ijo tan mi anu seme?		
+177047	5052139	mi meli pi jan Ton.		
+177047	5052140	jan Ton li mije mi.		
+177579	7071327	sina jo e mute seme pi kili Pomo?		
+177579	7071330	mute seme la sina jo e kili Pomo?		
+177836	1734232	jan li jaki e selo tomo kepeken ilo sitelen.		
+177836	1734233	sitelen nasa li lon sinpin tomo.		
+178788	6633992	mi tu e linja la o pana e ilo tu tawa mi.		
+178788	6634005	o pana e ijo tawa ni: mi ken tu e linja.		
+179152	4575835	meli li lukin sama soweli Manki.		
+179152	4575860	mije en soweli Manki li sama lukin.		
+179161	2282068	mi lon li wile kute.		
+179161	4675619	mi lon ni tan ni: mi wile kute.		
+179162	4871606	sitelen li pona ala pona tawa sina?		
+179162	4871607	sitelen li pona tawa sina anu seme?		
+179162	6322555	sina pali e sitelen toki la ni li pona ala pona tawa sina?		
+179433	4454688	soweli li mu ala mu?		
+179433	4454690	soweli li mu anu seme?		
+179553	4388243	sina wile tawa musi poka jan seme?		
+179553	4504157	mi wile sona e ni: sina tawa musi poka jan seme?		
+179625	4538168	tenpo pi suli seme la pipi li lon?		
+179625	4580061	tenpo seme pipi Papilon li lon?		
+179732	4576278	sina lukin ala lukin e soweli Simijo lon sinpin pi tenpo ni?		
+179732	4576280	sinpin pi tenpo ni la sina lukin e soweli Simijo anu seme?		
+180002	4750244	jan mute li toki e ni: ona li esun e kon ona tawa jan sewi ike.		
+180002	6381663	jan li toki e ni: mije ni li pana tawa mani e suno insa sina tawa akesi ike suli.		
+180369	4874927	mi toki lon toki Epelanto.		
+180369	4874929	mi toki kepeken toki Epelanto.		
+180533	4926157	jan Son li olin e ni: ona li musi e ilo musi Sakomate.		
+180533	4926159	jan Son li kepeken ilo musi Sakomate. ni li pona tawa ona.		
+180568	4945193	sina kute ala kute e soweli Katu? ona li wile tawa insa tomo.		
+180568	4945196	sina ken kute e soweli Katu anu seme? ona li wile kama lon insa tomo.		
+180981	1799218	meli lili sina li kepeken e ilo nasa.		
+180981	4709396	meli lili sina li moku e ko nasa.		
+181692	4543452	utala li pini la ali li ante.		
+181692	4543453	tenpo pi pini utala la ali li ante.		
+181701	4804483	jan Ton en jan Mali li jan pona.		
+181701	4805140	jan Ton li jan pona pi jan Mewi.		
+181922	4952245	o pali e ijo kepeken.		
+181922	6615937	sina o kama kepeken.		
+182062	5742709	jan Tom li olin ike e ma sama.		
+182062	5754898	jan Tom li pilin e ni: mije li pona. ona li pilin kin e ni: meli li ike.		
+182175	4459413	pakala lili li suli tawa sina. pakala suli li lili tawa sina.		
+182175	5230878	sina weka ilo e pipi tan telo. taso sina moku e soweli suli.		
+182183	5903518	sina sona ala sona e toki Epanja?		
+182183	5903519	sina sona e toki Epanja anu seme?		
+182676	3005609	ale li musi – taso jan Tom li musi ala.		
+182676	4715107	weka pi jan Ton, la jan ali li kalama musi.		
+182964	4938468	mi telo e luka.		
+182964	4938469	mi mute li telo e luka.		
+183224	7684661	luka ona li lete sama e kiwen.		
+183224	7684671	tenpo pini la luka pi meli ni li lete sama e kiwen Mamolo.		
+183314	5227013	telo ala li lon poki ni.		
+183314	5227014	poki ni li jo ala e telo.		
+183349	4934439	waso lili li toki e ijo ni tawa mi.		
+183349	6392363	waso Paselo mute li mu e ni tan sewi tomo.		
+183525	6400356	ona mute li pini lukin jo e jan lili ona. taso ona li pini jo lukin ala e jan lili mute.		
+183525	6909071	ona li lukin jo e jan lili ona. taso meli ni li ken ala lukin e ona.		
+183543	6578925	jan Ton li lukin e ona li toki ala.		
+183543	7468231	jan Ton li lukin e meli mi. taso ona li toki ala e ijo.		
+183578	1121329	sina wile kepeken e ilo.		
+183578	4707471	sina wile pali kepeken ilo.		
+184059	6846093	jan Ton li pana e pona toki tawa mi.		
+184059	6846094	jan Ton li toki e ni: sina pona pali.		
+184094	6854182	ona li pali e len tawa mi.		
+184094	6854707	mije ni li pali e len meli tawa mi.		
+184866	6992511	lipu pi tenpo nanpa li lon seme?		
+184866	6994212	lipu tenpo li lon seme?		
+185447	7101307	sina wile ala wile lape lon tomo mi?		
+185447	7101308	sina mute li wile lape lon tomo mi anu seme?		
+186567	2969999	jan Tom li toki lili tawa jan Malija li weka.		
+186567	4768695	jan Ton li toki pi wawa ala e ijo tawa jan Mewi li tawa tan tomo.		
+186851	3462705	jan ala li jan pona.		
+186851	3462706	jan ale li jan ike.		
+187210	2327881	utala li wan e jan Mewika mute.		
+187210	4766008	utala li wan wawa e jan ali pi ma Mewika.		
+187342	7824923	sina wile ala wile e moku pi soweli ala?		
+187342	7824924	sina wile e moku pi kasi taso anu seme?		
+187606	2310099	mi pilin ante.		
+187606	4768614	toki mi li lon la mi pilin ante a!		
+187958	5647951	toki epelanto li ilo open pi utala ala.		
+187958	5655592	toki Epelanto li ken pini e utala.		
+189484	6992512	mi lukin lon lipu pi tenpo nanpa.		
+189484	6994210	mi lukin e lipu tenpo.		
+190169	6864230	ijo li kama lon pimeja.		
+190169	6983916	tenpo pini la mi lukin e selo jan lon pimeja.		
+190757	4811416	ona li jo e mani mute tawa pali pi tomo pali sin.		
+190757	7725120	ona li jo e mani pi mute pona ni: ona li ken open e tomo pali sin.		
+190802	6702656	mi lukin lon sona mi la sina li mije sama mi.		
+190802	6708460	mi awen sona e ni: sina jan sama mi.		
+191133	6557189	linja uta ona li sama e kasi kule Loso.		
+191133	6607337	uta sina li loje sama e kule kasi Loso.		
+191361	6700670	lon ni seme la jan Jo li tawa?		
+191361	6708540	jan So li tawa seme?		
+191468	7666695	tenpo ale ala la pilin anpa li pona tawa ni: jan li wile ante e ike.		
+191468	7666734	tenpo mute la pilin anpa li jan ike pi pana sona.		
+192521	6921659	pali li pana e lon suwi.		
+192521	7071961	pali li pana e suwi tawa lon.		
+192524	3080239	jan ante li toki e jan lili la jan lili li toki. jan ante li toki ala e jan lili la jan lili li toki ala.		
+192524	6464058	jan toki tawa jan lili la jan lili li ken toki taso e ijo.		
+197944	6388006	mi pana e ijo pona mute ali li tan ni. ni li supa moku lili.		
+197944	6903796	tan ijo pi pona mute ale li ni: mi kama jo e supa moku lili ni. o lukin.		
+197948	6388045	jan lawa mi li lon ni. ona li moli e akesi sewi suli. ona li toki e mi: mi wile pali e ni: pona sina o mi wile sama suwi ni: jan lawa ma li moku e suwi.		
+197948	6903805	mije lawa mi ni li moli e aksei suli. ona li wile e ni: mi wile toki e ni: pona sina o pana e moku suwi sama pi jan lawa.		
+197959	4602100	suno li suno tawa mi li pini ala.		
+197959	4602110	ale li suno e mi ali.		
+198603	2195643	pilin pona li pana e sijelo pona.		
+198603	6390268	suno insa li lawa e sijelo.		
+202432	4535106	tenpo kama la ona li jan lawa.		
+202432	4535332	ona li jan lawa kama.		
+202554	6384649	sina o anu tan ijo esun mute.		
+202554	7933501	o anu e wan pi ijo esun ni.		
+202738	4883017	ken la ni li pali.		
+202738	6930694	ken la ona li pona.		
+203679	6591015	toki Epelanto li suwi mute tawa nena kute.		
+203679	6591017	toki Epelanto il kalama suwi mute.		
+204437	2136229	ona li ken pali e ali.		
+204437	4533578	ona li jo e wawa ali.		
+205268	4962349	sina ken pilin e supa sewi pi insa tomo anu seme?		
+205268	6586102	sina ken ala ken luka e sewi lon tomo?		
+206210	7643818	meli olin pi jan Ton li wile ala e olin pi jan Ton.		
+206210	7643820	meli olin pi jan Ton li tawa weka tan jan Ton. tan ni la ona li wile ala awen olin e jan Ton.		
+206962	4636430	ona li tawa la mi tawa kin.		
+206962	6401632	ona li kama la mi tawa weka.		
+207410	6602671	sike lukin ona li kule seme?		
+207410	6610219	kule seme pi sike lukin ona?		
+212134	6600022	anu seme la lipu pi pali moku li pona mute ali tawa sina?		
+212134	6974064	lipu seme pi moku seli li pona mute tawa sina?		
+212420	7666712	tenpo pini la pilin anpa mi li toki lon.		
+212420	7666739	pilin anpa mi li pana e ike tawa mi.		
+214050	1704101	jan ali weka jan suli li pilin ala e ni: jan suli li pona.		
+214050	4770931	weka jan lawa la jan ala li pilin e ni: jan lawa li suli li pona.		
+214242	4929422	mi pali e ona tan ni: mi wile sona.		
+214242	4929423	wile sona mi la mi pali e ijo ni.		
+214337	1704125	tenpo ijo kama, la ma Mewika li kama jo e jan suli meli. ni li pona ala.		
+214337	1752289	tenpo kama la meli li lawa e ma Mewika. ni li pona ala.		
+214603	3996583	ona li jan pi sona telo.		
+214603	4611133	ona li jan sona pi telo suli.		
+215196	4617984	jan tu li pilin e ijo sama, la jan wan li namako.		
+215196	7837409	jan tu li pilin sama la, pilin wan li wile ala.		
+215544	4670169	lete mute li lon. ona li awen lon tomo tan ni.		
+215544	7818281	lete li lon la, ona mute li awen lon tomo.		
+216175	1725833	ona li pali pona mute.		
+216175	4892332	pali ona li pona mute a!		
+217137	2096360	mi wile kama sona e nimi mute sin.		
+217137	6994520	mi wile pali e nimi pi toki mi li lon kama suli.		
+217762	7080308	tomo esun li open tawa tenpo seme?		
+217762	7080310	tawa tenpo seme la tomo esun li open?		
+217892	2405710	mi toki tawa ona e ni: o awen o moku e telo.		
+217892	4922865	mi toki tawa meli ni: o kama jo e supa, o awen, o moku e poki telo.		
+217939	7877099	jan Ton li pana e pan lon poki moku.		
+217939	7879572	jan Ton li pana e lili pi pan Liso lon poki.		
+218279	1484933	jan Toma li suli mute.		
+218279	4833838	jan Ton li suli kin.		
+218870	7817165	sina ken lukin e ni tawa mi la nasin seme la jan li ken pali e ni?		
+218870	7883601	sina ken ala ken pana lukin e ni tawa mi: nasin seme la mi pali e ni?		
+221067	6105567	o pini toki musi.		
+221067	6105568	o pini kalama musi.		
+221067	7281754	sina o ken ala ken pini e kalama musi uta sina?		
+221543	6384660	mi mute li wile kin anu.		
+221543	6386309	mi mute li wile anu kin.		
+221681	6558147	mi ken kepeken pona e poki.		
+221681	7272503	poki ni li kepeken tawa pini wile mi.		
+222187	4915305	ijo ni li jo e pilin uta ike mute.		
+222187	6174778	ni li pilin uta li ike mute.		
+222466	4924001	lawa wawa pi mije sama mi li lili.		
+222466	4924005	mije sama mi li jan pi lawa wawa lili.		
+223340	4729106	sina moku ala e ni, la ona li kama lete.		
+223340	4729109	sina wile moku e ona lon tenpo ni tan ni: ona li kama lete.		
+223378	7071575	tawa lukin la ijo li kama.		
+223378	7125177	ijo li sama lukin e ni: ona li kama.		
+227413	3850675	jan ali li wile ala wile e ni?		
+227413	4565979	jan ali li wile e ni anu seme?		
+228305	2796949	jan Ton li utala ala utala e sina?		
+228305	4766018	jan Ton li utala e sina anu seme?		
+228977	5227044	mi wile e poki tawa ni: mi tawa e ona.		
+228977	6201698	mi wile e poki tan ni: mi wile tawa e ijo lon poki.		
+229579	3562350	jan sona ali li pilin sama.		
+229579	4894953	lawa suli li toki sama.		
+229762	7815225	mi mute li tawa e kasi suli tawa kama jo e kili kiwen.		
+229762	7816824	tan kili kiwen la mi mute li tawa e kasi suli.		
+230643	5508753	ona li ken pali pona kin e moku.		
+230643	6047237	mije ni li ken pali pona e moku seli.		
+231141	4580056	pipi Papilon li lon tenpo suno tu wan.		
+231141	4584525	tenpo suno tu wan li pini, la pipi Papilon li moli.		
+231344	6401613	kiwen lete li seli la kiwen lete sama telo.		
+231344	6406012	kiwen lete li kama seli la kiwen lete li telo.		
+232181	6291977	mi wile e ni: mi lon ni li lon poka pi jan Ton.		
+232181	6297117	mi wile awen lon ni poka jan Ton.		
+232969	6360229	tenpo seme la lon li kama?		
+232969	7785517	lon li open lon tenpo seme?		
+235263	4576247	o lukin a! soweli Monki ni li utala.		
+235263	6036598	o lukin! soweli Monki ni li ike.		
+235263	6840198	o lukin! soweli ni li akesi.		
+235590	6862500	mi len e mi.		
+235590	6918052	mi selo e mi.		
+236305	6887947	waso li sama kalama musi pi uta sina.		
+236305	6891228	waso ale li kepeken tenpo ona pi wile ona.		
+236688	3080309	ken la mi nasa. taso mi sama ala soweli nasa.		
+236688	5123296	ken la mi nasa. taso mi ken kin pilin e lon.		
+237159	6626921	ona li jo ala sina.		
+237159	7713726	ijo ni li jo ala pi sina mute.		
+237196	6989875	ante sin li suwi pi mute ale.		
+237196	7085975	ijo li kama tawa ante la ni li suwi pi mute ale.		
+239565	2298565	o awen o tawa ala weka.		
+239565	7871017	o awen. o tawa weka ala.		
+240645	4900168	mi wile e namako tan sina.		
+240645	4952233	mi wile e ijo sin tan sina.		
+240802	6442972	lon li jo ala e kalama musi la lon li ike.		
+240802	7785530	kalama musi li lon ala la ale li ike.		
+241091	2335027	ona li wile ala utala.		
+241091	4765793	utala li ike tawa ona.		
+241091	6174944	ona meli li olin e utala ala.		
+241597	2345671	jan o kepeken e ken ni!		
+241597	4707509	sina wile ala ken e ni: ken ni li tawa weka li pana pona ala tawa sina!		
+242466	7552846	tomo ni pi sitelen tawa li sin.		
+242466	7552848	ni li lon e tomo sin pi sitelen tawa.		
+242536	6384517	o pana e pona tawa siejlo ona la pana e pona tawa suno insa ona. sijelo li tomo pi suno insa.		
+242536	6387743	o pana e pona tawa sijelo sina. tan ni la suno insa sina li tomo li olin lon sijelo sina.		
+242986	4744516	ona li tawa poka lupa.		
+242986	4744517	ona li kama tawa pi poka lupa.		
+243330	7791416	o pini e pali sina kepeken tenpo lili.		
+243330	7794140	tenpo wawa la o lawa e pali sina tawa pini.		
+244394	6465690	tenpo pini la mi ken ala anu.		
+244394	6465700	sina ken ala anu.		
+245491	4673877	mi pali ala e ona tan mani.		
+245491	6702944	mi pali ala e ni tawa mani.		
+245534	4577048	tomo tawa kiwen li tawa li kalama li pakala e noka pi jan tomo tawa kiwen.		
+245534	7535631	tomo tawa linja li kepeken e ilo kalama ona. li tawa lon noka pi jan pali pi tomo tawa linja.		
+246310	4966603	sina pilin monsuta tan jan seme?		
+246310	4966609	tan jan seme la sina pilin monsuta?		
+246548	4825793	ona li jan pi mute seme?		
+246548	4899582	mute seme li lon?		
+246721	6892611	ni li jo ale pi mani kiwen sina anu seme?		
+246721	6892615	ni li mani lili ale tan sina anu seme?		
+247112	4384701	ni li kama e pona kin.		
+247112	6892650	tenpo pini la ni li pana e pona.		
+248091	6893963	meli ni li lukin pali pi tempo mute la taso ona li ken ala.		
+248091	6995355	ona li lukin pali lon tenpo mute, taso ona li kama ala.		
+249350	6897219	tawa pi ilo Lopoto li lukin sama nasin nasa.		
+249350	7783487	ilo pi sijelo jan li tawa li pakala.		
+250435	7992136	moku li wile e mani.		
+250435	7992147	jan li wile e moku la jan li wile pana e mani.		
+252266	3993344	sina ken ala pona tawa mi la jan ante o pona tawa mi.		
+252266	4948357	sina pali e ijo, la mi toki tawa jan ante: o pana e pona tawa mi.		
+255815	4820008	sike moku li jaki.		
+255815	4820116	poki li jaki.		
+255892	7867725	jan Ton li lape la ona li toki.		
+255892	7867726	jan Ton li toki lon lape ona.		
+256511	2734991	mi sama jan pi mute mute.		
+256511	6174968	mi sama jan ale.		
+256661	6201686	tenpo suno ni la mi pilin e kon telo e kon lete. kon telo sewi li weka e suno. mi awen e telo sewi kama.		
+256661	6284659	tenpo suno ni la kon li telo li lete. sewi li jaki. ken la telo li tawa tan sewi.		
+257305	4556349	mi mute taso li ken kepeken e toki Kanse.		
+257305	4768907	ni la mi mute taso li ken toki lon toki Kanse.		
+260664	4773449	oko li palisa uta tawa pilin.		
+260664	4773450	oko li palisa uta pi pilin jan.		
+262029	4512582	ale li sitelen lawa taso.		
+262029	4914746	ale li sitelen lape taso.		
+262427	4566778	ni li mute ala mute?		
+262427	4566779	ni li mute anu seme?		
+262531	6905620	ale pi mute ike li akesi pilin.		
+262531	6914805	tan pan Pano pi mute ike li kama e ike sijelo.		
+263262	4944570	mi mute li pali pona anu seme?		
+263262	4944572	mi mute li pali ala pali pona?		
+264441	6610224	kule seme pi sike lukin sina?		
+264441	6610225	sike lukin sina li kule seme?		
+264783	6591101	sina o lukin e ona tawa mije ni.		
+264783	6591102	sina o lukin e mije ni tawa meli ni.		
+265002	4828288	ona li wile moku e telo.		
+265002	4828289	ona o moku e telo!		
+267597	2970179	jan li moli e ona kepeken ilo utala.		
+267597	4709210	ona li lape, la jan li utala li moli e ona.		
+267598	2970177	jan Malija li moli e jan Ton kepeken ilo utala.		
+267598	4768732	jan Mewi li kama jo e ilo utala seli li utala wawa e jan Ton.		
+267602	2970175	jan ike pi jan Tom li lon ala lon?		
+267602	4557633	tenpo pini la jan Ton li jo ala jo e jan ike?		
+267606	2970171	tenpo suno pini ni la mi pali e moku tu.		
+267606	4807528	wan nanpa tu pi tenpo suno ni la mi seli e moku suwi tu.		
+267615	2970154	jan Tom li wile ala lukin e mi li wile ala toki e mi.		
+267615	2970159	jan Tom li lukin ala e mi.		
+267628	2970094	ona li nasa pi telo nasa li nanpa wan nasa.		
+267628	4591753	tenpo musi la ona li jan nasa taso.		
+267676	2970012	tenpo musi mama la jan Ton li wile pana e kasi kule pona tawa mama pi jan Ton.		
+267676	4759097	ken la jan Ton li pana e kasi kule tawa mama meli ona lon tenpo suno pi mama meli ali.		
+267703	2969957	mi meli pona.		
+267703	6386471	mi meli lili li nasa ala.		
+267738	2969670	jan sewi li kute e sina, o!		
+267738	4675746	jan sewi o kute e toki sina!		
+267745	2969870	tenpo ni la telo nasa li pona tawa uta. tenpo kama la ni li kin pona.		
+267745	4909940	tenpo suli la pilin uta pi telo Wino ni li awen lon uta.		
+267768	2970552	o kama suli kepeken lukin sitelen.		
+267768	4621034	sina lukin e lipu, la sina kama sona.		
+267768	4707455	lipu sona li pana e sona.		
+267788	2972183	insa ni li seli pona.		
+267788	4763093	mi pilin seli lon ni. ni li pona tawa mi.		
+267804	2972148	mi pilin ike tan ni.		
+267804	4744968	tan ni la mi pilin ike kin.		
+267824	2972307	mi mute li pini pona e utala ni.		
+267824	4766078	mi wile kama jo e pona lon pini pi utala ni.		
+267824	4766086	mi pini e utala ni, la mi wile kama jo e pona.		
+268090	4611526	suno li suno lon tenpo pimeja kin.		
+268090	4611529	tenpo pimeja la suno li suno kin.		
+268802	3005684	poki li insa e telo sewi.		
+268802	3005688	poki li jo insa ale e telo sewi.		
+268998	4936710	ali weka mi mute li tawa weka.		
+268998	6690362	jan ali li tawa weka la taso mi mute li awen.		
+269154	4936637	mi wile kama jo sin e mani mi.		
+269154	4936639	mi mute li wile kama jo sin e mani pi mi mute.		
+269434	3005552	ona li wile ala la sina lukin ala lukin e ni?		
+269434	4908276	ijo ni li jo ala e pona namako tawa meli ni. sina ken ala lukin e ni anu seme?		
+269435	3005549	mi wile ala la sina lukin ala lukin e ni?		
+269435	4908289	ijo ni li jo ala e pona namako tawa mi. sina ken ala lukin e ni anu seme?		
+269450	3005546	mi tu li mama pi jan Ton.		
+269450	4966581	jan Ton li jan lili pi mi tu.		
+269466	3005502	musi kute li pona tawa mi. taso mute li pona tawa mi.		
+269466	4908345	kalama musi en ijo ante mute li jo e pona namako tawa mi.		
+269714	3009915	jan Tom li tawa ike e anpa telo li pakala e noka.		
+269714	7533455	tan telo ike la noka pi jan Ton li weka tan supa anpa. noka ona li pakala.		
+271845	4701265	jan Ton li toki e ni tawa mi: sina wile ala wile moku?		
+271845	4948282	jan Ton li toki tawa mi, li wile sona e ni: mi wile ala wile moku.		
+272194	3081436	a! ilo pi moli mute pi kalama suli li lon tomo tawa kon!		
+272194	7962263	ilo pakala li lon tomo tawa kon a!		
+272415	3081152	tenpo ni la lawa pi jan Tom li wile e ijo ante.		
+272415	4770877	tenpo ni la jan Ton li jo e ijo ante lon lawa ona.		
+272426	3080250	mani sike li jo e supa sike wan li jo e supa sike tu.		
+272426	4591691	mani sike li jo e sinpin e monsi.		
+272436	3080242	utala li suwi tawa jan kin.		
+272436	4765943	utala li suwi tawa jan ni taso: ona li sona ala e utala.		
+272483	3081076	o sina li lape lili. tenpo kama ijo la ni pini.		
+272483	4922877	ken la sina wile kama jo e supa tawa awen sina. ijo ni li kepeken tenpo suli.		
+272488	3081046	ijo pi pakala mute li tawa ike. ona li tawa ike.		
+272488	6381542	ona li tawa nasa lon ma. sama ni la suno insa ona li pilin akesi.		
+272502	3081017	akesi suli kon ike ike li kama li mu wawa ike. kasi suli mute li tawa. noka pi jan Tom li ko ala.		
+272502	4760992	akesi monsuta pi kon seli li kama li mu wawa ike mute. kasi suli mute li tawa sama. taso jan Ton li awen li pilin monsuta ala.		
+272900	3091161	ijo li kalama e lupa mi. jan ni li jan Tom.		
+272900	4770836	jan li utala e lupa mi. ni li jan Ton.		
+272907	3091154	jan Thomas li toki ala toki e musi?		
+272907	6172164	jan Ton li musi taso anu seme?		
+273280	2316452	sina wile ala e ni la mi moku.		
+273280	4712804	sina wile ala e ona, la mi moku e ona.		
+275328	7874934	nimi ale pi ona mije li toki lon ala.		
+275328	7874938	jan li ken ala pilin e toki ona.		
+275622	4653639	jan Ton li pilin e ni: ona li lon ala lon?		
+275622	6551013	jan Tone li toki e sama ona e ni: ni li lon anu seme?		
+275939	4576382	sina suli ala suli?		
+275939	4576383	sina suli anu seme?		
+277343	3279191	tenpo ala la jan Tan li wile kin sona.		
+277343	4908267	tenpo ala la ijo ni li jo e pona namako tawa jan Ton.		
+277702	7069114	ona li ken pilin e nena sinpin kepeken palisa uta.		
+277702	7815023	ona li ken luka e nena pi sinpin lawa kepeken palisa uta.		
+278591	6140106	sina wile ala wile lon poka pi lupa lukin?		
+278591	6837891	sina wile ala wile kepeken supa monsi lon poka lupa lukin?		
+279125	4893789	sina wile ala wile e mani mute?		
+279125	4893792	sina wile e mani mute anu seme?		
+279467	4544357	jan li olin la ona li pilin ike.		
+279467	4544647	olin li pilin ike.		
+279467	4797320	olin li pakala e jan.		
+279467	4827771	olin li sama pilin ike.		
+280268	4643762	jan lili li toki tawa mama mama ona.		
+280268	4643763	jan lili mije li toki tawa mama mama mije ona.		
+280720	4681398	mi kute e ona. mi pilin e ni: ona li nasa.		
+280720	7669323	tenpo pini la kalama ni li nasa tawa kute mi.		
+280876	5965669	tenpo ali la lawa pi jan Ton li jo e len lawa.		
+280876	6052940	tenpo ali la len li lon lawa pi jan Ton.		
+281325	4537357	ona li pona ala pona tawa jan Ton?		
+281325	4537361	ona li pona tawa jan Ton anu seme?		
+281593	4765385	sina sona ala sona e ni: toki Epelanto li seme kin?		
+281593	4959878	sina sona ala e ni: ijo Epelanto li seme. ijo ni li lon ala lon?		
+281603	6538545	tenpo sinpin la sina toki la o seli insa ona li wile kama lete.		
+281603	6538547	tenpo sinpin la sina toki la o pilin utala ala.		
+285085	4693815	mama mije mi li lon poka pi lawa supa.		
+285085	7821952	mama li kama lon supa pi ona sama lon pini pi supa moku.		
+288022	4682793	weka sina la jan Pete li kama.		
+288022	6532915	sina lon ala e ni la jan Pete li kama.		
+288319	7865052	ona li lukin sama ni: jan Ton li pilin ala e ni: mi mute li ken kama lon pakala.		
+288319	7865059	lukin la pilin pi jan Ton li ni: pakala li ken ala kama tawa mi mute.		
+288410	7797780	tenpo pini la, mi mute li lukin lon ma kasi tan ni: mi mute li wile lukin e jan lili weka.		
+288410	7798127	tenpo pini la mi mute li wile lukin e jan lili weka lon ma kasi suli.		
+289229	7751068	jan Mawi li sitelen e nanpa lon lipu. jan Mawi li pana e lipu ni tawa jan Ton.		
+289229	7778510	jan Mawi li sitelen e nanpa pi ilo toki ona lon lipu li pana e ona tawa jan Ton.		
+289628	3576741	sina toki tawa mi la o kepeken ala e toki Kanse.		
+289628	4805838	o toki ala kepeken toki Kanse tawa mi.		
+289935	4800950	nanpa wan la mi mute li toki tan pakala.		
+289935	6613993	wan la mi mute li nimi e tan pi pakala.		
+290106	3615514	mi wile e ni: mi kepeken e toki Losi la jan ante li pilin e mi.		
+290106	4921939	wile la jan ken sona e sitelen mi lon toki Losi.		
+290233	642083	mi wile esun e tomo tawa sin.		
+290233	4707467	mi wile kama jo lon esun e ilo tawa pi sike tu sin.		
+290486	5936287	lukin la jan Ton li jo e sijelo pona.		
+290486	6710279	tawa lukin la sijelo pi jan Ton li pona.		
+291210	6639967	tan seme la sina mute li wile toki e mi?		
+291210	6707371	tan seme la sina toki ala tawa mi?		
+291970	4698205	sina awen lon lawa mi.		
+291970	4698416	mi awen e sina lon lawa mi.		
+292301	5931610	kalama uta suwi sina li pona mute tawa nena kute mi.		
+292301	5932414	kalama uta sina li suwi tawa mi.		
+292568	4773969	mi wile pali lon tenpo ni.		
+292568	4773970	tenpo ni la mi wile pali.		
+294539	6552051	o toki suli tawa mi la sina kama sin.		
+294539	7101392	o toki suli tawa mi e ni: sina mute li kama sin.		
+295783	3625513	mi kama sona tan lipu sona.		
+295783	6546220	mi lukin e lipu la mi kama jo e sona.		
+295788	7866333	jan Ton li sona ala sona e ni: tan seme la ona li pona ala tawa sina?		
+295788	7866471	jan Ton li ike tawa sina. ona li sona ala sona e tan?		
+297401	3469745	sona nanpa pi kepeken ala li sama nasin sewi.		
+297401	4676434	kon pi sona nanpa li sama nasin sewi.		
+298863	3938644	mi mute li open kepeken ijo pona!		
+298863	4708798	mi mute o open lon ijo pona.		
+298965	3938573	soweli suli li utala la kasi lili li moli.		
+298965	4766199	soweli Elepanto li utala e sama, la kasi lili li moli.		
+299007	3938545	mi kama jo e kili nanpa luka luka tu.		
+299007	4591635	mi kama jo e kili Pomo luka luka tu lon esun.		
+299013	3938534	mi sona pi ma mani.		
+299013	4588814	mani lon seme? mi sona e ni.		
+299028	3938532	soweli li mu li weka e jan ike.		
+299028	4718203	jan ike li kute e mu pi soweli Kane, la ona li tawa weka.		
+299061	3938508	mi mute li wile kama jo e jan tu.		
+299061	4531100	mi pilin ike tan ni: mije tu li weka.		
+299191	3938283	ona li tawa nasin kepeken tomo tawa.		
+299191	4708794	ona li lawa e tomo tawa lon nasin.		
+299217	3938358	tenpo mun pini lili la jan Tom li kama ala.		
+299217	4712023	tenpo pimeja pini la jan Ton li kama ala.		
+300955	6793272	kon li jaki lon ma tomo suli.		
+300955	6862557	kon pi ma tomo li jaki.		
+302379	4051292	o kepeken e toki Kanse.		
+302379	4707414	pona sina la o toki lon toki Kanse.		
+303141	4077219	jan Tom li kepeken sin e ko nasa.		
+303141	4709402	jan Ton li moku sin e ko nasa.		
+305291	6587574	mi ken ala pilin e ni: tenpo pini la sina pali lon monsi mi e ni.		
+305291	6587577	sina pali lon monsi mi e ni la mi ken ala pilin.		
+307571	1731104	jan lawa o! toki! mi mute li wile moli.		
+307571	2803370	jan tawa moli li toki pona tawa sina.		
+307571	4791071	jan tawa moli li toki tawa sina: toki!		
+308595	4411051	meli ni li olin e mije ni e mi.		
+308595	4444376	ona li olin e ona e mi.		
+308595	4444378	meli li olin e mije e mi.		
+309796	4923278	jan sama mute li wile ala utala toki.		
+309796	4924046	jan sama mute o utala toki ala.		
+309902	7916360	pilin pi jan Ton li pana e pilin pakala tawa jan Mali.		
+309902	7916361	pilin pi jan Ton li ike tawa jan Mawi.		
+310890	4912513	nasin lawa li wile.		
+310890	4912515	nasin lawa li ijo wile.		
+311207	4552577	mi pilin ala pilin lili?		
+311207	4552578	mi pilin lili anu seme?		
+311825	4611653	unpa li namako tawa jan Mewi.		
+311825	7081725	unpa li wile sona ala tawa jan Mali.		
+312067	4637544	pipi Api li kama jo e ko pi kasi kule, li pali e telo suwi kepeken ko ni.		
+312067	4820111	pipi Api li moku e telo pi kasi kule li pana e ko suwi.		
+312297	4670177	mun li suno lon tenpo pimeja ni.		
+312297	4670178	tenpo pimeja ni la mun li suno.		
+312367	4677130	sina kama ala kama toki tawa ona?		
+312367	4677131	sina kama toki tawa ona anu seme?		
+312563	4693526	sina wile ala wile kama mama?		
+312563	4693527	sina wile kama mama anu seme?		
+312596	4694797	mi mute li wile ala wile e pona sina?		
+312596	4694802	mi wile e pona sina anu seme?		
+312669	4699739	jan Ton li pakala li pakala ala e mi.		
+312669	4699769	jan Ton li pakala lili e mi.		
+312740	4701252	jan Ton li toki e ni tawa mi: nasin pi pali sin sina li seme?		
+312740	4716069	jan Ton li wile sona li toki e ni: pali sin sina li pona ala pona tawa sina?		
+312740	4948288	jan Ton li toki tawa mi, li wile sona e nasin pi pali sin mi.		
+312744	4701279	jan Ton li toki e ni tawa mi: o pini e lupa suli.		
+312744	4948277	jan Ton li toki tawa mi, li wile e ni: mi pini e lupa suli.		
+312835	4700571	ona li mije tan ma Ukawina.		
+312835	4700573	ona li meli tan ma Ukawina.		
+312836	4700575	ona li mije tan ma Alensina.		
+312836	4700578	ona li meli tan ma Alensina.		
+312862	4711393	mani li suli ala suli tawa sina?		
+312862	4711395	mani li suli tawa sina anu seme?		
+312909	4700595	ona li mije tan ma Tawi.		
+312909	4700599	ona li meli tan ma Tawi.		
+312954	4719450	sina sona ala sona e toki Tuki?		
+312954	4719451	sina sona e toki Tuki anu seme?		
+313300	4736193	sina kepeken ala kepeken len noka anpa?		
+313300	4736195	sina kepeken len noka anpa anu seme?		
+313418	4696902	tenpo suno kama pona! sina ken ala ken pana tawa mi e poki pi telo Kape?		
+313418	4696906	toki! sina ken pana e poki pi telo Kape tawa mi anu seme?		
+313443	4750143	sina toki ala lon toki Inli anu seme?		
+313443	4750150	sina toki ala toki lon toki Inli?		
+313616	641092	sina ken ala ken kepeken e lipu mani ni?		
+313616	4637761	sina kama jo e lipu mani ni anu seme?		
+313842	4773305	sina weka ala weka e jaki?		
+313842	4773307	sina weka e jaki anu seme?		
+313843	4773252	sina telo ala telo e ilo moku?		
+313843	4773253	sina telo e ilo moku anu seme?		
+314048	4790291	pakala seme ona li tan?		
+314048	4790292	ona li tan e pakala seme?		
+314048	4790293	ona li tan pi pakala seme?		
+314072	4874891	tenpo ni la luka mi li ale.		
+314072	4874892	luka mi li ale lon tenpo ni.		
+314073	4874888	luka mi li ale.		
+314073	7765486	mi jo e ijo mute lon luka mi.		
+314241	4794796	sina kama sona e seli lon tenpo seme?		
+314241	6669193	tenpo seme la sina kama sona e seli moku?		
+314553	4910209	jan Ton li ken ala toki lon toki Kanse. mi kin.		
+314553	6992608	jan Ton en mi kin li ken kepeken ala toki Kanze.		
+314690	4811362	tenpo suno ali la mi seli ala.		
+314690	4811363	mi seli ala lon tenpo suno ali.		
+314691	4811341	ale li pona ala lon ni.		
+314691	7916514	lon li kiwen lon ni.		
+314963	4823815	mi kama sona e ijo mute lon tenpo sike pini.		
+314963	4823816	tenpo sike pini la mi mute li kama sona e ijo mute.		
+315068	659936	sona pi jan nasa li ala.		
+315068	4827196	jan sona li jo ala e nasin pona, la ona li pona tawa ala.		
+315382	4843723	pona lukin li pini ala.		
+315382	4843725	tenpo ale la pona lukin li lon.		
+315384	4843699	ma mi li supa pi lukin sama tawa kon sina.		
+315384	6381447	ma sike mi li ilo lukin li sama e suno insa sina.		
+315462	4797985	mi toki pona kepeken toki Tosi.		
+315462	4797986	mi toki pona lon toki Tosi.		
+315529	4848532	sina kama sona e toki Kanse, la sina ken kepeken ona.		
+315529	6670816	kama sona e toki Kanse la ona li pona kepeken.		
+315786	4863918	sina ken ala pali e ni: ilo tenpo li pali tawa monsi.		
+315786	4863919	jan li ken ala pali e ni: sike tenpo li tawa monsi.		
+316403	6681370	ken la jan li ken pona e ni.		
+316403	6876235	ken la mi ken pona e ona.		
+316582	4876809	sina taso li jan pona mi.		
+316582	4876812	mi jo e jan pona wan taso: sina.		
+317260	657476	mi mute li lili la mama mije pi mi mute li lukin e lipu toki pona tawa mi mute.		
+317260	4910778	tenpo mi pi jan lili la mama mije li lukin tawa mi e sitelen musi pi pini pona.		
+317690	4923134	jan Ton li jo e sijelo pona kin.		
+317690	4923138	sijelo pi jan Ton li pona kin.		
+317746	4926209	o tawa lon poka pi linja telo. pini la sina lukin e telo suli.		
+317746	4926215	sina tawa lon poka pi linja telo, la sina kama tawa telo suli.		
+317801	7778358	sinpin li lon ni seme?		
+317801	7778361	lon seme la sinpin li lon ni?		
+317947	4940414	mi sitelen.		
+317947	4940416	mi mute li sitelen.		
+318132	4945400	kulupu mama li kulupu mama.		
+318132	6446813	mama li mama.		
+318140	4946585	tenpo suno pini la mi mute li kute e toki musi. ona li musi kin.		
+318140	4946588	mi kute e toki musi lon tenpo suno pini. ona li musi a!		
+318231	4956427	mi mute li wile awen e jan Ton anu seme?		
+318231	4956428	mi mute li wile ala wile awen jan Ton?		
+318720	6877911	tenpo sike suli pi jan li kepeken ala.		
+318720	6877928	tenpo sike jan li mute ike la ni li pona ala.		
+318784	4974696	jan Mewi li uta e jan Ton.		
+318784	6934898	jan Ton li kama jo e olin uta pi jan Mawi.		
+319865	5055006	Soweli li tawa sewi e ni tan:soweli li tawa ala.		@change
+319865	6540275	akesi pi noka wawa li tawa wawa sewi tan ni: ona li ken ala tawa noka lon ma.		
+320060	7864944	jan Ton li sona pi pona mute e ma ni.		
+320060	7864949	tawa jan Ton la ma ni li sama e poki pi jan Ton.		
+320171	5071360	jan Ton li wawa ala tawa mi.		
+320171	5071361	mi pilin e ni: jan Ton li wawa ala.		
+321820	6441247	mi wile e sama.		
+321820	6557204	mi wile e ijo sama.		
+323413	4748010	"telo sewi li pini ala pini?" "mi wile e ni: pini."		
+323413	4748015	"telo sewi li pini anu seme?" "wile la ona li pini."		
+326318	4692316	ni li soweli loje li anu seme?		
+326318	4692318	ni li soweli Ekulejo anu seme?		
+326552	7920936	tenpo seme la sina tomo tawa kon tawa ma tomo Poton?		
+326552	7920939	tenpo seme la sina tawa ma tomo Poton kepeken tomo tawa kon?		
+330095	6601212	tawa seme la tomo sona?		
+330095	6601250	tomo sona li pona tawa seme?		
+331400	642985	tenpo tu wan pi sike mun la tomo mi li pini.		
+331400	4516081	tenpo mun tu li pini, la tomo mi li ale.		
+331430	6877866	nimi pona li pali e mute la wawa li pali e lili.		
+331430	6914831	jan li kepeken nimi pona la ni li pilin pakala ala tawa loje uta.		
+331756	5608851	jan lawa mute ni li nasa.		
+331756	5608852	jan nasa mute li lawa sin e tomo nasa.		
+331756	5612282	jan pi nasa mute li lawa e jan pi nasa ala.		
+331756	5647243	jan lawa sin li ken ala lawa.		
+331799	4520987	sewi li wan.		
+331799	5382360	jan sewi li wan taso.		
+331804	5327720	oko laso sina li pona lukin mute.		
+331804	7768367	sike lukin sina pi kule laso li pona lukin.		
+331971	5505692	mi wile e awen pi jan Ton.		
+331971	5508738	mi pilin monsuta tan ni: jan Ton li ken pakala.		
+332096	5236166	mi sin ala.		
+332096	7108944	mi tenpo sike lili ala.		
+333013	4925571	sina lape ala lape lon tomo ni?		
+333013	4925643	sina lape lon tomo ni anu seme?		
+335420	6609975	mi tawa sin tomo sewi.		
+335420	6611129	mi tawa sin tomo pi nasin sewi Juta.		
+335762	3550685	ona li pilin ala e nasin sewi.		
+335762	4916869	meli ni li toki ala nasin sewi.		
+335987	4595330	jan ale li wile awen e ma a!		
+335987	4927650	jan ali o awen e ma a!		
+336084	4911927	mi toki e ni: sina o toki e ala.		
+336084	4911930	toki mi la sina wile ala toki e ijo.		
+337098	2610804	jan Mewi li mama.		
+337098	6617869	jan Mawi li mama meli.		
+337099	2610841	jan Meli li meli lili lukin pona.		
+337099	4759045	jan Mewi li meli pi pona lukin.		
+337218	2402644	jan lili ni li sona mute.		
+337218	4733043	tenpo ala la mi lukin e jan lili sama. ona li sona mute.		
+337333	5903526	sina sona ala sona e toki Potuke?		
+337333	5903527	sina sona e toki Potuke anu seme?		
+337470	6214278	sina wile open e tomo moku sina anu seme?		
+337470	6283966	sina wile ala wile open e tomo moku musi sina?		
+337832	4564628	ona li lawa ala e mi.		
+337832	4564633	mi ken ala e ni: ona li lawa e mi.		
+338004	5931591	toki ni li pona kute.		
+338004	5931592	toki ni li pona tawa nena kute mi.		
+338016	5912772	o toki e ni tawa ona lon tenpo pi kama sin ona.		
+338016	6405761	mije ni li tawa sin la o toki e ni tawa ona.		
+338016	6406009	mije ni li kama sin la o toki tawa ona.		
+338045	5932750	sike tu mi li pona tawa mi.		
+338045	5932752	ilo tawa mi pi sike tu li pona tawa mi.		
+338050	5932646	sina sona ala sona alasa?		
+338050	5932647	sina ken ala ken alasa?		
+338053	5932589	mi sona ala alasa.		
+338053	5932590	mi ken ala alasa.		
+338316	1725625	ona li toki tawa jan sewi lon len supa.		
+338316	4904425	ona li pana e insa noka lon len supa lili, li toki tawa sewi.		
+338505	5170755	mi sona ala pali kepeken ilo ni. sina wile pana e sona ni tawa mi.		
+338505	6612423	mi ken ala kepeken e ilo la sina lawa e kepeken ilo tawa mi.		
+338551	1458519	seme li kasi kule ni?		
+338551	4758954	kasi kule ni li seme?		
+338554	4794476	kule li suli ala suli kin?		
+338554	4794478	kule li suli kin anu seme?		
+338592	4512945	mi toki e ni: jan Ton li pali.		
+338592	4897030	toki mi la jan Ton li pali.		
+338879	4906316	kipisi nimi li pona tawa mi.		
+338879	4906318	ni li pona tawa mi: mi kipisi nimi.		
+339085	1482992	mi wile kin e ona!		
+339085	5013678	mi kin li wile.		
+339104	4962288	tenpo pimeja pini la sina pali ala pali?		
+339104	4962291	sina pali ala pali lon tenpo pimeja pini?		
+339172	4876803	ona li weka e mi.		
+339172	6708596	ona li kute ala e mi.		
+339234	4159112	jan ali li pilin e ni: mi moli.		
+339234	4897059	toki pi jan ali la mi moli.		
+339240	4727140	jan Ton li toki tawa mi, li wile sona e ni: mi ken ala ken tawa lon telo.		
+339240	4727142	jan Ton li toki e ni tawa mi: sina ken tawa lon telo anu seme?		
+339241	4700733	jan Ton li toki e ni tawa mi: o sitelen e ilo sitelen ma.		
+339241	4948293	jan Ton li toki tawa mi, li wile e ni: mi sitelen e ilo sitelen ma.		
+339242	4952166	mi mute li pilin pona tan sina.		
+339242	4952167	sina pona pilin e mi mute.		
+339250	4959483	tomo sina li suli ala suli?		
+339250	4959484	tomo sina li suli anu seme?		
+339264	4826720	jan Ton li toki e ni: jan kon li lon ala.		
+339264	4826723	toki pi jan Ton la jan kon li lon ala.		
+339353	4968873	sina wile ala wile tawa musi kulupu?		
+339353	4968874	sina wile tawa musi kulupu anu seme?		
+339357	3501627	mi pilin monsuta tan ni: ken la jan Ton li moli.		
+339357	4548734	mi toki e ni: jan Ton li moli.		
+339358	3235925	mi pana e ali pi wile Tama tawa ona.		
+339358	4524245	jan Ton li toki, li wile e ijo mute. mi pana e ale tawa ona.		
+339359	4946569	tenpo telo ni la pakala mute li kama.		
+339359	4946571	pakala mute li kama lon tenpo telo ni.		
+339669	4696921	ma tu li kepeken e nasin telo ni. ma nanpa wan li pini lon ni. ma nanpa tu li open lon ni.		
+339669	4943600	nasin telo ni li selo insa pi ma tu.		
+339801	1704190	ale li sama tawa ijo.		
+339801	4802706	ale li jo e ijo sama.		
+339831	2176368	o pana e suwi tawa mi!		
+339831	4684117	o pana tawa mi e palisa suwi!		
+339945	4814735	ona mute li tawa ala tawa poka sama?		
+339945	4814740	ona mute li tawa poka sama anu seme?		
+340486	4763380	jan ali li awen ala awen?		
+340486	4763381	jan ali li awen anu seme?		
+340572	4712772	mi kute ala kute ike?		
+340572	4712773	mi kute ike anu seme?		
+340573	4969039	sina jan Sukosi ala Sukosi?		
+340573	4969043	sina jan Sukosi anu seme?		
+340576	4567420	meli li ken ala ken moku?		
+340576	4567421	meli li ken moku anu seme?		
+340577	4599348	ma Sipata li ma ala ma?		
+340577	4599349	ma Sipata li ma anu seme?		
+340579	4675391	ona li loje laso anu seme?		
+340579	4675395	ona li laso loje anu seme?		
+340583	4523467	kala li moku ala moku e telo?		
+340583	4523468	kala li moku e telo anu seme?		
+340584	4523598	sina sona ala sona e toki Inli?		
+340584	4525478	sina sona e toki Inli anu seme?		
+340585	4549512	sina wile ala wile pali lon ni?		
+340585	4549514	sina wile pali lon ni anu seme?		
+340586	4552441	ilo kon ni li pali ala pali?		
+340586	4552442	Ilo kon ni li pali anu seme?		
+340927	4716615	pimeja li tawa insa kon mi.		
+340927	6381384	pimeja li kama jo e suno insa mi.		
+340928	5222087	sina ken kama ala tawa insa.		
+340928	5222088	sina wile ala kama tawa insa.		
+341131	4754930	pona sina la o pana sona e ni tawa mi kepeken ilo sitelen ma: mi lon seme?		
+341131	6612279	pona sina la o kepeken e lipu sitelen ma la lukin tawa mi la mi lon seme?		
+341229	3546744	mi tu o unpa.		
+341229	3546745	mi en sina o unpa.		
+341229	3546746	mi mute o unpa.		
+341238	4491192	o tawa musi poka mi!		
+341238	7893459	o tawa musi lon poka mi.		
+341242	4704742	o toki olin tawa mi.		
+341242	4704744	o toki olin.		
+341576	2176291	mi pilin e ni: toki pona li pona.		
+341576	4829397	pilin mi la toki pona li pona.		
+341577	4679973	mi wile pali ala e ijo ike.		
+341577	4829154	mi jo ala e wile ike.		
+341607	6363843	o tawa pona. sina kepeken ilo toki lon ma Pali tawa mi.		
+341607	7855480	tawa pona! o toki tawa mi kepeken ilo toki lon ni: sina lon ma tomo Paki.		
+341684	4884554	tenpo Waton li pona tawa soweli Kane.		
+341684	5112842	tenpo pi lipu kasi anpa li pona tawa soweli.		
+341706	4718036	ken la ni li ike.		
+341706	7758441	ken la ni li lon ala.		
+341780	4644517	jan Alison li ken ala seli.		
+341780	6047243	jan Alison li ken ala pali e moku seli.		
+341781	4695345	jan seme li ken pilin ala?		
+341781	6044321	jan seme li ken weka e ni lon sona ona?		
+341835	4384852	sina ken ala ken kepeken e toki pona?		
+341835	4709411	sina ken kepeken toki pona anu seme?		
+341952	3279114	ona mute li ken ala musi ala.		
+341952	4715113	ona mute li ken ala pini e kalama musi.		
+342290	6058794	ma Soson li lon poka pi ma Anku.		
+342290	6063909	ma Soson en ma Anku li ma poka.		
+342439	6155193	sina jan pali mi.		
+342439	6598643	sina jan pi jo mi.		
+342756	1148042	mi pona tan ni: mi lon.		
+342756	4553806	mi lon. tan ni la mi pona.		
+342945	2803699	mi sona e ni tan seme: mi olin e jan?		
+342945	4633856	nasin seme la mi ken sona e ni: mi kama olin kin e jan?		
+342956	4698198	o ni li lon lawa sina: sina sitelen.		
+342956	4698413	sina o weka ala tan lawa sina e ni: sina sitelen.		
+343043	4793218	sewi pi kon walo la suno li suno.		
+343043	4793219	suno li suno lon sewi pi kon walo.		
+343257	6971113	ona li kepeken utala tan ni: ona li ken kama tan kulupu anpa.		
+343257	6971115	ona li kama weka tan kulupu anpa la ona li kepeken utala.		
+343450	6100847	ni li ma pi telo ala.		
+343450	6100848	ni li ma seli.		
+343550	2176432	sina pakala e ilo kepeken nasin seme?		
+343550	4708761	nasin seme la sina pakala e ilo?		
+343552	4624298	meli li tawa tomo pali kepeken noka.		
+343552	7533214	jan pali li kepeken noka tawa tomo pali.		
+343610	1722994	tenpo pimeja ni la mi musi nasin seme?		
+343610	4762033	tenpo pimeja kama la mi musi kepeken nasin seme?		
+343742	4769873	soweli Katu pona a!		
+343742	6056081	soweli pona li mu "miau"!		
+343760	6101158	kon li jo e wawa sewi.		
+343760	6101160	wawa sewi li lon kon.		
+343769	4737876	tenpo suno ali la mi toki tawa sewi.		
+343769	4737878	mi toki tawa sewi lon tenpo suno ale.		
+343773	1725163	jan li pilin e jan sewi li kama wawa.		
+343773	6980392	sewi li suli tawa jan la jan ni li awen.		
+343944	7977266	jan Ton o moku kepeken kalama ala a!		
+343944	7978693	sina moku la jan Ton o kalama ala.		
+343961	4798224	jan Tan li kama li nanpa wan.		
+343961	4798225	nanpa wan la jan Tan li kama.		
+344119	4528253	len pi ma Pasila li laso jelo, li jelo, li laso.		
+344119	6120100	len pi ma Pasila li jo e laso jelo e jelo e laso.		
+344119	6120101	len pi ma Pasila li len pi laso jelo en jelo en laso.		
+344157	4687649	meli li jo lili ala.		
+344157	4687650	meli li jo ala e mani lili.		
+344345	4796158	mi pilin e ni: ona li ijo pi mani lili.		
+344345	4796159	pilin mi la ni li ijo pi mani lili.		
+344387	4785172	pali tu li jo ala jo e ijo sama? ala.		
+344387	4785175	pali tu li jo e ijo sama anu seme? jo ala.		
+344532	1893523	jan sewi li lawa e mi li pana e mani tawa mi.		
+344532	4829894	mi sama soweli Muton tawa sewi. ona li lawa e mi, li pana e ale tawa mi.		
+344738	6140087	lili pi sona sina li sama mute pona.		
+344738	6140088	sona sina li lili la pona li mute.		
+344975	4781609	tenpo ni la mi pini e lupa.		
+344975	4781611	mi pini e lupa lon tenpo ni.		
+344977	4799769	ona li kama lon tenpo pimeja ni.		
+344977	4799770	tenpo pimeja ni la ona li kama.		
+345791	6612803	nimi seme pi mama sina?		
+345791	6612806	nimi pi mama sina li seme?		
+346176	4866221	jan li toki e ni: sitelen tawa li musi.		
+346176	4908322	jan mute li toki e ni: sitelen tawa ni li jo e pona namako.		
+346949	6284776	jan Mali li ken ala mama.		
+346949	6284781	jan Mali li ken ala jo e jan lili.		
+347780	6600205	utala li lon tawa seme?		
+347780	6600206	tawa seme la utala li lon?		
+348172	6367797	kili Panano li pona tawa soweli Simio.		
+348172	6367799	soweli Simio li wile e kili Panano.		
+348302	6367872	lipu tenpo sin li seme? - ni li lon supa pi poki lete.		
+348302	7247517	lipu pi tenpo suno li lon seme? - ona ni li sewi lon ilo poki lete!		
+348682	6328272	mi jan pali pi tomo pi sitelen tawa.		
+348682	6328979	mi pali lon tomo pi sitelen tawa.		
+348704	6326553	tenpo pini la jan Ton li wile nimi e mije lili ona: jan Joanes.		
+348704	6328030	jan Ton li wile pana e nimi Jokan tawa mije lili ona.		
+348707	6326539	meli lili sina li jan pi tomo sona sewi anu seme?		
+348707	6328912	meli lili sina li kama ala kama sona e sona mute?		
+348715	6326530	tenpo pini la meli ni li esun e suwi lete ona.		
+348715	6333240	ona li kama jo esun e suwi lete.		
+348966	4978778	tawa lukin la ona li pona mute. tawa uta la ona li pona lili.		
+348966	6314683	ona li pona mute lukin li pona lili moku.		
+348975	6307419	ni li pona tawa mi: mi kepeken tomo tawa anpa.		
+348975	6308289	mi tawa kepeken nasin pi anpa ma. ni li pona tawa mi.		
+349011	6298222	jan li ken pakala tan tan mute.		
+349011	7785524	jan li ken kama pakala tan ijo mute.		
+349360	6380215	sina pana ala pana e telo pimeja seli tawa mi?		
+349360	6380217	sina pana e telo Kapo tawa mi anu seme?		
+349478	6381357	mi wile ala jo e pona nasa. mi wile e suno insa ni: mi tawa lon lon mi.		
+349478	6381359	pona nasa li lon ala e ma wile. pona nasa li nasin lon.		
+349495	6376693	tenpo pini la sike lukin li pilin pakala lon lukin ni.		
+349495	6379374	jan li lukin e ni li pilin ike.		
+349586	6376299	ma sike Mekuli li kama seli ni: poki pi pali moku li kama ko.		
+349586	6886533	seli pi mun Telo li ken ko e poki seli kiwen.		
+351054	6446977	sina wile e telo kili seme?		
+351054	7824988	telo kili seme la sina wile?		
+351222	7523241	ilo pi kalama musi Sakopono li lon seme?		
+351222	7523245	lon seme la ilo kalama musi Sakopono?		
+351277	6455339	mama sewi Poseiton li pilin utala.		
+351277	6596906	mama sewi Positon li pilin utala.		
+351326	6928236	pali pona la tenpo mute.		
+351326	6928237	ijo li wile tawa pona la ijo ni li wile kepeken tenpo mute.		
+351919	6467180	jan Tane pana e wan lili tan suwi Sokolato tawa jan Linta.		
+351919	7778509	jan Tan li pana e suwi pimeja tawa jan Linta		
+352574	6481398	jan mute tan ma weka li kama li nanpa wan.		
+352574	7497606	jan tawa pi ma ante Tulito li jan kama pi nanpa wan lon ni.		
+353055	7487967	o awen tan mi. mi ken ala tawa wawa!		
+353055	7974831	o awen e mi. mi ken ala noka wawa sama ni.		
+353172	7487843	jan Ton li sewi. jan An li anpa.		
+353172	7487846	jan Ton li jan sewi la jan An li jan anpa.		
+353573	7808310	tenpo ali la, lupa telo ni li jo e telo.		
+353573	7968519	tenpo ala la lupa telo ni li weka ala e telo ona ale.		
+354110	7477444	sina en jan Ton li tawa tomo pi sitelen tawa la ni li pona tawa jan Ton.		
+354110	7477445	jan Ton li wile e ni: sina en ona sama li tawa tomo pi sitelen tawa.		
+354802	7468075	tenpo ni la sina lukin e seme lon sona sina?		
+354802	7468080	sina lukin e sitelen seme lon sona sina?		
+354803	7468073	sina o pana e len lawa mi.		
+354803	7854363	o tawa en pana e len lawa mi a!		
+354962	6741134	nasin seme la sina lukin kama jo e pali la sina pali?		
+354962	6741138	nasin seme la ona mute li anu la ona mute li pali e pali seme?		
+354962	6741140	nasin seme la sina anu e pali sina?		
+355602	7751035	tenpo pini la jan pali ni li lon e jan Italija.		
+355602	7751040	jan pali ni li jan Italija lon tenpo pini.		
+355698	6610119	poki mani li jo sina anu seme?		
+355698	7877064	ni li poki mani sina anu seme?		
+356186	6615960	jan Tone li lukin wawa taso e ala.		
+356186	6616006	jan Tone li lukin ike taso.		
+356335	6616010	jan Tone li sama e jan nasa pi telo nasa.		
+356335	7906052	jan Ton pi sama e ona sama sama jan nasa.		
+356760	4801898	ni li ike mute tawa jan Ton: ona li tawa wawa.		
+356760	4801899	jan Ton li tawa wawa, la ni li ike mute tawa ona.		
+357039	6626876	sina wile e mi kepeken tawa seme?		
+357039	6626879	sina kepeken e mi tawa seme?		
+357039	6626880	tawa seme la sina kepeken e mi?		
+357702	6626940	sina wile ala la mi pali e ni.		
+357702	6626941	sina wile ala tawa anu seme?		
+357794	6626724	sina ken ala ken lawa?		
+357794	6626727	sina ken ala ken lawa e ilo tawa telo pi len kon wawa?		
+357866	6635136	nimi seme pi jan pali lon tomo esun?		
+357866	7454935	nimi pi mije esun ni li seme?		
+358324	4705379	ona li sona ala sona e ni: mi sona?		
+358324	4705382	ona li sona e ni anu seme: mi sona?		
+358595	6675043	sina sona ala sona la nimi mute lon ni?		
+358595	6675045	sina sona ala sona la ni li lawa e seme?		
+359538	6677325	sina mute li wile lukin sin e jan Tone anu seme?		
+359538	6677327	sina wile ala wile lukin sin e jan Tone?		
+359545	4715095	jan Ton o open toki! mi kute e sina.		
+359545	7929894	o toki, jan Ton. mi kute.		
+361084	7430296	jan seme li meli ni: sitelen pi sijelo ona li lon supa sitelen sina?		
+361084	7433891	sitelen pi meli seme li lon supa sitelen sina?		
+361223	6703016	jan Tone li ken kalama pona uta taso.		
+361223	6703020	jan Tone li moli tan kalama pona uta sina.		
+361361	6688629	mi sona ala la sina jan seme tawa mije ni.		
+361361	6688643	mi sona ala la ijo seme tan sina li pona tawa ona.		
+361436	6692233	tan seme la mi tu li kepeken ala e supa mute?		
+361436	7045020	tan seme la mi kepeken ala supa?		
+361918	6708502	jan Ton li suli nanpa wan.		
+361918	6708503	jan Ton li suli nanpa wan lon jan ante ale.		
+361918	6708504	jan Ton li suli mute, jan ante ale li suli lili.		
+361918	7423528	jan Ton li suli pi mute ale. jan ante li lili taso.		
+361921	6708500	mama meli mi li sona seli pi pona mute e moku. meli ante ale li sona seli pi pona lili e moku.		
+361921	6708501	mama mi li sona pi pona nanpa wan seli e moku.		
+361988	671897	meli li jo e sona mute. meli li wile sona mute.		
+361988	4829053	ona li sona e ijo mute. namako la ona li kama sona mute.		
+361995	6708474	sina wile ala e ken ni: sina awen lon tomo.		
+361995	7423506	ken la sina wile ala wile awen lon tomo sina?		
+362232	4899148	tenpo ale la jan Ton li lon ni.		
+362232	6718825	tenpo ali la jan Tone li lon ni.		
+362955	6760949	ona li kepeken e len lawa loje.		
+362955	6760950	ona li jo e len lawa loje lon lawa ona.		
+363283	6768513	suli mute li insa pi tomo Kasitelo.		
+363283	6909449	insa pi tomo suli Kaselo li suli mute.		
+363293	4456038	jan ala li lon e ijo la ijo li lon ala.		
+363293	4891496	ijo li lon, la jan li mama e ona.		
+363969	6301125	musi li kama tawa sina.		
+363969	6301126	musi li kama.		
+364351	7357940	lon seme la suwi kili Mamelado?		
+364351	7357941	suwi kili Mamelato li lon seme?		
+364352	7357934	lon seme la kili Potato?		
+364352	7357936	kili Potato li lon seme?		
+364868	6900202	tawa mi la tenpo mun pi nanpa wan li mute ale lon tenpo sike.		
+364868	7833146	tawa mi la sike mun nanpa wan li suli nanpa wan lon sike suno.		
+365037	6846133	mije ni li pali tu e lipu.		
+365037	6846134	ona li pali e lipu tawa tu.		
+365634	6833757	jan Mewi li pilin utala. jan Ton li pilin ala e tan.		
+365634	6847935	jan Ton li ken kama sona ala e ni: tan seme la jan Mawi li pilin utala kin.		
+365640	6786323	sina pini ala pini e pali mi?		
+365640	6842047	sina kama weka e ma pali mi anu seme?		
+365640	6847924	sina weka ala weka e ma pali mi?		
+365696	6847890	tenpo suno pi nanpa wan la mi kama.		
+365696	6847895	tenpo suno pi nimi mun la mi kama.		
+365696	6847904	tenpo suno Lunto la mi kama.		
+365705	6847878	sike kule pi telo sewi en suno li kule.		
+365705	6900159	sike pi suno en telo li kule.		
+365707	6900153	kalama pi kon sewi li kama monsi e seli sewi.		
+365707	6900155	seli sewi la kalama pi kon sewi.		
+365848	6843419	mi wile sona e jan pona sina. sina ken ala ken pali e ni?		
+365848	6843420	sina ken ala ken lukin e jan pona sina tawa mi tan ni: mi wile toki tawa ona?		
+365867	6843409	tenpo suno Alowen li kama.		
+365867	7260632	tenpo Alowin li kama.		
+365920	6847856	sina lukin e len linja tu mi pi len noka?		
+365920	7288643	sina pini lukin e linja tu mi pi len noka anu seme?		
+365955	6845863	jan poka mi li jan Kanata.		
+365955	6845864	mi jo e jan poka pi ma Kanata lon tomo poka.		
+366112	6851457	mi wile tawa sina ale e ni: tenpo pimeja pona.		
+366112	6851461	mi wile la tenpo pimeja pona tawa sina ale.		
+366161	4815221	ona li jo e sijelo pi pona lukin mute.		
+366161	4815227	sijelo ona li pona lukin mute.		
+366310	6856700	kama musi la o pali pi tomo sona.		
+366310	6859134	sina pini ala e pali tomo la sina ken ala musi.		
+366364	6853567	tenpo pini la mi moku lon ma esun.		
+366364	6862130	tenpo pini la mi kama jo e moku tan tomo esun suli.		
+366483	6867041	mi mute o kepeken monsi lon ni. ala lon ante.		
+366483	7815076	mi o lon supa weka ni o lon ala supa poka ni.		
+366625	6866953	tan tenpo pini la mi sona e meli lili sina.		
+366625	6866964	mi ken lon sona e meli lili sina.		
+366663	6866930	jan seme li pana e nanpa mi pi ilo toki?		
+366663	7752192	tan lon seme la sina kama jo e nanpa mi pi ilo toki?		
+366727	6866115	pimeja li awen len e poka pi noka nena.		
+366727	6866119	pimeja li lon anpa nena.		
+366773	6874613	mi wawa ala pi mute pona tawa ni: mi open e lupa tomo.		
+366773	6874636	mi wawa lili li ken ala open e lupa tomo.		
+366780	6872600	tawa sina la mi jan akesi anu seme?		
+366780	7100834	sina pilin ala pilin e ni: mi jan pi kama jo ike?		
+366929	6899918	jan Ton li pini moku la ona li kama lon supa lape.		
+366929	7282973	jan Ton li moku. tenpo monsi la ona li tawa supa lape.		
+367041	6886612	mi pilin wan telo ala. o mi lukin lon sona mi.		
+367041	6899904	mi pilin wan telo ala. mi pilin!		
+367058	6886645	jan Ton li kepeken tomo tawa tan ma pali tawa tomo ona.		
+367058	6887548	jan Ton li tawa tomo ona tan tomo pali kepeken tomo tawa.		
+367059	4566858	o toki tawa jan sewi.		
+367059	6886580	sina mute o toki sewi.		
+367226	6887453	ala li lon insa pi poki Palelo la ona li kalama wawa pi mute ale.		
+367226	6887496	ala li lon poki la poki li ken kalama wawa.		proverb
+367239	6897338	tenpo ni la jan Ton li toki pi tenpo wawa la tenpo ante la jan li toki pi tenpo wawa lili.		
+367239	6897342	tenpo pini la jan Ton li toki pi tenpo wawa lili la tenpo ni la ona li toki wawa.		
+367333	6897292	tomo tawa telo li tawa kin lon kiwen.		
+367333	7281804	tomo tawa telo li pakala lon kiwen.		
+367431	6903916	jan li kute ala kute e ni?		
+367431	6903918	ken ala ken la kute e ni?		
+367701	6920020	sina kepeken ala kepeken ilo nasa sina lon tenpo pini?		
+367701	6920022	tenpo pini la sina kepeken ilo nasa sina anu seme?		
+367748	6918271	jan li pali e moku Salato pi mani seme?		
+367748	7768553	mi pali e kasi la mi wile e mani pi mute seme?		
+368216	6932795	mi pilin e ni: mi nasa kin.		
+368216	7066275	mi pilin nasa kin.		
+368478	6941559	jan li wile uta e uta loje.		
+368478	6941569	uta loje la o uta e ona.		
+368603	7256360	tomo ni li kama pana esun.		
+368603	7256364	mi mute li pana esun e tomo.		
+368716	6947738	sina lukin e mi lon tenpo kama la ni li pona ala pona tawa sina?		
+368716	6947740	tenpo kama la sina wile ala wile lukin e mi?		
+368718	6947767	o sina ken tawa musi pona.		
+368718	6947768	sina jan pona pi tawa musi!		
+369042	7256315	mi mute li wile pali seme e ona?		
+369042	7256319	nasin seme la mi mute li wile pali e ni?		
+369948	6975506	sina lukin e pona. taso ike li lon.		
+369948	6975507	sina sama e jan lili nasa.		
+369949	6975516	jan Ton li sona kepeken e ijo.		
+369949	6975517	jan Ton li ken pali pona.		
+370148	6982701	jan Ton li kepeken len lawa li nasa lukin.		
+370148	6982702	len lawa pi jan Ton li nasa lukin.		
+370164	7255740	jan lawa seme li kepeken jan pali tawa tomo Neuwantein?		
+370164	7260774	jan li pali e tomo Nojswanstajn tan wile pi jan lawa seme?		
+370193	6982651	linja lawa pi jan Ton li pimeja li sike.		
+370193	6982655	jan Ton li jo e linja lawa li pimeja li sike.		
+370366	7255675	olin li lawa e pona tawa lon.		
+370366	7785518	olin li pona e ale.		
+371217	5901148	mi mute li jo e mani lili tawa alasa sona.		
+371217	6843832	mi jo e mani lili tawa lukin sona.		
+371251	7009324	mi wile pali e seme tawa ni: mi kama tawa pini wile mi?		
+371251	7009327	mi wile kama tawa pini wile mi la mi pali e seme?		
+371898	7019852	mi ken ala lon supa anpa pi jan lawa.		
+371898	7019856	jan lawa li wile anpa e mi. taso mi ken ala.		
+371899	7019860	mi pali e ijo la suno insa mi li lawa e mi.		
+371899	7019864	suno insa mi li toki e ni: sina wile pali e ni.		
+371900	7019866	tenpo mute la jan ante li anpa e mi tawa ni: mi pilin ike.		
+371900	7019867	tenpo mute la jan ante li toki e ni: mi jaki.		
+371924	7020107	lon sin li pana e akesi pilin tawa mi.		
+371924	7020108	tan lon sin la mi pilin akesi.		
+372315	7024781	sina pilin e jan seme?		
+372315	7024782	jan seme la sina pilin?		
+372319	7024806	sina wile pini pali e seme?		
+372319	7024807	seme la sina wile pini pali?		
+372323	7024831	tawa sina la mi jan seme?		
+372323	7024833	jan seme la mi lon tawa sina?		
+372331	7024857	sina wile luka lon insa seme?		
+372331	7024859	lon insa seme la sina wile luka?		
+372338	7024883	seme li musi tawa sina?		
+372338	7024884	seme li unpa tawa sina?		
+372338	7024885	seme li pilin suwi tawa sina?		
+372352	7024975	sina wile ala wile pini moku kin e ijo?		
+372352	7024991	sina o pini moku.		
+372356	7025021	tawa sina la ijo ni li seme?		
+372356	7025024	seme la pilin sina pi ijo ni?		
+372425	7026789	sina pali e seme lon tenpo musi?		
+372425	7026793	tenpo musi la sina pali e seme?		
+372457	7027343	ilo li pali ala pali?		
+372457	7027345	ilo li pali anu seme?		
+373025	7247432	jan Ton li pini alasa e kala Pokinu.		
+373025	7247442	jan Ton li alasa e kala Kopio.		
+373064	7040904	jan Mali li ken lukin ike mute.		
+373064	7066011	jan Mali li ken lukin ala. sama ni la soweli lili pimeja Talipo.		
+373254	7047461	lon li jo e poka suno en poka pimeja ona.		
+373254	7047465	lon li jo e poka suno la lon li jo e poka pimeja kin.		
+373300	7050110	tenpo suno ni la sina kama sona e sin seme?		
+373300	7050113	sin seme la sina kama sona lon tenpo suno ni?		
+373331	7050345	insa pi lipu ni li seme?		
+373331	7050346	seme li lon e insa pi lipu ni?		
+373395	7053684	tan telo sewi la jan Mali li telo lon insa en selo ona.		
+373395	7053699	jan Mali li telo lon ale tan telo sewi.		
+373493	7055397	jan Mali li lon wan taso.		
+373493	7055399	jan Mali li pilin wan taso en li lon wan taso.		
+373658	7059772	jan Ton li pilin sama e ni: pipi li tawa lon ale pi sijelo ona.		
+373658	7059773	jan Ton li pilin pipi lon ale pi sijelo ona.		
+373713	7060471	unpa li wan taso tawa jan Toni li wile sona.		
+373713	7060472	jan Toni li wile sona e wan taso la musi en olin.		
+373968	7069020	tawa seme la pali ni li wile kepeken?		
+373968	7928384	pali ni li pona tawa seme?		
+373971	7069051	tan seme la ale ma li kama suli?		
+373971	7928389	tan seme la ali li kama lon suli pi mute en mute?		
+374379	7085935	tan kepeken telo nasa la jan Toni li nasa.		
+374379	7085937	jan Toni li nasa pi telo nasa.		
+374383	7086006	sina jan ante lon ma la o lukin tawa nasin lawa pi ma ni.		
+374383	7911365	sina jan ante la o tawa lon nasin lawa pi ma ni.		
+374745	7109039	tan seme la sina wile pona ala e tomo sina?		
+374745	7109045	tan seme la sina mute li wile pona ala e tomo pi sina mute?		
+375114	7233572	jan Ton li anu e ni: ona li wile ala kepeken e ilo kon nasa lon tenpo kama.		
+375114	7233575	anu pi jan Ton la tenpo kama la ona li kepeken ala kon nasa.		
+375952	7552884	mun Nepun li jo e sike wawa pi ma ona.		
+375952	7949502	mun Kala li jo e wawa kon suli.		
+376298	7223636	jan Ton li kepeken noka ona tawa moli e pipi.		
+376298	7223639	jan Ton li moli e pipi.		
+377191	7266909	sina wile tawa lon tenpo seme?		
+377191	7266910	tenpo seme la sina wile tawa?		
+377348	7270880	mi pilin e ni: jan Mawi li sin lon ni.		
+377348	7270885	pilin mi la jan Mali li sin lon ni.		
+377472	6538608	tenpo pini la mi jan sewi tan ni: mi jo e pona nasa.		
+377472	7852274	mi kama tan kama pi ken pona.		
+377991	7291672	tenpo suno insa ni la moku seme li lon?		
+377991	7291676	tenpo suno insa ni la mi mute li moku e seme?		
+381865	7428531	mi ken ala kama.		
+381865	7429995	tenpo pini la mi mute li ken ala kama.		
+382008	6909253	jan ale li jo e ni: pakala ona li selo tawa ni: jan ante li ken ala lukin e ni.		
+382008	6909261	jan ale li jo e pakala ona lon selo.		
+382877	3851507	jan Ton li kama ala kama moli?		
+382877	4565984	jan Ton li kama moli anu seme?		
+385549	4683739	jan Ton li pana e poki pi telo wawa tawa jan Mali.		
+385549	4683829	jan Ton li pana tawa jan Mewi e poki pi telo Kape.		
+386357	7547353	toki pi jan Mali la ona li wile pi mute ale li awen lon tomo ona.		
+386357	7547355	jan Mawi li toki e ni: ona li awen lon tomo ona la ni li pona pi mute ale tawa ona.		
+389952	7645358	tenpo suli seme la sina ala lon ni?		
+389952	7645359	tenpo suli seme la sina mute li weka tan ni?		
+390231	7432531	jan Ton taso li ken ala pali e ni.		
+390231	7445980	jan Ton taso li sona e ni: nasin seme la jan li ken pali e ni.		
+390410	6983865	lawa sin li ike tawa ona mute.		
+390410	6983866	ona mute li utala e lawa sin.		
+390677	7680576	ni li tenpo pi pona pi mute ale tawa esun.		
+390677	7815075	tawa esun la ni li tenpo pi pona nanpa wan.		
+391554	7798776	tenpo ni la, ona li lon pona.		
+391554	7799549	tenpo ni la ona li jan pi mani mute.		
+391614	4737868	ona li pana tawa mi e lipu toki.		
+391614	4737869	ona li pana e lipu toki tawa mi.		
+392288	709188	tomo tawa pi telo suli ni li tawa seme?		
+392288	6700667	lon ni seme la tomo tawa telo li tawa?		
+392632	1728833	jan sona o! sina jan lili pi jan sewi Jawe! sina jan lawa Juta!		
+392632	4188229	jan sona o! jan sewi li mama sina. sina lawa e jan Juta.		
+392903	7759236	jan seme li pana e utala pilin tawa sina?		
+392903	7759237	sina pilin utala tan jan seme?		
+393906	7784771	lipu ni li jo e toki pi ma pona mute.		
+393906	7785225	lipu ona li jo e sitelen sona mute pi tenpo kama.		
+393976	7787571	o toki e ona kepeken luka sina.		
+393976	7787572	o toki luka e ona.		
+394286	6457172	jan li pakala tu e linja pi akesi Lakelito la linja li kama sin.		
+394286	7791239	sina tu e linja monsi akesi la, ona li kama jo e linja monsi sin.		
+394631	7802408	toki li sitelen e seme?		
+394631	7802409	toki li seme?		
+395029	7814044	kiwen li tawa lon sewi tan poka wan la kon utala li kama tan poka ante.		
+395029	7814045	poka wan li kepeken e kiwen pi tawa lon sewi la poka ante li kepeken e kon utala.		
+395126	7816890	tenpo pini la sina li jan pali pi tomo moku anu seme?		
+395126	7816896	tenpo pini la sina pali ala pali lon tomo moku?		
+395129	7816933	toki Epelanto mi li ken lon pona. taso mi pali tawa ni.		
+395129	7816934	mi pali tawa ni: tenpo kama la toki Epelanto mi li pona.		
+395768	7813714	mi pilin nasa tan seme?		
+395768	7828341	tan seme la mi pilin sama e jan nasa?		
+397355	1720324	ona li tawa ma Epanja.		
+397355	7780883	ona li weka e tomo ona. ona li tawa ma Espanja.		
+398153	7883592	tenpo seme la sina moku?		
+398153	7883593	sina moku lon tenpo seme?		
+398461	7893076	jan Mali li kama jo e lipu kepeken mani lon tomo esun.		
+398461	7893082	jan Mawi li kama jo esun e lipu lon tomo esun.		
+398565	7893121	mi toki e pilin mi.		
+398565	7893129	mi toki e ni: mi pilin e seme.		
+399052	4637971	pona sina li suli.		
+399052	7908965	sina jan pona la ni li suli.		
+399131	7911531	jan li sike ma lili.		
+399131	7911537	jan li lon e sike ma lili.		
+399314	7878484	jan Ton li toki lon toki Kanse taso lon tomo.		
+399314	7904783	jan Ton li lon tomo ona la ona li kepeken e toki Kanse taso.		
+399314	7918848	jan Ton li kepeken e toki Kanse taso lon tomo ona.		
+399470	7924976	sina lon ala lon ken ala tawa ni?		
+399470	7924977	sina ken ala ken pali ala e ni?		
+399635	7928560	sona pakala li lon seme?		
+399635	7928561	lon seme la sona pakala li lon?		
+399690	4548162	ona li kama ala lon tenpo pimeja ni.		
+399690	4548192	tenpo pimeja ni la ona li kama ala.		
+400105	7949875	nimi seme li ma tomo lawa pi ma Kanse?		
+400105	7949879	nimi pi ma tomo lawa lon ma Kanse li seme?		
+400191	7953631	sina wile la o toki kin tawa mi kepeken ilo toki.		
+400191	7953634	sina wile la o ilo toki kin tawa mi.		
+400574	7967576	mi pali tawa sina. mi pali e ni: sina toki.		
+400574	7967577	pali mi li tawa sina. sina toki la mi pali.		
+400745	7974757	mi mute li lawa e wile sona sina.		
+400745	7974759	mi mute li lawa e ni: sina wile sona.		
+400747	7974808	sina kin li kepeken ala kepeken e tomo tawa kon tawa ma tomo Pali?		
+400747	7974809	sina kin li tomo tawa kon tawa ma Pali anu seme?		
+401181	7990352	sina ken lukin lon sitelen ni: sewi li loje.		
+401181	7990353	sina ken lukin e sewi loje lon sitelen ni.		
+401186	7990392	kili Pomo li kama suli lon kasi suli pi kili Pomo.		
+401186	7991777	kili li kama suli lon kasi.		
+401194	7990486	tomo tawa pi jan Mali li tenpo suli.		
+401194	7991969	tomo tawa pi jan Mewi li suli tenpo.		
+401231	7991998	jan suli li ala sin e jan lili.		
+401231	7992006	jan li jan lili ala la jan li jan suli.		
+401317	7994503	kon moli li kon moli.		
+401317	7994505	kon moli li lon e kon moli.		
+401324	7994553	pona nasa li ni: ijo li kama lon pona.		
+401324	7994554	ijo li kama lon pona la ni li pona nasa.		
+401799	8014461	jan Ton li pana e lukin kin lon poki.		
+401799	8014502	jan Ton li lukin sin e insa poki.		
+401806	4800865	sewi li open ale.		
+401806	4800868	sewi li open e ale.		
+403999	6773160	ona li pali e ni tan sona insa.		
+403999	6773164	meli ni li pali pi sona insa e ni.		
+408117	2277426	mi pilin e ni: jan li ken ala sona.		
+408117	2277433	mi sona ala e ni: jan sewi li lon ala lon?		
+410704	3983536	mi lukin lape e ijo nasa.		
+410704	4713728	mi lukin e sitelen nasa lon lape mi.		
+411021	4727129	mi pilin e ni: mi mute li wile open.		
+411021	4988777	pilin mi la ni li pona: mi mute li open.		
+412577	6856775	jan sona li pana e jaki lape tawa jan Ton.		
+412577	6857524	jan pali pi pona sijelo li pana e ilo nasa pi pona lape tawa jan Ton.		
+417146	1121324	mi lon e sina.		
+417146	4560373	mi tan e ni: sina lon.		
+422663	4693224	mi pali e ona lon tenpo suno pini.		
+422663	4693228	tenpo suno pini la mi pali e ona.		
+439748	2195635	mije wan la nimi wan. meli wan la nimi awen.		
+439748	3671512	mije wan li sama nimi wan. meli wan li sama nimi ale.		
+441232	6164021	mi mute li pilin wawa ike li wile pali e ike.		
+441232	7005076	mi mute li pilin utala kin.		
+445493	2277818	lipu sewi li toki e ni: jan lawa wan tu li ken kama tawa jan Jesu tan ni: mun li suno lon sewi pi jan Jesu.		
+445493	4898490	toki pi lipu sewi la mun suno li lawa e jan lawa tu wan tawa jan Isa.		
+446413	6945673	mi awen lukin kama ala lon poka pi jan Ton lon tenpo suno tu.		
+446413	7066238	tenpo mun pini tu la mi wile lukin ala e jan Ton.		
+470979	657454	mi mute li kute e ni: mije lili li kalama kepeken ilo linja.		
+470979	7751124	mi mute li kute e kalama ni: mije lili li kepeken e ilo musi Wiolino.		
+487002	4899547	mi poka jan Ton lon tenpo esun pini.		
+487002	4899563	tenpo esun pini la mi poka jan Ton.		
+491818	4858233	ale ona li awen e tenpo Sekulo lili.		
+491818	7785525	ona li awen lon tenpo suli.		
+507957	4871435	jan Ton li awen kin ala awen lon ma tomo Pasen?		
+507957	4871438	jan Ton li awen kin lon tomo Pasen anu seme?		
+514399	4731845	ona li pana e telo Kape lon poki. ni lon supa.		
+514399	6855444	ona li lon poki pi supa moku e telo wawa.		
+522221	3548725	mi lape ala. sina sona e ni tan seme?		
+522221	7859767	nasin seme la sina kama jo e sona tan ni: mi lape ala?		
+522668	1843595	jan Jokan li toki: "ni li pona lukin".		
+522668	7805951	jan San li toki: "ni li kalama musi pona"		
+536814	6299842	sina pilin ala pilin e kon ijo?		
+536814	6835408	sina pilin pi nena sinpin e ijo kon anu seme?		
+538501	6927017	seme anu sina sona mute e soweli alasa tomo?		
+538501	7066375	sina sona e ijo mute pi soweli Unto anu seme?		
+540318	4774008	ona mute li pakala ala pakala e sina?		
+540318	4774121	ona mute li pakala e sina anu seme?		
+540435	2307665	soweli en waso en akesi en kala en pipi li soweli kin.		
+540435	6886883	waso, akesi, kala, pipi li jo e sijelo sama soweli.		
+566884	4894001	mi pini e ona lon tenpo suno kama.		
+566884	4894004	tenpo suno kama la mi pini e ona.		
+567033	4930629	mi wile weka tan oko e mani mi. taso lon seme? mi ken sona ala e ni kin.		
+567033	6892482	mi wile selo e mani mi. taso lon seme? mi sona ala e ma pona.		
+568905	4731853	sina pini ala tan seme?		
+568905	4731856	tan seme sina pini ala?		
+577456	4653138	sina toki ala toki tawa ona mute lon tenpo suno ni?		
+577456	4653139	tenpo suno ni la sina toki tawa ona mute anu seme?		
+600610	6927016	jan seme li kama lon tenpo nanpa wan?		
+600610	7066362	tenpo nanpa wan la jan seme li kama lon ni?		
+606314	4520197	mi olin e toki pona.		
+606314	4565816	toki pona li pona mute tawa mi.		
+613455	4736216	pakala lon nasin li moli e jan tu.		
+613455	7869967	jan tu li kama moli lon pakala pi tomo tawa.		
+614156	4792393	jan li sona pona, la jan li wile e nimi wan taso!		
+614156	4792396	sina sona pona la sina wile e nimi wan taso!		
+621657	6265175	mi pilin ike tawa pali e moku. en sina pilin seme?		
+621657	7832881	mi seli e moku la ni li ike mute tawa mi. sina seli e moku la sina pilin e seme?		
+670342	6961942	mi sona insa ala e ni: kon akesi li lon.		
+670342	7100870	mi pilin ala e ni: akesi ike suli li lon.		
+684075	4761747	sina tawa ala tawa ma Nijon?		
+684075	4761750	sina tawa ma Nijon anu seme?		
+733069	6932480	sina ken ala ken olin e jan mute?		
+733069	6932482	sina olin ala olin e jan mute?		
+756695	2277399	jan mute li lon ma Palata.		
+756695	6101673	ma Palata li jo e jan mute.		
+758801	6638805	Sewi li wawa.		
+758801	6638811	jan sewi li wawa.		
+783129	6899866	tomo pi lipu tenpo li monsi lon tomo sewi.		
+783129	6899867	tomo sewi li sinpin lon tomo pi lipu tenpo.		
+835757	3463758	kon tawa pini wan. kon tawa pini sin. kon tawa tan ni sama sike.		
+835757	3465737	tenpo ali la kon li tawa lon sewi ma.		
+836459	1725111	ona li kama sona e sona soweli. ni li pona tawa ona.		
+836459	4537816	wawa la ona li kama sona e sona ale.		
+848890	6941160	ijo mute li insa lon poki len Sako la tenpo lili la poki len Sako li kama pakala.		
+848890	6941161	poki len li jo e mute ike la poki len li pakala lon tenpo lili.		
+854152	1725402	jan pi kalama musi li pali ike.		
+854152	4539745	jan pi kalama musi li kalama ike e ilo.		
+874217	4769848	jan li pana e sona mute tawa mi. ni li lon ala.		
+874217	4769849	mi kama jo e sona mute. ni li lon ala.		
+874361	4544419	sina sitelen e lipu toki anu seme?		
+874361	4544420	sina sitelen ala sitelen e lipu toki?		
+874582	4588928	jan Loli li lon ala lon tomo?		
+874582	4588930	jan Loli li lon tomo anu seme?		
+874592	4596648	jan pi nasin sewi ali li toki tawa sewi.		
+874592	4603733	toki tawa jan pi nasin sewi li sama tan nasin sewi ale.		
+874603	4601983	lipu sewi nasin, la jan sewi li weka e suno tan pimeja.		
+874603	7828274	sitelen lon lipu li toki e ni: mama sewi li kipisi e suno tan pimeja.		
+875008	4672623	len noka mi li jo e lupa.		
+875008	4672625	lupa li lon len noka mi.		
+875801	4786715	kon pi nimi tu li ante.		
+875801	4786716	kon pi nimi nanpa wan li sama ala kon pi nimi nanpa tu.		
+875808	4786866	jan li kama jo lon tenpo ale.		
+875808	4786867	tenpo ale la jan li kama jo.		
+876830	4846288	mi sona ala li pilin monsuta.		
+876830	4847472	mi sona ala, la mi pilin monsuta.		
+876830	4847476	mi sona ala. tan ni la mi pilin monsuta.		
+878354	4948141	sina ken ala ken toki tawa mije ni kepeken toki Sumi?		
+878354	4948145	sina ken toki tawa mije ni lon toki Sumi anu seme?		
+882203	5186692	mi kama jo e mani ala la mi pali ala.		
+882203	5186694	mi pali ala tawa mani ala.		
+960636	4523153	tenpo li lete mute lon ni anu seme?		
+960636	4523421	tenpo li lete ala lete mute lon ni?		
+960653	4525554	mi sona e toki mute.		
+960653	4525556	mi sona e toki tu tu.		
+960663	4534685	"sina lon ala lon ma tomo Paki?" "mi lon."		
+960663	4534706	"sina lon ma tomo Paki anu seme?" "mi lon"		

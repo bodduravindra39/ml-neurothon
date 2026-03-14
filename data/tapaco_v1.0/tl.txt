@@ -1,0 +1,1017 @@
+0	433280	Gutom na ako.		
+0	1391425	Gusto kong uminom.		
+0	2295674	Uhaw ako.		
+0	2340688	Nagugutom na ako.		
+0	2411699	Kumakain ako ngayon.		
+0	3059761	Gutom na gutom na gutom na ako.		
+0	3483751	Ang kasalungat na salita ng mali ay tama		
+0	4638827	Ginutom ako ng maigi.		
+10	1356304	Maalam ka bang mag-ingles?		
+10	1356309	Maalam ba kayong mag-ingles?		
+10	2302409	Marunong ka ba ng Ingles?		
+10	5214182	Marunong ka bang mag-Ingles?		
+10	5214184	Marunong ba kayong mag-Ingles?		
+50	2847991	Bakit ka malungkot?		
+50	3746371	Bakit ang lungkot lungkot mo?		
+50	5214777	Bakit sila galit?		
+56	1356459	Bisi ako talaga nang nitong ilang araw.		
+56	1720154	Wala akong oras ngayon.		
+56	1876178	Nagbabasa ako ng libro.		
+56	2753440	May ginagawa ako ngayon.		
+56	2912054	Wala akong panahon ngayon.		
+56	3189599	Binabasa ko ang aklat na ito.		
+56	5214264	Nagtatrabaho ako.		
+88	746973	Ito ang anak kong babae.		
+88	2304600	Kaibigan ko ito.	6358	
+88	2890491	Ikaw ay kaibigan ko.		
+88	5361369	Ikaw ang aking kaibigan.		
+183	2788134	Buksan ninyo ang pinto.		
+183	7894354	Isara!		
+345	2160294	Di mabibili ang kaligayahan.		
+345	2756833	Higit na mahalaga ang kalusugan kaysa kayamanan.		
+345	2796341	Kahit na siya ay mayaman, hindi siya masaya.		
+347	1122471	Walang nagpunta.		
+347	1122472	Walang pumunta.		
+347	1796234	Walang dumating.		
+355	2281087	May ipapakita ako sa iyo.		
+355	2874712	Mayroon akong ipapakita sa iyo.		
+361	1368823	Anong klaseng kape ang gusto mo?		
+361	1892378	Paano mo gusto ang kape mo?	6358	
+377	1617536	Talagang matapang ka.		
+377	1688884	Meron kang lakas ng loob!		
+396	2281473	Nasaan si tatay?		
+396	2302616	Nasaan ang Tatay mo?		
+419	1361753	Hindi ko makakalimutang nakita kita.		
+419	1859997	Di kita malilimutan.		
+419	2747922	Maaalala kita habambuhay.		
+488	1369518	Anong klaseng libro ang kailangan mo?		
+488	2038647	Anong klaseng libro ang gusto mong meron ka?		
+534	1358269	Kumuha ka ng kapirasong keyk.		
+534	1797157	Kumuha ka ng keyk.		
+534	2103148	Kumuha ka ng keyk kung gusto mo.		
+537	1927366	Umuulan.		
+537	3059747	Umuulan kagabi.		
+576	1447993	Meron kang pangsindi?		
+576	1620348	Meron kang posporo?		
+582	1124874	Hindi ko maalala ang pangalan niya.		
+582	1124875	Hindi ko matandaan ang pangalan niya.		
+582	1628286	Nakalimutan ko ang pangalan niya.		
+582	2750377	Hindi ko matandaan ang kanyang pangalan sa horas na ito.		
+582	2808571	Nakalimutan ko ang kanyang pangalan.		
+688	2857531	Nandito lang ako kahapon.		
+688	4650890	Dumating ako kagabi.		
+691	1708281	Kaninong aklat ang mga ito?		
+691	1844035	Kaninong notbuk iyan?		
+714	2135433	Puwede mo bang patayin ang ilaw?		
+714	2753644	Patayin mo ang ilaw.		
+716	2141763	Narito ang lihim ko. Napakasimple nito: sa pamamagitan lamang ng puso makakakitang mabuti. Hindi kita ng mata ang pinakapuso ng mga bagay.		
+716	2153286	Ito ang sikreto ko. Talagang simple: Walang makakitang magaling kundi sa puso. Ang pinakaimportante ay di makita ng mata.		
+756	2346887	Kompyuter ko ito.		
+756	2346889	Ito ay aking kompyuter.		
+824	1456181	Ako ay may sipon ngayon.		
+824	4560371	Umubo siya.		
+878	749674	Pasok kayo sa bahay namin!		
+878	2765589	Maligayang pagdating sa aking bahay.		
+953	1855801	Nagkaroon ako ng ideya.		
+953	2281269	Meron akong naisip.		
+1298	2280921	Hindi ako makatulog.		
+1298	5361328	Hindi pa ako nakakatulog.		
+1308	1754512	Umiinom ka ba ng tsa, o kape?		
+1308	2772598	Anong gusto mo, tsaa o kape?		
+1434	1602079	Hindi siya nananagarilyo.		
+1434	1926330	Bawal manigarilyo!		
+1434	2660950	Huwag manigarilyo dito.		
+1434	3211578	Bawal manigarilyo dito.		
+1434	5361365	Hindi siya naninigarilyo.		
+1447	4560458	Paalis na ang tren.		
+1447	4560461	Malapit nang umalis ang tren.		
+1491	2146066	Nakatira siya sa nayong katabi ng Osaka.		
+1491	2283153	Nakatira siya sa isang baranggay malapit sa Osaka.		
+1554	4635746	Wala 'kong kailangan ngayon.		Tagalog - Tanay-Paete
+1554	4636595	Hindi ko kailangan ng kahit na ano.		
+1555	3572766	Nanamit-babae siya.		
+1555	4635788	Nagbihis babae siya.		Tagalog - Tanay-Paete
+1555	4635789	Nakapambabae siya.		Tagalog - Tanay-Paete
+1555	4636598	Nagdamit siya ng pang babae.		
+1556	1899647	Kape pa nga.		
+1556	4636653	Kape pa pò.		Tagalog - Tanay-Paete
+1556	4636684	Kape pa, pakiusap.		
+1557	4639674	Alám kong hihindì ka lang.		Tagalog - Tanay-Paete
+1557	4639694	Alam kong hihindi ka.		
+1558	4639951	Takót na takót si Tom.		Tagalog - Tanay-Paete
+1558	4639986	Sobrang takot si Tom.		
+1559	2912010	May lumabas na isang pusa mula sa ilalim ng mesa.		
+1559	4641836	May lumabás na pusâ galing sa ilalim ng lamisita.		Tagalog - Tanay-Paete
+1559	4641853	Isang pusa ang lumabas sa ilalim ng lamesa.		
+1560	4642398	Hindì ito pangungusap.		Tagalog - Tanay-Paete
+1560	4642415	Ito ay hindi pangungusap.		
+1602	1890093	Naglalaro ng manika ang kapatid ko.		
+1602	2824370	Ang kapatid kong babae ay naglalaro ng manika.		
+1665	2202039	Dumarating na ang tren.		
+1665	2281221	Parating na ang tren!		
+1694	1624352	Nakakapagpranses ka ba?		
+1694	2752030	Kayo bang lahat ay nagsasalita ng Pranses?		
+1707	1389366	Bakit ka umiiyak?		
+1707	1931088	Anong iniiyakan mo?		
+1749	4141437	Nawalan ako ng malay.		
+1749	4141442	Hinimatay ako.		
+1854	1666294	Bakit ka nagtatanong?		
+1854	5213866	Bakit mo natanong?		
+1856	743728	Kailan ba magsisimula?		
+1856	1122462	Kailan siya babalik?		
+1856	2298692	Kailan ka darating?		
+1856	5213974	Saan tayo magsisimula?		
+1856	5214923	Anong oras ka aalis?		
+1856	5222185	Saan ako magsisimula?		
+1858	1594235	May taynga ang dingding, may mata ang shouji.		
+1858	1879313	May taynga ang dingding.		
+1893	1698712	Umuwi na tayo!		
+1893	1803814	Babalik kami muli.		
+1916	2929903	Gagawin ko ang lahat ng makakaya ko.		
+1916	5214293	Sinusubukan ko.		
+1963	1978245	Mas magaling ang merong bagay kaysa sa wala.		
+1963	2832091	Walang nakukuha ang sinong nagnanais nang labis.		
+1964	1591967	Dapat mag-aral ka nang iyong buong buhay.		
+1964	1760027	Di-kailanman napakatanda para mag-aral.		
+1992	1653316	Gusto ko nang umiyak.		
+1992	3082910	Parang gusto kong umiyak.		
+2143	1865126	Gusto mo ba ng tasang kape?		
+2143	2827146	Bigyan mo ako ng isang tasa ng kape.		
+2143	2871483	Ibigay mo sa akin ang tasa ng kape!		
+2143	3133236	Umiinom ka ng kape?		
+2211	1415541	Dapat mag-aral ka pa.		
+2211	1883165	Mag-aral ka pa.		
+2231	1718088	Pumili kayo ng alinmang gusto ninyo.		
+2231	2845164	Pwede kang pumili kahit ano sa mga iyon.		
+2240	1853511	Tumira siyang mag-isa sa gubat.		
+2240	1859935	Nakatira siyang magsarili sa gubat.		
+2240	2144291	Nakatira siya nang sarili sa gubat.		
+2248	1808412	Kumakain ako ng bunga.		
+2248	1840649	Kumakain ako ng saging.		
+2248	2909294	Kumakain ako ng isang mansanas.		
+2286	1667767	Kumukulimlim na sa labas.		
+2286	1705491	Kumulimlim na.		
+2286	2072609	Ngayon, maulap-ulap ang langit.		
+2286	2171188	Maulap-ulap.		
+2286	2798380	Dumating ang gabi.		
+2296	1452492	Kaninong teksbuk ito?		
+2296	1617507	Sinong sumulat ng libro?		
+2328	1606697	Anong oras ka nanananghalian?		
+2328	1903446	Kailan ang hapunan?		
+2328	5214210	Kailan ang almusal?		
+2424	2754982	Kahit kailan hindi kita lolokohin!		
+2424	2877776	Hinding-hindi ko kayo pagtataksilan.		
+2536	1385278	Buksan ang bote.		
+2536	2141979	Pakibukas ng balutan, nga.		
+2615	3059745	Nakapasa siya sa eksamen.		
+2615	3311912	Siya'y pumasa sa eksamen.		
+2654	2290850	Nasaan ang banyo?		
+2654	2312243	Saan ang kubeta?		
+2688	2054761	Mahangin.		
+2688	2103146	Ang lakas ng hangin!		
+2693	1361304	Nasaan ang may botika?		
+2693	1361307	Nasaan ang may parmasya?		
+2699	1360421	Mabubuksan ko ba ang kahon?		
+2699	1659640	Puwede ko bang buksan ang isang kahon?		
+2717	2304581	Ito ang kapatid ko.		
+2717	5214104	Siya ang aking kuya.		
+2717	5214106	Siya ang aking nakatatandang kapatid.		
+2949	2893070	Ako'y malaya na ngayon.		
+2949	4141450	Wala akong ginagawa sa ngayon.		
+2951	1341069	Itong awto ay akin.		
+2951	1780704	Ito'y aking bisikleta.		
+2951	2304446	Ito ang bisikleta ko.		
+2951	2304512	Ito ang kotse ko.		
+2951	2816124	Kotse ko ito.	6358	
+3003	1854808	Naniniwala ka ba sa mga UFO?		
+3003	1854809	Naniniwala ka ba sa mga hindi tukoy na lumilipad na bagay?		
+3140	1941593	Adik siya sa alak.		
+3140	2888337	Siya ay lasinggera.		
+3206	2753419	Kailangang sumunod sa mga patakaran.		
+3206	2801850	Kailangan nating sundin ang mga panuntunan.		
+3300	2752020	Ikaw ay mamamatay!		
+3300	2842449	Papatayin ka nila!		
+3313	1020800	"Kamusta ka?" "Ayos naman ako, salamat."		
+3313	2289513	"Kumusta ka?" - "Mabuti naman!"		
+3326	2903489	Sumakit ang ulo niya.		
+3326	5299968	Masakit ang ulo ko.		
+3376	1623903	Estudyante kami.		
+3376	1623904	Estudyante tayo.		
+3400	2113912	Ang pangalan ko ay si Jack.		
+3400	5213875	Ako si Jack.		
+3461	743763	Pakibagalan niyo po ang inyong pagsasalita.		
+3461	1850452	Dahan-dahan magsalita, nga!		
+3461	2083637	Huwag pong magsalita nang napakabilis.		
+3539	1360521	Ang kaibigang nangangailangan ay kaibigan pa rin.		
+3539	2937512	Ang kaibigan sa kagipitan ay kaibigang tunay.		
+3540	2232616	Ang pagkatanda ay hindi proteksiyon sa katangahan.		
+3540	2280996	Huwag mong husgahan ang mga tao base sa itsura nila.		
+3540	4093949	Hindi ginto ang lahat na kumikinang.		
+3602	1783610	Saan ang dapat nating puntahan?		
+3602	2308658	Saan tayo pupunta?		
+3608	1072175	Ang lalaki ay kumakain ng tinapay.		
+3608	1649791	Kumakain ng tinapay ang batang lalaki.		
+3608	2909279	Ang lalaking iyon ay kumain ng tinapay.		
+3667	1122429	Natutulog ang pusa sa mesa.		
+3667	1609909	Tumutulog ang pusa sa ibabaw ng mesa.		
+3734	1591970	Aming paaralan ay nasa kalagitnaan ng siyudad.		
+3734	1822220	Ang ating eskuwela'y nasa kalagitnaan ng nayon.		
+3741	1666833	Sinong gusto mong kausapin?		
+3741	1940440	Kanino mo gustong magsalita?		
+3757	2769236	Nagrereklamo siya palagi.		
+3757	5300930	Masyado kang mareklamo.		
+3781	1864790	Ano kaya kung pumunta sa sine?		
+3781	1876021	Pumunta kaya tayo sa sinehan?		
+3827	2077922	Matagal din tayo hindi nagkita!		
+3827	2813611	Matagal na kitang hindi nakita.		
+3979	2068119	Nagbubus ako papuntang paaralan.		
+3979	2083629	Nagbubus akong paeskuwela.		
+4138	1340744	Mas gagaling ka kung tumigil ka ng paninigarilyo.		
+4138	1347674	Mas magaling kung pumigil ka nang paninigarilyo.		
+4138	1875454	Dapat huwag ka nang manigarilyo.		
+4138	4554748	Tigilan mo nga ang paninigarilyo.		
+4138	4554750	Tigilan mo ang iyong paninigarilyo.		
+4138	5300928	Itigil mo na ang paninigarilyo.		
+4218	2844349	Tama ang sagot mo.		
+4218	2964339	Ang sagot mo'y tama.		
+4313	1748727	Tinapos ko nang basahin itong aklat.		
+4313	1765020	Nabasa ko na itong libro.		
+4352	1689466	Gusto kong magbiyahe nang magsarili.		
+4352	2011131	Gusto kong magbiyaheng magsarili.		
+4475	2450904	Ikaw ay kasing tangkad ko.		
+4475	2750462	Ako ay kasintanda niya.		
+4538	1124998	Siguro pagod siya.		
+4538	1717189	Mukhang pagod ka.		
+4538	4560245	Mukha kang inip.		
+4706	2911933	Tayo'y nakatira sa daigdig.		
+4706	2911934	Tayo'y nakatira sa lupa.		
+4779	2304413	Lapis ko ito.	6358	
+4779	5361614	Sa akin ang panulat na ito.		
+4816	2747629	Nasa bahay ka ba?		
+4816	2747716	Nandiyan ka ba?		
+4856	2428025	Ako'y may maraming kaibigan.		
+4856	2852029	Marami akong kaibigan.		
+4864	2747475	Buksan mo ang TV.		
+4864	4643142	Puwede bang patayin mo ang TV?		
+4926	1857412	Gawa sa kahoy ang pupitre.		
+4926	1874821	Gawa sa kahoy itong sulatan.		
+5137	1851928	Talagang marunong siyang magluto.		
+5137	3074545	Ikaw ay isang mahusay na kusinero.		
+5182	1593332	Alaala ko ang bayan ko dahil sa kantang ito.		
+5182	1766264	Nang parinig ko ang kantang iyon, isip ko ang lugar nang ako'y pinanganak.		
+5191	1818540	Kita ko ang isang bulaklak sa pupitre.		
+5191	2207579	Kita kong may bulaklak sa ibabaw ng pupitre.		
+5418	1357591	Gumising ako nang alas 6 ng itong umaga.		
+5418	1669537	Alas sais ako gumising nitong umaga.		
+5439	1360537	Iwasan ang damo.		
+5439	2917714	Huwag tumapak sa damuhan!		
+5769	1440322	Iyon ay salamangkang numero.		
+5769	1440325	Iyon ay kababalaghang numero.		
+5769	1440332	Iyon ay mahikang bilang.		
+5809	1398080	Kumain ka na?		
+5809	1605741	Nagtanghalian ka na ba?		
+5809	1707281	Naghapunan ka na?		
+5929	2290754	Ikaw ang tatay ko.		
+5929	2304596	Tatay ko ito.		
+5929	2753562	Sa tatay ko iyan.		
+6091	1387259	Tatawagin ko sila bukas pagkabalik ko.		
+6091	5213848	Tatawag ako bukas pagkauwi ko.		
+6148	1600011	Kailan ka nag-umpisang mag-aral ng Ingles?		
+6148	5300929	Kailan ka nagsimula mag-aral ng Ingles?		
+6220	1926621	Kung mayaman ako, bibilhin ko.		
+6220	2750360	Kung ako ay mayaman, bibilhin ko.		
+6365	2304409	Sa iyo ba ito?		
+6365	2339661	Sayo ba to?		
+6569	1653305	Bata pa sila.		
+6569	2893061	Ambabata pa nila.		
+6569	2917726	Bata ka pa.		
+6665	2749846	Bago ba kayo rito?		
+6665	3293813	Bago ka ba rito?		
+6742	2763636	Nakikita ko ang ilaw.		
+6742	3585914	May nakikita akong isang liwanag.		
+6833	1889400	Di pa handa si Tomas.		
+6833	2826602	Hindi pa tapos si Tom.		
+6833	4000104	Hindi handa si Tom.		
+6977	1710690	Huwag mong sabihin ito sa kung sinuman.		
+6977	1922101	'Wag mong pag-usapan 'to kahit kanino.		
+6977	2165744	Dapat ay ginuwardiya mong sikreto iyon.		
+6977	7894395	Huwag mong sabihin kanino man.		
+6984	5214350	Nagsinungaling si Tom.		
+6984	5214836	Nagsisinungaling si Tom.		
+7141	5214584	Magdala ng tulong.		
+7141	5214585	Magdala kayo ng tulong.		
+7141	5214586	Magdala ng ka ng tulong.		
+7142	5214579	Magdala ng pagkain.		
+7142	5214581	Magdala ka ng pagkain.		
+7142	5214582	Magdala kayo ng pagkain.		
+7143	5214587	Magdala ng alak.		
+7143	5214588	Magdala ka ng alak.		
+7143	5214589	Magdala kayo ng alak.		
+7609	1715101	Mas gusto mo ba ang karne, o isda?		
+7609	1850719	Alin ang mas gusto mo, ang ulam, o ang isda?		
+8102	1919063	Mesa iyon.		
+8102	1919064	Mesa iyan.		
+8144	2785797	Kailangan ko ng isang kutsilyo.		
+8144	5361213	Gusto ko ng kutsilyo.		
+8178	5361282	Natalo nanaman sila.		
+8178	5361283	Natalo ulit sila.		
+8246	2747437	Kapag ika'y kakain ng ganyang kadami, ika'y tataba.		
+8246	2893038	Kapag labis kang kumain, tataba ka.		
+8253	5214126	Nasaan yung libro?		
+8253	5214127	Nasaan yung aklat?		
+8471	1610995	Kay gandang bulaklak!		
+8471	1906927	Kay gandang mga bulaklak!		
+8605	1748331	Ang relo mo'y nasa mesa.		
+8605	1748332	Ang relo mo'y nasa ibabaw ng mesa.		
+8781	1860006	Marikit itong kastilyo.		
+8781	1860007	Maganda itong kastilyo.		
+8858	5299943	Sana makapunta ako ng Japan.		
+8858	7139432	Sana makapunta ako sa Hapon.		
+9057	1882534	Dapat huwag mong aksayahin ang oras mo.		
+9057	2886461	Sinasayang mo ang oras mo.		
+9201	744099	Pahingi ng inumin.		
+9201	1611663	Isang baso ng tubig, po.		
+9201	1789597	Basong tubig, nga.		
+9201	1803808	Isang basong tubig nga, iha.		
+9201	2660873	Bigyan mo ako ng isang basong tubig, pakiusap.		
+9267	5213917	Binili ko ito kahapon.		
+9267	5213918	Binili ko ito kagabi.		
+9271	1677975	Maliit ang daigdig.		
+9271	1855759	Ito'y maliit na mundo.		
+9290	1783592	Nakikita mo ba ang kaibahan?		
+9290	2746536	Naiintindihan mo ba ang pagkakaiba?		
+9350	2929510	Kasintanda ni John ang kapatid kong lalaki.		
+9350	2929513	Magkasing-edad si John at ang kapatid kong lalaki.		
+9443	1649823	Alaala mo ba?		
+9443	5214143	Naaalala mo ba?		
+9485	1803841	Sinunog ang otel.		
+9485	1803844	Nasunog ang otel.		
+9556	1358217	Wala nang umaasa sa kanya.		
+9556	4491802	Wala nang nagtitiwala sa kanya.		
+9685	1712267	Talagang di siya paparini.		
+9685	2290797	Maaaring hindi siya dumating.		
+9686	3061580	Wala akong trabaho.		
+9686	5361309	Hindi ako nagtatrabaho.		
+9794	5361360	Ako ay taga Norway.		
+9794	5361361	Taga Norway ako.		
+9820	2765159	Kami ay walang asukal.		
+9820	5214084	Wala na tayong asukal.		
+9910	2280933	Bakit kaya niya ginawa iyon?		
+9910	2753869	Ako ay nagtataka bakit niya nagawa iyon.		
+9978	1637509	Nagdutsa ako bago nag-almusal.		
+9978	1708285	Nagdutsa ako bago mag-almusal.		
+10081	2113262	Ngumiti.		
+10081	4554830	Ngumiti siya.		
+10081	5214301	Umiyak siya.		
+10081	5214459	Tumawa sila.		
+10155	1659669	Kamusta ang bakasyon mo?		
+10155	1876009	Anong ginagawa mo sa mga libreng oras mo?		
+10159	2852043	Sa lugar na ito naganap ang labanan.		
+10159	2852044	Ito ang lugar kung saan naganap ang labanan.		
+10176	2810732	Ito ay isang lumang aklat.		
+10176	5214820	Ito ay isang matandang libro.		
+10266	1364904	Makikita natin ang maraming bituin sa gabi.		
+10266	1598017	Maraming bituin ang makikita itong gabi.		
+10352	4491606	Gusto ko yung aso.		
+10352	4491608	Gusto ko itong asong ito.		
+10352	4491611	Gusto ko yung asong yun.		
+10628	1700225	Bawal ang pagsasalita sa aklatan.		
+10628	1891446	Dapat huwag tayong magdaldalan sa aklatan.		
+10636	2901286	Hindi ko alam kung magkakaroon ako ng panahon para gawin iyan.		
+10636	5214007	Hindi ko alam kung may oras pa.		
+10756	1660225	Di siya tumigil ng pagsasalita.		
+10756	1688879	Ayaw niyang tumigil magdaldal.		
+10756	1789325	Tuloy siyang dumaldal.		
+10769	743757	Natapos mo na bang basahin ang dyaryo ngayong araw?		
+10769	3082878	Binasa mo ba ang dyaryo ngayon?		
+10908	1347520	Dapat bang uminom ng alak?		
+10908	1842229	Gusto mo ba ng konting alak?		
+10942	5214289	Ngiti.		
+10942	5214290	Ngumiti ka.		
+10950	1766255	Paano mo nakilala siya?		
+10950	5300927	Paano kayo nagkakilala?		
+10957	5213854	Uy, may paruparo!		
+10957	5213855	Uy, mayroong paruparo!		
+10958	5213860	Ang taba ko.		
+10958	5213861	Masyado akong mataba.		
+10964	4560257	Walang nakakaintindi saakin.		
+10964	5214536	Walang nakaintindi.		
+10986	2088830	Kailangan mong magpagupit ng buhok.		
+10986	5300899	Pagupit ka na ng buhok.		
+11016	1688878	Saan ang paaralan mo?		
+11016	2753702	Sa aling paaralan ka pupunta?		
+11047	1919190	Imposibleng gawin kong ganoon.		
+11047	5214918	Imposible yoon para sa akin.		
+11054	1340654	Mas gusto ko ang pumunta't lumangoy.		
+11054	1590685	Mas gusto kong lumangoy.		
+11078	1811811	Halos handa na ako.		
+11078	2809538	Malapit na akong matapos.		
+11124	746766	Dito ako kakain.		
+11124	2371953	Dito tayo kumain.		
+11151	1122286	Dali! Mahuhuli na tayo.		
+11151	2903483	Bilisan mo! Kapag hindi ka tatakbo, mahuhuli tayo.		
+11153	2578412	Sa iyó ba ang aklát na itó?		
+11153	2945009	Sa iyo ba ang librong ito?		
+11190	1802720	Pigilin ninyo ang pagsasalita sa sarili ninyo't makinig!		
+11190	1881282	Tumahimik at makinig, bata!		
+11190	2929921	Tahimik at makinig!		
+11351	1400530	Nag-iiba ang mundo bawat minuto.		
+11351	1818517	Nag-iiba ang mundo sa bawat minuto.		
+12017	749592	Alin ang gusto mo, kanin o tinapay?		
+12017	1809923	Anong mas gusto mo, ang kanin o ang tinapay?		
+12107	1617503	Alin ang binili mo?		
+12107	1710661	Anong binili mo?		
+12184	1810584	Gusto kong kausapin ka sa pribado.		
+12184	1810586	Gusto kong kausapin kayo sa pribado.		
+12420	4560534	Subaybayan mo si Tom.		
+12420	5214558	Sundan si Tom.		
+12420	5214561	Hanapin si Tom.		
+12853	2054766	Tawagan mo ako kung gusto mo.		
+12853	2890466	Pwede mo akong tawagan kahit anong oras.		
+12937	1786819	Malapit siyang nakatira.		
+12937	2895940	Iyon ay kapitbahay namin.		
+13097	1710723	Pumunta ako sa su.		
+13097	2763649	Ako ay pumunta sa su.		
+13105	1679366	Taga-Pransiya siya.		
+13105	3084603	Galing siya sa Pransiya.		
+13116	2233158	Meron ka bang oras bukas?		
+13116	2796364	May gagawin ka bukas?		
+13157	749701	May suot siyang sunglasses.		
+13157	2777878	Nagsusuot siya ng salamin.		
+13157	2877585	Nakasalamin siya.		
+13224	1677558	Paiyak na si Tomas.		
+13224	4560402	Sumigaw si Tom.		
+13224	5214396	Huminga ng malalim si Tom.		
+13224	5214431	Umiyak si Tom.		
+13224	5214444	Tumawag si Tom.		
+13278	5214457	Nagsinungaling sila.		
+13278	5300909	Nagsinungaling ka sa akin, di ba?		
+13354	2140108	May pera ka ba sa iyo?		
+13354	2299267	May pera ka ba?		
+13562	1837922	Nasaan ang estasyon ng tren?		
+13562	2304021	Saan ang istasyon ng tren?		
+13702	1395909	Totoo bang nakakalangoy ka?		
+13702	1422934	Makakalangoy ka ba?		
+13749	1122295	Gusto kong mapanood ang pelikula.		
+13749	1780789	Gusto kong makita ang sine.		
+13867	1677546	Umiinit nang umiinit na.		
+13867	1816068	Umiinit na nang umiinit.		
+14197	1356597	Nasaan ang palabas?		
+14197	2299248	Saan ang labasan?		
+14210	1831356	Sa iyo na ang magdisisyon kung anong gagawin.		
+14210	2959726	Ikaw ang siyang dapat magdesisyon sa kung anong dapat gawin.		
+14397	1920356	Namumula sa otonyo ang buong bundok.		
+14397	1920368	Namumula sa tag-ulan ang buong bundok.		
+14493	1851930	Patay na siya nang sampung taon na.		
+14493	2946639	Sampung taon na siyang patay.		
+14585	2420501	Marunong akong magmaneho ng kotse.		
+14585	5214710	Marunong akong magmaneho.		
+14850	5361459	Umuulan nanaman.		
+14850	5361460	Umuulan ulit.		
+14994	2808540	Pwede na ba akong umuwi sa bahay?		
+14994	3437642	OK na ba akong umuwi ngayon?		
+14996	5214575	Umalis ang lahat.		
+14996	5214576	Lahat ay umalis.		
+15489	5300919	Magpatingin ka na sa doktor.		
+15489	7139156	Mabuti pang humingi ka ng payo sa doktor.		
+15821	1715210	Malamig itong dingding.		
+15821	1715212	Malamig itong pader.		
+16011	1356450	Parang bisi kayo.		
+16011	1710718	Mukhang bisi ka.		
+16826	5214564	Lahat ay nagbago.		
+16826	5214566	Lahat ay nagbabago.		
+16869	1824131	Nakakatuwa ang pagsasalita ng Ingles.		
+16869	2114055	Nakakatuwa ang mag-ingles.		
+17284	1856445	Ito ba ay nakakakain?		
+17284	2015885	Nakakain ba ito?		
+17358	3258864	Kaninong kaibigan ka?		
+17358	3258866	Kaibigan ka nino?		
+17565	1072159	Hilig ko ang makinig sa musika.		
+17565	1367131	Ang hobi ko'y makinig sa musika.		
+17565	1415504	Ang hobi ko ay makinig sa musika.		
+17962	1753712	Ulitin mo!		
+17962	4554730	Subukan mo ulit.		
+17969	2758821	Siya ay nabulag.		
+17969	2824450	Nabulag siya.		
+18058	2281186	Pakipuno naman ito.		
+18058	2874736	Punuin mo iyan, pakiusap.		
+18105	2869405	Tumakbo si Maria.		
+18105	4554719	Tumakbo si Mary.		
+18113	2937589	May nakatingin sa iyo.		
+18113	5361221	May nanunuod sayo.		
+18151	1611681	Nakareserba itong mesa.		
+18151	1658483	Nakareserba na ang mesa.		
+18272	1125042	Akin ang mga librong ito; ang mga iyon naman ay sa kaniya.		
+18272	5214085	Ito ang aking mga libro at yun ang kanyang mga libro.		
+18410	1850448	Mamamatay ang lahat.		
+18410	2792322	Ang tao ay mortal.		
+18663	5222156	Sinadya mo.		
+18663	7487672	Sinadya niya ang kaniyang pagkakamali.		
+18780	1817608	Kung di siya dumating, anong gagawin mo?		
+18780	2946958	Pero ano ang iyong gagawin kung hindi siya pupunta rito?		
+18867	746955	Nakapaglakbay ka na ba sa pamamagitan ng eroplano?		
+18867	1783562	Nakabiyahe ka na bang palipad?		
+19112	1666819	Wala akong ginagawang sikreto sa iyo.		
+19112	2747390	Wala akong tinatago mula sa iyo.		
+19862	5361278	Bago ito.		
+19862	7894335	Ito ay bago.		
+21414	2290762	Umiinom ako ng kape.		
+21414	3047102	Iinumin ko ang kape.		
+21414	4651062	Umiinom ng kape ako.		
+21414	4679986	Nagkakape ako.		
+23612	719101	Natutulog nang magalit ang mga ideyang walang kulay at kulay berde.		
+23612	1357272	Galit na tulog ang mga kuru-kurong berdeng walang kulay.		
+24679	2339656	Magandang araw, Tom.		
+24679	5296202	Kamusta, Tom!		
+26756	2298342	Nag-aaral kami ng Arabo.		
+26756	2941190	Kami ay nag-aaral ng wikang Arabo.		
+27146	743729	Huwag mo kalimutang magdala ng payong.		
+27146	1415524	Huwag mong kalimutan ang payong mo.		
+27226	1789592	Di ko makakalimutan ang inyong kagandahang-loob.		
+27226	2898357	Hinding-hindi ko malilimutan ang iyong kabaitan.		
+27878	747083	Mayroong gawa-gawang kaibigan ang anak ko.		
+27878	2281074	May imaginary friend ang anak kong babae.		
+27975	1889495	Bukas ang bukstor.		
+27975	1889497	Bukas ang tindahan ng libro.		
+28205	2302412	Marunong ka ba ng Tagalog?		
+28205	2315614	Nagsasalita ba kayo ng Filipino?		
+29047	743759	Mas mainit-init na.		
+29047	1356389	Naging talagang mas mainit ang panahon.		
+29071	2747794	Maaari ba akong umupo sa iyong tabi?		
+29071	2890098	Pwede ba akong umupo sa tabi mo?		
+29371	2280927	Malayo ang mararating mo.		
+29371	2756952	Kayo ay umuunlad.		
+30202	2103141	Talagang madilim sa labas.		
+30202	2756562	Madilim na madilim doon sa labas.		
+30212	746960	Malaki ang isdang ito.		
+30212	1605388	Malaki ang isda.		
+30255	2068060	Ludwig ang pangalan ko.		
+30255	3046919	Ang pangalan ko ay Ludwig.		
+30297	1593480	Itong libro ay tungkol sa mga bituin.		
+30297	1851909	Tungkol sa mga bituwin itong libro.		
+30297	1851911	Tungkol sa mga estrelya itong libro.		
+30297	1851912	Tungkol sa mga tala itong aklat.		
+30297	1851914	Tungkol sa mga bituin itong aklat.		
+31954	2709342	sobra kitang mahal di mo lang pinahalagahan		
+31954	5361347	Hindi ako sumigaw.		
+31968	1678051	Nalalamigan ako sa paa.		
+31968	2753322	Sobrang nilalamig ang aking mga paa.		
+31971	2874064	Iyon ay propesora ko.		
+31971	3153385	Siya ang aking guro.		
+32160	5361047	Nandito kami para protektahan ka.		
+32160	5361048	Nandito kami upang maprotektahan ka.		
+32606	1340627	Bakit bumili ka ng bulaklak?		
+32606	3033423	Bakit ka bumili ng isang bulaklak?		
+32982	5214315	Wag pansinin si Tom.		
+32982	5214557	Kalimutan si Tom.		
+33121	1712287	Sundan mo ang sabi ng puso mo; di siya nagsisinungaling.		
+33121	1818525	Sundan mo ang puso mo, dahil di siya nagsisinungaling.		
+33191	2750372	Dahan-dahan sa paglakad.		
+33191	4554706	Bagalan mo ang iyong paglakad.		
+33191	4554708	Maglakad ka nang mabagal.		
+33507	1125030	Gaano kadalas mo siyang nakikita?		
+33507	3086359	Gaano kadalas mo siya makita?		
+33534	1712291	Namamatay ang mga bulaklak kung walang tubig.		
+33534	1891447	Namamatay ang halaman nang walang tubig.		
+34031	1910433	Sampung taon ay matagal na panahon.		
+34031	2874130	Sampung taon ay talagang isang mahabang panahon.		
+34283	2428008	Magkano ang dapat kong bayaran?		
+34283	2930008	Magkano ang utang ko sa iyo?		
+34384	1725866	Walang laman ang lata.		
+34384	2160295	Walang laman ang latang kahon.		
+34472	761008	Wala siyang iniisip kung hindi sarili niya.		
+34472	1034913	Sarili lang nya iniisip nya.		
+34754	743927	Alam mong pinaiyak mo ako.		
+34754	743928	Alam mo, pinaiyak mo ako.		
+34853	1838915	Pangarap lamang iyon.		
+34853	1838916	Panaginip lamang iyon.		
+35108	1619091	Isa pang bote ng alak, po.		
+35108	1823811	Isa pang boteng alak, nga.		
+35224	6383414	Nawa'y ang Puwersa ay sumaiyo.		
+35224	6383415	Nawa'y mapasaiyo ang Puwersa.		
+35224	6388510	Nawa'y sumainyo ang Puwersa.		
+35224	6388511	Nawa'y mapasainyo ang Puwersa.		
+35224	6389638	Nawa'y sumaiyo ang Puwersa.		
+35648	743707	Gusto ng lahat ang kaligayahan.		
+35648	2864310	Gusto ng lahat ang maging maligaya.		
+36165	1500908	Iniwanan ko ang payong sa tren.		
+36165	1854133	Kamuntik ko nang nalimutan ang payong ko sa tren.		
+36207	747095	Si Barbara ay pinatay ni Alister.		
+36207	2927748	Si Alister ang siyang pumatay kay Barbara.		
+36386	747061	Wala na rin tayong itlog.		
+36386	1855786	Naubusan din tayo ng itlog.		
+36520	1644239	Alam kong maestro kayo.		
+36520	1853523	Alam kong guro ka.		
+36520	1853524	Alam kong maestro ka.		
+36520	1853525	Alam kong titser ka.		
+36732	4650240	Mahal niya ang siyensiyang piksiyon.		
+36732	4650251	Panatiko siya ng siyensiyang piksiyon.		
+36808	1837669	Simbahan iyon.		
+36808	1837670	Sambahan iyon.		
+36849	2810708	Kinain si Tom ng isang buwaya.		
+36849	2844324	Kumain ng buwaya si Tom.		
+37056	2757061	Pinatay lahat ni Betty.		
+37056	3336607	Silang lahat ay pinatay ni Betty.		
+37093	2751727	Ako ay magsisimula,		
+37093	3999494	Mauna ako.		
+37093	5214252	Magsisimula na ako.		
+37237	1666300	Kumukulong mainit na ang tsa.		
+37237	2082063	Mainit ang tsa.		
+38313	1704407	Palagi kang kumakanta.		
+38313	1753617	Parati kang kumakanta.		
+38342	2763758	Sila ay dilaw.		
+38342	2906809	Dilaw ang mga iyon.		
+38633	2153697	Wala akong kotse.		
+38633	2153698	Wala akong awto.		
+39400	1700237	Nawawala ba kayong lahat?		
+39400	1720161	Nawawala ka ba?		
+39412	4560612	Hulihin si Tom.		
+39412	4560643	Tawagin mo si Tom.		
+39413	5214320	Tawagan mo kami.		
+39413	5214321	Tawagan niyo kami.		
+39419	1710550	Gusto mo talagang malaman?		
+39419	1890263	Gusto mo talagang maalaman?		
+39448	5214488	Simulan ang pagkanta.		
+39448	5214490	Magsimula kang kumanta.		
+39593	1353774	Nabasa na ninyo ba ang librong ito?		
+39593	1358255	Tinapos mo nang magbasa ng libro?		
+39593	1385202	Tinapos mo nang basahin itong libro?		
+39593	1757357	Tinapos mo na bang basahin ang libro?		
+39828	2763775	Kailangan naming bilhin sila buhat sa ibang bansa.		
+39828	2808627	Kailangan nating bilhin sila mula sa ibang bansa.		
+40129	2283034	Kung hindi dahil sa araw, walang mabubuhay.		
+40129	3244245	Walang araw at ang buhay ay imposible.		
+40292	1125318	Binasa ko ang New York Times.		
+40292	1125320	Nagbabasa ako ng New York Times.		
+40505	1659734	Pagka nagsasalita ka, akala mo'y alam lahat.		
+40505	1783549	Kung magsalita siya, akala'y alam lahat.		
+40546	1882706	Gusto kong kumanta ka.		
+40546	2747697	Gusto ko na kantahin mo ako.		
+40546	2912055	Gusto ko na umawit ka ng isang awit.		
+40658	1653269	Di isda ang lumba-lumba at balyena.		
+40658	2280962	Ang mga dolphin at balyena ay hindi mga uri ng isda.		
+40704	1715540	Nagbasa ako ng aklat kagabi.		
+40704	5214141	Kagabi, nagbasa ako ng aklat.		
+40844	2280947	Dapat itong baguhin.		
+40844	2660893	Ito ay kailangang magbago.		
+42723	1387384	Malapit ang estasyon.		
+42723	1811955	Malapit ang estasyon ng tren.		
+42723	3047105	Nasa tabi lang ang istasyon.		
+43318	743917	Anuman ang mangyari, hindi mo malalaman.		
+43318	1828304	Kung sabagay, di-kailanman mo maaalaman.		
+43340	1593303	Hindi ka pumunta sa paaralan kahapon.		
+43340	1921457	Di ka pumunta sa eskuwela kahapon.		
+43398	1125322	Uulan panigurado.		
+43398	1906915	Siguradong uulan.		
+44622	7948134	Nagtatanim si Tom ng palm tree sa kanyang likod-bahay.		
+44622	7948138	.		@change
+44774	743772	Maraming uri ng kape.		
+44774	1648592	Maraming klase ang kape.		
+44774	1811962	May maraming klaseng kape.		
+45114	1885851	Ayos ba ang nayn oklak?		
+45114	1885852	Ayos ba ang alas nuwebe?		
+45258	1369708	Kailan aalis ang unang tren?		
+45258	1850419	Anong oras naalis ang unang tren?		
+45412	1660219	Kumain at uminom.		
+45412	1790227	Uminom at kumain.		
+45412	2747350	Kumain ka at uminom.		
+45436	1653434	Nagsisisi ako sa pagkain nung talaba.		
+45436	1807778	Nagsisisi akong kumain niyong mga talaba.		
+45512	1656161	Saan tayo ngayon maghahapunan?		
+45512	1656162	Saan kami ngayon maghahapunan?		
+46361	2295767	Akin itong supot.		
+46361	2304500	Ito ang supot ko.		
+46795	1851441	Mabaho itong bunga.		
+46795	1851443	Mabaho itong prutas.		
+46884	1387373	Sa likod ng bahay ko ay sambahan.		
+46884	1600021	May sambahan sa likod ng bahay ko.		
+47020	1919182	Nilagyan ko ng gatas ang kape ko.		
+47020	2842448	Naglagay ako ng kaunting gatas sa kape ko.		
+47348	1789319	Nasa Asya ang Taylandiya.		
+47348	1789320	Nasa Asya ang Siyam.		
+47414	1820539	Hindi namumunga ng pera ang mga puno, nga.		
+47414	2929874	Hindi nagbubunga ng pera ang puno, alam mo.		
+48849	1696923	Meron ba ditong marunong ng Hapon?		
+48849	2869416	May marunong bang magsalita ng Hapones dito?		
+49202	1393338	Gusto kong magbiyahe sa tren.		
+49202	2175449	Gusto kong magbiyaheng nakatren.		
+50058	1870407	Bakit tayo nananaginip?		
+50058	1870409	Bakit tayo nangangarap?		
+50561	2290861	Saan ang pinakamalapit na bangko dito?		
+50561	2808641	Nasaan ang pinakamalapit na bangko?		
+51495	2758891	Hindi ninyo kailangang magpunta sa paaralan ngayon.		
+51495	2903850	Wala kaming pasok sa araw na ito.		
+51563	1708257	Gumawa ng kastilyong buhangin ang mga bata sa dalampasigan.		
+51563	2749797	Ang mga bata ay gumagawa ng mga kastilyong buhangin sa dalampasigan.		
+51597	1364376	Tinanggap niya ang ideya ko.		
+51597	2884509	Sumang-ayon siya sa aking ideya.		
+53992	2921297	Gusto ko ang mga aso mo.		
+53992	4491612	Gusto ko yung mga aso mo.		
+54642	1125047	Manganganak siya sa July.		
+54642	1125050	Sa July siya manganganak.		
+54698	1125297	Limang taon na ang lumipas nang huli kitang makita.		
+54698	1125301	Limang taon na mula nung huli kitang makita.		
+55829	1358930	Tama na ang kinain ko, salamat.		
+55829	1818183	Salamat, busog na ako.		
+59512	2763375	Takot ka.		
+59512	2763376	Ikaw ay natatakot.		
+60139	2755145	May lindol kahapon.		
+60139	2755146	Lumindol kahapon.		
+60641	2104255	Dalawang pamilya ang nakatira sa bahay na iyon.		
+60641	2798384	Dalawang pamilya ang naninirahan sa bahay.		
+63986	1836797	Nilalagyan ni Tomas ng masyadong asukal ang kanyang tsa.		
+63986	1881512	Masyadong maraming maglagay ng asukal si Tomas sa kanyang tsa.		
+64079	4560104	Gusto ni Tom lumangoy.		
+64079	5213922	Mahilig lumangoy si Tom.		
+66282	2818145	Pumunta siya sa Amerika.		
+66282	2857475	Lumuwas siya para sa Amerika.		
+67150	2945099	Hindi pa niya binasa ang aklat.		
+67150	3234182	Hindi pa niya tapos basahin ang aklat na iyan.		
+69324	4560138	May nararamdaman ako.		
+69324	4560139	Mayroon akong nararamdaman.		
+69689	1607457	Papuntang Paris ako sa otonyo.		
+69689	2290738	Pupunta ako sa Paris sa taglagas.		
+69773	1358334	Takot ako sa mailap na hayop.		
+69773	2917768	Takot ako sa mga mababangis na hayop.		
+70760	1688839	Nakita ko na ang larawan.		
+70760	2919109	Nakita ko na ang larawang iyan noon.		
+71912	1725049	Lumangoy sila.		
+71912	2895436	Sila'y lumangoy.		
+72203	746783	Kumakanta ang mga ibon sa gubat.		
+72203	1834026	Ang mga ibon ay kumakanta sa gubat.		
+72429	2754898	Siya ba ay tinawagan mo na?		
+72429	2782115	Tinawagan mo na ba siya?		
+73045	1417720	Pumarini siya para tulungan ako.		
+73045	1669560	Pumunta siya para iligtas ako.		
+73856	1757532	Napapaiyak si Tomas.		
+73856	3049397	Halos maiyak si Tom.		
+74607	2751984	Baka ikaw ay mahuhuli sa eskuwela.		
+74607	5300913	Mahuhuli ka na sa eskwela.		
+75928	5361065	Alam nga namin iyon.		
+75928	5361066	Alam nga natin iyon.		
+79647	4560523	Nagtrabaho si Tom.		
+79647	4560549	Sinubukan ni Tom.		
+79746	5214466	Nagsayaw sila.		
+79746	5214467	Nagsayawan sila.		
+79746	5214468	Sumayaw sila.		
+81502	1833910	Natanggap ko ang regalo ko para sa kaarawan.		
+81502	2964211	Natanggap ko ang regalo para sa aking kaarawan.		
+81982	1809901	Mas gusto ko ang salaysaying maka-agham.		
+81982	4650247	Mas gusto ko ang siyensiyang piksiyon.		
+83684	1716784	Paraiso ng bata ang pulo.		
+83684	1853397	Ang islang iyon ay paraiso para sa mga bata.		
+83750	2864277	Bibigyan kita ng ibang pagkakataon.		
+83750	3233567	Bibigyan kita ng isa pang pagkakataon.		
+83889	1340624	Mabait siya.		
+83889	2124168	Mabait siyang tao.		
+83972	743855	Saan ka nagsusulat?		
+83972	1459012	Saan kayo nagsusulat?		
+84078	5214485	Magsimula kang magsulat.		
+84078	5214486	Simulan ang pagsusulat.		
+85108	2798383	Ang tren ay puno ng tao.		
+85108	2970706	Puno ang tren.		
+89583	4651086	Nainom ang mga elepante ng tubig.		
+89583	4679974	Umiinom ng tubig ang mga elepante.		
+89891	1342225	Saan puwedeng bumili ng aklat (libro)?		
+89891	2038658	Saan puwedeng mamili ng libro?		
+90158	1830117	Meron ding lumilipad na isda.		
+90158	1869055	May isdang lumilipad.		
+90488	1360429	Sa nayon siya pinanganak.		
+90488	1876754	Ito ang nayon na pinanganak siya.		
+90591	5214368	Ang bawat tao'y naghintay.		
+90591	5214570	Naghintay ang lahat.		
+90591	5214571	Nanatili ang lahat.		
+91198	2915126	Ang mga ibon ay lumipad patimog sa paghahanap ng mainit na lugar.		
+91198	5361243	Lumipad ang mga ibon patimog sa paghahanap ng init.		
+91325	5361332	Magkapitbahay kami.		
+91325	5361333	Magkakapitbahay kami.		
+91553	1459018	Nakatulog ako nang nagbabasa.		
+91553	1780797	Nang nagbabasa, nakatulog ako.		
+94478	1648856	Wala siyang pensil.		
+94478	2882172	Kahit isang lapis ay wala siya.		
+100916	2304561	Ito ang Nanay ko.		
+100916	2304630	Nanay ko ito.		
+102187	4408799	Mahilig ako sa pagong.		
+102187	5214025	Mahal ko ang mga pagong.		
+102601	1677544	Kilala ko siyang mabuti.		
+102601	2906800	Alam ko talaga iyan.		
+103105	2304636	Awit ko ito.		
+103105	2304648	Ito ang awit ko.		
+104173	5214491	Simulan ang pagtakbo.		
+104173	5214493	Magsimula kang tumakbo.		
+104174	5214498	Simulan ang pagbibilang.		
+104174	5214500	Magsimula ng pagbibilang.		
+104191	5214449	Kumurap si Tom.		
+104191	5214599	Kumindat si Tom.		
+107637	744109	Naubos niya ang pera niya.		
+107637	1125249	Naubusan siya ng pera.		
+110313	1358303	Tingnan yung bundok!		
+110313	2857895	Tingnan mo ang bundok na iyon.		
+110706	4560661	Naalala ni Tom.		
+110706	4560665	Naaalala ni Tom.		
+110757	2312515	Saan ang tindahan?		
+110757	2339624	Saan ang bilihan?		
+115411	1369538	Pagwawalis lamang ang gagawin mo.		
+115411	2844501	Ang kailangan mong gawin lamang ay magwalis ng sahig.		
+116213	1916780	Dapat labhan yung syert.		
+116213	1916783	Dapat labhan yung baro.		
+118079	2281192	Ito ang nagligtas sa akin.		
+118079	2753631	Iniligtas niya ako.		
+118129	1889501	Sayang na di ko masyadong maintindihan ang Ingles.		
+118129	2192772	Sori po, pero hindi ko masyadong maintindihan ang Ingles.		
+119792	4560357	Ang lahat ay tumalon.		
+119792	4560361	Tumalon ang lahat.		
+120399	2420435	Sa tingin mo, ilang aklat na ang nabasa mo hanggang sa kasalukuyan?		
+120399	2810727	Ilang aklat sa tingin mo ang nabasa mo na hanggang ngayon?		
+121526	1611598	Magpalipad tayo ng saranggola.		
+121526	2147311	Magpalipad tayo ng mga saranggola.		
+122825	2756921	Ang bunso kong kapatid na lalaki ay natutulog pa rin.		
+122825	2912208	Natutulog pa rin ang aking kapatid na lalaki.		
+122825	3484777	Ang aking bunso ay natutulog pa.		
+124629	2893087	Ako'y nanatili.		
+124629	4560690	Nanatili ako.		
+125086	1663311	Paano mo pinag-aaralan ang Esperanto?		
+125086	2283083	Paano ka natuto ng Esperanto?		
+125158	2842459	Hindi ito mura, hindi ba?		
+125158	6102742	Hindi ito mura, no?		
+125344	747086	Gawin natin itong maikli.		
+125344	1125034	Bilisan lang natin.		
+125414	1356778	Naiyak si Eliza.		
+125414	5361482	Umiiyak si Eliza.		
+126799	1933215	Kilala ng maraming tao ang mukha niya.		
+126799	2103142	Talagang maraming tao'y kilala siya.		
+127779	1945060	Ang larawan ay kahalaga nang libong salita.		
+127779	2909190	Dapat mong makita para maniwala.		
+128677	1705623	May bulaklak siya sa kamay niya.		
+128677	2871544	May hawak siyang mga bulaklak sa kamay.		
+129258	1367271	Nagtutubo ng kamatis sa hardin ang tiya ko.		
+129258	1975201	Nagtatanim ng kamatis ang tiya ko sa hardin niya.		
+129885	4650511	May saging kami.		
+129885	4650513	May saging tayo.		
+129994	1854223	Nakita ang barko.		
+129994	1854224	Nakita ang bapor.		
+130954	6135210	May koneksyon ang lahat.		
+130954	6135211	Konektado ang lahat.		
+133209	1361732	May ilang barko sa lawa.		
+133209	2137493	Ilang bangka'y naglalayag sa lawa.		
+133472	761006	Gusto ko ring malaman!		
+133472	2871476	Nais ko ring malaman.		
+134588	2869354	Magkakilala ba kayo?		
+134588	3189568	Kilala ninyo ang isa't isa?		
+134993	1367249	Ako ang pinakatangkad sa klase.		
+134993	1399361	Sa aming klase, ako ang pinakalaki.		
+136417	1605386	Anong nasa ibabaw ng sulatan?		
+136417	1982272	Ano ang nasa pupitre?		
+136922	1384613	Nars ang anak nilang babae.		
+136922	2961150	Ang kanyang anak na babae ay isang nars.		
+138731	1357246	Kumain kami ng taho.		
+138731	5361483	Kumakain ako ng tokwa.		
+138817	1034918	Hindi ko alam kung magkano yang dalawan bike na yan.		
+138817	1125333	Hindi ko alam kung magkano ang motorsiklong ito.		
+138997	2864122	Siya ay anak-mayaman.		
+138997	2864123	Siya ay anak ng isang mayamang pamilya.		
+140464	2842532	Anong ginagawa niya ay ipinagbabawal.		
+140464	3033093	Ang ginagawa niya ay ilegal.		
+140861	1875452	Walang taong makakaalam ng lahat.		
+140861	2012854	Walang makakaalam ng kalahatan.		
+141141	1617531	Tayp ko siya.		
+141141	3883344	Type ko siya!		
+141510	1837462	Bumalik si Tomas sa kanyang bayang sinilangan.		
+141510	2298262	Bumalik si Tom sa bayan niyang sinilangan.		
+143496	1930176	Gusto kong siya ang gumawa ng mahirap na trabaho.		
+143496	2766805	Nais kong iwan sa kanya ang mahirap na trabahong ito.		
+143616	3989243	Mabilis na tumitibok ang puso ko.		
+143616	5361097	Ang bilis ng tibok ng aking puso.		
+148156	1826211	Puwede kang umupo rito.		
+148156	2751807	Ang ginoo ay maaaring umupo rito.		
+150340	2882198	Ginagawa ko ang aking takdang-aralin pagkatapos ng klase.		
+150340	5995442	Ginagawa ko ang takdang-aralin pagkauwi mula sa eskwelahan.		
+153109	1360430	Matamis itong keyk.		
+153109	1385195	Matamis yung keyk.		
+154358	1712107	Isip mo bang maglaro kita?		
+154358	2907075	Inakala mo ba na ako'y nagbibiro?		
+154687	2790071	Sinong tumutugtog ng piyano?		
+154687	5361108	Sino ang tumutugtog ng piano?		
+154845	1364331	Ipinagpitas niya siya ng mga bulaklak.		
+154845	1875475	Nagpitas siya ng bulaklak para sa kanya.		
+159709	1717196	Di ko gusto ang polusyon sa malalaking lungsod.		
+159709	1848378	Di ko gusto ang atmosperang mapolusyon ng mga malalaking siyudad.		
+161716	1392335	Ang alam ko ay hindi siya nag-asawa.		
+161716	2893014	Sa aking pagkaka-alam, siya ay hindi kasal.		
+166559	1360279	Nang nagbabasa ako, kumililing ang telepono.		
+166559	1705585	Nang nagbabasa ako ng aklat, tumunog ang telepono.		
+170814	2281234	Bumili si Tom ng dalawang kopya ng libro.		
+170814	2753420	Si Tom ay bumili ng dalawang kopya ng aklat na iyon.		
+171094	1650964	Pupunta ako sa sine kung may oras ako.		
+171094	2281197	Kung may oras lang ako, pupunta sana ako sa sinehan.		
+180934	5214745	Laging tumatahol ang aso ko.		
+180934	5214746	Laging tumatahol ang aking aso.		
+198375	2068069	Labas akong buong araw.		
+198375	2280934	Buong araw akong wala sa bahay.		
+202652	1748717	Sa pulong iyo'y walang buhay.		
+202652	1818181	Di ka puwedeng tumira sa islang iyon.		
+202652	3079062	Hindi posible ang manirahan sa pulong iyan.		
+203816	1648841	Marami kaming tubig.		
+203816	1648843	Marami tayong tubig.		
+207411	1817651	Itong tsa'y masyadong matamis.		
+207411	1826960	Masyadong matamis yaong tsa.		
+207910	2281029	Parang ayokong magtrabaho ngayon; manood na lang kaya tayo ng pelikula?		
+207910	2895482	Parang ayaw kong magtrabaho. Ano kaya kung pumunta tayo sa sinehan?		
+208903	756275	Isasauli ko itong libro agad.		
+208903	5361250	Ibabalik ko ang libro sa lalong madaling panahon.		
+209661	1602200	Nag-aral siya nang mabuti para maging dalub-agham.		
+209661	1901542	Para maging dalub-agham, nag-aral siya nang mabuti.		
+215754	1780697	Magsalita ka kung puwede; ano ka ba?		
+215754	1780708	Kung may wika ka, magsalita ka! Sino ka?		
+218101	2912235	Hindi kami nagkakamali.		
+218101	2912237	Hindi tayo nagkakamali.		
+218913	1358173	Pag-aaral ng buhay ng hayop ang zoolohiya.		
+218913	2106378	Ang soolohiya ay tungkol sa pag-aaral ng buhay ng hayop.		
+230162	1602082	Gusto pa ninyo ng kape?		
+230162	1734674	Anong masasabi mo sa kape pa nga ba?		
+231550	1385781	Tapos na kaming mag-almusal.		
+231550	1698682	Tapos na kaming magtanghalian.		
+235560	4560543	Isulat mo ang Tom.		
+235560	4735703	Sulatan mo si Tom.		
+235597	4560676	Sinong nakatakas?		
+235597	4560677	Sinong nakawala?		
+246422	4491647	Gaano karami ang mga tao sa iyong grupo?		
+246422	4491651	Ilang tao ang nasa grupo mo?		
+263519	1643547	Dapat nagtagpo tayo nang alas siyete.		
+263519	1643549	Dapat nagtagpo kami nang alas siyete.		
+265945	1647558	May mahigit nang pitong libong wika sa daigdig.		
+265945	2948677	May higit sa pitong libong wika sa buong mundo.		
+276292	1021082	Ang internet ay seryosong lugar.		
+276292	1643317	Ang Internet ay seryosong bagay.		
+280017	1363089	Nangungulekta ang mga indihena ng tubig ng ulan para inumin.		
+280017	1807665	Kinulekta ng mga lumad ang tubig sa ulan at inimbak nila para inumin.		
+286107	743761	Ang sabi niya, "Ayaw kong gumawa ng palusot, kaya wala na akong sasabihin pa."		
+286107	1856422	Sabi niya,"Hindi na ako magsasabi ng iba pa dahil ayaw kong magdahilan.		
+290437	7894381	Makakalaboso ka.		
+290437	7894382	Makukulong ka.		
+291705	1619159	Palagi siyang palakad papuntang paaralan.		
+291705	2838104	Palagi siyang naglalakad papuntang paaralan.		
+297128	1891445	Ngumiti siya, tapos nagpaalam.		
+297128	3484779	Ngumiti siya at nagpaalam.		
+299673	1350574	Binigay ko ang silya ko sa matandang babae.		
+299673	1456252	Binigay ko ang aking upuan sa mantandang babae.		
+302583	1648865	Nagligo sila sa lawa.		
+302583	2420502	Sila'y naligo sa lawa.		
+304379	5214093	Hindi ko ito susi.		
+304379	5214094	Hindi akin ang susi na ito.		
+338467	1656153	Ginuwardiya niya ang sekreto.		
+338467	1665682	Tinago niya nang sekreto.		
+377636	4560378	Ayusin mo 'to.		
+377636	5213948	Ayusin mo ito.		
+381504	7894378	Bulag si Tom dati.		
+381504	7894379	Bulag si Tom noon.		
+384889	4650525	Meron bang saging?		
+384889	4650526	Mayroon bang saging?		
+387692	5361130	May pakiramdam ako na mayroong mangyayari.		
+387692	5361131	Mayroon akong pakiramdam na may mangyayari.		
+388315	1653176	Tinapos namin ang diskusyon.		
+388315	1653177	Tinapos natin ang diskusyon.		
+390003	7742033	Akala namin kumakanta ka.		
+390003	7742034	Akala namin ika'y kumakanta.		
+395075	1600001	Pagkatapos ng almusal, naglakad kami.		
+395075	2751794	Pagkatapos ng almusal, kami ay pumasyal.		
+396257	1797176	Paano mo binuksan ang kahon?		
+396257	1882702	Paano mo nabuksan ang kahon?		
+407335	2763645	Nakilala ko siya kina Tom.		
+407335	2763646	Nakilala ko siya sa bahay ni Tom.		
+408086	5361245	Hindi ako nanunuod ng palabas na iyon.		
+408086	5361248	Hindi ko pinapanuod ang palabas na iyon.		
+414499	5213933	Masyado akong antok para magmaneho.		
+414499	5213934	Antok na antok ako para magmaneho.		
+415218	1662410	Dayuhan si Tomas sa bayang ito.		
+415218	1830088	Si Tomas ay dayuhan sa lungsod na ito.		
+417272	2135431	"Puwede akong magbago." "Ayaw kitang magbago."		
+417272	2135432	"Puwede akong magpalit." "Ayaw kitang magpalit."		
+422201	1355450	Matagal kaming nagdiskusyon kung ano'ng gagawin,		
+422201	1823819	Nagdiskusyon kaming matagal tungkol sa kung anong gagawin doon.		
+425664	2890510	Sabihin ninyo sa kanya ang totoo, iyon lang.		
+425664	2929880	Sabihin mo na lang sa kanya ang totoo.		
+435128	2912007	Gusto kong bumalik sa normal ang lahat.		
+435128	2912009	Nais kong maging normal ulit ang lahat.		
+469662	2747642	Hindi lahat ang may alam kung anong ibig sabihin niyan.		
+469662	2747643	Hindi lahat ng tao ang nakakaalam sa kahulugan.		
+494876	746927	Siya ang kumatawan sa klase niya sa pagtitipon.		
+494876	1958328	Nirepresent niya ang klase niya sa miting.		
+512344	3090728	Iyon ay mahaba.		
+512344	3090729	Mahaba iyon.		
+567674	5361263	Gaano karaming mga tao ang kakasya sa iyong kotse?		
+567674	5361264	Gaano karaming tao ang kasya sa kotse mo?		
+577136	5214474	Sinabi ko sa kanya kung ano ang aking nakita.		
+577136	5214475	Sinabi ko sa kanya kung anong nakita ko.		
+597506	2772584	Dumating na ba ang mamang kartero?		
+597506	2801859	Ang sulat ba ay dumating na?		
+598889	4444146	Isa iyan sa mga pinakaeksklusibong adress		
+598889	4444147	Isa iyan sa pinakaeksklusibong adres sa lungsod.		
+690616	2927737	Nagluto ang kusinero para sa pamilya nang maraming taon.		
+690616	2927739	Pinagsilbihan ng tagaluto ang pamilya nang maraming taon.		
+691495	1125008	Walang gumalaw.		
+691495	1892271	Walang umibo.		
+790008	1619133	Pipindutin mo lamang itong butones.		
+790008	1720170	Pipindutin mo dapat lamang ang butones.		
+846447	1947309	Batang lalaki siyang mga beynte anyos.		
+846447	1947310	Batang lalaki siyang mga dalawampung taon.		

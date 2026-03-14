@@ -1,0 +1,1094 @@
+0	342267	Jeg er tørst.		
+0	378909	Jeg er sulten.		
+0	2917962	Jeg vil ha noe å drikke.		
+0	2974696	Jeg er sulten som en ulv.		
+0	3083318	Jeg spiser.		
+0	4549059	Jeg sulter ihjel.		
+0	5152955	Jeg har lyst til å spise dette.		
+10	376154	Snakker du engelsk?		most important phrases
+10	642218	Snakker dere engelsk?		
+10	5007555	Kan du ikke snakke engelsk?		
+56	396947	Jeg har det travelt for tiden.		
+56	1473430	Jeg leser denne boken.		
+56	2950165	Jeg har vært opptatt i det siste.		
+56	2950210	Jeg skal på skolen.		
+65	1693197	Er katten ute av huset, danser musene på bordet.		
+65	1774906	Når katten er borte, danser musene på bordet.		OK
+75	341131	Jeg snakker ikke japansk.		
+75	1866243	Han snakker engelsk.		OK
+118	2881916	Hvor lenge ble du?		
+118	2883619	Hvor lenge blir du her?		
+118	4755330	Hvor lenge tenker du å bli?		
+159	394790	Det er varmt i dag.		
+159	2881932	Det er veldig varmt i dag.		
+159	3297733	I dag er en hektisk dag.		@needs native check
+355	2895392	Jeg har noe å fortelle deg.		
+355	2895393	Det er noe jeg vil si deg.		
+355	2935589	Det er noe jeg må fortelle deg.		
+388	5145174	Butikken stenger klokka 7.		
+388	6364550	Butikken stenger klokken elleve.		
+447	1463517	Hun elsker ham.	4905	
+447	2818051	Hun liker ham.	4905	
+471	1959095	De lytter ikke alltid på sine foreldre.		OK;@needs native check
+471	2907206	De lyer ikke alltid sine foreldre.		
+576	2912361	Kan du gi meg fyr, eller?		
+576	2918033	Har du fyr?		
+582	378911	Jeg kunne ikke huske hva de het.		
+582	1865890	Jeg har glemt hans navn.	4905	OK
+582	2827301	Jeg kan ikke huske navnet hennes for øyeblikket.		
+700	5924508	Det har jeg ikke sagt.		
+700	5924520	Det har jeg aldri sagt!		
+813	1035121	Røyking er helsefarlig.		
+813	2918028	Røyking er skadelig for helsen.		
+896	386526	Jeg har en datter.		
+896	2916766	Jeg har venner.		
+896	3775924	Jeg har en venn.	4905	
+914	342244	Vær snill å sende meg saltet.		
+914	2879697	Gir du meg saltet?		
+914	2918002	Kunne du gitt meg saltet?		
+961	533367	Det blåser sterkt i dag.		
+961	533368	Det er sterk vind i dag.		
+961	6156233	Det blåser i dag.		
+1074	1971166	Jeg anklager deg ikke.		
+1074	1971178	Jeg anklager dere ikke.		
+1074	2879686	Jeg klandrer deg ikke.		
+1074	2879688	Jeg bebreider deg ikke.		
+1112	342510	Det overrasker meg ikke.		
+1112	2866433	Det forundrer meg ikke.		
+1112	4991977	Jeg er ikke det minste overrasket.		
+1131	2971661	Jeg beliter meg ikke!		dialectal;bergensk
+1131	3298423	Jeg gir ikke opp!		@needs native check
+1131	3298427	Jeg gir meg ikke!		@needs native check
+1200	5339279	Unnskyld at jeg kommer for sent.		
+1200	6364553	Beklager at jeg er sen.		
+1306	2917874	Det regnet i timesvis.		
+1306	2917876	Det fortsatte å regne time etter time.		
+1321	2881919	Jeg har ikke noe bedre å gjøre.		
+1321	3547403	Du gjorde ditt beste.		
+1321	3547404	Du gjorde så bra du kunne.		
+1434	378929	Han røyker ikke.		
+1434	2935234	Du kan ikke røyke her.		
+1438	342506	Jeg tjener 100 euro om dagen.		
+1438	2926030	Jeg tjener hundre euro per dag.		
+1820	2630465	Det tar mye tid.		@needs native check
+1820	5005790	Dette vil ta tid.	4905	
+1856	406948	Når kommer hun hjem igjen?		
+1856	2907038	Når drar du?		
+1856	2907040	Når går du?		
+1856	2917892	Når starter det?		
+1856	2917899	Når kommer du hjem?		
+1856	6483777	Når skal vi gå?		
+1893	342547	La oss gå hjem.		
+1893	2881925	Skal vi gå hjem?		
+1893	2912289	Vi er på vei hjem.		
+1893	3316831	Skal vi hjem?		
+1930	815845	Hva sier du til å avslutte?		
+1930	2828686	Vel, det er alt for i dag.		
+1930	6331368	Hva sier du til å bli ferdig for dagen?		
+1963	509643	En fugl i hånden er bedre enn ti på taket.		proverb
+1963	1971214	Fattigdom lærer deg å spise brød uten smør.		
+1963	2485339	Fire øyne ser mer enn to.		OK;@needs native check
+1963	2485350	Fire øyne er bedre enn to.		@needs native check
+1963	2918151	Gjør en ting om gangen.		
+1963	3542285	På allfarvei gror ikke gress.		proverb;@needs native check
+2138	2945262	Jeg vil ikke se det igjen.		
+2138	2945263	Jeg vil ikke se dette igjen.		
+2142	372300	Det ser ut til å bli regn.		
+2142	2867108	Jeg har en anelse om at det vil regne.		
+2142	2918111	Det kommer til å regne.		
+2143	367284	Hva med litt kaffe?		
+2143	386979	En kopp kaffe, takk.		
+2143	387381	Vil du ha en kopp te til?		
+2143	2783134	Vil du ha litt te?		
+2143	2941258	Vil du ikke ha en kopp te?		
+2232	3454070	Hun er gravid.		@needs native check
+2232	3454073	Hun har en sprellemann i skuffen.		slang;@needs native check
+2232	3454077	Hun har bolle i ovnen.		slang;@needs native check
+2232	3454078	Hun har blitt smelt på tjukka.		slang;@needs native check
+2248	2125583	Jeg holder på å spise et eple.		OK;@needs native check
+2248	4781684	Jeg spiste eplet.		
+2248	5596472	Jeg har lyst til å spise en mango.		
+2248	5642680	Han spiser en tomat.		
+2253	2866653	Dette vil aldri ta slutt.		
+2253	2881912	Dette kommer aldri til å ta slutt.		
+2286	2907179	Himmelen har begynt å mørkne.		
+2286	2907180	Himmelen har blitt overskyet.		
+2286	4753862	Det er skyet i dag.		
+2467	511487	Tar dere kredittkort?		
+2467	1983756	Kan man betale med bankkort?		
+2467	2875582	Kan jeg betale med kredittkort?		
+2517	1763507	Hva er datoen i dag?		
+2517	2828624	Hvilken dag er det i dag?		
+2717	347681	Han er broren min.	4905	OK
+2717	2935245	Han er min bror.	4905	
+2819	347996	Vi er bekymret for deg.		
+2819	2895378	Vi uroer oss for deg.		
+2819	2907049	Jeg møtte henne tilfeldig.		
+2819	6082760	Jeg traff henne ved en tilfeldighet.		
+2949	2879692	Jeg er en fri mann.		
+2949	2950200	Jeg er en ensom mann.		
+2949	5739279	Jeg er singel.		
+2951	1682621	Se, her er sykkelen min.		
+2951	1971762	Sykkelen er min.		
+2962	2977031	Han er lærer.		
+2962	3505671	Hun er lege.		@needs native check
+3084	1392262	Jeg går tilbake.		
+3084	5823779	Jeg blir hjemme i dag.		
+3084	5924601	Jeg er hjemme.		
+3206	2898486	Du må føye deg etter reglene.		
+3206	2907656	Vi må følge reglene.		
+3206	4779445	Følg reglene.		
+3214	1979591	Her er en bok.		
+3214	1979592	Her er boken.		
+3297	2949918	Han skal til å gå.		
+3297	2949919	Han er i ferd med å gå.		
+3326	342250	Jeg har vondt i hodet.		
+3326	2895758	Jeg har hodepine.		OK;@needs native check
+3326	5321892	Han har hodepine.		
+3330	342443	Tilkall politiet!		
+3330	4756297	Du burde ringe politiet.		
+3461	2427280	Snakk langsomt.		OK
+3461	4763426	Kan du snakke litt saktere, er du snill?		
+3540	2866533	Man skal ikke skue hunden på hårene.		
+3540	3501124	Det er ikke gull alt som glimrer.		@needs native check
+3590	2818416	Han jobber i bank.		
+3590	2907186	Han jobber for en bank.		
+3752	3458455	Rommet var bekmørkt.		
+3752	3458456	Det var helt mørkt i rommet.		
+3779	509416	Jeg var på kinoen.		
+3779	2918065	Jeg var på kino.		
+3788	348330	Kunne jeg få telefonnummeret ditt?		
+3788	514880	Kan du gi meg mobilnummeret ditt?		
+3788	3216020	Kan du være så snill å la meg få telefonnummeret ditt?		
+3791	2881782	Det huset tilhører meg.		
+3791	2881783	Det huset er mitt.		
+3805	1857735	Der det er vilje, er det en måte.		OK
+3805	1857736	Hvor det er en vilje, er det også en vei.		by Sam Eyde
+3827	2882010	Det skjedde for lenge siden.		
+3827	2917851	Jeg har ikke sett ham på åresvis.		
+3848	369762	Som far, så sønn.		
+3848	2930379	Eplet faller ikke langt fra stammen.		
+3849	348325	Brent barn skyr ilden.		proverb
+3849	2949364	Den som blir bitt av en slange frykter selv tau.		
+3922	2881879	Han tok ikke rådet mitt.		
+3922	2881880	Han ignorerte rådet mitt.		
+3960	1179284	Jeg er gift.		
+3960	5735541	Jeg har vært gift en gang.		
+4288	372972	Kan jeg låne telefonen din?		
+4288	815818	Kan jeg bruke telefonen din?		
+4288	1774914	Kan jeg få låne telefonen din?		OK
+4313	370181	Jeg har lest denne boken før.		
+4313	2875625	Jeg er allerede ferdig å lese denne boken.		
+4538	2879651	Du ser veldig trøtt ut.		
+4538	5870944	Du ser trøtt ut.		
+4538	5924585	Han ser sliten ut.		
+4662	4866435	De spiser brød.	4905	
+4662	4866445	Jeg spiser brød.	4905	
+4816	2882067	Blir du hjemme?		
+4816	2916670	Er du med?		
+4816	2942683	Er den der?		
+4816	2942684	Er det der?		
+4856	348348	Jeg har mange venner.		
+4856	2950180	Jeg har fått mange venner.		
+5154	380867	Det er umulig å leve uten vann.		
+5154	1680248	Var det ikke for vann, ville det ikke vært noe liv.		
+5154	2935171	Man kan ikke leve uten vann.		
+5435	2817966	Tom fikk nesten sparken.		
+5435	3551393	Tom ble nesten oppsagt.		
+5483	394384	Vær stille mens vi spiser.		
+5483	815757	Du bør ikke prate med munnen full ved bordet.		
+5562	1682732	Han liker dyr.	4905	
+5562	1682733	Hun liker dyr.		
+5651	501746	Vi har ikke nok av noe.		
+5651	501747	Vi mangler noe.		
+5737	1681978	Er du trøtt?		@needs native check
+5737	2916677	Føler du deg trøtt?		
+5737	3384125	Er du sliten?		@needs native check
+5737	5339468	Er du fortsatt trøtt?		
+5809	2875605	Har du allerede spist middag?		
+5809	2875606	Har du spist middag allerede?		
+5934	2935540	Du trenger ikke be om unnskyld.		
+5934	2935541	Du trenger ikke unnskylde deg.		
+5991	2866676	Henviser du til meg?		
+5991	2881922	Er det meg du mener?		
+6031	1680632	Kan du latin?		
+6031	1680651	Snakker du latin?		
+6145	3551494	Moren min snakker ikke engelsk så særlig bra.		
+6145	3551495	Moren min snakker ikke så veldig bra engelsk.		
+6151	1446079	Det er svinekaldt i dag.		OK
+6151	5339527	Det er litt kaldt i dag.		
+6258	3517887	Jeg spiste nettopp.		
+6258	5339322	Jeg har akkurat spist lunsj.		
+6258	6366310	Jeg ble nettopp ferdig med lunsjen.		
+6268	2882049	Hvorfor var du fraværende i går?		
+6268	3215899	Hvorfor kom hun ikke i går?		
+6313	2935314	Jeg skjøt ingen.		
+6313	2935322	Jeg myrdet ingen.		
+6577	2882014	Hun er sur på meg.		
+6577	2882015	Hun er sint på meg.		
+6641	1681768	Rydd soverommet.		
+6641	3458447	Rydd rommet ditt.		
+6828	4870103	Tom er ikke en idiot.		
+6828	5154230	Tom er ikke så dum.		
+6876	2881896	Jeg har en ordbok.		
+6876	6042352	Jeg ville snakke med deg.		
+6977	342559	Du skulle holdt det hemmelig.		
+6977	2871680	Hold det hemmelig.		
+6977	2871682	Ikke si det til noen.	4905	
+6977	3394018	Dette må du ikke si til noen andre.	3721	
+7229	2916750	Jeg vet ikke noe om henne.		
+7229	2916773	Jeg vet ingenting om henne.	4905	
+7249	377804	Vinteren er min favorittårstid.		
+7249	2818450	Vinter er favorittsesongen min.		
+7285	2881913	Det avhenger av kontekst.		
+7285	2881914	Det kommer an på sammenheng.		
+7288	2875580	Skru ned musikken litt.		
+7288	2879690	Skru ned volumet.		
+7436	508825	Når står du vanligvis opp?		
+7436	1763520	Når sto du opp i morges?		
+8479	2827361	Det er opplagt at du løy.		
+8479	2827364	Det er innlysende at du løy		
+8491	2881810	Jeg antar du er sulten.		
+8491	2881811	Jeg regner med du er sulten.		
+8549	501753	Likte du måltidet?		
+8549	501755	Falt maten i smak?		
+8549	512017	Smakte maten?		
+8766	2881870	Det er på tide å gå.		
+8766	2881871	Det er tid for å gå.		
+8863	2881920	Jeg kan ikke forklare det heller.		
+8863	2881921	Jeg kan heller ikke forklare det.		
+8954	2816173	Jeg mistet nøkkelen min.		
+8954	4686526	Jeg mistet nøklene mine.		
+9005	2829585	Jeg er nattmenneske.	3721	
+9005	2829588	Jeg er nattfugl.	3721	
+9038	5642654	At Tom skulle forelske seg i Maria hadde jeg ikke trodd.		
+9038	5642655	Jeg hadde ikke trodd at Tom skulle forelske seg i Maria.		
+9103	354700	Drømmen ble sann.		
+9103	815855	Drømmen min har blitt virkelighet.		
+9162	2918073	Har du førerkort?		
+9162	3487951	Har du ikke lappen?		
+9201	2881873	Kan jeg få et glass vann?		
+9201	2881874	Jeg kan få et glass vann.		
+9201	2881875	Et glass vann, takk.		
+9201	2881876	Jeg skulle gjerne hatt et glass vann.		
+9293	5145349	Du er ikke vennen vår		
+9293	5145352	Du er ikke vår venn.		
+9395	2881784	Huset er hjemsøkt.		
+9395	2881785	Det spøker i huset.		
+9396	1688904	Jeg beundrer motet hans.		
+9396	2879659	Jeg beundrer motet ditt.		
+9396	2889998	Jeg beundrer deg for ditt mot.		
+9443	386559	Husker du meg?		
+9443	2941325	Husker du det?		
+9523	815878	Hun avslo tilbudet hans.		
+9523	2948977	Hun avviste forslaget hans.		
+9669	348378	Når kommer du tilbake? Det er alt avhengig av været.		
+9669	2866682	"Når er du tilbake?" "Det avhenger av været."		
+9785	378968	Jeg kjenner bare navnet hans.	4905	
+9785	2879660	Jeg vet navnet ditt.		
+9798	514994	Uten din hjelp ville jeg ha mislyktes.		
+9798	3229006	Jeg kunne ikke ha klart det uten din hjelp.		
+10013	4635844	Hvor ligger Paris?		
+10013	4635845	Hvor er Paris?		
+10065	2788400	Løven er jungelens konge.		
+10065	2788401	Løven er kongen av jungelen.		
+10081	1979521	Hun gråter.		
+10081	2942686	Han eksploderte av latter.		
+10081	4074011	De smilte.		
+10081	5823767	Hun gråt.		
+10081	7549236	Jeg gråt.		
+10081	7549250	Han gråt.		
+10144	378539	Godt spørsmål.	4905	
+10144	1041598	Det er et godt spørsmål.	4905	
+10155	378971	Hva gjorde du i ferien?		
+10155	2124995	Hva gjør du på fritiden?		OK
+10155	2907620	Hvordan tilbragte du ferien?		
+10155	2907624	Hvordan var ferien din?		
+10155	2912371	Hvordan var sommerferien din?		
+10214	2948032	Han er stor i kjeften.		idiom
+10214	5339343	Han snakker mye.		
+10287	369757	Loddet er kastet.		
+10287	369758	Terningen er kastet.		
+10287	2866564	Har du sagt A, får du si B.		
+10308	369959	Har du lyst til å ta en spasertur?		
+10308	2824591	Hva med å ta en spasertur?		
+10359	342414	Kan jeg låne pennen din?		
+10359	2895366	Kan jeg bruke blyanten din?		
+10359	2895371	Kan jeg bruke din penn?		
+10642	2918071	Mosjon er godt for helsen.		
+10642	4394592	Sport er bra for helsen din.		
+10872	386676	Pengene mine ble stjålet.		
+10872	2943234	Noen stjal kontantene mine.		
+10903	3458450	Rommet var fullt med folk.		
+10903	3458452	Det var mange personer i rommet.		
+10952	342501	Muiriel er 20 nå.		
+10952	4549297	Muiriel er nå 20.		
+10958	2925970	Jeg er så tykk.		
+10958	2925972	Jeg er så tjukk.		
+10958	2925973	Jeg er så feit.		
+10980	2819334	Hun er veldig smart, er hun ikke?	4905	
+10980	2881801	Hun er veldig smart, ikke sant?		
+11016	515004	Hvor er skolen din?		
+11016	6146455	Hvilken videregående skole kommer du til å studere i ?		
+11042	2932258	Ingen bryr seg om meg.		
+11042	3299811	Det er ingen som bryr seg om meg.		@needs native check
+11078	815765	Jeg er nesten ferdig.		
+11078	2879704	Jeg er nesten klar.		
+11257	2881966	Hva fikk deg til å ombestemme deg?		
+11257	2881968	Hva var det som gjorde at du ombestemte deg?		
+11297	2881885	Fortell meg sannheten.		
+11297	5169336	Jeg skulle ønske du hadde fortalt meg sannheten.		
+11379	377708	Vann består av hydrogen og oksygen.		
+11379	413074	Vann består av oksygen og hydrogen.		chemistry
+11781	3458477	Pappa jobber i en bank.		
+11781	3458478	Pappa jobber i banken.		
+11801	2888322	Når begynte du å lære tysk?		
+11801	6450502	Når skal du begynne å lære tysk?		
+12039	2948955	Hun tar etter sin far.	4905	
+12039	3542764	Han ligner faren sin på en prikk.		@needs native check
+12166	4394866	Den er ikke min.		
+12166	4394867	Det er ikke mitt.		
+12474	348333	Han har tre barn.		
+12474	535084	Han har tre sønner.		
+12536	342505	Jeg var på fjellet.		
+12536	1680021	Jeg var i fjellene.		
+12644	2918186	Tilkall en lege.		
+12644	5152961	Ring legen.		
+12695	2946081	Veien er i en sørgelig tilstand.		
+12695	2946083	Veien er i dårlig forfatning.		
+12758	3004620	Jeg forstod ikke spørsmålet.		
+12758	3004621	Jeg forstår ikke spørsmålet.		
+12758	5145010	Jeg forstår virkelig ikke spørsmålet.		
+13006	1869904	Jeg kommer gjerne!		OK
+13006	1869905	Jeg vil gjerne kommer!		
+13141	2888291	Vet du årsaken?		
+13141	2888292	Kjenner du grunnen?		
+13194	1870023	Klokken min må repareres.		OK
+13194	3228984	Klokka mi må på reparasjon.		
+13210	2829581	Jeg hørte en rar lyd.	3721	
+13210	2875572	Jeg hørte en merkelig lyd.		
+13224	2947423	Tom ringte.		
+13224	5339512	Tom gråter.		
+13224	5823768	Tom gråt.		
+13253	2824562	Hvilke språk snakker i Amerika?		
+13253	5996464	Hvilket språk snakker de i USA?		
+13278	501780	Han løy til meg.		
+13278	2882042	Du løy til meg, sant?		
+13749	501758	Jeg elsker å gå på kino.		
+13749	2572094	Jeg har lyst til å gå på kino.		@needs native check
+13869	2450375	Pengene ligger på bordet.		@needs native check
+13869	2450378	Pengene er på bordet.		@needs native check
+14262	2916801	Jeg skulle ha hørt på Tom.		
+14262	4870116	Du bør høre på hva Tom sier.		
+14531	2916711	Kom så fort du kan.		
+14531	2916712	Kom så snart du kan.		
+14533	4994850	Snakker du om oss?		
+14533	4994851	Snakker dere om oss?		
+14581	375451	Kan du være så snill og kjøre meg hjem?		
+14581	3229611	Kan ikke du kjøre meg hjem med bilen?		
+14788	508802	Han skrev en bok i Kina.		
+14788	508804	Han skrev en bok om Kina.		
+15183	2831903	Har du noen ærend i dag?	3721	
+15183	2831904	Har du noe du må gjøre i dag?	3721	
+15183	2916665	Er du opptatt i dag?		
+15284	2977018	Han lyger aldri.		
+15284	2977021	Han lyver aldri.		
+15331	367286	Huset mitt sto i brann.		
+15331	2912365	Huset mitt stod i brann.		
+15338	2671492	Hvem vil trøste ham?		@needs native check
+15338	2671498	Hvem vil trøste henne?		OK;@needs native check
+15338	2671501	Hvem vil trøste dem?		OK;@needs native check
+15545	2818043	Jeg er ateist.		
+15545	5826321	Jeg tror ikke på Gud.		
+15673	1680422	Jeg kan ikke leve et slikt liv.		
+15673	2866663	Jeg kan ikke leve den slags liv.		
+15857	2667826	Jeg har hatt ham omkring meg bestandig.		@needs native check
+15857	2667832	Han var alltid rundt meg.		@needs native check
+16012	3529727	Du trenger denne.		
+16012	3529728	Du trenger dette.		
+16012	3529729	De trenger denne.		
+16012	3529730	De trenger dette.		
+16012	3529731	Dere trenger denne.		
+16012	3529732	Dere trenger dette.		
+16508	1979576	Jeg ser løven.		
+16508	1979579	Jeg ser en løve.		
+16920	509553	Jeg kan ikke finne noen feil med teorien hans.	4905	
+16920	2661088	Jeg kan slett ikke finne noen feil i hans teori.		OK;@needs native check
+16991	516565	Du er en morder.		
+16991	2882046	Du er skyldig i mord.		
+17203	3495247	Hvordan så hun ut?		@needs native check
+17203	4394962	Hvordan var det?		
+17962	3216044	Prøv på nytt.		
+17962	3216046	Prøv igjen.		
+18418	2948521	Hun ser ut som sin mor.		
+18418	2948956	Hun tar etter sin mor.	4905	
+18464	815888	Hopp ut av stekepannen og inn i ilden.		
+18464	2930365	En ulykke kommer sjelden alene.		
+18775	2920290	Ring meg!		OK
+18775	6164980	Ring meg opp!		
+19712	342442	Han er sporløst forsvunnet.		
+19712	2866902	Han forsvant uten et spor.		
+19712	2881981	Han forsvant sporløst.		
+19712	4757714	Han ble sporløst borte.		
+19919	5642659	Jeg så faren din.		
+19919	5642660	Jeg så faren deres.		
+21151	2885670	Hun trenger hjelp.		
+21151	3547430	Du trenger bare hjelp.		
+25763	1971433	Oslo er Norges hovedstad.		
+25763	2866471	Norges hovedstad er Oslo.		
+26837	2895385	Stolen din er identisk til min.		
+26837	2895386	Stolen din er helt lik min.		
+27777	2917985	Jeg gråt hele natten.		
+27777	2918081	Regnet varte hele natten.		
+27777	2918082	Det regnet hele natten.		
+28108	2505518	Vi har ingen problem.		
+28108	2505519	Vi har ikke noe problem.		
+28130	2829601	Jeg er dårlig til å svømme.	3721	
+28130	4757703	Jeg er ikke god til å svømme.		
+28331	1724760	Han svømmer.		
+28331	1724761	Hun svømmer.		
+28331	1724762	Den svømmer.		
+28714	1686571	Vær vennlig og fortell meg hva du ønsker.		
+28714	2917916	Si meg hva du vil.		
+29063	5823780	Vi skulle blitt hjemme.		
+29063	5823781	Vi skulle holdt oss hjemme.		
+29114	3216125	Det fortsatte å snø hele dagen.		
+29114	3216126	Det snødde hele dagen.		
+29373	2888293	Når ble du ferdig?		
+29373	2888294	Når gjorde du det ferdig?		
+29378	2231908	Kan du ri?		OK
+29378	2827366	Kan du ri på hest?		
+29389	2875538	Dette er reglene.		
+29389	3429758	Sånn er reglene.		@needs native check
+30042	5145370	Du blødde neseblod.		
+30042	5145371	Dere blødde neseblod.		
+30042	5145373	Nesa di blødde.		
+30601	2949882	Jeg er på ferie.		
+30601	2949884	Jeg har ferie.		
+31230	2935293	Jeg trenger ikke beskyttelse.		
+31230	4394948	Jeg kan ta vare på meg selv.		
+31347	2923293	Tom tekstet meg i går.		
+31347	2923295	Tom skrev til meg i går.		
+31747	2660412	Vi hadde ikke noe til felles.		OK;@needs native check
+31747	2660413	Vi hadde ingenting felles.		OK;@needs native check
+31747	2660426	Vi hadde ikke noe felles.		OK;@needs native check
+31747	2660427	Vi hadde ingenting til felles.		OK;@needs native check
+31843	2231826	I går var det svært vindig.		
+31843	3073055	I går blåste det mye.		
+31889	2917880	Når kan du komme?		
+31889	2917882	På hvilken tid kan du komme?		
+31944	3567147	De hjelper ikke.		
+31944	6455127	Du hjelper ikke.		
+32186	387036	Han leter etter en jobb.		
+32186	1974063	Finn deg en jobb!		
+32286	2935461	Du ser ikke så glad ut.	4905	
+32286	2943249	Han ser ikke veldig glad ut.	4905	
+32341	1724781	Han holder alltid sine løfter.		
+32341	3499305	Han er en mann av sitt ord.		@needs native check
+33840	501491	Han bor i en landsby.		
+33840	2948512	Hun bor i landsbyen.		
+34120	2977010	Jo mer, desto bedre.		
+34120	2977011	Jo mer, jo bedre.		
+34301	2665724	Jeg liker bølgene i Svartehavet.		@needs native check
+34301	2665725	Jeg liker Svartehavets bølger.		OK;@needs native check
+34658	2916661	En måned har allerede passert.		
+34658	2916662	En måned er allerede omme.		
+35906	1680656	Få studenter kan lese latin.		
+35906	1680665	Få studenter kan forstå latin.		
+35906	1680749	Få studenter vet hvordan man leser latin.		
+35906	1680771	Det er ikke mange studenter som kan lese latin.		
+35997	2882027	Fører du dagbok?		
+35997	2882028	Skriver du dagbok?		
+36376	508819	Hvem sin gitar er dette?		
+36376	508820	Hvem eier denne gitaren?		
+36630	2301847	Jeg spilte tennis i går for første gang.		OK
+36630	2301848	I går spilte jeg tennis for første gang.		OK
+36844	5005779	Vårt lag kunne vinne.		
+36844	5005783	Vårt lag kan vinne.		
+37016	2924476	Vi begynner når du er klar.		
+37016	2924477	Vi drar så fort du er klar.		
+37278	2949874	Pulver kan oppløses i vann.		
+37278	2949875	Pulver kan løses opp i vann.		
+37278	2949877	Pulver er løselig i vann.		
+37439	342573	Spiller du et musikkinstrument?		
+37439	2917949	Spiller du noen instrumenter?	4905	
+38022	2950215	Vi gjemmer oss bak gardinen.		
+38022	2950216	La oss gjemme oss bak gardinen.		
+38997	2919793	Skru ned volumet på radioen.		
+38997	2919794	Kunne du skrudd ned volumet på radioen?		
+39088	3297132	La meg fatte meg i korthet, jeg er uenig.		@needs native check
+39088	3297135	Kort sagt, jeg er uenig.		@needs native check
+39248	380880	Fortalte du ham ikke noen ting?		
+39248	2881962	Fortalte du ham ikke noe?		
+39416	1824366	Gjør vel imot dem som hater eder.		
+39416	1824368	Gjør godt imot dem som hater dere.		
+39417	516108	Liker du svarte katter?		
+39417	7108970	Liker dere svarte katter?		
+39435	369969	Jeg tenker, altså er jeg.		
+39435	1878874	Jeg tenker, derfor er jeg.		OK
+39468	5642630	Du må holde deg våken.		
+39468	5642632	Dere må holde dere våkne.		
+40327	2816125	Bill gråt i mange timer		
+40327	5823769	Bill gråt i timevis.		
+40696	1923768	De har en datamaskin?		OK
+40696	3439347	Har de en datamaskin?		
+40976	1680429	Jeg bor nær sjøen, så jeg får ofte dratt til stranden.		
+40976	2819331	Jeg bor ved sjøen, så jeg drar ofte til kysten.		
+41896	501647	Jeg fortalte ham hva han skulle gjøre.		
+41896	1683604	Jeg fortalte henne hva hun skulle gjøre.		
+42729	372971	Stasjonen ligger 100 meter unna.		
+42729	2918048	Stasjonen er hundre meter borte.		
+42820	3007326	Tom kaster ball med sønnen sin.		
+42820	3007328	Tom leker med sønnen sin.		
+43414	342240	Kan du spille gitar?		
+43414	2916705	Kan han spille gitar?		
+43481	2828474	Er du forberedt til i morgen?		
+43481	2829578	Har du forberedt deg til i morgen?	3721	
+44109	342403	Jeg hadde bare såvidt spist ferdig når min venn ringte meg og inviterte meg ut på middag.		
+44109	3547549	Jeg hadde akkurat spist ferdig, da en venn ringte og inviterte meg på middag.		
+45305	1971222	Hva skal du gjøre på fredag?		
+45305	1971224	Hva har du tenkt til å gjøre på fredag?		
+46407	2907047	Hvilken skostørrelse har du?		
+46407	2907146	Hvilken skostørrelse bruker du?		
+46810	1681780	Faren hans er japansk.	4905	
+46810	1681781	Faren hennes er japansk.		
+46980	2942607	Ingen kan kontrollere oss.		
+46980	2942608	Ingen kan styre oss.		
+47181	2918140	Jeg kjøper deg en drink.		
+47181	2918141	La meg kjøpe deg en drink.		
+47427	1681982	Apene klatrer på trærne.		
+47427	5154350	Aper klaterer i trær.		
+47791	6366725	Ikke la ham se denne filmen.		
+47791	7926887	Ikke la han se denne filmen.		
+47996	4779401	Tom er veldig forsiktig.		
+47996	5154307	Tom er veldig stille.		
+48405	2440858	Når har du sist lånt bøker fra biblioteket?		OK
+48405	5145794	Når var det du sist lånte bøker fra biblioteket?		
+48621	2829592	Jeg vokste opp på landet.		
+48621	2829594	Jeg er oppvokst på landet.		
+48770	2948558	Hun ser ut til å hate deg.		
+48770	2948559	Det virker som hun hater deg.		
+49082	2947968	Han spiste frokost helt alene.		
+49082	2947972	Han spiste middag for seg selv.		
+49243	1979679	Gutten og mannen drikker vann.		
+49243	1979681	En gutt og en mann drikker vann.	4905	
+50234	3004608	Jeg fikk ikke sitteplass på toget siden det var så mange folk.		
+50234	3004614	Det var så mange folk på toget, så jeg måtte stå.		
+50388	1346456	Gi meg tre av hver.		
+50388	4994894	Jeg tar tre av hver sort.		
+51498	3551443	Du gjorde din del.		
+51498	4755370	Du har gjort det du måtte gjøre.		
+51714	342422	Gi meg litt vann, og vær rask.		
+51714	2925688	Gi meg litt vann, og det i en fei!		
+51715	2907654	Hun har god hukommelse også.		
+51715	2907655	Hun har også god hukommelse.		
+52168	1983790	Hvorfor skjærer dere opp kjøttet?		
+52168	6455121	Hvorfor skjærer du opp kjøttet?		
+52326	2207112	Jeg liker det når vennene mine oversetter mine setninger.		OK
+52326	2207119	Hvis mine venner oversetter mine setninger, da gleder det meg.		
+52864	3458428	Det er nordavind.		
+52864	3458430	Det blåser fra nord.		
+53396	1798201	Min bror har funnet en løsning.		OK
+53396	1798202	Min bror har funnet løsningen.		OK
+53396	1798205	Min bror fant løsningen.		OK
+53396	1798210	Min bror fant en løsning.		OK
+53744	530621	Gull er mye tyngre enn vann.		
+53744	2907191	Gull er langt tyngre enn vann.	992	
+53999	1807402	Jeg liker artiklene dine.		OK
+53999	1807410	Jeg liker din artikkel.		OK
+55481	2903662	Vi vet hvem du er.		OK;@needs native check
+55481	2943563	Vi vet hvem han er.		
+58623	3214174	Man kan ikke begå selvmord ved å holde pusten.		
+58623	4394599	Du kan ikke drepe deg selv ved å holde pusten din.		
+59369	2231851	Japan har ikke mange naturlige resurser.		OK
+59369	2232449	Japan har ikke mange naturressurser.		
+59556	3519454	Hun er ikke kald.		
+59556	3519455	Hun fryser ikke.		
+61340	2935516	Vil du at jeg tar hånd om hunden din?		
+61340	2935518	Vil du at jeg skal ta meg av hunden din?		
+65699	4994844	De kan ikke engelsk.		
+65699	4994845	De snakker ikke engelsk.		
+65787	2342455	Maria har lagt på seg.		OK;@needs native check
+65787	2342461	Maria har gått opp i vekt.		OK;@needs native check
+65788	2342454	Vi har lagt på oss.		OK;@needs native check
+65788	2342460	Vi har gått opp i vekt.		OK;@needs native check
+66140	2882012	De glemte å låse døren.		
+66140	2946103	De glemte å lukke døren.		
+66173	5153210	Det ser lett ut.		
+66173	5153211	Det ser enkelt ut.		
+66216	2363444	Jeg trenger et rom for to personer.		@needs native check
+66216	2363446	Jeg trenger en twin-sengs rom.		
+66216	2363447	Jeg trenger et dobbeltrom.		
+66235	3551413	Du kan ikke komme deg unna.		
+66235	3551415	Du kan ikke springe bort.		
+66235	3648001	Du kan ikke unnslippe.		@needs native check
+66379	2927055	De gav hestene sine vann.		
+66379	2927057	De gav vann til hestene deres.		
+67623	1527203	Jeg elsker deg mer enn jeg elsker henne.		OK
+67623	1527205	Jeg elsker deg mer enn han elsker deg.		OK
+67844	2925559	Du ser ut som din mor.		
+67844	2925560	Du ligner på din mor.		
+70150	2948152	Jeg ba om hans hjelp.		
+70150	2948435	Jeg ba han om hjelp.		
+71569	4394535	Tom var kledd i svart.		
+71569	4394536	Tom var kledd helt i svart.		
+71959	4757720	Jeg mistet nøklene her i nærheten.		
+71959	4757721	Jeg mistet nøkkelen her i nærheten.		
+72297	2948443	Jeg kaller datamaskinen for Tim.		
+72297	2948445	Jeg kaller datamaskinen Tim.		
+73091	2935547	Hvorfor svarer ingen?		
+73091	2935549	Hvorfor er det ingen som svarer?		
+74953	363499	Kan du vise meg hva du har kjøpt?		
+74953	2907035	Vis meg hva du kjøpte.		
+77891	2829547	Jeg går hvis været er bra.	3721	
+77891	5145475	Jeg drar hvis været er fint.		
+77893	2829562	Jeg tenker på å studere i USA til neste år.	3721	
+77893	3217256	Jeg har tenkt å reise til USA for å studere til neste år.	3721	
+78298	374293	Jeg har mistet fotografiapparatet mitt.		
+78298	2866854	Jeg har mistet fotoapparatet mitt.	3721	
+78298	2942655	Jeg mistet kameraet mitt.		
+80844	1906575	Du må vente på neste buss.		OK
+80844	1972157	Du må vente på den neste bussen.		OK
+82068	1865917	Jeg verken drikker eller røyker.		OK
+82068	1865919	Jeg drikker ikke, og jeg røyker ikke heller.		OK
+82995	3551465	Jeg er skallet.		
+82995	3551466	Jeg er skalla.		
+82996	3551467	Jeg er ikke skallet.		
+82996	3551468	Jeg er ikke skalla.		
+83020	2888299	Du kan bruke denne bilen.		
+83020	3547411	Du kan bruke bilen min.		
+83194	3541895	Det er ikke på langt nær nok.		@needs native check
+83194	3541897	Det forslår ikke det minste.		@needs native check
+83643	2967024	Det lever mange hester rundt omkring meg.		@needs native check
+83643	4394571	Det er mange hester i mitt nabolag.		
+83701	396000	Hun er en dyktig tennisspiller.		
+83701	5339524	Han er god i tennis.		
+83701	6042310	Hun er flink til å spille tennis.		
+84623	1906540	Jeg ville ikke dø.		OK
+84623	1906552	Jeg ønsket ikke å dø.		OK
+84699	2930217	Tom sov som en stein.		
+84699	3298010	Tom sov på sitt grønne øre.		idiom
+86755	5823786	Tom skulle ha blitt hjemme.		
+86755	5823787	Tom skulle ha holdt seg hjemme.		
+89882	4901136	Å finne arbeid er vanskelig.		@needs native check
+89882	4901138	Det er vanskelig å finne arbeid.		@needs native check
+90625	367498	Har du hodepine?		
+90625	1979566	Har du vondt i hodet?		
+91040	6996261	Det er et fint flagg.		
+91040	6996263	Det er et nydelig flagg.		
+92040	2949897	Hva skal jeg kjøpe?		
+92040	2949899	Hva bør jeg kjøpe?		
+93362	2895068	Jeg har ingen fordommer.		OK;@needs native check
+93362	3551469	Jeg er ikke partisk.		
+95671	2573849	Han blir ofte tatt for sin bror.		@needs native check
+95671	2573852	Han blir ofte forvekslet med sin bror.		@needs native check
+95917	1865925	Etter min mening er han ikke arbeidsdyktig.		OK;@needs native check
+95917	1865927	Etter min mening kan han ikke arbeide.		OK
+98094	2932251	La dem være alene.		
+98094	2932252	La dem være i fred.		
+102814	5391940	Mennesker ser ut som maur.		
+102814	5392192	Mennesker ligner på maur.		
+108777	4401743	Det vil skje.		
+108777	4401746	Det kommer til å skje.		
+110726	2977918	Tom liker ikke Mary.		
+110726	2977922	Tom hater Mary.	3721	
+111466	5154133	Tom vil beholde den.		
+111466	5154134	Tom vil beholde det.		
+113935	2917883	Når begynner boarding?		
+113935	2917888	Når begynner ombordstigning?		
+115823	2987516	Jeg ga henne min adresse.		@needs native check
+115823	2987517	Jeg ga ham min adresse.		@needs native check
+116036	1974082	Unnskyld meg, jeg har noe å spørre om.		
+116036	2885773	Unnskyld meg, jeg har en forespørsel.		
+117476	348375	Jeg er stolt av å være en del av dette prosjektet.		
+117476	386620	Jeg er stolt over å ta del i dette prosjektet.		
+117476	815809	Jeg er stolt over å jobbe med dette prosjektet.		
+117476	3402029	Jeg er stolt over å få muligheten til å være med på dette prosjektet.		
+118066	2935538	Du høres ikke veldig overrasket ut.		
+118066	2935539	Du virker ikke så overrasket.		
+118447	5154197	Tom trengte det ikke.		
+118447	5154199	Tom trengte den ikke.		
+118522	4753866	Vi er straks ferdig med arbeidet.		
+118522	4756017	Jobben vår er nesten ferdig.		
+119472	2895332	Har du mistet noe?		OK;@needs native check
+119472	2916715	Mistet du noe?		
+121635	2962200	Hva er det du vil vite?		
+121635	4754089	Hva vil du vite?		
+124210	2925544	Tom ønsker å snakke med deg.	4905	
+124210	6588535	Tom vil snakke med deg.		
+124490	2828653	Hva vil du bli når du blir stor?		
+124490	2875533	Hva skal du bli når du blir voksen?		
+124694	2931801	Alle har vært der.		
+124694	4779378	Alle er her.		
+124744	4452485	Tom har ikke kommet tilbake ennå.		
+124744	5153272	Tom er fremdeles utenfor.		
+124744	5153273	Tom er fremdeles utendørs.		
+124744	5154109	Tom er fortsatt ute.		
+124923	3066868	Hvem sin er boken på pulten?		
+124923	3066869	Hvem tilhører boken på pulten?		
+125076	1688906	Øynene mine er blå.		
+125076	2396987	Jeg har blå øyne.		@needs native check
+125391	501782	Den er snart klar.		
+125391	501783	Den er snart parat.		
+129441	534335	Allen ble gitt et uløselig problem.		
+129441	534338	Allen ble gitt et problem som var umulig å løse.		
+131298	2948500	Jeg ble bitt av mygg.		
+131298	7142411	Jeg ble stukket av en mygg.		
+131570	1190382	Hele livet er en drøm, og drømmene er drømmer.		
+131570	1190383	Hele livet er drøm, og drømmer er kun drømmer.		
+132298	3297191	Jeg er redd at du har misoppfattet meg.		@needs native check
+132298	6331304	Jeg er redd du misforsto meg.		
+132490	4784334	Tom gjorde en fantastisk jobb.		
+132490	6388816	Tom gjorde et fantastisk arbeid.		
+133218	2907594	Prøv å ikke gråte.		
+133218	2907595	Prøv å ikke grine.		
+135576	2827293	Hun prøver frakken.		
+135576	2827295	Hun prøver frakken på.		
+136148	2831896	Dagens mattetime var gøyere enn vanlig.	3721	school
+136148	2875022	Dagens mattetime var mer interessant enn vanlig.		school
+136588	2924935	Vi må ikke glemme det at dyrene deler vår "menneskelighet".	3721	
+136588	4779252	Ikke glem at dyr kan opptre menneskelige.		
+137998	5154122	Toms mor har dødd.		
+137998	5154123	Moren til Tom har dødd.		
+138104	3485306	Gi meg et stykke pai.		
+138104	3485314	Gi meg et stykke pai, er du snill.		
+138618	2874913	Pennen er på pulten.		
+138618	2874933	Penne ligger på pulten.		
+138618	2874934	Pennen ligger på skrivebordet.		
+138618	2874935	Pennen er på skrivebordet.		
+139746	3551481	Jeg er ikke pirkete.		
+139746	3551482	Jeg er ikke kresen.		
+139932	387959	Hun er langt fra ærlig.		
+139932	815859	Han er ikke så ærlig i det hele tatt.		
+140784	2895379	Jeg stoler på deg hundre prosent.		
+140784	2895380	Jeg stoler på deg helt og holdent.		
+143502	2932259	Fysikk interesserer meg ikke i det hele tatt.		
+143502	6068397	Jeg er overhodet ikke interessert i fysikk.		
+144585	4753905	Jeg takler ikke å leve alene.		
+144585	4754164	Jeg kan ikke fordra å bo alene.		
+144588	4753895	Hvis du skader andre, skader du også deg selv.		
+144588	4754167	Hvis du sårer andre, sårer du også deg selv.		
+144591	4753963	Du ble urettferdig behandlet.		
+144591	4753967	Du blir urettferdig behandlet.		
+144601	4754056	Vær vennlig og sett meg over til Smith, er du snill.		
+144601	4756026	Kan du være så vennlig og sette meg over til Smith?		
+144636	2660434	Jeg hadde ingenting til felles med dem.		OK;@needs native check
+144636	2660436	Jeg hadde ikke noe felles med dem.		OK;@needs native check
+145264	3516982	Vær så snill ikke å si det.		@needs native check
+145264	3517002	Jeg bønnfaller deg om ikke å si det.		@needs native check
+145528	2924446	"Er du klar?" "Tvert imot; jeg har ikke engang begynt ennå."		
+145528	4991919	"Er du ferdig?" "Nei, jeg har ikke engang begynt."		
+145642	2818427	Han ønsker å bli kvitt vonde minner.		
+145642	2818429	Han ønsker at de vonde minnene forsvinner.		
+146130	5149019	Jeg tror Tom kommer fra Australia.		
+146130	5154274	Jeg tror tom er fra Australia.		
+146820	2923301	Du er en vidunderlig kvinne.		
+146820	2923302	Du er en fantastisk kvinne.		
+150072	1984042	Tom jobber nattskift.		
+150072	1984045	Tom jobber kveldsskift.		
+150345	387228	Naboen min har renovert huset sitt fullstendig.		
+150345	3288360	Naboen min totalrenoverte huset sitt.		
+150763	6450488	Skal du bruke denne?		
+150763	6450489	Skal du bruke dette?		
+150822	6309904	Bill, hvis du vil komme med meg, flyter du, også.		
+150822	6310962	Bill, hvis du blir med meg, vil du flyte, du også.		
+150971	1724794	Liker du jordbær?		
+150971	1724795	Liker dere jordbær?		
+151243	2936964	Ingen her vil forråde deg.		
+151243	2936965	Ingen her vil svike deg.		
+152901	342273	Kan jeg få snakke med Bill?		
+152901	816116	Kan jeg prate med Bill?		
+154134	2898476	Du har talent for musikk.		
+154134	2898477	Du er musikalsk begavet.		
+156528	5145375	Ikke gå dit alene.		
+156528	5145376	Ikke gå der alene.		
+158575	375449	Innerst inne er jeg en optimist.		
+158575	2942567	Jeg er optimist av natur.		
+162099	2949009	Hun strøk kjolen sin.		
+162099	2949010	Hun holdt på å stryke kjolen sin.		
+162365	2439820	Kunnskaper om fremmede språk stimulerer hjernens aktivitet.		@needs native check
+162365	2440661	Språkkunnskaper stimulerer hjerneaktiviteten.		OK
+163259	2949889	Tom skal hjem.		
+163259	2949890	Tom er på vei hjem.		
+164336	2919698	Tom måtte forklare vitsen til Mary.		
+164336	5409049	Tomi måtte forklare vitsen til Mari.		
+164356	3031476	Din ankomst har endret situasjonen.		
+164356	3031481	Din ankomst endret situasjonen.		
+171322	2962136	Det var ikke Tom som lot vannet fortsette å renne.		
+171322	2962212	Det var ikke Tom som glemte å stenge kranen.		
+171430	511427	Jeg drikker ikke så mye øl.	4905	
+171430	2948461	Jeg drikker ikke øl noe særlig.		
+172316	2916732	Han viste meg sommerfuglsamlingen sin.		
+172316	2916733	Han viste meg sin samling av sommerfugler.		
+172735	2927060	Hvilken gate skal vi begynne med?		
+172735	2927063	Hvilken gate bør jeg begynne med?		
+173076	386606	Snøen fortsatte å falle i fire dager.		
+173076	1869911	Det snødde kontinuerlig i fire dager.		OK
+173076	1869945	De har snød fortsatt i fire dager.		
+173661	1848091	Manglende åpenhet er et problem.		OK
+173661	1848187	Mangelen på åpenhet er problematisk.		
+173662	1847089	Hva mener du med "talent"?		
+173662	1847100	Hva mener du med ordet talent?		
+173662	1847101	Hva betyr ordet "talent" for deg?		
+175073	3007257	Yokohama er en koselig havneby.		
+175073	3007258	Yokohama er en vakker havneby.		
+175073	3007320	Yokohama er en fin havneby.		
+175528	2514735	Denne romanen var en av hennes siste verk.		@needs native check
+175528	2514767	Dette roman var en av deres siste verk.		@needs native check
+175827	2656696	Utdanningssystemet vårt er svært dårlig.		@needs native check
+175827	2657113	Utdanningssystemet vårt er elendig.		@needs native check
+175865	2668553	Det er så mange selvgode mennesker.		OK
+175865	2668808	Det er så mange selvrettferdige mennesker.		OK;@needs native check
+176517	2844280	Slo du av ovnen?	3721	
+176517	3229501	Skrudde du av komfyren?		
+176601	358587	Han burde innrømme sin skyld.		
+176601	6782831	Han burde tilstå.		
+177042	2895388	Jeg har mistet en verdifull medaljong.		@needs native check
+177042	2916780	Jeg mistet en verdifull medalje.		
+177050	2438465	Hva er forskjellen mellom tro og tillit?		@needs native check
+177050	2438472	Hva er forskjellig fra troen og tillit?		@needs native check
+177243	2975980	999 999 pluss en gir en million.		
+177243	2975982	Ni hundre og nitti-ni tusen ni hundre og nitti-ni pluss en blir en million.		
+177324	2971317	Hvem sin mat er dette?		@needs native check
+177324	5153200	Hvem eier denne maten?		
+179375	4249285	Det er morfaren hans.	4905	
+179375	4249286	Det er morfaren hennes.		
+179603	2925809	Han endrer ofte mening.		
+179603	2925810	Han ombestemmer seg ofte.		
+182687	1688344	Byen stå i full fyr.		
+182687	1688914	Hele byen stod i flammer.		
+182807	530388	Politiet tok ham på fersken.		
+182807	530391	Politiet tok ham på fersk gjerning.		
+186536	2637504	Få på deg buksene!		@needs native check
+186536	2637507	Få på deg buksa!		@needs native check
+186829	2932219	Jeg vil ha detaljene.		
+186829	5164718	Jeg vil høre detaljene.		
+188281	2907649	Det er ikke rom for tvil.	4905	
+188281	2907650	Det er lite rom for tvil.	4905	
+188749	3430946	Jeg er en berliner.		
+188749	3430952	Jeg er berliner.		@needs native check
+189005	2574635	Tom kan ikke holde følge med Maria.		@needs native check
+189005	3430923	Tom klarer ikke å holde følge med Maria.		
+189396	5145064	Jeg har vært inspirert.		
+189396	5145067	Jeg hadde en inspirasjon.		
+196081	2912291	Kan du reparere den ødelagte radioen?		
+196081	2912292	Kan du fikse den ødelagte radioen?		
+204049	5924446	Alle guttene er jevngamle.		
+204049	5924447	Alle guttene er like gamle.		
+204446	2948993	Hun skulle til å begynne.		
+204446	2948995	Hun var i ferd med å begynne.		
+206532	2887425	Her er det veldig koselig.		OK
+206532	2887432	Det er veldig koselig her.		OK;@needs native check
+211990	2907690	Jeg fikk maskinen i gang.		
+211990	2907691	Jeg fikk maskinen til å starte.		
+218556	815836	Skal du sende denne med pakkepost?		
+218556	815837	Skal du sende dette med pakkepost?		
+219231	1842672	Jeg prøver å erobre hennes hjerte.		OK
+219231	1842688	Jeg prøver å vinne hjertet hennes.		OK
+219771	1853323	Når folk begynner å sammenligne seg med dem som allerede har oppnådd suksess, blir det for dem en sterkt demotiverende faktor.		OK;@needs native check
+219771	1853325	Når folk begynner å sammenligne seg med dem som allerede er vellykket, har det en demotiverende effekt i høy grad.		OK;@needs native check
+219771	1853336	Når folk begynner å trekke en sammenligning mellom seg og de andre som allerede har oppnådd en suksess, så er dette for dem en sterkt demotiverende faktor.		@needs native check
+220119	1858569	Jeg kan ikke annet enn å si at det er herlig her, og at det gjør godt for en frossen nordboer med solen og varmen.		@needs native check
+220119	1858798	Jeg kan nesten ikke si noe. Jeg kan bare si at været her er vakkert og at folk fra nord, rammet av frost, gjør det bra her, fordi solen skinner flott og luften er varm.		
+220854	1879267	Skriv forståelig!		OK
+220854	2674342	Skriv klartekst!		@needs native check
+220854	2674343	Skriv klare tekster!		OK;@needs native check
+224614	1906596	Hun spurte om jeg trengte taxi.		OK
+224614	5145524	Hun spurte om jeg trenger en taxi.		
+225476	2616628	Det vet dere jo.		@needs native check
+225476	2943557	Du vet, gjør du ikke?		
+229582	2056886	Jeg er likevel utrolig stolt.		OK
+229582	2056894	Jeg er likevel kjempestolt.		OK
+229582	2056895	Jeg er likevel uhyre stolt.		OK
+229582	2056908	Likevel er jeg ekstremt stolt.		OK
+229918	2063802	Politiet arresterte noen demonstranter.		OK
+229918	2063814	Politiet har arrestert noen demonstranter.		OK
+235940	2213746	Vi må ikke gjøre den feilen å forestille Afrika som en monolittisk helhet.		OK;@needs native check
+235940	2217386	Vi bør frigjøre oss fra den feilaktige oppfatningen at Afrika er en udelelig helhet.		OK;@needs native check
+237968	2263936	Noen ganger må du ha mot til å ta vanskelige beslutninger.		OK;@needs native check
+237968	2263937	Noen ganger er det nødvendig å ha mot til å ta vanskelige avgjørelser.		OK;@needs native check
+244508	2417569	Det er et halvt år siden jeg nesten døde.		@needs native check
+244508	2992374	For et halvt år siden døde jeg nesten.		@needs native check
+245066	2427174	Kjærligheten kjenner ingen byrde.		
+245066	2427175	Kjærligheten merker ikke byrder.		
+245066	2427180	Der det er kjærlighet, er det ingen byrde.		
+245161	2430321	Noen ganger har han løftet lokket av pannen for å tillate damp å unnslippe.		@needs native check
+245161	2430322	Fra tid til annen har han løftet lokket av potten for å tillate damp å rømme.		@needs native check
+246190	2456239	En god kommunikasjon med elevene er en viktig faktor for en effektiv undervisning.		@needs native check
+246190	2456241	God kommunikasjon med eleven er et avgjørende virkemiddel for å gjøre undervisningen effektiv.		@needs native check
+246228	2457019	Vi bare lever i nuet.		@needs native check
+246228	2457028	Vi lever bare her og nå.		@needs native check
+246268	2458038	Dette er sikkert tull.		@needs native check
+246268	2458040	Dette er mest sannsynlig tull.		@needs native check
+246937	2474413	Taust så jeg inn den ugjennomtrengelige tungsinn.		@needs native check
+246937	2474421	Uten et ord så jeg inn i ugjennomtrengelig mørke.		@needs native check
+248212	2506660	Hvordan klarte Sovjetunionen å skape en atombombe?		@needs native check
+248212	2506671	Hvordan hadde Sovjetunionen klart å lage en atombombe?		
+251553	2637615	Maria trenger et par nye bukser.		@needs native check
+251553	2637624	Maria trenger nye bukser.		@needs native check
+251620	2639124	Det går ad helvete til.		idiomatic expression;@needs native check
+251620	3469607	Det går rett til helvete.		
+252168	2660057	Jeg tror at jeg simpelthen ikke er suksessrik nok.		OK;@needs native check
+252168	2974395	Jeg tror simpelthen at jeg ikke er vellykket nok.		OK;@needs native check
+252197	2660463	Hun har ikke noe felles med dem.		OK;@needs native check
+252197	2660472	Hun har ingenting til felles med dem.		OK;@needs native check
+252199	2660511	Han har ikke noe til felles med henne.		OK;@needs native check
+252199	2660518	Han har ingenting felles med henne.		@needs native check
+252211	2660613	Hun har ikke noe til felles med oss.		OK;@needs native check
+252211	2660615	Hun ikke har noe felles med oss.		@needs native check
+252585	2668532	Jeg klarer meg alene.		OK;@needs native check
+252585	3463988	Jeg skal nok klare meg alene.		@needs native check
+252716	2671717	Ingen trøstet deg når du var trist.		@needs native check
+252716	2671774	Ingen trøstet dere når dere var triste.		@needs native check
+252719	2671765	Ingen trøstet oss når vi var triste.		@needs native check
+252719	5220751	Ingen syntes synd på oss dekt i støv.		
+252793	2672720	Hamburg er den nest største byen i Tyskland.		OK;@needs native check
+252793	2672722	Hamburg er Tysklands nest største by.		OK;@needs native check
+252836	2674654	Vi må ta vare på dette.		OK;@needs native check
+252836	2674684	Vi må ta dette under vår omsorg.		OK;@needs native check
+253226	2684365	Vi var gode kamerater.		OK;@needs native check
+253226	2905256	Vi var gode venner.		OK;@needs native check
+253227	2684372	Han var veldig gavmild.		OK;@needs native check
+253227	2684375	Han var svært sjenerøs.		OK;@needs native check
+256213	5169394	Jeg skulle ønske jeg hadde spurt deg om råd.		
+256213	5169506	Jeg skulle ønske jeg hadde hørt på advarslene dine.		
+256875	2112330	Hun er en søtmons.		
+256875	3437734	Hun er en slikkmunn.		@needs native check
+256875	3437736	Hun er glad i søtsaker.		@needs native check
+263075	2874922	Jeg er dessverre ikke kjent med det uttrykket.		
+263075	2874923	Det uttrykket er meg desverre ikke bekjent.		
+263089	2847332	Har du en god bok å anbefale?	3721	
+263089	2847333	Kan du anbefale en god bok?	3721	
+264992	2895828	Hva søren mener De?		@needs native check
+264992	2895832	Hva søren mener du?		OK;@needs native check
+264994	2895865	Livet mitt er truet.		OK;@needs native check
+264994	2895883	Jeg er truet.		OK;@needs native check
+265190	2903697	Plager samvittigheten din deg?		OK;@needs native check
+265190	2929549	Plages du av samvittigheten din?		OK;@needs native check
+265261	2905384	Det var en brutal ugjerning.		OK;@needs native check
+265261	2916672	Det var en voldelig forbrytelse.		
+265713	2935139	Vi må treffes oftere.		
+265713	2935141	Vi bør møtes oftere.		
+266139	2935512	Vi har glemt noe.		
+266139	2935513	Det er noe vi har glemt.		
+266490	2935626	Kan du skille sannhet og løgn?		OK;@needs native check
+266490	2963825	Kan du skille sannhet fra løgn?		@needs native check
+267102	2948450	Jeg takler ikke rå fisk.		
+267102	2948451	Jeg kan ikke fordra rå fisk.		
+268578	2983906	Jeg kunne ikke se Toms ansikt.		
+268578	2983908	Jeg kunne ikke se Tom sitt ansikt.		
+268875	2991956	Det høres ikke veldig overbevisende ut, men jeg tror deg.		@needs native check
+268875	2991963	Det høres ikke veldig overbevisende, men jeg stoler på deg.		@needs native check
+269276	2998874	Jeg visste han var annerledes.		
+269276	2998875	Jeg visste at han var forskjellig.		
+269504	3004627	Du løy for meg.		
+269504	3004628	Du jugde for meg.		
+269504	3004629	Du fortalte ikke sannheten.		
+270987	2923231	Tom er ofte våken hele natten.		
+270987	2923232	Tom er ofte oppe hele natten.		
+274206	3539006	Kan du hjelpe oss?		
+274206	4329077	Kunne du ha hjulpet oss?		
+276665	815944	De hadde ikke kommet veldig langt da de møtte en gammel mann.		
+276665	2816099	De hadde ikke gått langt, før de møtte en gammel mann.		
+286521	3493936	Mange spådommer slår feil.		@needs native check
+286521	3493937	Mange spådommer svikter.		@needs native check
+286543	3494843	Havkysten var dekket av fin sand.		@needs native check
+286543	3494845	Fin sand dekker kysten.		@needs native check
+287578	2923255	Er du allergisk mot noe?		
+287578	2923256	Er det noe du er allergisk mot?		
+301916	2950204	Jeg ble forbløffet over resultatene.		
+301916	2950206	Jeg ble forbauset over resultatene.		
+317567	5823788	Jeg skulle ha blitt hjemme.		
+317567	5823790	Jeg skulle ha holdt meg hjemme.		
+333462	5154063	Tom tror ikke det.		
+333462	5154066	Tom tror ikke på det.		
+335342	2923288	Du er velkommen til å slå deg til oss.		
+335342	2923290	Du er velkommen til å komme med oss.		
+341151	2935555	Hva er det du har så lyst å fortelle meg?		
+341151	2935562	Hva er det du egentlig vil fortelle meg?		
+349364	5154089	Tom er en veldig smart mann.		
+349364	5154090	Tom er en veldig vis mann.		
+362382	2935323	Jeg gikk ikke glipp av noe.		
+362382	2935324	Jeg overså ingenting.		
+362383	2923306	Tom ba meg komme her.		
+362383	2923307	Tom sa jeg skulle komme her.		
+362744	6550095	Hvorfor trenger vi den?		
+362744	6550096	Hvorfor trenger vi det?		
+385429	5151134	Jeg brente alle brevene som du skrev til meg.		
+385429	5154183	Jeg brant alle brevene du skrev meg.		
+385430	5153267	Tom er vår beste spiller.		
+385430	5154115	Tom er den beste spilleren vår.		
+387818	5154309	Tom er ganske glad.		
+387818	5154310	Tom er ganske lykkelig.		
+393002	3216074	Vennligst kom senest klokken åtte.		
+393002	3216099	Ikke kom senere enn klokken åtte.		
+395878	2916739	Han har bestemt seg og nekter å endre mening.		
+395878	2916740	Han har gjort opp sin mening og nekter å endre den.		
+401163	2945252	Jeg vil heller ikke være her.		
+401163	2945253	Jeg vil ikke være her heller.		
+412070	2962202	Tom har ingenting i baggen sin.		
+412070	2962203	Tom har ingenting i posen sin.		
+428956	5154331	Ikke bry deg om hva Tom sa.		
+428956	5154332	Ignorér hva Tom sa.		
+437650	2935409	Kan jeg si deg noe?		
+437650	2935410	Kan jeg fortelle deg noe?		
+438667	2935347	Alt er så billig.	4905	
+438667	2935349	Alt er skambillig.		
+438667	2935351	Alt er kjempebillig.		
+441826	2935353	Alle sover ennå.		
+441826	2935354	Alle sover fremdeles.		
+444375	2955424	Ikke ring politiet.		
+444375	2955427	Ikke tilkall politiet.		
+445017	3544590	Du har feilstavet navnet mitt.		@needs native check
+445017	3544598	Du har stavet navnet mitt feil.		@needs native check
+470256	815785	Jeg er sikker på at de består eksamen.		
+470256	3511556	Jeg er sikker på at de kommer til å bestå testen.		
+489529	2832994	Tom er veltalende.	3721	
+489529	2833019	Tom er flink med ord.	3721	
+489530	2832995	Tom er ikke veltalende.	3721	
+489530	2833001	Tom er lite veltalende.	3721	
+489530	2833018	Tom er ikke flink med ord.	3721	
+489766	2919706	Tom kom utfor en grusom bilulykke.		
+489766	2919710	Tom var i en grusom bilulykke.		
+489773	2919718	Tom er ikke redd slanger i det hele tatt.		
+489773	2919720	Tom er aldeles ikke redd slenger.		
+489804	2923225	Tom ville aldri ha skadet deg.		
+489804	2923226	Tom ville aldri ha såret deg.		
+489828	2923278	Tom visste historien på forhånd.		
+489828	2923280	Tom kjente til historien på forhånd.		
+489828	2923281	Tom kjente til historien allerede.		
+494429	3506746	Hva er formålet ditt med alt dette?		@needs native check
+494429	3506758	Hva skal du med alt dette?		@needs native check
+495562	2916759	Jeg vil ikke bo i et stort herskapshus.		
+495562	2916760	Jeg vil ikke bo i en stor enebolig.		
+537718	3551461	Du kan ikke gi oss sparken.		
+537718	3551462	Du kan ikke si oss opp.		
+539209	3368833	Tom er en gammel fotballspiller.	4905	@needs native check
+539209	3368842	Tom er en tilårskommen fotballspiller.		@needs native check
+539210	3368838	Tom er gammel fotballspiller.		@needs native check
+539210	3368841	Tom er forhenværende fotballspiller.		@needs native check
+543731	3421988	Jeg elsker landskapet man kan se fra lyntoget.		
+543731	3422387	Jeg liker landskapet man kan se når man tar shinkansen.		
+589040	5159365	Du husker det, gjør du ikke?		
+589040	5159366	Du husker det, ikke sant.		
+613705	4732380	Konen min elsker katter.	4905	
+613705	4753853	Kona mi elsker katter.		
+623343	5145220	Hvor lenge blir hun i Moskva?		
+623343	5145221	Hvor lenge blir han i Moskva?		
+623356	5145194	Mary drepte kakkerlakken med en sko.		
+623356	5145812	Maria drepte kakkerlakken med en sandal.		
+623588	5154069	Tom ser skikkelig ut som John, gjør han ikke?		
+623588	5154168	Tom ser veldig ut som John, ikke sant?		
+623596	5153271	Tom er fremdeles farlig.		
+623596	5154114	Tom er fortsatt farlig.		
+623672	5153212	Kjøleskapet er stengt.		
+623672	5153213	Kjøleskapet er lukket.		
+743097	1979607	Jenta leser under treet.		
+743097	1979610	Det er en jente som leser under treet.		
+954055	1971772	Jeg ser et kjede av gull.		
+954055	3478035	Jeg ser en gullkjede.		
+959254	2656177	Er du med på leiken, må du tåle steiken.		@needs native check
+959254	2866566	Den som vil være med på leken, må smake steken.		
+959376	3500920	Ikke tull deg vekk nå.		@needs native check
+959376	3501004	Må ikke tulle deg vekk nå.		@needs native check
+959376	3501006	Ikke tull deg bort nå.		

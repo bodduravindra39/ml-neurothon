@@ -1,0 +1,2704 @@
+0	714598	mi djica lo nu pinxe da		
+0	718904	mi co'a xagji		
+0	1098486	mi citka ca ku		
+0	1098494	mi ba citka		
+0	1109953	mi mutce xagji		
+0	1545872	mi taske		
+0	1600923	.au mi citka		
+0	2597848	mi xagji		
+0	4333615	mi djica fi le nu pinxe		
+0	4333618	mi djica tu'a lo se pinxe		
+0	4333661	mi citka		
+0	5181217	mi ri'a gi xagji gi ca'o co'a morsi		
+10	754114	xu do se bangu lo glibau		
+10	1669347	xu ko'a tavla fo lo glibau		
+10	5035767	ko'a se bangu lo bangenugu		
+40	685601	zi vensa		
+40	2530680	bazi vensa		
+43	784878	xu do ba'o klama lo mexygu'e		
+43	786349	xu do ba'o zvati lo mexygu'e		
+50	796888	mu'i ma do fengu	4064	
+50	796889	mu'i ma ra fengu		
+56	718906	mi ca tcidu lo cukta		
+56	782875	mi tadni		
+56	1528254	mi pu tcidu fi lo cukta		
+56	1528378	ca'o cukta tcidu		
+56	1592234	mi viska le cukta		
+56	1612789	mi klama lo briju		
+56	1657385	mi tcidu fi lo za'u cukta		
+56	1664895	mi viska lo cukta		
+56	1668738	.i mi tcidu fi lo cukta		
+56	1669856	mi ba cilre		
+56	1714958	mi ca to'e cando		
+56	3293637	mi sisku tu'a lo jibri		
+56	4423644	mi ve balcu'e		
+56	5183324	mi ca zukcfu		
+64	1356724	se dunda je se lebna la cevni	930	
+64	1921895	lo cevni cu dunda .i lo cevni cu lebna		
+68	1611303	mi na tolmencre		
+68	2584254	mi na selmikce		
+68	2621607	ra na bilma		
+68	3037027	mi na bebna		
+72	5183149	mi cinmo lo ka claxu ta noi stuzi		
+72	5184417	mi caudri lo bi'u nai stuzi		
+75	838102	pu'i se bangu lo banjupunu		
+75	1774184	ko'a ka'e tavla fo lo banjupunu		
+75	4337266	mi na se bangu la ponbau		
+76	2002298	le mlatu cu morsi		
+76	2583417	lo gerku ca'o mrobi'o		
+88	785335	ra pendo mi		
+88	933809	do pendo mi		
+88	1602876	ti pendo mi		
+88	1703346	pa ta me mi tixnu		
+88	1763050	ko'a tixnu mi		
+136	1651448	mi nalre'ucti		
+136	1651449	mi stagycti		
+136	5181843	mi na citka lo rectu		
+138	2611027	janta pe'u		
+138	2611028	e'o ko dunda lo janta mi		
+159	683913	glare ca lo cabdei		
+159	1735745	milxe glare de'i li no		
+159	3293636	mligla ca lo cabdei		
+167	1502452	lo vi gerku cu se ralte mi		
+167	5181813	ta me lo gerku pe mi		
+171	713220	do gunka dukse		
+171	3762576	do dukse lo ka gunka		
+183	3288857	ko toltelgau lo vorme		
+183	4432807	ko kalri		
+250	761939	mi xanka lo ni do kanro		sampu staile
+250	2307422	mi xanka tu'a lo ko'a kamka'o		
+300	1507375	ma nadrai bangu di'o le mu'ezda		
+300	1682668	.i ma traji lo ka jai nandu kei lo ro bangu		
+314	1752531	xu do kakne lo nu sazri lo karce		
+314	2980191	xu do kakne lo ka karce jitro		
+321	1132098	lu ki'e li'u lu je'e li'u		
+321	2088505	ki'e .i je'e		
+345	1947885	lo ka kanro cu vaizma lo ka ricfu		
+345	2377713	sei na cumki do te vecnu lo ka gleki		
+347	766599	no da klama		
+347	2238071	no da pu klama		
+355	1445026	.ai da se casnu mi'o		
+355	1932060	mi nitcu lo nu cusku da do		
+355	1948657	mi cusku .au fi do		
+355	3267867	da zo'u mi djica lo ka sanga da		
+383	4170749	pe'i do srera		
+383	5181852	pe'i do na drani		
+396	2142014	ma selzva lo patfu be do		
+396	2254808	ma se zvati lo patfu be mi		
+396	2286807	ma se zvati le mi patfu		
+396	2291050	ma se zvati lo do patfu		
+396	4333720	la patfu cu zvati ma		
+401	864471	ra puzi mo'u cliva		
+401	864590	ra pu zi cliva		
+447	2016057	pu pluka ko'a		
+447	2344067	lo nakni co'a jetnu prami lo fetsi		
+497	5180668	xu do plika'e su'o pinsi		
+497	5183533	xu do ralte su'o pinsi		
+497	5183585	xu do re'olte su'o pinsi		
+537	733616	ca'o carvi		
+537	841893	ca carvi		
+537	1752329	co'a carvi		
+537	1993881	mutce carvi		
+537	2119257	carvi		
+537	2252979	lo carvi ku tcima		
+537	2814218	ca snime carvi bu'u lo klaji		
+537	3769531	jaurcarvi		
+537	4267823	pu co'a si'ercarvi		
+537	4333576	ca jaurcarvi		
+537	4333577	ca ca'o jaurcarvi		
+537	4333579	ca'o jaurcarvi		
+537	4434481	pu carvi		
+582	1669378	mi na kakne lo nu morji lo ko'a cmene		
+582	1669807	mi pu na morji lo ko'a cmene		
+582	2159058	mi de'a morji lo cmene be ko'a		
+582	2820605	do co'u morji tu'a lo cmene be ra		
+582	3005268	mi co'u morji lo du'u makau cmene za'u ra		
+582	5181375	mi co'u morji fi lo cmene be le fetsi		
+630	752133	mi'a na djuno ra		
+630	4143202	mi'o na simxu lo ka slabu		
+630	5181051	mi'ai djuno no da le prenu		
+630	5181385	mi'ai na se slabu le fetsi		
+631	1937504	.i'ecai cfari		
+631	5182469	ti na zabna sinxa		
+700	3066947	mi na cusku da'u		
+700	4256550	mi pu na cusku		
+712	2623549	ti melbi zdani		
+712	5181196	melbi dinju		
+714	618185	.e'o ko gasnu lo nu co'a gusni	257	
+714	2665676	gau do e'o co'u gusni		
+714	2665678	gau do e'o co'a gusni		
+714	5180522	.e'o gau do lo gustci co'a .akti		
+743	697973	mi ralte lo xunre cnino karce		
+743	2386339	mi ralte lo cnino je xunre karce		
+743	2386340	mi ralte pa lo cnino ke xunre karce		
+759	757920	xu do djuno lo se cusku be ra		
+759	1512593	xu do djuno lo du'u ko'a pu cusku ma kau		
+771	707662	mi'a rirni re verba		
+771	1751044	mi'a rirni re panzi		
+771	5180989	mi'ai se panzi re da		
+824	1610884	mi glabi'a		
+824	1655526	mi vaxybi'a		
+824	1735785	mi te bilma kafke		
+824	3630282	lo mi nazbi cu te jetce		
+854	1751006	ko'a mutce nelci lo zgike		
+854	2318539	mi nelci lo zgike		
+878	750636	fi'i do vitke mi lo zdani		
+878	1857597	fi'i do zanvi'e fi lo mi'a zdani		
+878	1948209	zdani mi'a vau fi'i		
+886	3618194	lo pastu cu simlu lo ka banzu banli ku sepi'o do		
+886	3618196	lo pastu cu mutce mapti do lo ka se viska		
+896	2042229	mi se tixnu		
+896	3624833	mi se bersa		
+914	1515732	.e'o ko ve pagre fi mi le silna		
+914	1515734	.e'o ko pagre dunda le silna mi		
+914	1752452	.e'o ko dunda lo silna mi		
+914	2093285	.e'o do dunda lo silna mi		
+914	3298421	e'o silna		
+953	1667830	mi te sidbo fi da		
+953	2631757	mi jinvi da		
+1112	2505955	.ue cu'i	2976	
+1112	2518075	na'e selspaji		
+1130	3006720	la tom cu stati nanla		
+1130	5082515	la .tom. cu stati verba		
+1200	758146	e'o ko zanru lo nu tu'a mi lerci		
+1200	758148	e'o zanru lo nu lerci		
+1200	1751688	.u'u mi lerci klama		
+1301	1679919	lo pa po'o bangu no roi jai banzu		
+1301	6621314	pa bangu ba noroi banzu		
+1301	6628201	pa bangu noroi banzu		
+1308	1664254	xu do djica lo nu pinxe lo tcati a lo ckafi		
+1308	3318938	do djica tu'a lo tcati ji lo ckafi		
+1308	3759027	xu do djica tu'a loi tcati .a loi ckafi		
+1308	3759034	do djica tu'a loi tcati je'i ckafi		
+1308	3766648	do djica tu'a ge'i loi tcati gi loi ckafi	4064	
+1308	3766653	do djica tu'a loi gu'i tcati gi ckafi	4064	
+1308	4167729	do djica loi ckafi je'i tcati		
+1321	1603017	mi pu mulgau lo selgu'a		
+1321	1769566	mi pu'i zukte lo xagrai po mi		
+1321	2384345	mi pu zukte ro da poi mi kakne lo ka zukte		
+1321	5180228	no xagmau cu kaipti lo ka mi ca ti zukte		
+1389	4218871	lo samse'u pu fliba		
+1389	4218874	lo samse'u cu fliba		
+1417	2096130	no cevni cu zasti re'enai		
+1417	3761175	la cev na zasti		
+1417	4226658	re'enai le cevni na zasti		
+1434	1644601	ko'a na'e sigva'u		
+1434	1999933	ko na sigva'u		
+1447	657765	zi nu trene klama		
+1447	658874	lo trene ba zi klama		
+1486	757798	ro remna cu se jinzi co zifre je simdu'i be le ry. nilselsi'a .e lei ry. selcru .i ry. se menli gi'e se sezmarde .i .ei jeseki'ubo ry. simyzu'e ta'i le tunba		
+1486	4424751	ro lo remna goi ko'a ca lo nu ri co'i jbena cu zifre gi'e dunli be lo ka ce'u se vamji be fo lo ka sinma .e lo ka ce'u se prezi'ejva .i ko'a te dunda fi zi'o fe lo ka menli .e lo ka marde .ije .ei ko'a simxu jikca sekai le ka bruna		
+1525	837343	zanvi'e fi la.tatoebas.		
+1525	1544694	fi'i vitke be la .tato'ebas.		
+1539	2254812	ma se zvati le mamta .iu be mi		
+1539	2291058	ma se zvati lo do mamta		
+1544	1669869	lo mlatu cu kavbu lo smacu		
+1544	4333719	lo'e mlatu cu kavbu lo'e smacu		
+1545	1768811	ko'a neltce lo mlatu		
+1545	4333728	ko'a nelci le'e mlatu		
+1556	766951	e'o ko ckafi zengau		
+1556	5181186	e'o se jmina ckafi		
+1605	627665	mi zifre ca lo cabdei		
+1605	5183841	ca lo cabdei mi na ca'a se jibri		
+1621	2621625	mi cikna	4091	
+1621	2621626	mi mo'u cikna		
+1659	1622401	ma ralte lo va karce		
+1659	1622402	ma ralte lo vi karce		
+1680	2575453	do djuno da bi'unai		
+1680	2575545	do djuno ra		
+1680	5183414	la'a le fetsi cu djuno		
+1694	1669894	xu do tavla fo lo fasybau		
+1694	1994753	xu do se frasybau		
+1707	983780	mu'i ma do klaku		
+1707	1073671	ki'u ma do klaku		
+1707	1502399	do ca klaku mu'i ma		
+1729	632450	la.tam. ka'e sutra bajra		
+1729	1753642	la .tom. cu mutce sutra lo ka bajra		
+1729	2119780	la tom cu sutra		
+1730	2577896	lo tom pu klama lo ckana		
+1730	2577897	la tom pu klama co sipna		
+1730	2803913	la tom pu ca'o sipna		
+1730	3807358	la tom sipna	4091	
+1737	1692082	da plise je cpana be lo jubme		
+1737	1692083	lo plise ku cpana lo jubme		
+1737	3446482	da plise gi'e cpana lo jubme		
+1767	709626	mi na nelci lo nu tadni		
+1767	1723999	mi xebni lo mi jibri		
+1767	2509738	mi xebni lo ka gunka		
+1805	1098267	nelci lo tcati		
+1805	2119786	mi tcati nelci		
+1856	645366	ca ma ra xrukla lo zdani		
+1856	707936	ca ma ro do se'ixru		
+1856	776653	ca ma do cliva		
+1856	3667816	do cliva ca ma		
+1856	3681229	zo'e cfari ca ma		
+1856	3815818	ca ma do tolyli'a		
+1856	5035241	ca ma xruti ko'a		
+1893	2065025	e'u klama lo zdani		
+1893	5182264	e'e mi'o co'a nenri		
+1916	1681042	.i mi ba troci se kai lo xagrai selka'e		
+1916	3693614	ai mi gasnu lo ro se zifre be mi		
+1916	4432634	mi troci		
+1964	1504026	lo remna ze'e ka'e cilre		
+1964	1504031	le nu cilre cu noroi lecydu'e	1098	
+1964	1750751	ko ze'u jmive je cilre	1098	
+1964	2065624	ca'oku do jmive je cilre		
+1964	2593349	ko jmive jecu cilre		
+1993	1687586	do simlu lo ka se fanza		
+1993	4652816	le fetsi ca cimlu lo ka badri		
+1997	684611	iinai		
+1997	2186658	mi na terpa		
+2029	763471	xu do citka lo rectu		
+2029	1681040	.i xu do ta'e citka lo rectu		
+2042	711768	lo nu ra smaji cu spaji mi		
+2042	711769	ue ra pu smaji		
+2142	796104	la'a carvi		
+2142	796105	lo nu carvi cu lakne		
+2142	1354410	la'a ba carvi	930	
+2142	2596081	ti'e ba carvi		
+2142	2803737	la'asai carvi		
+2143	1671855	mi nitcu lo ckafi		
+2143	2591207	mi djica tu'a lo ckafi		
+2143	2591209	au ckafi		
+2143	2805332	pei do pinxe lo ckafi		
+2143	2805338	pei do nelci lo ka pinxe lo ckafi		
+2143	4170657	xu do djica tu'a loi tcati		
+2143	5181396	mi djica lo nu lo ckafi		
+2143	5182840	pei kabri lo ckafi		
+2211	2977915	do nitcu lonu crenzue semauku		
+2211	3267917	ei do tadni tai lo ka carmi zmadu		
+2211	3267919	ei do zmadu fi lo ka carmi lo ka tadni		
+2211	3267920	ei do carmi zmadu tadni		
+2211	3811327	do bilga lo ka za'uva'e tadni		
+2211	3811329	do bilga lo ka tadni za'u da		
+2211	5180683	ei do tadni ta'i lo se mau carmi		
+2225	700457	ko'a ciska lo cukta		
+2225	700459	ko'a te cukta		
+2248	845695	mi citka su'o badna		
+2248	1098564	mi citka lo plise ku		
+2248	1692084	mi ca'o citka lo plise		
+2248	2609234	mi co'i citka le plise		
+2248	5182051	le fetsi pu citka lo pa plise		
+2258	3594477	lo vi cradi cu spofu		
+2258	3594478	lo vi cradi na tolspofu		
+2286	611336	pu nicte	257	
+2286	1937552	manku binxo		
+2286	2083753	lo dilnu cu tcima ca lo cabdei		
+2286	2083754	dilnu cabdei		
+2296	889023	ti cukta fi ma		
+2296	2119241	lo ma cukta		
+2296	4170747	xu do djuno lo du'u ti cukta fi makau		
+2296	4333370	ti po ma cukta		
+2296	4333453	ma ponse lo ti cukta		
+2396	696131	lo bakni cu citka lo srasu		
+2396	696132	le bakni ca'o citka lo srasu		
+2396	4050631	lo'e bakni cu citka loi srasu		
+2399	1714273	lo plise ku makcu		
+2399	1714277	lo plise ku co'a makcu		
+2408	695323	no da bradi ra		
+2408	695324	ra na bradi da		
+2472	3758098	ro da zo'u go da mitre li ki'o gi da ki'otre li pa		
+2472	3758100	lo ka ce'u ki'otre ce'u cu ka ce'u mitre li 1000 pi'i mo'e ce'u		
+2504	2621591	ra pu tolcando		
+2504	2621608	ra dukse tolcando		
+2504	5182743	le nakni ro roi zukcfu		
+2526	1847653	ma stuzi lo nerkalri be lo muzga		
+2526	1847660	nerkalri lo muzga tu'i ma		
+2529	2621596	la tom na nonkansa		
+2529	3211543	la tom cu mulno nonseka		
+2563	2103710	loi kerfa be la .marias. cu clani		
+2563	5180503	la mariias cu se kerfa lo clani		
+2575	761976	mi mutce nelci lo pitnanba		
+2575	1668639	.i mi nelci lo'e titnanba		
+2612	4308355	lo'e pelji cu blabi		
+2612	5181382	le pelji cu blabi		
+2637	3719153	ma smuni lo bi'u nai jufra		
+2637	3787651	ma smuni la'e dei		
+2654	1655700	ma stuzi lo djacu kumfa		
+2654	1655702	ma stuzi lo vimku'a		
+2654	1655704	ma stuzi lo vikmi kumfa		
+2654	1655705	ma stuzi lo lumci kumfa		
+2654	4333387	lo vimku'a cu zvati ma		
+2716	645282	la jim cu zvati ma		
+2716	645284	vi ma jim		
+2893	1614611	lo cukta cu se srana mi		
+2893	1663706	ti poi cukta cu se ponse mi		
+2893	1689304	le vi cukta mi se ralte		
+2893	1692022	levi cukta ku me lo cukta po mi		
+2893	1752457	ro lo vi cukta cu me mi moi		
+2893	1974353	mi ralte ta poi cukta		
+2893	2623581	loi vi cukta cu se ralte mi		
+2893	2634806	ti me mi moi lo cukta		
+2893	3230410	ta me lo cukta pe mi		
+2949	2332471	mi zifre		
+2949	2575419	mi se speni no da		
+2949	2621600	mi pu nonkansa		
+2949	2621683	mi nonkansa		
+2949	2621687	mi cinmo lo ka nonkansa		
+2949	5181845	mi na se speni da		
+2951	599317	ti du le mi karce	257;930	
+2951	617579	mi ponse le vi karce	257	
+2951	619584	ti me mi moi lo karce		
+2951	772718	ti noi karce cu memimoi		
+2951	1655973	ti me mi relxilma'e		
+2951	1709640	le vi relxilma'e mi se srana		
+2951	2628589	mi ponse lo vi karce		
+2951	3269816	le relxilma'e cu memimoi		
+2962	619530	do ctuca	257	
+2962	4333722	ko'a ctuca		
+2992	1564843	do ma nanca		
+2992	1564847	do nanca li xo		
+2992	1730869	do renvi fi ma		
+2992	4333369	tu'a do nanca ma		
+2993	1730860	do ma nanca .i li paxa		
+2993	1730864	do nanca li xo .i paxa		
+2993	1730867	do renvi fi ma .i nanca li paxa		
+3000	732462	mi selcme zo .xopkins.		
+3000	1668297	mi se cmene zo .xopkins.		
+3004	851799	xu do krici tu'a lo cevni		
+3004	851801	xu do krici tu'a la.cev.		
+3004	851803	xu da cevni do		
+3004	863187	xu da lijda do		
+3023	1963391	la .tam. se pendo mi		
+3023	2577892	la tom cu pendo mi		
+3025	1129619	lo kanla cu minra pe'a lo ruxse'i		
+3025	3282319	lo kanla cu ekra lo pruxi		
+3048	638873	mi ca'o li'orbi'o		
+3048	638875	lo xadjunta ca'o jdika		
+3048	4229199	dei'a tilju		
+3048	4229201	jdika lo ni tilju		
+3083	752120	mi ca ciska lo xatra		
+3083	1664628	mi ciska lo xatra		
+3084	697566	mi stali le zdani ca lo cabdei		
+3084	706572	mi ba se'ixru		
+3084	1611027	mi nenri lo zdani		
+3084	1673021	mi ba stali le lazyzda		
+3084	2577822	mi bu'u lo dinju		
+3084	5181756	mi zdani stali		
+3088	609698	loi cipni cu vofli	257	
+3088	2126011	lo'e cipni cu vofli		
+3140	1754012	ko'a dukse xalpinxe		
+3140	5184146	le za'u mei cu pinxe lo so'i da		
+3299	695708	ko na catra		
+3299	6860744	.i ko na madzo le nu morto		
+3320	1691905	ca lo prulamdei ku mo'u snime carvi		
+3320	1691907	mo'u prulamdei snime carvi		
+3321	1679290	lo nanla ku renro lo rokci		
+3321	1735033	lo nanla pu renro lo rokci		
+3323	1678916	ca lo prulamdei ku lo me mi nakni famti ku te vecnu lo gerku		
+3323	1700363	ca lo prulamdei lo mi famti pu terve'u lo gerku		
+3324	611465	le do zdani cu barda	257	
+3324	1669218	lo do re'azda cu barda		
+3325	1691900	lo me mi mamta ku fengu		
+3325	1700348	lo mi mamta cu fengu		
+3326	1753448	mi cortu lo besna		
+3326	2254846	mi cortu lo stedu		
+3330	1896017	ko fonxa jorne lo pulji tcana		
+3330	4333383	ko fonjorne lo pulji tcana		
+3330	4333386	ko klacpe lo pulji tcana		
+3336	1989184	mi cazi klamu'o		
+3336	5185260	mi pu zi mo'u darca ti		
+3352	1523650	mi ralte lo blabi mlatu		
+3352	1523656	mi se dalpe'o lo blabi mlatu		
+3372	683078	mi merko		
+3372	1655733	mi xabju la .amerik.		
+3372	3765965	mi xabju la bemjoitco		
+3372	4333413	mi jbena fo la bemjoitco		
+3372	4333415	mi xabju la mergu'e		
+3372	4333421	mi klama fi la mergu'e		
+3376	1667848	mi'ai tadni		
+3376	5181228	mi'a tadni		
+3399	1680241	.i klama lo ckule fau lo nu cadzu		
+3399	1714385	ta cadzu klama lo ckule		
+3400	761986	mi'e.djak.		
+3400	3813074	zo djak cmene mi		
+3410	1097435	mi nanmu		
+3410	1700331	mi cmalu verba		
+3410	1735771	mi citno		
+3410	2297598	mi remna		
+3423	741489	mi na selctu		
+3423	2597849	mi na me lo tadni		
+3433	2652512	mi na morsi		
+3433	2652513	mi nu'o morsi		
+3447	2621627	mi melbi		
+3447	2622571	mi mlatu		
+3461	815421	.e'o ko masno tavla	243	
+3461	1545870	.e'o do skusno zenba		
+3461	1669817	e'o ko na sutra tavla		
+3461	1687590	e'o ko ba'e masno tavla		
+3461	4333395	.e'o ko zenba lo ni ce'u masno lo nu tavla		
+3461	5180309	.e'o do jdika lo ni bacru sutra		
+3465	745344	.a'o ko'a ba zi kanro		
+3465	1896019	.a'o do baza co'a kanro		
+3465	2297615	mi pacna lo nu do ba zi co'u bilma		
+3505	1778517	mi nelci ge lo gerku gi lo mlatu		
+3505	1882321	mi nelci lo mlatu .e lo gerku		
+3517	685854	lo do cukta ti zvati		
+3517	708116	do ponse lo vi cukta		
+3517	1502455	lo cukta cu se srana do		
+3549	1750479	mi zasti giji na'e zasti .i di'u preti	1098	
+3549	1750482	xu mi ba nitcu le nu zasti .i la'e di'u cu se preti		
+3549	1750483	.i xu mi zasti .ai .i xu nago'i .i ti te jdice		
+3591	1558095	ko kargau lo moklu gi'e ga'orgau lo kanla		
+3591	3477556	ko kargau lo do moklu gi'e ganlygau loi do kanla		
+3608	768582	lo nanla cu citka lo nanba		
+3608	1664556	le nanla cu citka le nanba		
+3608	3583715	le nanla ca citka lo nanba		
+3608	3583716	le nanmu pu citka lo nanba		
+3608	3626735	le nanmu ca'o citka lo nanba		
+3608	3626957	la nanmu pu citka le nanba		
+3611	754732	lo nu zbasu la.rom. na djedi li pa		
+3611	3144468	la .rom. ji'a noi tcadu cu pu se zbasu zi lo djedi be li pa		
+3611	3855768	la rom pu se zbasu ze'a lo djedi be li su'e nai pa		
+3612	1873978	mi rirni re tixnu		
+3612	5185282	re da tixnu mi		
+3647	752125	mi mutce nelci lo solri		
+3647	752127	mi ca prami le solri		
+3647	3238377	mi je'a nelci le solri		
+3647	3238378	mi nelci le solri		
+3647	3238379	mi nelci lo solri		
+3647	3244064	mi mutce nelci le solri		
+3723	4170493	ro da poi ke'a plise cu xunre		
+3723	4308376	lo'e plise cu xunre	4091	
+3724	704421	mi na nelci lo ckafi		
+3724	704707	mi to'e nelci lo ckafi		
+3724	704708	mi xebni lo ckafi		
+3742	657741	ra djuno na'i so'inai da la nixon		
+3742	657745	ra fi lo gugdejupu na djuno so'i da		
+3770	1673125	do ca'o mi'afra ma		
+3770	2305205	ki'u ma do cmila		
+3773	749045	ko dunda lo se citka mi		
+3773	3762296	ko ctigau mi		
+3776	710110	mi pu bilga lo nu tadni lo glibau		
+3776	710298	ei mi pu tadni lo glibau		
+3781	627357	i'i mi klama lo kinzda		
+3781	1590426	mi ba klama lo kindi'u		
+3791	663612	ti zdani mi		
+3791	702163	lo ta zdani cu se ponse mi		
+3791	702164	ta zdani mi		
+3791	2803910	ti me lo dinju pe mi		
+3791	3269815	lo vi dinju cu memimoi		
+3797	1669857	ko e mi dansu		
+3797	2093290	.e'u mi'o salci		
+3797	2108148	mi'o dansu		
+3797	4285480	uei'e mi'oi kelci		
+3805	1750500	lo djica cu kakne	1098	
+3805	5180338	ro da ga nai se djica de gi se tadji su'o cumki		
+3855	1502420	lo patfu be mi ku kanro		
+3855	5182005	lo za'u rirni be mi cu kanro		
+3955	1669512	le mi kumfa cu tsali cmalu		
+3955	5185270	lo mi kumfa cu cmalu mutce		
+4085	731324	mi se kerfa lo kadbu'e		
+4085	731814	bunre kerfa mi		
+4282	1428534	ki'u ma lo tsani cu blanu	930	@needs native check
+4282	2803457	.i ri'a ma le tsani cu blanu		
+4287	1728466	xu vi ku da se bangu lo glibau		
+4287	1767481	xu da se bangu lo glico		
+4361	2526176	do gunka co mutce carmi i ko ze'i surla		
+4361	5180581	do dukse lo ka carmi lo ka gunka .i ko ze'a surla		
+4400	5181237	xu le prenu cu nelci lo najnimre		
+4400	5181238	xu do nelci lo najnimre		
+4400	5181239	xu le za'u mei cu nelci lo najnimre		
+4406	1768589	mi ba zukte lo se stidi be do		
+4406	2684892	.ai mi zukte lo se djuti'i be do		
+4538	1669162	simlu lo ka tatpi		
+4538	2119750	ko'a vismlu lo ka tatpi		
+4538	2119769	ko'a tatpi simlu		
+4599	706581	ca lo cabdei mi mutce selcu'u		
+4599	1585762	mi cu'uclu ca lo cabdei		
+4599	2836042	ca lo cabdei mi ei zukte so'i da		
+4612	704182	.i ro da zifre lo ka minydju		Tatoeba
+4612	731308	ro da zifre lo nu mindju		
+4652	601919	le cifnu cu klaku mu'i ma	257	
+4652	4333714	mu'ima lo cifnu cu klaku		
+4656	1750890	la lindas mutce nelci lo cakla		
+4656	1790620	la .lindas. cu neltce lo cakla		
+4659	1525052	ko'a sipna je pilno be re kicne		
+4659	1525056	ko'a sipna sepi'o re kicne		
+4659	1525062	ko'a pilno re kicne ca lonu ko'a sipna		
+4659	1525077	ko'a sipna ga'u re kicne		
+4662	3583727	mi ca citka lo nanba		
+4662	3583729	mi citka lo nanba		
+4662	3583763	mi ca'o citka lo nanba		
+4668	1502448	mi ba selcelmrogau ta		
+4668	1621215	mi ba celgunta ra		
+4668	2124223	ai mi ba celgunta do		
+4668	2291061	mi te mukti lo ka selcelmrogau ra		
+4766	731297	sai la .tom. sutra tavla		
+4766	731876	.u'e ni la.tam. tavla sutra		
+4770	1098421	ta tricu		
+4770	4170244	ti na na tricu	4255	
+4816	632423	xu do ba stali lo zdani		
+4816	632424	xu do ca zvati lo zdani		
+4816	981059	xu do zvati		
+4816	1667538	xu do se zdani		
+4816	2384353	ko'a zvati lo zdani vau xu		
+4830	700325	ko'a certu lo nu se glibau		
+4830	761931	ra filta'a fo lo glico		
+4830	4428383	le fetsi cu kakne lo nu zabna tavla fo lo glico		
+4926	1251666	ti mudri jubme		
+4926	1251672	ti jubme gi'e marji lo mudri		
+4926	3765465	ti jubme loi mudri		
+4926	5181275	ta noi jubme cu marji lo mudri		
+4926	5185790	ti noi jubme cu mudri		
+5084	1666685	lo tcima pe la london cu drata lo tcima pe la tokios		
+5084	2615027	la london cu frica la tokios lo ka tcima		
+5098	702168	tu'a ra nanca li ji'i vono		
+5098	3848157	le fetsi cu nanca li ji'i 40		
+5223	2253027	mi'ai ralte le mlatu i ro da poi selcmi be mi'ai cu nelci my.		
+5223	2253028	mi'ai ralte le mlatu i mi'ai cu nelci my.		
+5246	1754213	xu do pinxe lo xalka		
+5246	3230409	xu do pinxe		
+5343	1767490	xu ko'a zasti		
+5343	2000020	do zasti xu		
+5343	2000021	ko'a zasti xu		
+5439	4187656	ko na stapa lo sasfoi		
+5439	5181539	ko stali bu'u nai lo srasu		
+5491	769664	ko'a co'a klama la lyndyn puza lo djedi be li re		
+5491	769666	ko'a co'a klama la lyndyn ca lo prulamdei be lo prulamdei		
+5549	649895	lo xanto zo'u lo nazbi cu clani		
+5549	649903	lo xanto cu se ke clani nazbi		
+5549	649916	lo nazbi be lo xanto cu clani		
+5581	618745	ca ma lo munje cu tolcfari	257	
+5581	4377527	la terdi cu mo'u zasti ca ma		
+5654	627685	pe'u barkla gijo ga'orgau lo vorme		
+5654	5180492	.e'o do va'o gi cliva gi ganlygau lo vorme		
+5771	983090	zo tom. cmene ra lo ri patfu		
+5771	983091	lo ko'a patfu cu te cmene ko'a zo tom.		
+5780	2387412	bazi dunra		
+5780	3703392	ba zi co'a dunra		
+5809	5181682	xu do pu citka lo cerni sanmi		
+5809	5181683	xu do mo'u citka lo vanci sanmi		
+5854	633067	le cukta cu cmalu		
+5854	642160	lo va cukta cu cmalu		
+5854	642161	ta noi cukta cu cmalu		
+5854	660497	lo cukta cu cmalu		
+5854	2623558	ti cmalu cukta		
+5990	2796482	mi na taske		
+5990	3759384	mi toltaske		
+6076	4224463	eidai do kansa mi		
+6076	4224466	do bilga lo ka kansa mi		
+6127	710592	mi nelci lo gerku .i ku'i lo mensi be mi lo mlatu		
+6127	863941	ba'e mi nelci lo gerku .iku'i lo mensi be mi cu nelci lo mlatu		
+6151	1667832	tcelenku ca lo cabdei		
+6151	2631747	je'a lenku co cabdei		
+6151	5181367	mutce lenku ca lo cabdei		
+6365	2804893	pei do ponse ti		
+6365	3762260	xu ti me la tom		
+6365	3762265	xu la tom ti ponse		
+6488	5180689	.olkai lo ka do bilga ku fa lo ka denpa		
+6488	5180854	do jai sarcu fai lo ka zukte no drata be lo ka denpa		
+6525	707665	ti xu lo rirxe		
+6525	731289	xu ti rirxe		
+6569	1767508	do za'o citno		
+6569	3230408	ti dukse cmalu		
+6576	2278128	.ia fengu		
+6576	5181192	pe'i le prenu cu fengu		
+6609	888867	ko ra cusku bau lo bangenugu		
+6609	5181403	e'o cusku se pi'o lo glico bangu		
+6614	778140	xu mi ka'e citka ti		
+6614	2252959	e'apei mi co'a citka		
+6614	5181234	e'a pei mi citka ti		
+6705	1752315	ko'a ca lo nu tirna lo nuzba cu labybi'o		
+6705	1929211	ca ve nuzba ku ko'a labybi'o		@needs native check
+6876	1767822	.au mi ko'a tavla		
+6876	1941226	mi nitcu lo nu tavla do		
+6876	2269943	mi ralte lo vlacku	257	
+6876	2269946	mi ralte su'o lo vlacku		
+6876	2269950	mi ralte pa lo vlacku		
+6876	2708956	.au mi tavla do		
+6876	5181531	mi nitcu lo ka tavla do		
+6876	5182182	mi pu djica lo ka tavla do		
+6896	1950119	ma ti poi cinmle cu cmene		
+6896	5181520	ti noi melbi nixli cu du ma		
+6977	1518272	do bilga lonu do mipri ti		
+6977	1519518	.i .e'u .ei ko mipri ti		
+6977	1827762	.e'o ko mipri		
+6977	1827765	.e'o ko na jungau		
+6977	2611036	ti sivni		
+6977	3759369	ko na tavla noda node		
+7064	2082021	lo finpe pu ca'o limna lo djacu		
+7064	2140120	lo finpe pu limna lo djacu		
+7193	4274082	mi zmanei lo li'i pindi je panpi kei lo li'i ricfu je terpa		
+7193	4274464	da'i mi se ba'i renvi fau lo ka panpi pindi e nai lo ka ricfu gi'e fau bo terpa		
+7232	2017085	xu do pu sipna		
+7232	2305147	.uanai do za'o na sipna		
+7232	2582047	xu do cikna		
+7232	2582048	xu do caca'o cikna		
+7319	1129575	do bilga lo nu jungau fi lo jetnu		
+7319	5180574	do pu ĭancu lo ka jungau fi lo jetnu		
+7344	5181551	le za'u mei pu na tinju'i		
+7344	5182286	le nakni pu na tinju'i		
+7344	5182287	le fetsi pu na tinju'i		
+7344	5182289	do na ca'o tinju'i		
+7367	1655532	mi cortu le betfu		
+7367	4333571	lo djaruntyrango po'e mi cu cortu		
+7375	626536	ko dunda ko'a ko'e		
+7375	3230378	ko dunda ta ra		
+7521	1524260	xu do morsi		
+7521	4821818	.i xu morsi		
+7629	2638953	.e'ese'a		
+7629	2638960	.e'e mi co'e se'a		
+7661	2691845	lo plise ba'o se citka lo verba		
+7661	2691847	lo nanla pu citka lo plise		
+7705	3624861	ri prami lo so'o panzi be ri		
+7705	4333717	ko'a mutce nelci lo'e verba		
+7732	1999936	loi nanba cu norvifne		
+7732	3628247	le nanba na vifne		
+7735	3583760	le nanba cu vifne		
+7735	3934223	lo nanba cu vifne		
+7798	1766738	mi djica lo nu xabju lo tcadu		
+7798	1766743	.au mi xabju lo tcadu		
+7826	627412	do sa'apre		
+7826	858597	ra sa'acre		
+7836	721406	lo'i vi gerku cu barda		
+7836	1773289	le ti gerku cu barda		
+7836	2492283	lo vi gerku ku barda		
+7946	617523	ra pu zutse lo stizu	257	
+7946	1614968	ra zutse lo stizu		
+7974	839970	mi ralte pa lo zdadi'u		
+7974	1786135	da zdani mi		
+7977	2093255	.ei mi cliva co'o		
+7977	2093310	e'i mi ca cliva co'o		
+7979	2793691	xu do bredi la'oi halloween		
+7979	3807252	xu do bredi lo me la'o gy.Halloween.gy.		
+7983	3815871	mi viska lo gerku		
+7983	5181083	mi pu viska le gerku		
+7983	5181412	mi viska le gerku		
+7994	5181637	le dinju cu se pagbu 20 loldi		
+7994	5183275	lo dinju cu se dijysenta 20 da		
+8145	5180835	.olkai lo ka do kakne ku fa lo ka denpa		
+8145	5181045	do zifre no drata be lo ka denpa		
+8254	5181463	do bersa ma		
+8254	5183455	lo za'u rirni be do cu mo		
+8258	660999	ti zdani ko'a		
+8258	661000	ti du lo zdani pe ko'a		
+8258	702155	lo ta zdani cu se ponse ra		
+8258	702156	ti zdani ra		
+8258	793488	ta zdani ra		
+8258	1663827	ta du lo ko'a zdani		
+8258	1664052	ta poi zdani cu se ponse ko'a		
+8258	1703799	ti poi dinju cu ba'o zdani ra		
+8258	1855415	mi xabju ti poi zdani		
+8258	1942274	ti du lo dinju poi ba'o zdani ra		
+8299	1655719	xu do prami selpe'o	991	
+8299	1746771	xu ko'a se pampe'o		
+8299	1746772	xu ko'a se glepe'o		
+8299	1774257	xu ko'a cinkansa lo nakni		
+8299	1774258	xu ko'a ca cinpe'o zo'e		
+8299	1774266	xu ko'a cinpe'o zo'e		
+8299	4226473	xu do se pampe'o		
+8327	702159	lo va zdani cu barda		
+8327	702160	ta barda zdani		
+8327	1732929	za'u va dinju ku barda		
+8327	2803918	le dinju cu barda		
+8327	3243912	le dinju pu barda		
+8405	2119778	la tom cu zifre		
+8405	5181646	la .tom. ca temyzi'e		
+8417	7055366	.i da detri le djedi pe ba zi zi'e ne du'i le nu mi jbena		
+8417	7055367	.i le djedi pe ba zi cu dunli le nu mi jbena vau le ka se detri		
+8417	7055368	.i le djedi pe ba zi cu jai se de'i jai de'i jbena be fai mi		
+8483	3000691	xu ta fraso		
+8483	4167539	xu fraso		
+8483	5181085	xu ti fraso		
+8498	1722255	lo sakta cu titla		
+8498	3763403	lo'e sakta cu titla		
+8618	1923628	.e'o ko jarco lo jaspo be do		
+8618	4226663	e'o ko jarco tu'a lo jaspu		
+8618	4226664	jaspu e'o		
+8673	741484	le kumfa pu glare		
+8673	753768	lo kumfa pu glare		
+8774	754690	ra certu lo nu zgiterca'a lo pipno		
+8774	1288249	mutce certu lozu'o pilno lo pipno		
+8801	751153	ci da bruna ra		
+8801	1922869	tu se ke cimei bruna		
+8858	1681281	mi djica lo nu klama lo ponjo gugde		
+8858	3946995	au mi klama lo gugdejupu		
+8954	1636375	mi pu cirko lo mi ckiku		
+8954	2369913	mi de'a morji tu'a lo pe mi ckiku		
+8974	663933	ra na mikce		
+8974	2446674	le nanmu na mikce		
+9003	1947790	pu mutce cortu		
+9003	1947791	mutce cortu		
+9110	2665009	mi djica lo nu mi ctuca		
+9110	2665010	.au mi ctuca		
+9152	635840	mi jbena fo la tokios		
+9152	635846	mi se rirni fi'o se zvati la tokios		
+9152	650585	ba'o klama fi la .tokion. poi ponjo		
+9182	1592306	mi djica lo nu klama le tcadu		
+9182	3888533	au lonu mi klama lo tcadu		
+9201	692031	e'o ko dunda lo selpinxe mi		
+9201	2303671	pe'u do'u pa djacu kabri		
+9201	4170643	ko dunda mi lo se pinxe		
+9201	4333538	.e'o ko dunda fi mi fe lo blacykabri be loi djacu		
+9216	3326941	lo nu do ca co'e cu na sarcu		
+9216	3326951	lo nu do co'e cu na bi'u sarcu		
+9274	838104	mi'o xrabo		
+9274	838105	ma'a xrabo		
+9274	838106	mi'a xrabo		
+9288	3379883	lo vanbi cu so'imei		
+9288	3379885	so'i da se gunma lo vanbi		
+9363	2621011	mi se bruna pa da		
+9363	5185208	mi se bruna da		
+9435	661754	ko ganlygau lo kanla		
+9435	2080618	do ga'orgau lo kanla be do vau .e'o		
+9435	2080619	.e'o do ga'orgau lo kanla		
+9443	1758208	xu do morji fi mi		
+9443	1758214	xu do se slabu mi		
+9443	1955752	ba'anaipei		
+9443	1955753	xu do morji		
+9458	793370	mi ca zvati lo vijytcana		
+9458	2287211	mi nau zvati lo vijytcana		
+9458	2287215	mi lo vinjytcana ca zvati		
+9482	611366	lo cribe cu kakne lo ka cpare lo tricu	257	
+9482	1921681	lo cribe cu ka'e cpare lo tricu		
+9482	4337265	lo'e cribe cu ka'e cpare lo'e tricu		
+9510	896652	no prenu pu zvati		
+9510	1966273	noda poi mlatu va zvati		
+9510	2414340	no lo prenu cu zvati		
+9510	2621611	ra pu nonkansa		
+9567	661737	lo nu carvi ca lo bavlamdei cu cumki		
+9567	1752484	ca lo bavlamdei cu carvi		
+9567	4333582	ba carvi ca lo bavlamdei		
+9567	4333583	ba jaurcarvi ca lo bavlamdei		
+9611	1306061	la .emilin. mo		
+9611	1306449	ma me la .Emilin.		
+9618	765808	lo patfu be mi cu mikce		
+9618	1098160	lo patfu po mi mikce		
+9624	848548	mi nelci lo nu mi litru		
+9624	2961191	mi nelci lo ka litru		
+9632	1715028	lo verba ku nitcu lo nu se prami		
+9632	5185296	lo verba cu nitcu lo ka se prami da		
+9633	689026	mi ce do simxu lo ka prami		sampu staile
+9633	1603165	mi'a pamsi'u		
+9633	1603169	ma'a pamsi'u		
+9633	2063216	mi do se xi vei pa e re prami		
+9686	763590	no da le'ipli mi		
+9686	2264568	mi na caca'o gunka		
+9686	5181390	mi na ca'o gunka		
+9686	5181391	mi na ca'o tadni		
+9686	5185568	mi se jibri no da		
+9820	881914	lo sakta na zvati		
+9820	881915	no sakta cu zvati		
+9820	1657360	mi na ralte lo sukta		
+9846	3240197	lo pa nanca cu du lo pa masti be li pare		
+9846	3240200	lo nanca cu masti li pare		
+9858	2132613	na'e cnino		
+9858	5175301	.i de'u na nuzba		
+9936	622337	mi nitcu lo nu facki fi ra	257	
+9936	5181199	ei mi penmi le prenu		
+9968	1753992	xo da me do		
+9968	4702955	xo prenu		
+9977	761993	mi la'e di'u cusku da'i		
+9977	4432289	da'i mi cusku tai lo mintu		
+10081	634767	ra klaku		
+10081	634770	ra ca klaku		
+10081	640585	ko'a pu ca'o klaku		
+10081	863280	ra cisma		
+10081	889126	ra pu co'a mutce cmila		
+10081	1664884	ko'a pu klaku		
+10144	617551	la'e di'u xamgu preti	257	
+10144	1937488	cinri preti		
+10176	2623562	ti slabu cukta		
+10176	2688488	ti mutce laldo cukta		non-standard
+10213	1135112	ra xamgu tavla		
+10213	2024274	ko'a xamgu tavla		
+10214	740222	do dukse tavla		
+10214	4524508	do cusku du'e da		
+10237	1656971	xu do birti lo du'u na tolmo'i		
+10237	1680147	.i xu do birti lo du'u do pu na tolmo'i da		
+10245	2252040	lo po mi karce cu dotco		
+10245	2252041	mi ponse lo dotco karce		
+10248	852259	ca lo prulamdei mi sidju ra		
+10248	5185203	mi ra sidju ca lo prulamdei		
+10250	740779	ca lo prulamdei lo cukta cu selve'u		cnano staile
+10250	740780	ca lo purlamdei mi terve'u lo cukta		
+10287	626833	mo'u se tigni		
+10287	626834	le seltigni cu mulno		
+10298	638919	ma lebna le plise		
+10298	1898889	ma pu zerle'a lo plise		
+10317	679837	ta karce gi'e selpo'e ra		
+10317	679838	lo va karce cu selpo'e ra		
+10317	5183586	le karce cu se ponse le nakni		
+10345	1287713	mi galfi lo ladru lo cirla .e lo matne		
+10345	2307154	lo matne .e lo cirla cu se krasi lo ladru		
+10346	1075134	lo cirla cu ladru		
+10346	1075136	zbasu lo cirla lo ladru		@needs native check
+10346	1075137	lo cirla zo'u ladru		
+10396	2254847	lo tsani ku blanu		
+10396	2384218	lo tsani cu blanu	4091	
+10420	634660	ro cipni na kakne lo nu vofli		
+10420	668064	ro cipni na'e vofli		
+10625	2588812	za'u ra xebni la tom		
+10625	2588816	za'u ra lifri lo ka xebni la tom		
+10628	705230	ma'a bilga lo nu na bacru ne'i lo ckusro		
+10628	1509273	na curmi lonu bacru di'o le ckuzda		
+10641	2159126	lo fudbolo cu du lo esporte poi traji lo ka se nelci mi		
+10641	2159129	lo fudbolo mi se nelci terai lo esporte		
+10641	2803886	nelrai be mi esporte fa lo fudbolo		
+10727	716165	clani tuple ra		
+10727	726837	lo ra tuple cu clani		
+10727	728262	lo tuple be ra cu clani		
+10861	1765820	mi vi xabju		
+10861	1765823	mi xabju ti		
+10876	1098165	xu do mikce		
+10876	1397541	xu ta mikce	930	
+10908	1122356	xu do nitcu lo nu pinxe lo vanju		
+10908	1937515	xu do djica lo nu pinxe loi vanju		
+10942	2878911	ko cusku zo ui		
+10942	5181413	le fetsi roroi cisma		
+10951	1484480	di'ai .miuri'el.		
+10951	2614569	jbena djedi gleki di'ai muiriel		
+10956	3787615	dei se ponse mi		
+10956	3787617	mi ponse dei		
+10957	1838450	.i toldi .ue		
+10957	5180106	ŭa su'o toldi cu zvati		
+10964	704389	no da jimpe fi mi		
+10964	704390	da na jimpe fi mi		
+10982	1687623	do tatpi xu		
+10982	5180551	do tatpi je'u nai pei		
+10988	801571	xu do nelci lo zgike		
+10988	801573	xu do prami lo zgike		
+10989	1438435	xu do ca tadni le glibau		
+10989	5180669	xu do tadni lo glibau		
+10995	1711808	ralte du'e cukta		
+10995	3860237	do ralte so'i lo cukta		@needs native check
+11013	2291047	ma se zvati lo do kosta		
+11013	5182243	ma se zvati loi taxfu be do		
+11047	1758229	mi na kakne		
+11047	2577827	da'i mi na zukte tai		
+11047	3813184	.e'enai		
+11060	634746	coi djan do mo		
+11060	678039	coi djan .i pei		
+11078	3692828	mi muljbi lo ka bredi		
+11078	5180386	mi ba zi mo'u zukte		
+11094	2367626	xu do ba co'a speni be mi		
+11094	2367627	xu do te mukti lo ka co'a speni mi		
+11159	699090	ra bilga lo nu prami do		
+11159	1502881	ju'o ra prami do		
+11168	864464	.ie ti mi zdadi'u		
+11168	1625496	go'i .i ta zdani mi		
+11233	3703360	ba'a mi'o na snada		
+11233	5181778	mi'ai na ba mo'u zukte		
+11249	5180334	do na djuno lo du'u mi mo kau		
+11249	5183724	do mi na dubju'o		
+11287	1098522	mi do ze'e prami		
+11287	1664394	mi ba roroi prami do		
+11291	763455	mi nelci lo do karce		
+11291	763459	mi nelci lo ra karce		
+11305	1523638	mi ji'a nelci lo titnanba		
+11305	2171793	mi si'a nelci lo titnanba		
+11341	1533769	do zvati lo drata gugde ca ro ma		
+11341	1663431	do xo roi klama lo drata gugde		
+11377	4755565	le kamni cu dau mei		
+11377	4755566	le kamni cu pa no mei		
+11603	814775	lo mi karce pu selzerle'a ca lo prulamcte		
+11603	815387	zerle'a lo mi karce ca lo prulamcte		
+11825	769647	ko kurji ki'u lo nu lo nanmu ku ralte lo celxa'i		
+11825	769654	ko kurji ki'u tu'a lo nanmu pe lo celxa'i		
+11825	776005	o'i lo nanmu cu ralte lo celxa'i		
+11857	1547084	mi'a ralte re gerku poi ke'a blabi fa'u xekri		
+11857	1547092	.i mi'a ralte re gerku .i ri blabi fa'u xekri		
+11973	1533774	mi pa roi ca'o limna ca'o lo jeftu be li pa		
+11973	1663440	mi ta'e limna pa roi ro jeftu		
+11987	2591243	do pu zukte ma ca lo lamji nicte		
+11987	2591244	do lamji nicte zukte ma		
+11999	2182094	vi cripu puku		
+11999	2533738	viba'oku cripa		
+12011	932800	ti poi cutci cu se ralte ra		
+12011	1767856	lo vi cutci cu tecra'a do		
+12011	2103741	ti poi cutci ku'o mi se ralte		
+12046	1610895	mi'o casnu ma		
+12046	5181410	ma pu se zvati mi'ai		
+12046	5181678	fe ma do pu zi cusku		
+12285	1750986	mi zmanei lo ckafi lo tcati		
+12285	1963390	lo nu pinxe loi ckafi ku lo nu pinxe loi tcati ku pukyzma mi		
+12285	2119801	lo'e ckafi selneimau lo'e tcati mi		
+12469	713390	do ralte lo so'i vi cukta		
+12469	1356288	ji'i xo cukta do se ralte	930	
+12478	653390	ti bijyjbu fo mi		
+12478	4333663	ti briju mi		
+12481	1873774	lo vi nanba cu kukte		
+12481	3626724	lo vi nanba cu mutce lo ka kukte		
+12536	1288439	mi pu zvati le cmana		
+12536	1776632	le cmana pu se zvati mi		
+12625	2286785	ma cintypu'i ta		
+12625	2286791	ma cintypu'i ti		
+12795	2343305	.ia do srera tu'a lo fonjudri		
+12795	2343306	.ia do fonjudri srera		
+12795	2343313	.ia fonjudri srera		
+12797	5183924	pu lo nu mi co'i volta vau ko na muvdu		
+12797	5184368	ko na muvdu pu lo nu mi mo'u xrukla		
+12916	2608198	le pa gerku cu blabi		
+12916	3326948	lo gerku cu blabi		
+12916	4308356	lo ti gerku cu blabi	4091	
+12936	701767	mi'a gleki		
+12936	701768	ma'a gleki		
+12936	2108144	mi'o renvi		
+12936	2119745	mi'o ba jmive renvi		
+12937	1669138	ko'a jbixa'u ma'a		
+12937	2006620	ko'a xabju viku		
+12968	1752167	xu do na nelci lo plise		
+12968	3621366	xu do nelci lo'e plise		
+12973	765936	lo vi gerku cu selpo'e do		
+12973	1767906	lo me do moi gerku cu zvati ta		
+13157	3625930	le nakni ca dasni loi lenjo		
+13157	3625950	le nakni ca'o dasni loi lenjo		
+13224	1752188	la .tom. pu co'a klaku		
+13224	3878572	la .tam. pu fonjorne		
+13224	5182397	la tom ca ca'o klaku		
+13239	700472	ra klama ca lo nu bajra		
+13239	1767818	pu ku ko'a mulkla co bajra		
+13291	2119715	e'esai ko noroi randa		
+13291	2119716	eisai noroi randa		
+13340	1540672	la terd. melbi plini		
+13340	1540673	la terdi cu plini co melbi		
+13361	755972	lo vi mlatu cu selpo'e mi		
+13361	1762859	ti me mi moi mlatu		
+13435	1288449	la .DJUpitr. cu barda traji fo le'i plini be ne'i levi tarci'e		
+13435	4337273	la mumplin traji lo ka junta lo ka zmadu lo'i plini pe la tarci'e		
+13463	3760652	lo'e gerku cu gercmo		
+13463	4072792	lo mlatu cu latcmo	657	
+13562	1655634	mi klama fo ma fe lo renytcana		
+13562	1655636	ma pluta lo renytcana		
+13580	728836	do jungo je'i ponjo		
+13580	728837	do jungo gi'i ponjo		
+13686	1753777	ra se fasybau		
+13686	1753789	ra ka'e tavla fo lo fasybau		
+13701	1576931	mi xabju ti xotli		
+13701	3813099	mi stali lo ta xotli		
+13714	1275065	ko fanva ti poi jufra ku'o lo glico		
+13714	3787635	ko fanva dei la glibau		
+13729	2368757	ti na me lo pe do cukta .i ti me lo pe mi cukta		
+13729	2368759	ti na me do cukta .i ri me mi moi		
+13749	683196	mi nelci lo nu zgana lo skina		
+13749	1601129	.au mi mencti ti skina		
+13749	2119795	au mi viska le skina		
+13998	3244900	la'oi Emi xamgu nixli		
+13998	3807308	la'o gy.Emi.gy. xamgu nixli		
+14201	3408286	ta skari ma		
+14201	3758121	ma se skari		
+14217	763550	ba'a do snada		
+14217	763552	mi birti lo nu do snada		
+14217	5180576	ju'o do ba snada		
+14348	716163	ci da tixnu ra		
+14348	726893	ra rirni ci ninmu		
+14348	726894	ra se tixnu ci prenu		
+14470	2159048	claxu lo ckafi		
+14470	2254163	no da ckafi		
+14603	837816	za'a lo aftobuso cu jai lerci		non-standard
+14603	837817	za'a tu'a lo sorprekarce cu lerci		
+14603	837818	za'a tu'a lo basfa pu lerci		non-standard
+14620	5181319	na vajni falo nu le nakni pu cusku ma kau		
+14620	5181324	ko na jundi lo pu se cusku be le nakni		
+14663	1296759	lonu prami mi se sarcu lonu prami le mi gerku		
+14663	1296764	ko prami ganai mi gi le mi gerku		
+14780	4755669	le gusni ca crino		
+14780	4755670	crino gusni		
+14781	4925427	mi pu na'o capli'u tai do .i ba la'e di'u mi se darxi fi pa celga'a fo lo tupcidni		
+14781	4926047	mi ne tai do pu na'o ckape litru i ba bo lo tuple cidni be mi cu se xrani pa cecla grana		
+14787	4333335	.uesai mu'ima		
+14787	4333337	.uesai ki'uma		
+14787	4333340	peije'u ki'uma		
+14787	4333343	peije'u mu'ima		
+14816	1759294	do rirni le xo verba		
+14816	5183457	le fetsi cu se panzi xo da		
+14915	2526432	lo vi za'u pixra cu melbi		
+14915	2526437	lo vi so'o pixra cu je'a melbi		
+14915	2526441	lo vi za'u kacmyxra cu me lo mutce melbi		
+14964	705199	re xai jmive		
+14964	705201	re ra jmive		
+14982	1661750	ko rauroi pensi pu'o lo nu do zbasu	1098	@needs native check
+14982	1750864	ko pensi pu lo nu zukte		
+15028	5180337	mi ca'o co'u dasni		
+15028	5182416	mi ca co'u dasni		
+15084	2252967	va zasti fa lo pelxu rozgu		
+15084	2597852	ti pelxu rozgu		
+15211	684282	ko'a pu zvati lo stuzi poi lo zekri pu fasnu		
+15211	684284	ra pu zvati lo stuzi be lo zekri		
+15269	1999599	ko'a ko'e xebni		
+15269	4366700	ko'a xebni ko'e		
+15284	706934	ra no roi ticysku		
+15284	706935	ra na ticysku ca da		
+15284	896658	ra ro roi cusku lo jetnu		
+15413	1655547	mi ca ca'o tinzga lo zgike		
+15413	1655548	mi tirna zgana lo zgike		
+15518	646784	lo ko'a junta se mleca lo mi junta li pano kilto grake		
+15518	646786	ko'a tilju zmadu mi fo lo pano kilto grake		
+15518	647430	ra zmadu mi lo ka tilju vau lo ki'ogra be li pano		
+15545	683904	mi na krici fi lo cevni		
+15545	1519414	.i mi na krici fi le jegvo cevni		
+15545	2093299	ia nai lo cevni cu zasti		
+15663	769667	zo'oi Tatoeba se smuni zo mu'a bau lo ponjo		
+15663	3807301	zoi py.Tatoeba.py. se smuni zo mu'a bau lo ponjo		
+15753	780808	lo cabdei cu xavdei		
+15753	780809	lo cabdei cu tedydei		
+15753	4333706	ca'o xavdei		
+15963	746582	gau la.pacrid. mi co'e		
+15963	746583	la.pacrid. gasnu lo nu mi co'e		
+16012	662571	ra ra nitcu		
+16012	662828	do nitcu ti		
+16012	4167568	do ba nitcu		
+16048	1357264	lo djacu cu kukte	930	
+16048	2091080	lo vi djacu ku kukte		
+16459	635875	lo lo pajni ku se jdice cu mulno		
+16459	636078	lo se jdice be lo pajni cu mulno		
+16474	601837	lonu tavla fo le glibau na frili	257	
+16474	617567	lo ka tavla fo lo glico na frili	257	
+16522	2332530	.ai pei do mi xrubei		
+16522	2332536	xu do mi ka'e xrubei		
+16996	632427	xu ra ctuca		
+16996	1098221	xu ctuca		
+17007	635959	kajde fi lo gerku		
+17007	2803788	o'i fengu gerku		
+17007	3761211	.e'unai gerku		
+17203	1923610	pu cinmo ma		
+17203	1923611	pu ganse ma		
+17220	3267921	ra pu djica lo ka co'a me lo ctuca		
+17220	5033339	ko'a puba'o djica lo nu ba binxo lo ctuca		
+17258	2278879	do .ei pu klama sei zmadu be fi lo ka clira		
+17258	2278880	do .ei pu clira zmadu klama		
+17284	1754218	xu ti kakne lo nu se citka		
+17284	3692674	xu ti ka'e se citka		
+17485	2554299	.ue sai melbi		
+17485	5180460	dukse lo ni zabna ku lo nu fasnu		
+17497	723944	ma'a bilga lo nu pensi lo pendo		
+17497	2526186	e'i pensi lo pendo		
+17531	766608	ti nanla poi mi pensi		
+17531	766610	ti nanla gi'e se pensi mi		
+17543	5180496	au mi cipni gi'e nai finpe		
+17543	5183669	mi maudji lo nu mi cipni kei lo nu mi finpe		
+17569	724763	do na bilga lo nu klama ca lo bavlamdei		
+17569	2103709	.einaidai klama ca lo bavlamdei		
+17758	966406	gleki		
+17758	966407	ra gleki		
+17972	753389	ia ra gleki		
+17972	753390	pe'i ra gleki		
+18021	645335	ma cmene lo ti cipni do		
+18021	4187390	ti cipni ma		
+18027	724911	no gerku cu zmadu ti lo ka barda		
+18027	725180	no gerku cu barda zmadu ti		
+18027	725183	no gerku cu bramau ti		
+18055	1681045	.i mi tolcre tu'a lo zgike		
+18055	1923115	mi na tinju'i lo'i zgike		
+18065	698983	ra prami lo nu fipkalte		
+18065	1657350	nelci lo nu kalte lo finpe		
+18091	743672	mi nelci lo cakla		
+18091	1857303	mi mutce nelci loi cakla		
+18158	1604921	xu do se srana lo va kumfa		
+18158	1631167	le kumfa pe do du xu ta		
+18213	1667782	pe'a di'u ckaji lo nu mi catra re cipni pi'o pa rokci		
+18213	1667786	di'u ckaji lo ka tolfesru'e		
+18273	2271293	ta cilmo		
+18273	2621622	ra cilmo		
+18410	683900	ro prenu cu mrobi'o		
+18410	768682	ro prenu cu mrodimna		
+18410	5181409	lo ka morsi cu dimna ro da		
+18430	2312485	lo fetsi cu mutce toldarsi		
+18430	2312487	lo nakni cu mutce toldarsi		
+18430	5183727	do mutce to'e darsi		
+18536	673863	e'o ko jai galfi lo lanci		
+18536	3326866	.e'o ko basygau fi lo lanci		
+18919	1752449	do no roi ba nonkansa		
+18919	2597862	za'u ra na nonkansa		
+18919	2621593	do na nonkansa		
+19111	816273	.e'o ko lebna ti		
+19111	1679573	.i ko lebna pe'u		
+19403	5184114	ei mi na permite		
+19403	5184338	.ei mi na curmi		
+19408	2124532	ko mo'u ga'orgau lo do cukta		
+19408	3860241	e'o ko ga'orgau lo cukta		
+19774	1714997	le mi'o kagni cu pilno le kibro		
+19774	1715004	mi'o pilno le kibro ne'i le mi'o kagni		
+19862	1339877	cnino		
+19862	3230406	ra cnino		
+19862	5181190	ti cnino		
+20262	2588513	mi zvati mu'i lo nu nurgau ko'a		
+20262	3005345	mi zvati ti tezu'e lo ka snurygau do		
+21414	1705957	mi pinxe lo ckafi		
+21414	1974355	mi ta'e pinxe loi ckafi		
+21414	1974356	mi ckafi pinxe		
+23612	729816	lo nalska crino sidbo cu carmi sipna		
+23612	731288	lo skacau crino sidbo cu fengu sipna		
+23965	1767929	lo gugdedu'e cu se cmene zoi Deutschland zoi bau lo bandu'e'u		
+23965	3758774	la dotygu'e ku se cmene zoi gy.Deutschland.gy. bau lo dotybau		
+24412	2006615	mi prami lo gerku		
+24412	3760653	mi nelci lo'e gerku		
+24679	1735668	coi .tom.		
+24679	2626974	coi tam.		
+24680	4187531	zo tom co'e .i zo meris co'e		
+24680	4187532	lu ju'i tom li'u co'e .i lu ju'i meris li'u co'e		
+25345	672274	ka'u le penbi cu bapmau le dakfu		
+25345	5300062	i ka'u lo penbi cu zmadu lo dakfu xarci lo ka vlipa		
+25438	635863	lo za'i mi zvati cu te denpa lo nu ko'a klama ti		
+25438	749001	mi vi denpa lo nu ra klama		
+25438	749003	mi denpa lo nu ra klama kei tu'a ti		
+25443	1987500	ko citka loi nanba		
+25443	3583743	ko citka lo va nanba		
+25572	763564	ca ma se srera		technics
+25572	763568	ma cabna lo se srera		technics
+26839	754136	e'u mi'o zgana lo seltivni		
+26839	1752303	.e'u mi'o catlu lo se tivni		
+26853	2814199	eipei mi cliva		
+26853	2814201	pei mi klama da'i		
+27063	2988196	ma se zvati la'oi Laurie		
+27063	3807313	ma se zvati la'o gy.Laurie.gy.		
+27138	1752535	lo jufra poi do nau tcidu cu na zasti		
+27138	1963345	di'u na zasti		@needs native check
+27803	841634	ca ma ckupra lo ra cnino brafi'a		
+27803	841636	ca ma ckupra lo cnino brafi'a be fi ra		
+27803	841637	ca ma ckupra lo do cnino brafi'a		
+27803	863903	lo do cnino brafi'a ca ma co'a se ckupra		
+27880	704114	ka'e sisku tu'a lo valsi gi'e facki lo du'u ma kau xe fanva .i je ku'i na je'a fadni fi lo vlacku		Tatoeba
+27880	1668776	.i ju'o kakne co vlasisku gije xe fanva facki .i ku'i na me lo'e vlaste		
+27966	768923	mi ralte so'o lo cukta be bau lo glico		
+27966	768924	mi ralte so'o lo glico cukta		
+27966	768925	mi ponse so'o glibau cukta		
+27986	656508	mi ka'enai citka lo rectu		
+27986	656510	lo rectu zo'u ka'enai citka		
+27992	5181404	le fetsi za'o verba		
+27992	5181405	le nakni za'o verba		
+28058	1667657	.i uinai ba'a mi'o jai lerci dukse		
+28058	2472022	mi jinvi lo nu za'u mi ba jai lerci		
+28093	625519	lo vi plise pu co'a fusra		
+28093	639026	le plise co'a fusra		
+28263	1776028	ko'a pu na'e djica lo nu casnu lo bancu		
+28263	2585772	ra na pu djica lo ka ca'o tavla fi da bi'unai		
+28322	2264570	mi ca'o zbasu lo tcati		
+28322	4134819	mi ba zbasu lo su'o tcati		sampu staile
+28322	4134822	mi ba zbasu su'o lo tcati		
+28429	1275010	mutce cinri simlu sei la xirocis. cusku		
+28429	5180257	lu simlu lo ka cinri li'u se cusku la .xirocis.		
+28556	1896027	e'o do ciska ta		
+28556	4333394	.e'u do ciska de'u		
+28589	632418	ma ditcu lo nu do stali la.osakan.		non-standard
+28589	1278626	ma temci lo nu do co'a stali la.osakan.		
+28596	4755689	ti pikta fi lo nu lo re prenu cu nerkla		
+28596	4755691	ti pikta lo re prenu lo nu nerkla		
+28627	5180720	do klama fo mo'oi pagbu be lo kadno gugde		
+28627	5183515	do jai se krasi tu'a mo'oi pagbu be lo kadno gugde		
+28868	1545866	mi na se bangu la .lojban.		
+28868	1914667	mi na tavla bau la lojban.		
+28868	1914668	mi na tavla bau le lojbo		
+28875	1655504	lo mikce cu zvati ma		
+28875	1655505	mikce vi ma		
+28906	7675102	.		
+28906	7675108	.i lo bangu pixra loi ma'a sidbo		
+28930	641690	mi se bangu lo banginu'a		
+28930	642668	mi se bangu la.interlinguas.		
+29013	2163267	la'acu'i za'u ko'a cliva ca lo bavlamdei		
+29013	2163268	ca'acu'i ku cliva ca lo bavlamdei		
+29071	1669398	xu mi kakne lo nu zutse vi do		
+29071	5181363	e'a pei mi zutse re'o do		
+29136	1642962	ko'a gleki lo jalge		
+29136	1642964	do gleki lo jalge		
+29166	5183532	mi ba'o tende lo ka sipna		
+29166	5183881	mi ba'o sipta'i		
+29470	3787620	pe'u do'u ko vimcu dei		
+29470	3787621	.e'u ko vimcu dei		
+29507	2439222	.au mi retsku fi do fe lo se du'u mi zukte makau zo'e bi'unai		
+29507	2439223	sei .au mi fi do retsku makau se zukte fi zo'e bi'unai		
+29524	2664711	lo se nupre cu ka se nupre		
+29524	3014228	ei tinbe lo za'u te tolfapro		
+29593	815447	da sruma lo du'u la .tokios. cu mutce tolckape tcadu	243	
+29593	815452	la .tokios. te sruma lo ka mutce tolckape tcadu	243	@needs native check
+29598	698980	lo nabypalne cu kukte		
+29598	5184252	le torta cu mutce kukte		
+29598	5184304	lo kenka cu kukte mutce		
+29798	3463728	pu mutce lo ka sutra lo ka fasnu		sampu staile
+29798	3463730	pu faursutrytce		
+29826	1937464	ja'a mi cfaga'e		
+29826	2578005	mi sanji da bi'unai		
+29826	2584146	mi se slabu ra		
+29826	2584147	mi sanji ra		
+29931	2803296	pei do jimpe lo du'u ra djica lo ka cusku makau		
+29931	2803297	pei do jimpe lo du'u ra te smuni makau		
+29931	5181564	xu do co'i co'a jimpe lo du'u le nakni ma kau pu smusku		
+30110	776195	ma traji lo ka sutra bajra kei fo lu'i la .ken. .e la .tonis.		
+30110	776932	ma traji lo ka bajra sutra kei fo la.ken. ce la.tonis.		
+30168	1339847	barda tsani		
+30168	1778518	lo tsani ku barda		
+30253	607863	mi'e la .farcad.	257	
+30253	850786	mi'e .farcad.		
+30254	1667589	mi'e la'oi Саша		
+30254	1667590	mi'e .sacas.		mansa staile
+30254	3807290	mi'e la'o ry.Саша.ry.		
+30352	2591402	lo se snada so'eroi se sarcu lo nu carmi gunka		
+30352	2591407	lo se snada so'eroi te ke carmi gunka ei		
+30518	1728639	mi pu'o jdice		
+30518	3692645	mi za'o na jdice		
+30579	864120	bu'u ma gusta		
+30579	4284765	gusta bu'u ma		
+30653	1705111	baziku do selsaubi'o lo ka pavysei selzda		
+30653	2533737	baziku do se tcaci lo ka si'unai selzda		
+30772	4333715	lo bavlamdei cu zeldei		
+30772	5180991	lo bavlamdei cu fagdei		
+30783	3289329	mi pu tirna zo'ei do		
+30783	3289330	mi ba'o tirna zo'ei do		
+30896	5181392	mi'ai se pluka sai lo ka citka lo plise		
+30896	6082547	mi nelci lo'e plise		
+30926	1682645	.i xu do se bersa		
+30926	3234702	xu do se panzi da		
+31106	2016035	ko na mrobi'o		
+31106	3758341	ko na morsi		
+31176	627647	lo gugdecunu cu barda semau lo gugdejupu		
+31176	5180986	lo jungo gugde cu zmadu lo ponjo gugde lo ka barda		
+31503	2312507	sai mi do na simsa		
+31503	5182394	mi na simsa do		
+31512	960271	ti poi plise cu barda		
+31512	1692081	za'u va plise ku barda		
+31514	1064201	loi plise cu zvati ma		
+31514	1064208	loi plise ma zvati		
+31527	2514131	mi citka lo badna ku po'o		
+31527	2514132	ro lo selcti be mi cu badna		
+31628	4189411	lo mlatu cu pinxe lai ladru		
+31628	4189447	lo'e mlatu cu pinxe loi ladru	4263	
+31749	627027	xu do seltarbi		
+31749	630879	xu do me la .seltarb.		
+31996	1502458	la .uan.laos.dzis. na'e birje .i lo go'i ku tcati		
+31996	1502459	la .uan.laos.dzis. birje na je tcati		
+32147	4189416	loi djacu cu klina	4263	
+32147	4189417	lei djacu cu klina	4263	
+32286	2653501	do simlu lo ka gleki sai		
+32286	3355330	ra simlu lo ka mutce gleki		
+32347	1783421	pa cevni ku zasti		
+32347	1783422	za'u cevni ku zasti		
+32347	3761174	la cev zasti		
+32378	1531611	mi na jimpe fi lo do preti		
+32378	2878437	mi na jimpe lo du'u makau nabmi		
+32378	3811351	mi na pu jimpe lo smuni be lo be do se retsku		
+32775	1677487	mi ralte ci vinji		
+32775	5181245	mi'ai ralte ci vinji		
+32833	763428	do cinmo ma la.nuiork.		
+32833	763430	xu do nelci la.nuiork.		
+32833	1921675	xu do nelci la niu,iork.		
+32875	1511800	mi se kanla lo xekri		
+32875	1524266	le mi kanla cu xekri		
+33253	627408	ko'a pu xrukla fi lo gugdecunu		
+33253	827721	ra pu ba'o klama fi lo jungu'e		
+33392	2159050	la'oi djunko melbi nixli		
+33392	3807307	la djunkos melbi nixli		
+33406	746564	mi na djuno fi lo se zvati		
+33406	746567	mi na djuno lo du'u ra zvati ma kau		
+33406	746569	mi na djuno lu du'u zvati ma kau		
+33529	763563	ra pu zmadu lo bruna be vo'a lo ka sutra lo nu bajra		
+33529	1753547	ko'a pu zmadu lo bruna be ko'a lo ka sutra lo ka bajra		
+33572	768652	do dotco vau xu		
+33572	769337	do dotco je'upei		
+33638	811745	ca le prulamdei mi sidju le patfu		
+33638	1758224	mi sidju lo mi patfu de'i li vu'u pa		
+33695	3758967	mu'ima do pinxe loi djacu		
+33695	4428697	ki'u ma do pinxe lo djacu		
+33840	1657347	ta se zdani lo cmatca		
+33840	4121097	ko'a xabju lo nurma		
+34053	2097254	mi nelci lo pe mi tcadu		
+34053	2119809	mi prami lo mi tcadu		
+34234	2028929	mi na djuno so'i da fi do		
+34234	2379639	mi naru'e se slabu do		
+34312	1098021	ta blanu zdani		
+34312	1098025	ta zdani co blanu		
+34463	1776012	.ei do .io mi skuckire		
+34463	1776015	.ei do mi skuckire		
+34463	1776018	.ei ko'a mi skuckire		
+34500	2577848	mi tai seicni		
+34500	2589374	mi cinmo lo ka tai nonkansa		
+34615	1119383	pe'u do sanga		
+34615	1624920	.e'o ko sanga zo'e		
+34617	627402	pe'u sanga sepa'a mi		@needs native check
+34617	3642284	a'ei do sanga ka'ai mi		
+34672	863275	mi pu cirko lo mi santa		
+34672	2238068	mi pu cirko lo pe mi santa		
+34853	5180955	se senva sa'u		
+34853	5180957	se senva po'o		
+34859	1259457	ganai do facki gi ko fonxa cusku fi mi		
+34859	1753932	ko mi fonta'a va'o lo nu do da facki		
+34920	628912	xo roi lo djedi do do catlu va'o lo minra		
+34920	722215	do xo roi viska vo'a va'o lo minra ca lo pa djedi		
+34979	899205	lo gugde'usu cu korbi lo gugdecu'a		
+34979	3317697	lo gugde'usu cu lamji lo gugdecu'a		
+35015	715984	la.meris. cu kakne lo ka limna		
+35015	833056	la mari,as. pu'i limna		
+35138	971968	la sauron. djica lo nu ro me lai xobit. cu terpa sy		@needs native check
+35138	4337269	da poi ke'a ridrxobi zo'u la zauron djica lo nu roda terpa tu'a zy.		
+35182	3285144	.e'o ko ciska lo srana be lo jetnu selfri be do		cnano staile
+35182	3503464	e'o do ciska lo srana be lo fatci se lifri be do		sampu staile
+35224	1890020	ko tsali cai		
+35224	6302510	la danre cu kansa ko		
+35349	746987	lo patfu be mi cu xabju la.tokion. gi'e gunka bu'u ty		
+35349	770047	lo mi patfu cu xabju gi'e gunka vau bu'u la .tokios.	243	
+35362	3440789	je'u do rauva'e drani		
+35362	3440790	je'u do drani		
+35617	1672838	mi na cpedu lo nu to'e cumki		
+35617	1672840	mi na cpedu tu'a lo lunra pe'a		
+35705	5182463	je'a cinse lo ka nanmu		
+35705	5185303	je'a remna		
+35707	1625476	lu ma du lo va nixli li'u lu la .keikos. li'u		
+35707	1905525	lu ma nixli li'u .i lu la keikos. go'i li'u		
+35715	1692089	mi pu klama la nipon la djunguos		
+35715	1898901	mi mo'u klama lo ponjo lo jungo		
+35795	634642	xu do se bangu lo ponjo		
+35795	1117905	xu lo banjupunu cu bangu do		
+35795	1667836	ponbau do xu		
+35795	1989814	xu do se ponbau		
+35795	2119251	xu do tavla bau lo ponjo		
+35920	718747	ra dunda lo junla ra		
+35920	1692071	ko'a pu dunda lo junra ko'e		
+36078	1514321	.i mi zukte loka zifre be lonu klama be lo zdani		
+36078	1514666	.u'u mi co'a klama le mi zdani		
+36167	1691238	.i mi se dirba la. platon .e ku'i mau bo lo nu jetnu		
+36167	1792939	lo ni mi prami la platon ku no'u li za'u no cu se zmadu lo ni mi prami loi ka jetnu		
+36359	4337277	lo cifnu cu nitcu lo mamta be vo'a		
+36359	5181256	le cifnu cu nitcu tu'a lo mamta be vo'a		
+36598	863129	la vlydivaSTOK. rusko tcadu		
+36598	863131	la vlydivaSTOK. gugderu'u tcadu		
+36617	697573	mi klama la paris ca lo bavlamdei		
+36617	1561900	ca lo bavlamdei ku mi klama la paRIS.		
+36716	601558	ko'a jbena fo la .xelvetik.	257	
+36716	601797	ko'a xelvetiko	257	
+36716	726913	ra jbena fo lo gugdecuxe		
+36916	2664695	lo do xance ciska tasmi cu mutce xamgu		
+36916	2664696	lo do xance ciska se morna cu mutce xamgu		
+37187	1663130	ma tadji lonu ciska zo'oi .Eyjafjallajökull.		
+37187	2975738	ma vlakemlerpoi fi zoi zoi.Eyjafjallajökull.zoi		
+37932	1234049	do cionmau		
+37932	1234050	do latcribe		
+37963	1681056	.i ki'u ma lo prenu cu sezycatra		
+37963	2448938	seja'e ma lo prenu cu catra lo nei		
+37963	4267835	mu'i ma le'e prenu cu catra vo'a		
+38092	2163261	mi ba klama va'o lo nu do klama		
+38092	2163266	gijanai do klama gi mi ba klama		
+38130	2344064	lo nu pacna cu romoi lo co'u zasti		
+38130	2344065	lo nu co'u pacna cu romoi fasnu		
+38423	635973	naku ro cmana cu crino		
+38423	5185305	lo cmana na bi'ai crino		
+38524	635831	.o'i mu xagji sofybakni cu zvati le purdi		pangram
+38524	948358	.о'и му хагжи софъбакни шу звати ле пурди		non-standard spelling;cmt on orthography;pangram;lnk to alternative orthography;na'e catni se ciska staile
+38868	4224329	bu'a'a mi ze'oi .troias. xirma malsamtci .i ja'e bo mi gunta lo do ze'oi .makintoc. skami		
+38868	4272640	bu'a'a mi troiaxirmalsamtci .ija'ebo mi gunta lo do skami pe la .makintoc.		
+39082	619526	gau ma co'e	257	
+39082	2254801	ma pu zukte		
+39082	2382218	ma pu zbasu ta		
+39193	1767493	lo pendo be do do ba caucni		
+39193	5183137	lo za'u pendo be do ba cinmo lo ka claxu do		
+39413	1832345	.e'o ko tavla mi xecu'u lo fonxa		
+39413	3878571	ko fonjorne mi'a		
+39428	1655741	tu'a mi nanca li 18 pi xo'e		
+39428	1655742	mi renvi fi lo nanca be li 18		
+39428	1752740	mi nanca li pabi		
+39428	4333366	tu'a mi ca nanca li pabi ji'ini'u		
+39428	5181084	mi jai nanca li 18		
+39432	863628	mi ponse no mlatu		
+39432	1625317	mi na ralte lo mlatu		
+39435	620759	mi jinvi gi'e ni'i zasti	257	
+39435	956592	za'a mi pensi .i ja'o mi zasti		@needs native check
+39439	2626118	lumci be'u ti		@check
+39439	2626121	.ei lumci ti		
+39446	831686	ra co'a sanga		
+39446	1314649	puco'a sanga		
+39458	763174	ma smuni la'o zoi Tatoeba zoi		Tatoeba
+39458	763185	ma smuni zo mu'a		
+39458	766833	ma smuni zo'oi Tatoeba		
+39458	766835	ma smuni zo.tatoebas.		
+39460	700086	do joi ma xabju		@needs native check
+39460	1655545	xu do da kansa le ka xabju		
+39510	742786	mi viska la .liz. ca lo cerni be lo cabdei		
+39510	753757	mi pu viska la liz ca lo zi cerni		
+39762	1089680	mi djica lo nu mi klama la lyndyn.		
+39762	1089682	.au mi klama la lyndyn.		
+39762	3807263	mi djica lo nu ba klama la lyndyn		
+39891	1758221	mi pu zvati lo nu penmi de'i li vu'u pa		
+39891	2363281	mi zvati lo nu ganzu penmi kei ca prulamdei		
+39926	2006613	.u'u mi do jungau		
+39926	3696142	mi xenru lo nu mi do jungau		
+40140	1258784	do nitcu fi ma		
+40140	1775971	do .io zu'edji ti ma		
+40140	1775972	do zu'edji ti ma		
+40275	1722191	ca lo nondei mi klama lo malsi		
+40275	2664714	mi klama lo malsi ta'e lo zeldei		
+40281	1947897	tolvu'e		
+40281	1947898	cintolvu'e		
+40335	1877717	lo snuti cu na ru'e galfi ko'a lo morsi		
+40335	1877734	ko'a na ru'e mrobi'o lo snuti		
+40335	1877738	fau lo snuti ko'a na ru'e cenba lo ka ce'u morsi		
+40453	2103735	mi la .iumis. cu senva		
+40453	2103740	mi viska la .iumis. ca'o lo mi nu senva		
+40550	738795	do mo'u mo ca lo cabdei		
+40550	2345311	do ba zukte ma ca lo cabdei		
+40584	2384349	ko sisti tu'a lo gapci		
+40584	2384350	ko pofygau lo gapci		
+40704	744984	mi tcidu lo cusku ca lo prulamcte		
+40704	744985	ca lo prulamcte mi tcidu lo cukta		
+40704	746409	mi tcidu lo cukta ca lo pu zi nicte		
+40704	5078373	mi pu te tcidu ca lo prulamcte		
+40873	2083762	pe'a lo solri ku noltrunau lo tsani ije lo lunra ku noltruni'u loi tarci		
+40873	2083846	lo solri ku nakni turni lo tsani ije lo lunra ku fetsi turni loi tarci		
+40927	2126624	ta cilra lo ladru be lo kanba		
+40927	2126642	lo va cilra cu selzba fi lo kanba ladru		
+40933	1963321	mi ziba'o zdani klama		
+40933	5181052	mi pu zi xruti		
+42184	692764	ma'a mintysi'u lo flalu		
+42184	6141134	ma'a dunsi'u lo ka lo flalu ce'u mo kau		
+42293	1657020	fau lo nu do na nelci vau ko na citka		
+42293	1657021	va'o lo nu do na nelci ko'a kei ko na citka ko'a		
+42859	3004976	mi cilre lo jugbau		
+42859	5182408	mi ca ca'o cilre lo jungo		
+42867	3847347	la .tam. pu'i pilno lo pipno		
+42867	5182409	la tom ca ca'o zgipli lo pipno		
+42916	2119733	la tom cu cintypu'i		
+42916	2119734	la tom cu pirlarfi'i		
+42992	1662967	la .tom. ca'o cisma sega'a lo verba		
+42992	1752360	la .tom. cu cisma fa'a lo cifnu		
+42993	1662966	la .tom. ca'o danmo vasxu		
+42993	2291069	la tom cu vasxu lo danmo		
+43131	4267957	la mari'as damba lo fetsi pendo be ri		
+43131	4267958	la meris damba lo pendo be ri		
+43213	3765545	la tom citka lo titnanba	4063	
+43213	3765547	la tom ca citka lo titnanba	4063	
+43213	3765548	la tom ba citka lo titnanba	4063	
+43213	3765549	la tom pu citka lo titnanba	4063	
+43213	3765550	la tom ba ba'o citka lo titnanba	4063	
+43213	3765551	la tom pu ba'o lo titnanba	4063	
+43213	3765553	la tom ba pu'o citka lo titnanba	4063	
+43213	3765563	la tom ca ca'o citka lo titnanba	4063	
+43213	3765564	la tom ca ba'o citka lo titnanba	4063	
+43265	1667595	mi te lisri		
+43265	5182467	mi ca ca'o skicu lo lisri		
+43626	5182586	bu'u ma do co'i te vecnu lo karce pe do		
+43626	5182638	fi ma noi stuzi vau fa do pu te vecnu lo karce pe do		
+43849	5182562	do certu lo ka smusku lo jitfa		
+43849	5184536	do certu lo ka ticyzu'e		
+44067	2118792	mi roroi gasnu lo se nupre be mi		
+44067	2332267	mi gasnu ro se nupre		
+44290	2622576	mi na ka'e gercmo .i ki'ubo mi mlatu		
+44290	2634818	mi na kakne lo ka gercmo tai tu'a lo gerku .i mi mlatu		
+44541	1932264	mi prami la'oi Tatoeba		
+44541	3807243	mi prami la'o gy.Tatoeba.gy.		
+44541	3807244	mi prami la tato'ebas		
+44584	5182690	no da pu jai gau djuno fai mi		
+44584	5184531	no da mi pu jungau		
+44673	1728641	cakla .iunai		
+44673	2364862	cakla .iuru'enai		
+44673	2631751	mi na nelci lo cakla		
+44767	663593	velsla ca lo bavlamdei		
+44767	663599	lo bavlamdei cu velsladei		
+44976	3144074	lo so'i dinju pu nenri lo fagri		
+44976	3144075	lo so'i dinju pu jelca		
+45259	1752381	lo se tigni cu cfari ca ma		
+45259	1855290	lo nu draci ku ti'u ma cfari		
+45454	5180949	le finpe na mapti fi lo ka se citka		
+45454	5183485	ti noi finpe na cidja		
+45454	5183486	ti noi finpe na kaipti lo ka se citka		
+45666	793375	ko catlu .i lo zdani be mi na toljisyzma lo co'e be do		
+45666	793381	ko catlu .i lo mi zdani na toljisyzma lo do co'e		
+45872	620499	xu da poi gerku cu citka lo narseljukpa finpe	257	
+45872	620504	xu da gerku gi'e citka lo narseljukpa finpe	257	
+45874	2793949	lo'e ponjypre cu citka ciroi ca ro djedi		
+45874	2793988	lo ponjypre cu dikni lo ka ciroi citka kei lo djedi		
+45874	2794178	lo ponpre cu citka ci roi ro djedi		
+45950	889027	ko na klaku sei ra cusku		
+45950	889028	lu ko na klaku li'u ra se cusku		
+46149	2004537	ki'o do tolsre		
+46149	5181222	ckire do lo ka jai gau drani		
+46414	1767483	mi pu lumci lo mi creka		
+46414	1987535	mi le mi creka cu lumci		
+46415	1343987	mi zo'u na'e nelci lo sovda	930	
+46415	1999526	mi lo sovda cu tolnelci		
+46720	2112501	lo se cusku be ko'a te facki lo ka se ticysku		
+46720	2112506	lo nu ko'a cusku cu te facki lo ka nu ticysku		
+46750	1728651	ko'a sutra		
+46750	2529853	ko'a me lo sutra cadzu	2976	
+46750	3759246	ko'a kakne lo nu sutra bajra		
+46791	1339913	mi na tavla bau le glico		
+46791	4333396	mi na se bangu la glibau		
+47019	1735794	mi pi so'i roi boltipyjvi ba lo ctufau		
+47019	2159120	mi cafne kelci lo fudbolo ba tu'a lo ckule		
+47028	1679599	.i mi na kanpe lo nu ba carvi		
+47028	2373666	mi senpi lo nu ba carvi		
+47263	661275	mi pu jbena fo la .kiouton.		
+47263	743620	mi jbena fo la.kioton.		
+47378	781571	ma jdima lo badna ki'ogra		
+47378	1767934	ma jdima lo badna poi grake li ki'o		
+47475	1715038	lo'e mlatu ku se kerlo re da		
+47475	4423640	le mlatu cu ponse re lo kerlo		
+48073	663682	ra ctuca fo lo glibau		
+48073	5181215	le prenu na'o ctuca fi lo glico bangu		
+48141	5182973	mi jai sarcu fai lo ka jinga		
+48141	5184428	.ei'i mi jinga		
+48148	2452805	.e'i mi klama tezu'e lo ka penmi la tom		
+48148	2452807	.e'i mi penmi la tom		
+48148	5182977	ei mi vitke la tom		
+48547	778155	pei li'i salci		
+48547	778156	ma do li'i salci		
+48547	3000621	pei lo nunsla		
+48796	2095531	do mitysisku ra vau e'o		
+48796	2095533	do mitysisku ra poi nakni vau e'o		
+48796	2095535	do sisku ta poi fetsi vau e'o		
+48849	771004	xu vi ku da se bangu lo ponjo		
+48849	1926332	xu da se ponbau		
+49302	635981	no da pu ca'o jundi ra		
+49302	1753382	noda jundi ko'a		
+49355	1763072	ko'a pu viska no da		
+49355	1763087	ko'a viska no da		
+49358	1771570	mi'o bilga lo nu cikre ti		
+49358	5182307	ei mi'o cikre		
+49436	2252926	da ca zvati ti		
+49436	2254192	da bartu		
+49436	2254195	da poi jmive ca bartu		
+49584	1752243	mi'a pu fa'acri lo ricfoi		
+49584	2254793	mi'a pu cirko lo farna bu'u lo tricu foldi		
+49617	767799	lo'e ponjo na se bangu lo glico		
+49617	767801	lo'e prenu poi se gugdejupu na se bangu lo bangenugu		
+49676	692758	manku kanla loi ponjo		
+49676	770422	lo'e ponjo zo'u lo kanla cu xekri		
+50561	1656995	ma stuzi lo jibni traji banxa		
+50561	1656997	lo jbirai banxa ku zvati ma		
+50712	728849	do nelci lo grute		
+50712	4333656	ko'a nelci loi grute		
+51174	735366	so'i finpe ba'o nenri ro rirxe be lo ponjo		
+51174	735367	so'i finpe ba'o nenri ro ponjo rirxe		
+51308	2521281	ko'a cargau lo jubme ja'e lo nu gapnitfa'e		
+51308	2521285	ko'a gapnitfa'egau lo jubme		
+51705	600794	lo ro slabu prenu cu nitcu lo se tavla	257	
+51705	2635892	lo'e laldo prenu cu nitcu lo ka da ce'u tavla		
+51808	960268	mi ta'e kelci lo vidnyselkei		
+51808	960269	mi kelci lo vidnyselkei		
+51854	1662900	la'oi Aix-la-Chapelle se fanva fu la'oi Aachen fo lo bandu'e'u		
+51854	3807237	la'o fy.Aix-la-Chapelle.fy. se fanva fu la'o dy.Aachen.gy fo la dotybau		
+52663	3287745	ko'a nelci lo nanba .e lo matne		
+52663	3626728	le nakni cu nelci lo nanba je lo matne		
+52681	3583724	lo nanba e loi nu kelci		
+52681	3626708	ko'oi lo nanba je lo se tigni		
+52856	1754133	la .bil. pu se catra lo vu nanmu		
+52856	2261822	lo vi remna mo'u catra la .bil		
+53076	634945	ca ma do klama lo lunra i mi'a nitcu do		
+53076	662220	ca ma do cliva se ka'a lo lunra .i ro mi'a nitcu do		
+53809	767026	lo laktergu'i mo'u te gusni gaunai		
+53809	767805	lo laktergu'i mo'u jelca gaunai		
+53933	3083111	e'inai do spuda le za'u se retsku		
+53933	4676994	do na bilga lo ka spuda lo preti		
+54260	731287	la'o cy. Klabaster .cy .e la'o cy. Gizmo .cy mlatu		
+54260	731813	la.klabastr. .e la.gizmos. cu mlatu		
+54394	5181400	le nakni pu catra lo nei		
+54394	5181402	le nakni pu zukte lo ka catra lo nei		
+54787	635987	ko vimcu lo do sedyta'u		
+54787	3230401	ko co'u dasni lo do mapku		
+55419	1827781	.a'enai mi ca cliva .ei		
+55419	1827782	mi tatpi .i mi ca nitcu lo nu cliva		
+55804	1519967	mi pu se spaji lonu mi viska lo cinfo		
+55804	1519970	mi pu viska lo cinfo .ue		
+55921	1606738	ra pu klama fu lo sorprekarce		
+55921	3370821	ra pu klama fi'o marce lo aftobuso		
+57805	3594483	xu le nakni xa'o tsuku		
+57805	3594484	xu le nakni cu tsuku xa'o		
+57830	720554	mi na ponse lo pikta		
+57830	720555	no da pikta mi		
+59076	717493	ko clira klama lo zdani		
+59076	717495	lo nu ko klama lo zdani cu clira		
+59659	1679505	.i mi radji'i lo du'u drani		
+59659	2760544	i'a ra drani		
+60112	1950229	le mi bruna pu se mrobi'o ri'a lo nunkarcyjanli		
+60112	4755636	le mi bruna pu mrobi'o lo nunkarcyjanli		
+60154	2343256	.ai mi bevbe'i lo do dakli lo do kumfa		
+60154	2343258	.ai mi bevbe'i lo dakli lo kumfa		
+60186	2089365	lo kanla be do cu zmadu lo betfu be do sekai lo ka barda		
+60186	2089366	lo do kanla cu barda zmadu lo do betfu		
+60758	1264835	do pinxe lo ckafi ca ma		
+60758	4203273	ca ma do djica lo nu pinxe loi ckafi		
+61085	2365907	lo balnema cu simsa lo finpe lo ka tarmi		
+61085	2365908	lo balnema cu tarmi simsa lo finpe		
+61321	1667678	du lo pu fetspe be do		
+61321	1752400	pruspe do		
+61583	2212720	coi do i do ca jai gau mo		
+61583	2491021	ju'i do .i do jai gau mo		
+61583	2492144	ju'i do'u do mo		
+62258	2198703	xu gau do lo vorme pu ganlo		
+62258	2198704	xu do pu ganlygau lo vorme		
+62402	1042433	mi se prami	5742	
+62402	2583384	mi pu ba'o se prami		
+63736	1681027	.i la. tom. zo'u: mi djica lo nu viska ty		
+63736	1771365	mi djica lo nu viska la .tom. bi'u		
+63854	635963	ro lo prenu cu cusku di'u		sampu staile
+63854	1718070	me lo'e se cusku		
+63854	2532403	ro lo prenu tai cusku		
+64766	749012	ra tordu zmadu la.tam.		
+64766	749013	ra ne semau la Tom cu tordu		
+64901	2318782	lo fetsi pu denpa lo vo'a krefu		
+64901	2318788	do pu denpa lo do krefu		
+65381	2328430	la .tom. pu klama tu'a la .maris.		
+65381	4702973	klama fa la .tom. .e nai la .meris.		
+65453	2329016	lo fetsi pu lumci lo jamfu		
+65453	2329027	do pu lumci lo do jamfu		
+66071	1753484	ko'a na pu snada lo nu kargau lo tanxe		
+66071	2182103	na'e kakne lonu kargau lo tanxe		
+66187	1664227	do na kakne lo nu toljinga		
+66187	1762876	do na ka'e terji'a		
+66191	3217210	xu do pu zbasu ra		
+66191	3217215	xu do co'i zukte ra		
+66235	2291094	do na kakne lo nu cliva		
+66235	2291095	mi djica lo nu do na cliva		
+66235	2382215	e'anai do cliva		
+66720	1655564	ma cmene le patfu be do		
+66720	2379860	ma cmene lo do patfu		
+66862	4433615	la .tom. pu sisti lo nu ri klaku		
+66862	4433617	la .tom. co'u klaku		
+66951	2108150	mi'a pu denpa		
+66951	2119743	mi'o pu denpa		
+67223	627331	aunai tcidu lo ti cukta		
+67223	1757143	.aunai mi tcidu lo vi cukta		
+67623	1296775	do zmadu ko'a loka mi prami		
+67623	1751743	do tu zmadu lo ka mi prami		
+67674	1609051	.e'e do limna .i .e'enai mi limna		
+67674	3299359	do kakne lo ka limna .i ku'i mi na go'i		
+67717	708141	mi ka'e spuda lo preti be fi ra		
+67717	708142	mi ka'e spuda lo ra preti		
+67790	766620	mi ba'o terbe'i lo xatra be fi do		
+67790	766621	mi ba'o terbe'i lo do xatra		
+67917	657725	du'i do ra xendo mutce		
+67917	657726	do e ra xendo mutce		
+67917	657727	ro lo re do xendo mutce		
+68174	634654	mi djica lo nu tadni lo fasybau		
+68174	3771650	mi djica lo nu cilre la frasybau		
+68284	1668633	.i la. tam. kakne co sanga su'o lo fraso		
+68284	2456842	la tom cu kakne lo ka sanga su'o so'o lo fraso selsanga		
+68411	3813112	zoi gy.Lucifera.gy. cmene ko'a		
+68411	3813115	zo lutsiferas cmene ko'a		
+68494	1602291	.au mi cpare lo vi brama'a		
+68494	1602292	mi djica lo nu cpare lo vi brama'a		
+68571	704857	.i mi'a pu jai gau cliva fai ra le te gugde		
+68571	6835892	mi'a gasnu lo nu ra cliva lo te gugde		
+68699	5181236	ma tarmi do		
+68699	5183337	ma do jvinu		
+68900	5207861	la tom tavla lo rirni be ri fo lo fasybau po'o		
+68900	5207874	la tom tavla lo ri rirni po'o fo lo fasybau		
+68999	2042148	mi kanro .aupo'o		
+68999	2252055	mi djica tu'a lo za'i mi kanro kei po'o		
+69276	740783	smadi lo du'u la .jonasan.suift. bandu mi		
+69276	5181013	da'i la djonatan suuift cu bandu mi		
+69486	1686191	lo ropa perli poi stali le tricu cu fusra		
+69486	1752423	lo pa perli poi stali lo tricu cu ba'o fusra		
+69597	726925	la .aleks. bacru zo mu		
+69597	728264	zo mu se cusku la.aleks.		
+70660	2120791	la tom zerle'a lo do jdini		
+70660	3860249	la tom. pu zerle'a lo rupnu po le ninmu		
+70734	851776	lo mi mlatu cu mrobi'o ca lo prulamdei		
+70734	5181360	lo mlatu pe mi ca lo prulamdei co'a morsi		
+70889	2581998	do blucri		
+70889	2582000	do cirko lo ciblu		
+70889	2582003	do jdika lo ka se ciblu		
+71076	1519956	mi na djica lonu mi pinxe lo lenku		
+71076	1519958	.aunai mi pinxe lo lenku		
+71076	1663456	mi na djica lo nu pinxe lo lenku		
+71515	1778717	mi nelci lo sralytu'a cidja		
+71515	1778718	mi nelci lo sralygu'a cidja		
+71584	668083	le xekri kerfa ke melbi ninmu verba pu zvati le panka		
+71584	668084	le xekri ke kerfa bo melbi ninmu ke'e verba pu zvati le panka		
+71872	1518588	pe'i mi pu mo'u cirko lo ckiku pe mi		
+71872	5185206	faumlu mi fa lo nu mi cirko lo mi ckiku		
+71931	2004507	lo do karcyckiku ma zvati		
+71931	2004515	le karcyckiku ma zvati		
+72046	1608874	e'apei mi pilno le ckiku		
+72046	2343300	pei do lo ckiku mi dunda		
+72388	5181558	la tom na'o pinxe lo ciblu		
+72388	5183270	la tom cu blupinxe		
+72580	759142	mu'i ma ra na se'ixru		
+72580	759145	ri'a ma do na se'ixru		
+74836	674769	ra jukpa lo finpe mu'i tu'a mi		
+74836	1762889	ko'a pu jukpa lo finpe se va'u mi		
+74852	1314731	blabi xu		
+74852	2119784	xu blabi		
+75086	1296777	lonu prami lepu'u jmive cu du lonu prami la cevni		
+75086	1296781	prami go lepu'u jmive gi la cevni		
+75133	1671790	ma bedja'a		
+75133	3289075	ma te bende		
+75198	1511589	ra mo'u cusku le jetnu		
+75198	1664374	ko'a cusku lo jetnu		
+75753	3006738	mi je'a nelci lo xamsi cidja		
+75753	3006739	mi mutce nelci co citka lo xamsi cidja		
+75753	3006741	mi nelci lo ka citka lo xamsi cidja		
+75844	730072	mi djica tu'a no snuji		
+75844	1584247	mi na djica tu'a lo snuji		
+76238	753715	mi nelci lo snime		
+76238	753726	mi nelci lo biskruji		
+76238	754127	mi mutce nelci lo snime		
+76238	758153	mi prami lo snime		
+76269	2480540	la tom pu zerle'a fi mi		
+76269	4170629	la tom pu tcica mi		
+76295	2254829	mi'ai djuno lo krinu		
+76295	2254830	mi'ai djuno lo seljalge		
+77820	4709163	no drata cu poi'i mi skudji ke'a		
+77820	4709165	mi ro jai vajni ba'o cusku		
+77820	5183823	no drata cu poi'i lo nu mi cusku ke'a cu sarcu		
+79303	2784133	la tom pu ca'o smaji		
+79303	4433644	la .tom. pu smaji sanli		
+80247	1584268	lo ta ninmu cu tcemelbi		
+80247	2098944	lo va nixli cu mutce lo ka melbi		
+80489	701820	lo vorme na ganlo		
+80489	3860246	le vorme pu kalri		
+81334	4347484	lo mi junla cu te tcidu lo tcika pe baza lo mentu be li re		
+81334	4348180	le mi junla cu julbaco lo mentu be li re		
+81403	1655869	mi klama fo ma fe lo vijytcana		
+81403	1655870	ma pluta lo lo vijytcana		
+81824	761946	ra xebni lo nu se vinji		
+81824	5151607	ko'a xebni lo nu ko'a klama fo lo vinji		
+81896	2572815	lo vinji pu klama ti'u lo se platu		
+81896	2572816	lo vinji cu cnano tcika klama co'i		
+82066	2368773	.ei dunda lo djacu lo xrula purdi		
+82066	2368774	lo xrula purdi ku nitcu lo nu dunda ri lo djacu		
+83508	2367518	pu mipri ko'a ta'i lo nu trixygau fi lo vorme		
+83508	2367520	gau ko'e pu se mipri trixe lo vorme		
+84220	3216431	mi djuno lodu'u mi drani		
+84220	3216433	mi noi fetsi cu djuno lodu'u mi drani		
+84292	2343290	mi pu kakne lo nu pe'a jufra midju tcidu		
+84292	2343294	mi pu skucaujmi		
+84568	1678875	ma smuni zo'oi PTA		
+84568	3807291	ma smuni zoi gy.PTA.gy.		
+84680	3688978	pe'i la tom ba jinga		
+84680	3688979	pe'i la tom cu jinga		
+84722	3896526	le fetsi ca'o citka da		
+84722	3896528	le fetsi ca citka da		
+84798	2988207	pe'i dukse kargu		
+84798	2988208	sei mi te simlu ti dukse kargu		
+85183	2490965	.ai mi ba co'a cmoni		
+85183	2522356	.ai mi cmoni		
+85362	1097941	mi tavla do		
+85362	2017060	mi do ba jungau		
+85685	5181522	la .tom. na kakne lo ka viska		
+85685	5183264	la .tom. cu vi'anka		
+85830	1775887	do nitcu lo nu lo skami cu jai refcfa		
+85830	1775893	do nitcu lo nu refcfagau lo skami		
+85842	2368722	.ei do troci bu'u lo drata		
+85842	2368723	.ei do troci lo nu co'e bu'u lo drata		
+85961	3463712	.e'a nai do nerkla		
+85961	3463718	do bilga lo ka na nerkla		sampu staile
+87066	2029155	lo bi'unai za'u xrula pu zenba lo ka jmive bajeri'a lo carvi		
+87066	2029159	lo xrula pu jmive zenba ba lo carvi		
+87393	1505411	mi ca ba'o zasti		
+87393	1505420	le mi su'u balvi cu na zasti		
+88045	3671774	xu do ba'o tirna da		
+88045	5182000	xu do tirna da		
+89331	5035262	ko'a pu xebni lo ckule		
+89331	5181476	le nakni pu na nelci lo ckule		
+89442	2305208	mi pinxe lo tcati joinai sakta		
+89442	5183447	mi pinxe lo tcati pe se cau lo sakta		
+89690	740474	ro le bakni pe ra cu plana		
+89690	740756	ro ra bakni cu plana		
+90944	801111	lo skina cu jai cfari		
+90944	801112	tu'a lo skina cu cfari		
+90973	620779	mi ponse lo barda gerku	257	
+90973	5182761	mi pu ralte lo barda sai gerku		
+91237	704256	lo va selkei cu mudri		
+91237	4478795	ti noi uanji cu mudri		
+91238	1692066	lo mudri ku fulta lo djacu		
+91238	4821836	lo mudri cu fulta		
+91276	5180463	lo nunji'e cu selpau ge lo zabna gi lo mabla		
+91276	5181835	lo nu renvi na frili		
+91306	767101	mi ca da xabju la.rom.		
+91306	767155	mi pu xabju la rom		
+91492	1655877	mi klama fo ma fe lo ckudi'u		
+91492	1655878	ma pluta lo ckudi'u		
+91582	1752202	mi na djica lo nu djuno		
+91582	5182516	au nai mi djuno		
+91739	740986	xu do viska lo mi patfu		
+91739	740987	xu do viska lo patfu be mi		
+92107	1560677	cu'u le karni ba carvi ca lo cabdei		
+92107	1561915	du'o lo karni ku ba jaurcarvi ca lo cabdei		
+92150	1758298	mi nitcu lo cnino skami		
+92150	1857239	mi nitcu lo ka ralte lo skami poi cnino		
+92150	5180382	ei mi cpacu lo cnino skami		
+92445	1608877	da'inai mi to'e nelci ra		
+92445	2382206	sei fatci mi na prami ta poi fetsi		
+93385	2119754	ko se taxfu binxo		@needs native check
+93385	2198701	ko da dasni		
+93892	2798542	ei mi'ai jdice ca lo cabdei		
+93892	3421966	ei mi djice ca lo cabdei		
+94176	4606980	mi co'i citka du'e da ca lo cabdei		
+94176	4606981	mi pu citka du'e da co lo cabdei		
+94479	4434488	mi pu pinxe lo blacykabri ladru		
+94479	4434489	mi pu pinxe lo ladru be sela'u le ni blacykabri		
+94480	1129585	mencre nanla		
+94480	1502483	ta stati nakla		
+95206	2343267	do srera tu'a lo fonjudri		
+95206	2343270	fonjudri srera		
+95206	2343273	lo fetsi pu srera tu'a lo fonjudri		
+95206	2343278	lo fetsi pu judrypli lo frica		
+95399	2615169	mi ganai da'i du do gi toljundi zo'e bi'unai		
+95399	2615170	mi seba'i do da'i tu'a de'u toljundi		
+95687	2343247	lo nakni pu nerpu'i lo vo'a rupnu lo dakli		
+95687	2343249	ko'a pu nerpu'i lo ko'a rupnu lo dakli		
+95866	1832350	li bi sumji li mu li ci	4091	
+95866	5181425	li mu su'i ci du li bi		
+96766	3232605	ro da cu mutce jgira tu'a do		
+96766	3232606	ro da cu jgira tu'a do		
+100097	4337299	la madonas pu'i sanga		
+100097	4337301	la madonas kakne lo nu sanga		
+100488	2254044	ba banli		
+100488	3268427	ba'a lo nu go'a cu banli		
+100488	3268428	ba'a banli		
+101131	3625929	ko lebna loi mi lenjo		
+101131	3625949	ko bevri fi mi fe loi mi lenjo		
+101136	3625940	la tom cu dasni loi lenjo		
+101136	3625941	la tom pu dasni loi lenjo		
+103677	4433680	la .tom. pu sisti lo nu ri citka		
+103677	4433686	la .tom. pu co'u citka		
+103701	2575425	mi ba citka lo finpe		
+103701	2575426	mi ba ku lo finpe		
+103701	2575427	mi lo finpe ba		
+104059	4437826	xu lo nu do citka lo rismi cu roldei		
+104059	4437856	xu do na'o citka lo rismi de'i roldei		
+105732	3478807	mi te mukti zo'e noi mi djica		
+105732	3478809	mi ba zukte zo'e noi mi djica		
+107663	618768	ku'i mi no'e jimpe tu'a ra	257	
+107663	2345241	ku'i mi tu'a lo gunma ja'a ru'e jimpe		
+107663	2345242	ku'i mi tu'a ko'a ja'a ru'e jimpe		
+107663	2345244	ku'i mi no'e jimpe fi lo gunma		
+107663	2345245	ku'i mi ko'a no'e jimpe		
+108860	2830915	sai ko na pencu lo tixnu be mi		
+108860	2830916	ko stogau lo be do xance lo ka nalpencu lo be mi tixnu		
+109796	1686173	la daniel cu ropamoi panzi la iakob		
+109796	2340565	la .daniel. cu du lo pa bersa be la .jakob.		
+110272	692907	do ba fliba		
+110272	692908	do ba tolsnada		
+111110	1946335	ko'a mutce cortu lo moklu		
+111110	1946338	.oidai moklu		
+113721	3230360	la tom ca ca'o dasni lo rotsu lacni		
+113721	3230362	la tom ca'a dasni loi rotsu lenjo		
+113841	4437650	la tom pu imposta lo mikce		
+113841	4437653	la tom pu jifkritrazu'e lo ka mikce		
+113945	645021	.u'e ra bajra sutra		
+113945	645254	sutra u'e bajra		
+114747	1701382	mi na ka'e curmi lo nu ta to'e clita		
+114747	1725884	mi na ka'e renvi lo nu ta jikfanza		
+114856	768293	ti ci'arse'u te briju ko'a		
+114856	768296	ti te briju fi'o ci'arse'u ko'a		
+115332	1502398	mi jbena bu'u la .amerik.		
+115332	3765451	ko'a pu jbena fo la bemjoitco		
+117261	4347477	le junla cu te tcidu lo tcika be lo lerci		
+117261	4348178	le junla cu julbaco		
+117896	2589354	mi la tom cu kamxada		
+117896	2589357	mi la tom cu me lo kansa zukte		
+117929	600788	ko'a mutce laldo .i ku'i tsali	257	
+117929	621304	ge ra mutce laldo gi ku'i tsali	257	
+117929	2635841	lo nu ko'a mutce lo ka tolci'o na zunti lo nu tsali		
+117929	2635844	ko'a mutce lo ka tolci'o .ije ku'i tsali		
+117929	2635855	to'e ki'u nai gi ko'a laldo mutce gi ko'a tsali		
+118234	657708	lo tanxe pu culno lo cukta		
+118234	657709	lo tanxe pu vasru so'i cukta		
+118388	763468	lo vi cukta na srana mi		
+118388	3083055	lo vi cukta cu me mi nai moi		
+119895	718824	ra na ru'e se janli lo karce		
+119895	718825	lo karce na ru'e janli ra		
+120715	3583767	la'oi Millie ca'o citka lo nanba		
+120715	3807261	la'o gy.Millie.gy. ca'o citka lo nanba		
+121404	2108187	ko viska la .tam. na.e mi		
+121404	2108189	ko viska nabo la .tam. .i go'i mi		
+121477	2318601	tadji ko'a fa zo'e .uanai		
+121477	2318719	mi nalju'o fi lo tadji be ko'a		
+122043	1923606	mi'a pu mo		
+122043	2376856	mi'ai co'i zukte ma		
+122143	1662873	no birje pu lo nu se tcika be li vo		
+122143	1662888	tu'a lo birje ku se to'e curmi pu lo se tcika be li vo		
+122702	5180797	mi tolcru lo nu do damva'u		
+122702	5183508	mi do .e'arnainde lo ka damva'u		
+123155	2719364	la'oi Aoi xamgu dansu		
+123155	2719365	la'oi Aoi mutce xamgu dansu		
+123155	3807287	la'o gy.Aoi.gy. xamgu dansu		
+123290	1625490	ko bevri lo karni mi		
+123290	1625491	ko bevri lo xrakarni mi		
+123290	1625492	ko bevri lo plekarni mi		
+123368	2050209	ko'a klama jdice		
+123368	2051135	pu jdice lo ka klama ta		
+123488	656556	lo nu zunti cu larcu		
+123488	656557	lo nu zunti larcu		
+123508	798005	xu lo mlatu pe la romas. latmo latcmo		
+123508	998126	xu lo latmo mlatu cu latmo latcmo		
+123514	811661	mi catra la.cev.		
+123514	811880	mi pu catra le cevni		
+123620	749027	gau ko lo baktu cu tisna lo djacu		
+123620	749028	ko tisygau lo baktu lo djacu		
+123744	705375	ui do nelci		
+123744	705378	mi gleki lo nu do nelci		
+124328	750348	vi ma nunma'ebre vorme la'o zoi ubu abu papapa zoi		
+124328	3347623	bu'u ma vinji nerkla vorme li .ubu .abu pa pa pa		
+124424	2500719	mi tirna lo nu zo'e ki'asku		
+124424	2577847	mi pu tirna lo nu camki'a		
+124429	1600903	mi na djica lonu klama la italias.		
+124429	1600905	.aunai mi klama la italias.		
+124625	1669887	vono lo prenu pu zvati		
+124625	5175723	.i vono prenu pu zvati		
+124715	1996966	la .tam. pu simlu milxe bo spaji lo nu facki lo nu la .meris. la .djan. spebi'o		
+124715	1998841	la .tom. cu simlu lo ka lo du'u la .maris. joi la .djon. pu ba'o spesi'u cu nalble spaji ce'u		@needs native check
+125086	788204	ta'i ma do tadni la.esperanton.		
+125086	788205	ta'i ma do tadni lo pa'arbau		
+125724	638870	lo mi mensi cu misno		
+125724	2171794	lo mensi be mi ku misno		
+126027	920541	mi puzi co'a cilre fi lo bangepu'o		
+126027	4755539	mi pu co'a cilre fi la .esperanton.		
+126080	1600914	.au mi bantadni lo bandu'e'u		
+126080	1664894	mi djica lo nu tadni lo dotybau		
+126586	1296791	do zmadu ro drata prenu loka mi prami		
+126586	1296792	do fo lo'i prenu cu traji loka mi prami		
+127038	2804894	le za'u ninmu pu dunda fi mi'a fe lo so'i cidja		
+127038	2804895	za'u ra pu dunda fi mi'a fe so'i lo cidja		
+127284	1686012	le gerku pe le lamji cu ckape		
+127284	2126715	le gerku pe lo pa la'izda cu ckape		
+127545	761882	xu mi ka'e ze'i surla		
+127545	1668432	.eapei mi cmalu surla		
+127633	852262	ra ba'o seicni		
+127633	852263	ra ba'o nonkansa		
+127779	4447689	lo'e nu da viska de cu nu da krici de		
+127779	4453466	lo'e nu viska cu nu krici		
+128502	2254149	da se pacna		
+128502	2254204	za'o se pacna		
+128594	761853	mi'a jirsezlu'i ca ro djedi		
+128594	1752078	mi'a sezlu'i ca ro djedi		
+128701	770831	la'e di'e pe mi danfu lo preti be fi do		
+128701	2186665	fi di'u spuda fa mi lo do preti		
+128953	1730861	ta'o do ma nanca		
+128953	1730865	ta'o do nanca li xo		
+128953	1730868	ta'o do renvi fi ma		
+128957	612881	ri'a tu'a lo savru mi pu na kakne lo ka sipna	257	
+128957	5181347	mi fliba lo ka sipna i ki'u bo savru		
+129186	1533704	.i ko'a puki tatpi .i ku'i ko'a ca'o gunka		
+129186	1533720	ko'a pu ca'o gunka ca lo za'i ko'a tatpi		
+129186	1533727	ko'a pu ca'o gunka je tatpi		
+130511	2312668	ko xruti lo jubme		
+130511	2561208	ko nicygau lo jubme		
+130511	2561214	ko xruti lo jubme lo ka cnici		
+130967	1073740	la cevni cu finti lo munje		
+130967	1681291	lo cevni pu finti lo munje		
+130967	2171769	lo cevna pu zbasu lo munje		
+131000	1896021	ko'a ba pleji fo ro da		
+131000	1896022	ko'a poi nakni bapleji foroda		
+131039	2017072	mi'o pedysi'u xu		
+131039	2017074	mi do pendo xu		
+131322	1098264	xu nelci le jugygu'e		
+131322	1664759	xu ko'a nelci lo jugygu'e		
+131387	1714972	ta ponjo		
+131387	5181815	le prenu cu ponjo		
+131468	1667651	.i lo xirma ce lo xasli cu datsi'u		
+131468	2362752	lo xirma cu drata lo xasli		
+131648	1216161	xu le nicte be lo prulamdei cu lenku		
+131648	1915299	xu le prulamdei nicte cu lenku		
+132208	3456501	lo ro gleki lanzu cu simxu lo ka simsa .i ro da poi tolgleki lanzu cu tolgleki tai lo me da moi		
+132208	3456526	lo ro gleki lanzu cu simsysi'u .i lo ro tolgleki lanzu cu fricysi'u lo ka tolgleki tai ma kau		
+132442	1369548	xu pu'i ciska ti poi lerfu	930	
+132442	1369550	xu kakne co ciska be ti poi lerfu	930	
+132472	1762058	lo mi bruna cu ricfu		
+132472	2529847	lo mi laldymau bruna cu mutce ricfu		
+132553	753734	la .sisil. jai glare ca lo crisa		
+132553	984071	mligla bu'u lo daplrsitcilia ca lo crisa		
+132848	627686	lisri co seldri mutce		
+132848	5180373	driri'a mutce lisri		
+132895	1672785	le vi karce cu di'atce		
+132895	1752469	le va karce cu mutce le jdima		
+133315	1714263	ta ba xajmi		
+133315	2254048	da bi'unai ba xajmi		
+133315	5181767	ei xajmi		
+133936	1689215	lo nu fanva cu te'irselstati		
+133936	1689228	lo nunfanva cu se tadni		
+134460	1713963	mi se mansa le se jerna be mi		
+134460	5073575	.ui se jerna mi		
+135041	4101873	lo strelka cu sinxa lo farna be lo nu muvdu		
+135041	5072240	le strelka cu sinxa lo pluta		
+135734	2793895	mi'a borg		cmevla=brivla
+135734	3763377	mi'a me lai borg		
+135745	1765848	mi viska le cukta poi cpana le jubme		
+135745	1765855	mi viska le cukta ga'u le jubme		
+135905	635890	mi so'e roi klama lo ckana ti'u li repa		
+135905	644548	mi ta'e sipna fi'o lectcika li so		
+135972	3438097	mi'ai bazi djuno lo jetnu		
+135972	3438099	baziku mi'ai co'a djuno lo jetnu		
+135991	2367539	la djunguos cu jungo bo ckaji		
+135991	2367542	lo jugygu'e ku ckaji lo ka jungo		
+136062	4226319	lo tsani zei'a carmi		
+136062	4226321	lo tsani cu zenba lo ka carmi		
+136185	3000677	mi za'o jinvi lo du'u lo kibro na mapti lo verba		
+136185	4167538	mi za'o jinvi lo du'u la .internet. na mapti lo verba		
+136594	5181692	le za'u nanmu ca'o zukte ma		
+136594	7675163	.i ma cu selgau lo nanmu		
+136594	7869216	.i lo nanmu cu zukte ma		
+137738	754683	.au mi klama la.siatl.		
+137738	754685	mi djica lo nu klama la.siatl.		
+137828	678020	da'i do se xamgu fa lo ka pu klama lo spita		
+137828	678028	do bilga lo nu klama lo spita		
+138408	5181563	xu do nitcu lo poi'i mi'a sidju fi ke'a		
+138408	5183269	xu do nitcu lo ka mi'a ce'u sidju		
+138891	2784163	la'oi Jiro djica lo ka pinxe la'oi Coke		
+138891	3807278	la'o my.Jiro.gy. djica lo nu pinxe loi me la'o gy.Coke.gy.		
+138891	3807284	la jiros djica lo ka pinxe loi me la kokakolas		
+138912	635899	lo ka kucli cu catra lo mlatu		@needs native check
+138912	3028386	lo nu kucli cu rinka lo nu lo mlatu cu morsi		
+139704	1584266	lo mi patfu pu klama lo mergu'e		
+139704	4170695	lo patfu be mi pu ba'o klama la bemjoitco		
+139736	987042	ra na'e bebmau do		
+139736	5180840	ra do na zmadu lo ni bebna		
+140050	785391	go'i .i mi co'e .i xu do me la.nakanon.		
+140050	1987935	mi go'i .i xu do la .naun.nakano. se cmene		@needs native check
+141188	743107	ra co'a cikna ti'u li ze		
+141188	753776	lo nakni cu cikybi'o ti'u li ze		
+141318	3719152	(sei A cusku) co'u ma do ca lo prulamcte cu cikna i (sei B cusku) cikna co'u lo se tcika be li ji'i 2 pi'e 30		@needs native check
+141318	3765279	lu co'u ma do ca lo prulamcte cu cikna li'u i lu li ji'i re pi'e cino li'u		
+141706	2611030	ti cukmirvelvei		
+141706	2611031	ti me dyvydy		
+141942	1520496	xu do djica lonu mi'o klama lo kindi'u		
+141942	1520532	.aupei mi joi do klama lo kindi'u		
+142310	5182821	ti noi grute cu se tasta lo mabla		
+142310	5184493	lo vrusi be ti noi grute cu mabla		
+142331	661741	ra cliva ca lo prulamdei se ka'a la.lyndyn.		
+142331	1758291	ca lo prulamdei cu klama la london		
+143000	5181545	xu do se bangu lo bancumunu		
+143000	5181547	xu do kakne lo ka tavla fo lo bancumunu		
+143317	1519509	seri'i mutce kamvli kei cpacu lo mutce selfuzme		
+143317	1519510	lo mutce kamvli cu te binxo lo mutce kamfu'e		
+143317	1539746	za'i mutce vlipa kei ja'e lo mutce selfuzme		
+143317	1539751	lo mutce kamvli cu se kansa lo mutce kamfu'e		
+144056	5184079	mi nelci lo nu tu'a do'i ma kau se sance		
+144056	5184084	mi nelci lo tarmi be lo sance be tu'a do'i		
+144376	2303824	so'iroi cusku lo jitfa		
+144376	2303826	sei lakne ko'a cusku lo jitfa		
+144376	2303831	ta'e cusku lo jitfa		
+144534	761905	ra mutce fengu lo panzi be ri		
+144534	761907	ra mutce fengu lo ri verba		
+144734	5259033	lonu ko'a cinba mi cu suksa		
+144734	5259035	.ue ko'a cinba mi		
+145342	1189852	.i mi jo'u ko zbasu lo bangu poi mi'o po'o jimpe mu'i lo nu no da jimpe lo te tavla pe mi'o		
+145342	1189853	.e'u doi mi'o do'u ko finti lo bangu pe mi'o mu'i lo nu no da jimpe lo se cusku be mi'o		
+145453	4755589	ma xamgu gau lau'u		
+145453	4755591	ma xamgu gau la'e di'u		
+145545	2998638	lo kamnu'e lazni traji cu me lo se lacri traji		
+145545	2998639	lo traji be lo ni ce'u lazni lo ka nupre cu traji lo ni ce'u se lacri		
+145553	633911	pukyje'u so'e prenu fa lo steci be vo'e po'o		
+145553	5180377	so'e lo prenu cu poi'i lo jetnu be ke'a cu .olkai lo ka ke'a djica lo nu ce'u fi ke'a se smusku		
+146156	1502485	lo rusko nixli cu nelci lo islant se zdani		
+146156	4333654	le'e rusko nixli cu prami le'e gugde'isu prenu		
+146321	1502407	lo rozgu ku se ponse la .teodoros.		
+146321	1914593	le rozgu ku se ponse la te,odoros.		
+146932	1932241	la .tam. cusku lo sedu'u tatpi		
+146932	3860215	la tom. cusku lo sedu'u la tom. ca tatpi		
+148143	5183223	mi'ai jai sarcu fai lo ka tavla zu'ai		
+148143	5184381	mi'o nitcu lo ka casnu		
+148950	602555	ko'a puze'i stali	257	
+148950	602881	ko'a pu ze'i va stali	257	
+149650	1510845	ko klama tezu'e lonu mi'o pinxe lo tcati		
+149650	4269774	i'i e'u ko pinxe lo tcati ka'ai mi		
+150177	1993776	ma loi jdini pu lebna		
+150177	1993777	ma jdini lebna		
+151015	2319112	mi co'u djuno lo du'u .ei krici ma kau		
+151015	2319122	mi co'u sanji lo .ei se krici		
+151335	985100	ta poi mlatu cu bunre		
+151335	1814204	le mlatu cu bunre		
+152278	761938	ma jdima lo kargu traji karce		
+152278	1730346	ma jdima le karce poi kargyrai		
+153261	2784055	sai e'u tavla fo la'oi Vabungula je la'oi Yuelami		
+153261	3807321	.e'usai mi'o tavla fo la'o xy.Vabungula.xy. je la'o xy.Yuelami.xy.		
+154127	2676211	vamji fa lo nu troci		
+154127	2676212	troci vamji		
+154127	2676213	pe'i lo nu troci cu vamji		
+154127	3759129	mi jinvi lo du'u prali		
+154729	789589	.a'e ba vilxasybo'a		
+154729	2050946	.a'e ba tsunami		
+155225	635806	la'oi .Parker. rinsa ko'a lonu cisma		
+155225	3807253	la'o gy.Mrs. Parker.gy. pu rinsa ko'a lonu cisma		
+155225	3807260	la misiz.parkyr pu rinsa ko'a lonu cisma		
+155497	4314554	lo ka srera cu kairpau lo ka remna .ije lo ka fraxu cu kairpau lo ka cesyvu'e		
+155497	4314566	[jo'au gadganzu] lo'i remna cu srera .ije lo'i cesyvu'e cu fraxu		
+155497	4317468	lo remna cu kai'a srera .ije lo cesyvu'e cu kai'a fraxu		
+155497	4317488	lo ka srera cu jinzi lo'e remna .ije lo ka fraxu cu jinzi lo'e cesyvu'e		
+155792	814737	le nixli be sepi'o le pipno cu selcmene zoi ny. akiko .ny.		
+155792	815388	lo nixli be se pi'o lo pipno cu me la.akikos.		
+156241	4187388	ko'a pu mo nanmu		
+156241	4187389	ko'a pu mo remna		
+156286	661661	xu ra jarco lo pixra do		
+156286	3759267	xu ko'a jarco lo kacmyxra do		
+156471	4412224	xu do pu'i viska lo fange ke vofli dacti		
+156471	4412252	xu do pu'i viska VFD		
+156534	1740957	ra pu danre lo batke gi'e pu denpa		@needs native check
+156534	3229450	ra pu co'i catke lo batke jebabo co'a ca'o denpa		
+156708	1669203	mi cpedu fi la ken fe lo nu sidju mi		
+156708	1716379	mi pu cpedu lo nu la .ken. cu sidju mi		
+156768	754689	ra na terpa da		
+156768	2804896	ra terpa no da		
+157197	683220	ma se cinri lo nu ca ma kau ra co'a speni		
+157197	2558075	mu'i ma da se vajni lo nu ca ko'a spebi'o		
+157576	881740	so'u xabju be la.kioton. cu pendo ra		
+157576	882570	so'u pendo be ra cu xabju la kioton.		
+158662	1666746	mi cpedu fi ko'a fe lo nu sidju mi		
+158662	2615035	mi cpedu fi ra fe lo ka sidju mi		
+160104	841720	ma valsi lo selvla be zoi zoi. 会社 .zoi lo bangenugu		
+160104	1513849	ma xe fanva zoi zoi. kaisha zoi. lo glibau		
+160104	5181286	do traduki zoi zoi.kaisha.zoi ma noi glico		
+160349	766702	jdini sela'u li so'u ne'i lo dakli		
+160349	766703	dakli so'u jdini		
+160630	671276	ta melbi cmalu nixli ckule		
+160630	671278	ta melbi cmalu bo nixli ckule		
+160740	5181902	ka'e te kavbu		
+160740	5181904	ju'o cu'i te kavbu		
+161135	701522	ko'a se spaji ca lo nu zgana lo pruxi		
+161135	701524	ko'a se spaji lo pruxi		
+161577	694990	ba'a ui nai ra fliba		
+161577	694992	ba'a oi ra fliba		
+161679	1768140	ra milxe xalbebna		
+161679	1947888	jibni xalbebna		
+161822	2295399	ro .alminiu ku jinme		
+161822	2608179	lo alminiu cu jinme		
+162089	1775955	.a'o ca pluka do		
+162089	1775958	.a'o do ca xamgu lifri		
+162089	1775960	.a'o do .io ca lifri lo xamgu		
+162198	1972234	mi roda xebni je se xebni		
+162198	1993993	mi xebni roda soi vo'a		
+162568	1755542	mi nelci lo nu caxmati		
+162568	2369920	mi nelci lo caxmati		
+163611	2305191	mi puca lacri le fetsi		
+163611	5182165	mi pu ro roi lacri le fetsi		
+163696	4347485	lo mi junla cu te tcidu lo tcika pe baza lo mentu be li 5		
+163696	4348181	le mi junla cu julbaco lo mentu be li mu		
+163794	657761	do mo'u fenki pei		
+163794	1740851	pei pi ro do co'a ca ca'o za'i fenki	2976;2978	
+165068	5182292	da'i le nakni co'a morsi		
+165068	5182297	da'i le fetsi co'a morsi		
+165959	1974841	la .tam. piso'oroi se sedyta'u		
+165959	1974842	la .tam. piso'uroi se sedyta'u		
+167471	2291096	do na viska		
+167471	2291097	do na kakne lo nu viska		
+168406	1517808	.i lonu ru'i klaku ku cacra li so'i		
+168406	1517811	.i lonu klaku je na'e sisti ku cacra be li so'o		
+168406	1517818	ko'a pu mutce se cacra klaku secau lonu sisti		
+172144	4366676	la tom jo'u la meris pu ba'o cadzu cliva		
+172144	4455183	la .tom. joi la .meris. cu kansi'u lo ka cliva		
+173231	3788020	do djica loi sakta je'i ladru		
+173231	3788021	do djica loi sakta ji loi ladru		
+175168	2119718	au mi jinga		
+175168	4325645	.ai mi jinga		
+176255	2312723	mi pu djica lo nu djuno lo du'u ma ba'o fasnu		
+176255	2312747	mi pu kucli lo ba'o fasnu		
+177543	638912	loi plise cu vrusi xamgu		
+177543	5181461	le za'u plise cu mutce kukte		
+179910	3424561	lo'e ricfu cu zenba lo ka ricfu		
+179910	3424562	lo'e ricfu ru'i zenba lo ka ricfu		
+180664	1502402	mi ralte lo remei be lo gluta		
+180664	2125929	mi ralte lo remei co gluta		
+181909	4676024	bu'u ma ra ca'o limna		
+181909	5184022	bu'u ma le za'u mei ca'o limna		
+183289	2372290	la .tom. pu barda		
+183289	5183915	la tom pu prane		
+184896	1655865	mi klama fo ma fe lo aftobuso tcana		
+184896	1655866	ma pluta lo aftobuso tcana		
+186780	3787624	ma pu ciska lo vi jufra		
+186780	3787625	ma pu ciska dei		
+188408	1890354	lo ko'a jamfu cu spofu		
+188408	1890363	lo ko'a jamfu de'a selfu ko'a		
+189187	1603160	xu do sidju mi lo nu bregau zi'o lo tersla		
+189187	1707545	e'o ko sidju mi lo nu bregau fi lo nunsla		
+190824	1108913	ju'i lobypli		
+190824	1108915	ju'i jbopli		
+191017	1121856	mi prami mi		
+191017	1213067	mi prami vo'a		
+191017	2607967	mi lo nei prami		
+191017	2607968	mi prami lo nei		
+191051	1097993	ta bloti		
+191051	1097996	ta brablo		
+191176	1745402	lo vi jufra na glico		
+191176	3787658	dei na jufra fi la glibau		
+192103	5183661	fe lo xo flora fa do jai zu'e te vecnu		
+192103	5183809	do .aidji lo ka te vecnu xo xrula		
+192103	5183813	do te vecnu do xrula		
+192411	2112475	do smadi lo jetnu		
+192411	4755658	le do se pesti'i cu jetnu		
+192467	2083380	lo censa prenu na zvati lo gugde be lo nei		
+192467	2083394	no prenu cu censa bu'u lo gugde be vo'a		
+192645	1771049	ko'a na sai bebna		
+192645	2124218	ko'a to'a jibni lo ka tolmencre		
+193534	1535623	mutce se vajni lonu di'i zukte lozu'o xadykelci'e		
+193534	1535624	mutce se vajni lonu zukte lozu'o xadykelci'e seti'u ro djedi		
+194871	3969711	lo tcini cu xlali		
+194871	3969712	lo stuzi cu xlali		
+199711	1966292	le cnino selsa'a cu se cmene zo'oi Lollipop		
+199711	3807295	le cnino selsa'a cu se cmene zoi gy.Lollipop.gy.		
+202476	3689134	la tom ca simlu lo ka mutce badri		
+202476	4207800	la .tom. cu si'au mutce to'e gleki		
+202476	4208633	si'au .uinaisai da'oi la .tom.		
+204319	622324	mi prami lo ka bajra ne se mau ro drata be vo'e	257	
+204319	2554482	lo nu mi bajra cu zmadu ro drata be vo'a lo ka mi prami		
+204592	991914	la naokos. pu'i sutra bajra		
+204592	1287825	la .NA,okon. cu sutra bajra		
+204935	746982	lo va nanmu cu morsi		sampu staile
+204935	774775	lo vi nanmu cu morsi		
+205336	4220981	lo bakrbisoni pe la .bufylos. ge'u poi lo bakrbisoni pe la .bufylos. cu cfipu ku'o cu cfipu lo bakrbisoni pe la .bufylos.		
+205336	5172661	lo bakrbisoni pe la .bufalos. noi ke'a se cfipu lo bakrbisoni pe la .bufalos. ku'o cfipu lo bakrbisoni pe la .bufalos.		
+205971	2343262	.u'u no da zifre kumfa tu'a mi		
+205971	2343265	.u'u kumclu		
+205971	2343266	.u'u ca kumclu		
+206212	5181830	la tom ca mokcu		
+206212	5209794	la tom ca co'a makcu		
+206747	1259710	ko'a panpi simlu gi'e ku'i xanka mutce		
+206747	1669850	ko'a pu simlu lo ka smacni .i ku'i ko'a pu xanka		
+207847	1681018	.i la. tom. pu ru'i gunka ze'a lo nicte		
+207847	5181776	la tom pu gunka ze'e lo nicte		
+208041	4380610	lo karni cu karni fo lo'e verntineidja		
+208041	4380631	ta karni fo le'e verntineidja		
+210951	1655852	mi klama fo ma fe lo tcadu		
+210951	1655855	ma pluta lo tcadu	991	
+210952	1655873	mi klama fo ma fe lo mritcana		
+210952	1655874	ma pluta lo mritcana		
+213173	2345234	lo fetsi cu gasnu lo nu lo djacu cu glare		
+213173	2345235	ko'a glagau lo djacu		
+213370	5182944	ca banzu cafne		
+213370	5184474	ca cafne tcemli		
+214051	1686025	lo prenu poi ke'a catra la'oi JFK cu te pleji fi la'oi CIA		
+214051	3807323	lo prenu poi ke'a catra la jyfykys cu te pleji fi la cy'ibu'abus		
+214309	5183161	no le dacti cu jai spaji mi		
+214309	5184413	no ru mi spaji		
+214334	1686229	li re du lo ropa namcrprimu poi lamli'e lo namcrprimu		
+214334	1686230	li re se steci lo ka namcrprimu je cu lamli'e lo namcrprimu		
+214600	1763084	ko'a xabju lo ragve		
+214600	1763085	ko'a xabju lo ragve be lo dargu		
+214898	1762691	xo lo verba ba se ctuca le cnino		
+214898	1762710	xo verba pu'o se ctuca le cnino		
+215082	1767858	le sonci pu mrobi'o		
+215082	1767859	le sonci ca morsi		
+215472	1775964	do .io me lo ja'a spofu		
+215472	1775965	do me lo ja'a spofu		
+215473	1775927	ko'a salci dukse		
+215473	1775929	ko'a dukse lo ka salci		
+215473	1775932	ko'a salci carmi		
+215474	1775933	do salci dukse		
+215474	1775935	do .io dukse lo ka salci		
+216232	1857299	roda ka mlejgi		
+216232	4456847	kosmycau be lo kosmycau .i ro da kosmycau		
+216299	710380	la'oi Pharamp ka'argau lo titnanba re da		
+216299	3807326	la'o gy.Pharamp.gy. pu ka'argau lo titnanba re da		
+216326	4429028	ko'a poi ke'a ji'efri secau lo ka ce'u bebna cu prije seme'a lo ni ko'a jinvi lo du'u nei		
+216326	4429049	lo'e poi'i rivbi lo ka bebna cu jai mleca fai lo ka prije kei lo jai se jinvi be vo'a		
+216326	4429099	lo nu se bebna kei claxu jmive na tankomo lo ka prije kei lo ka jinvi		
+217032	1807975	mi ji do ralte ti poi cukta		
+217032	1807984	ma ralte ti poi cukta		
+218106	1591588	se suksa lo nu mi viska lo melbi cipni		
+218106	1974811	mi viska lo melbi cipni		
+218617	3811330	le nakni pu cusku lo se du'u ny pindi		
+218617	3811344	le nakni pu smusku lo ka pindi		
+222171	2998636	la .tom. pu ja'a djica lo du'u ri gleki kei kau		@needs native check
+222171	2998637	lo ja'a se djica be la .tom. cu du'u ri gleki		
+222436	1963377	vi tolsnura		
+222436	3777488	va ckape		
+224236	1664445	mi platu lo nu troci lo nu tcidu lo drata cukta		
+224236	2252936	mi platu fi lo nu tcidu so'o drata cukta		
+226608	1972187	lo tolvai nunsrera cu simlu lo se stasu silna		
+226608	1972325	lo tolvai nunsrera lo se stasu silna cu simlu		
+227630	1989556	nei		
+227630	3787622	dei jetnu		
+227817	1994752	"pamei je'i remei farna" ".i .yyy. remei"		
+227817	3765991	lu pamei je'i remei farna li'u co'e .i lu .y. naje li'u co'e		
+227821	656537	na'e vajni fa lo jdima		
+227821	656538	lo jdima mi na vajni		
+228523	3294616	le pa cipni ca morsi		
+228523	3294619	le pa cipni pu co'a morsi		
+228561	3643965	mi na gunka bu'u ti		
+228561	3643966	mi bu'u ti naku gunka		
+228595	1097929	ju'opei zergau		
+228595	1763046	vedu'o ma do birti lo nu ko'a zeipre		
+231765	3692603	zo'oi Zug jai nandytce lo cilre be fi lo dotybau		
+231765	3807297	zoi dy.Zug.gy. jai nandytce lo cilre be fi lo dotybau		
+232396	685972	no da va zdani		
+232396	685973	no zdani cu va zvati		
+235540	1770989	.oinaicai ra sanga		
+235540	1857222	.u'e ko'a melbi sanga		
+237687	2254158	va ku lo minra cu zvati		
+237687	2254160	da minra		
+237688	2254197	da nenri		
+237688	2254198	da poi jmive cu nenri		
+240124	2312430	frili lo nakni fa lo nu pedbi'o		
+240124	2312444	frili lo fetsi fa lo nu pedbi'o		
+241266	2340096	lo nakni fi ko'a pu camcpe lo nu xrukla		
+241266	2340584	ko'a ko'e pu camcpe lo nu xrukla		
+241403	2343282	lo nakni cu barda du'inai ru'e lo vo'a patfu		
+241403	2343284	ko'a barda du'inai ru'e lo ko'a patfu		
+241403	2343286	ko'a barda du'inairu'e lo patfu		
+241451	2345256	.au mi tavla do lo vi liste		
+241451	2345259	.au mi joi do casnu lo vi liste		
+241958	2380528	mi xebni lo ka zgana lo nu do tai co'e		
+241958	2572684	mi xebni lo nu zgana ro nu do se tasmi lo simsa		
+242419	2130536	xu mu'i makau do catra be mi djica		
+242419	2130537	xu mu'i makau do djica lonu do catra mi		
+246817	2065059	.au flaume pesxu		
+246817	2469699	.au zirsmela pesxu		
+246817	2469703	mi djica tu'a lo flaume pesxu		
+249297	5183519	ro da se krinu de ca ti		
+249297	5183889	ca ti ro da jai se jimpe mi		
+249904	2589422	la golf cu jai tolzdi		
+249904	2589424	la golf cu badrygau		
+250064	2589419	ra poi nakni pu rumgau pe'a lo risna be ra poi fetsi		
+250064	2589421	ny pu rumgau lo risna pe fy		
+250729	2844833	la .tom. cu jai se ditcu pimuji'i ditcu be tu'a la .maris.		
+250729	2844911	lo se nanca be la .meris. cu du li mo'e lo se nanca be la .tom. pi'i ji'i re		
+251034	1752094	mi pu bilga lo nu mi ko'a spuda		
+251034	1767828	.ei mi ko'a pu spuda		
+251399	2633409	.au mi cliva lo ckule		
+251399	2633410	mi djica lonu cliva lo ckule		
+252335	612882	pei glare ne'i le vi kumfa	257	
+252335	619597	pei glare ne'i lo vi kumfa	257	
+253945	5182803	ca su'o balvi mi ze'a darxi do		
+253945	5184495	ca su'o balvi mi jinga fi do		
+255119	2352824	mi djica lo nu mi djuno so'i u'e da		
+255119	2352836	so'i u'e da se djuno mi sei se djica be mi		
+255119	2352843	so'i u'e da se djuno mi i se bo se djica mi		
+255790	716168	na go'i ie		
+255790	716169	na go'i .i mi tugni		
+256604	2093444	.oi mi cortu lo kanla		
+256604	3777502	.oi lo kanla be mi cu se cortu	4091	
+262225	674777	mo lo cukta poi mi vi punji ca lo prulamdei		
+262225	674783	mo lo cukta poi mi punji ke'a ti ca lo prulamdei		
+265996	2343243	lo mi ckule dakli cu mutce tilju		
+265996	2343244	lo mi cukta dakli cu mutce tilju		
+268446	5184199	au mi jundi lo ckape		
+268446	5184307	.au mi capyju'i		
+270959	2379915	sei jalge lo fetsi pu zanru lo selti'i		
+270959	2379916	sei jalge ko'a pu zanru lo selti'i		
+279867	5180980	le fetsi pu katna le torta le re mei		
+279867	5183483	ru pu katna lo kenka su'oi relmei		
+283296	2798537	naipei do bredi		
+283296	2798541	pei do pu'o na bredi		
+285374	1763054	lo cmalu pixra cu vajni semau so'i valsi ju'e jufra		@needs native check
+285374	3404434	lo pa cmalu pixra cu selvamjymau lo so'i valsi ja jufra		
+285374	3404435	lo pa cmalu pixra cu se vamji lo bramau be lo vamji be lo so'i valsi ja jufra		
+285675	5182283	pei do krici		
+285675	5185318	nandu xu nai fa lo ka krici		
+290206	728363	no da zmadu lo za'i kanro vau lo ka xamgu		mansa staile
+290206	728364	no da xamgu zmadu lo za'i kanro		
+290206	728729	no da xauzma lo za'i kanro		
+291012	3630199	le nakni cu cnano lo ka sraji clani vau gi'e blabi gi'e se kerfa lo bunre gi'e se kanla lo bunre		
+291012	3630202	le nakni cu klani li no'o lo ka clani lo ka sraji ije lo go'i cu blabi gi'e se kerfa lo bunre gi'e se kanla lo bunre		
+292239	1657056	.i lo nu fliba cu lakne		
+292239	4004330	la'a ko'a ba fliba		
+294085	1681038	.i re lo stizu pu stodi lo ka kunti		
+294085	1788797	re stizu pu za'o se zutse no da		
+295083	3765594	ti na ka'e jelca		
+295083	3765596	ti na ba jelca		
+295083	3765611	ti na jelca		
+295126	2293852	ro ko'a pu sanli		
+295126	2382358	romi'a cikna		
+295311	2368725	xu da do pu jungau de la'e di'u		
+295311	4271611	xu da do de ru jungau		
+295333	2803879	mi ba pleji sepi'o la'oi Visa		
+295333	3807315	mi ba pleji sepi'o le me la'o gy.Visa.gy.		
+297120	1686209	la keis cu sinma ro da enai ky		
+297120	1686212	la keis cu sinma da'apa prenu enai ky		
+299793	1714602	ma zgicu'a ca lo cabdei		
+299793	1714613	ma me dyjy ca lo cabdei		
+301321	657753	lo cmaci cu tercu'e traji lo ka mi ce'u tadni djica na		
+301321	657756	lo cmaci cu ro moi lo'i tercu'e poi mi tadni djica		
+301321	657758	lo cmaci ja'asai ro moi da poi mi tadni djica		
+301321	1244750	lo cmaci cu tercu'e serai lo ka .aunai mi tadni ce'u		
+301321	1244779	lo cmaci cu romoi lo'i tercu'e lo nu zmadu fi lo ka mi ce'u tadni djica		
+301591	623795	ki'u tu'a lo snuti lo nu mi klama lo ckule cu lerci	257	
+301591	623799	ki'u tu'a lo snuti mi jai lerci fai lo nu klama lo ckule	257	
+301835	4187445	lo co'e pe do cu xagmau		
+301835	4187446	lo co'e po do cu xagmau		
+305100	4168171	la lojban jai bau cusku fai mi	4251	
+305100	4168174	mi cusku bau la lojban		
+305159	4170248	lo stizu cu na'e xunre skari	4255	
+305159	4170252	lo stizu cu na'e xunre be ci'u lo ka skari	4255	
+305162	4170258	mi na pu klama lo zarci	4255	
+305162	4170260	mi punai klama lo zarci	4255	
+305173	4170573	do klama lo zarci	4256	
+305173	4170574	do'o klama lo zarci	4256	
+305173	4170575	ko klama lo zarci	4256	
+305424	1098134	mi djuno lo du'u la'oi cntrational se cinri la lojban		
+305424	3807319	mi djuno lo du'u la'o gy.cntrational.gy. se cinri la lojban		
+305428	2803613	ta'i ma do cilre la lojban		
+305428	2803628	ta'i ma do pu cilre la lojban		
+305428	3941901	ta'i ma do mo'u cilre fi la lojban		
+305429	1122380	mi djica lo nu lojbo bacru		
+305429	1601122	.au mi baupli la lojban.		
+305482	2291134	ma prami ma		
+305482	2382219	ma pu prami ma		
+305484	4189406	lo mlatu cu pinxe	4263	
+305484	4189407	le mlatu cu pinxe	4263	
+305484	4189408	la mlatu cu pinxe	4263	
+305484	4189466	lo mlatu ku pinxe	4263	
+305486	4189435	.e'unai le bradi cu gunta	4263	
+305486	4189436	.e'unai lo bradi cu gunta	4263	
+312027	636705	la'oi pinocchio cusku lu lo mi nazbi ca banro li'u		non-standard
+312027	3807317	la'o gy.Pinocchio.gy. cusku lu lo nazbi be mi ca banro li'u		
+313610	1614992	lo vi titspi cu fepni li bino		
+313610	2307368	jdima lo vi titspi fa li pi bino		
+321353	3230352	mutce cilmo		
+321353	3230353	banzu cilmo		
+322881	763728	lo su'u djuno tu'a lo sevzi na frili		
+322881	765185	lo nu djuno fi vo'e na frili		
+323454	1655607	mi prami do - .i go'ira'o		
+323454	1655610	mi prami do - mi prami ji'a do		
+324511	3449969	.e'o do zenba lo ka stali ze'a lo mentu be li xokau vau li mu		
+324511	3449970	.e'u ze'a lo mentu be li mu do na cliva		
+327370	1662857	se jdima lo ci rupne'uru		
+327370	1662860	se jdima lo rupne'uru be li ci		
+330277	960850	mi na morji fi lo do nilclani		
+330277	1752123	mi na morji lo du'u do mitre ma kau		
+331111	4347502	le pa sinxa junla cu te tcidu lo tcika pe baza lo mentu be li 10		
+331111	4348285	le cikyjunla cu julbaco lo mentu be li pano		
+333340	1809168	lo mlatu ku .enai mi cu nelci tu'a lo smacu		
+333340	3227621	le pa mlatu cu nelci lo smacu i mi na'e nelci ri		
+336610	5184154	fau gi ba lo nu le solri de'a te gusni gi pu ku co'a lenku		
+336610	5184327	ba lo solnuntolcanci co'a lenku		
+338751	1993751	mi bazi cliva seka'a lo renytcana		
+338751	1993755	mi co'a cliva seka'a le renytcana		
+343011	1563088	la bil. sisti lonu ta'e tankypli		
+343011	1563089	la bil. puco'u ta'e tankypli		
+345430	2998621	bu'u lo kensa no da ka'e tirna lo nu krixa		
+345430	2998622	va'o lo kensa no da su'o mu'ei tirna lo nu krixa		
+350471	4283997	xu do fizbu lo ka ca'a pare'u stuvi'e le gugde'itu		
+350471	4284046	ue'ipei do pare'u stuvi'e le gugde'itu		
+352743	1755327	mi tavla fo la lojban		
+352743	1755420	mi se bangu la .lojban.		
+352743	1755421	mi se bangu lo jbobau		
+352788	1624898	mi'a pu zbasu lo badydi'u lo canre		
+352788	1752024	mi'a pu zbasu lo canre badydi'u		
+359935	2023582	mi djica lo ka bajra		
+359935	2023583	.au mi bajra		
+360749	1656974	.i clite krosa'i		
+360749	3348184	mi pu clite krosa'i		
+376947	2312644	ganai jadyke'a lo pritu kerlo gi sinxa lo du'u mitcinse		
+376947	2312657	ganai gau do jadyke'a lo do pritu kerlo gi sinxa lo du'u do mitcinse		
+377648	2042015	vi bifcau		
+377648	2042016	na'e vi brife		
+381453	742780	.e'usai gau ko lo nu tugni ku te vreji		
+381453	744596	e'u sai le te tugni cu se vreji		
+382308	753753	la .pol. mutce tavla		
+382308	1752493	la .pol. cu dukse tavla		
+384209	752114	ko'a renro lo ko'a selkei		
+384209	752117	ra renro lo vo'a selkei		
+384209	752118	ra renro lo selkei be vo'a		
+384294	1669819	lo ponjo prenu cu clite		
+384294	5044232	le'e se gugdejupunu cu clite		
+384845	2584191	lo korvo cu xekri		
+384845	4308379	lo'e cipnrkorvo cu xekri		
+390345	2286726	ma pleji fi do		
+390345	2286903	ma pu pleji fi do		
+390746	4347483	lo va junla cu te tcidu lo tcika pe baza lo mentu be li pa		
+390746	4348179	le meta junla cu julbaco lo mentu be li pa		
+395832	1750921	.a'u ko'a ca'o zukte zo'e		
+395832	1750927	ko'a zukte zo'e .uanai		
+402259	1759292	lo nu do cpacu lo liste be lo'i sarcu cabra ti cu selcru		
+402259	1759350	le liste be lo'i sarcu cabra jai selcru viku		
+402759	4314212	.e'anai do tarti lo mabla ka cifnu		
+402759	4314440	na curmi fe lo nu do tarti lo mabla ka cifnu		
+402776	4313987	mi'a za'o nitcu lo nu sisku tu'a lo genxu		
+402776	4316766	mi'ai ca'o jai se bapli fai lo ka mitysisku le pa genxu		
+403091	1871438	la grusi poi nanmu cu binxo lo te bende ba'o lo nu mi'a cuxna vo'a		
+403091	1871444	lo nu ma'a cuxna la grusi poi nanmu cu galfi ri lo te bende		
+403753	2000016	mi karbi ti poi pixra ku'o ta poi pixra		
+403753	4366664	mi pu karbi lo ti pixra lo ti pixra		
+406221	3759210	mi jilra do lo ka kanro		
+406221	5180785	mi do jilra lo ka zabna kanro		
+407502	1667547	la'oi GPS pe mi mutce xamgu se sazri		
+407502	3807265	lo me la gypysys ku pe mi mutce xamgu se sazri		
+407502	3807267	lo me la'o my.GPS.my. ku pe mi mutce xamgu se sazri		
+408115	2254049	na drata		
+408115	2254053	ba drata		
+408911	1655727	xu do pu djuno fi le du'u ...		
+408911	4311861	ju'oipei ...		
+409079	2252949	mi djica lo ka zukte noda		
+409079	2252950	ro da zo'u mi na djica lo ka zukte da		
+414450	1920177	.ai		
+414450	1920178	.ai.e'e		
+417159	1121866	mi ba klama ca le nu do no'a		
+417159	3675550	mi ba klama i cabo do go'i		
+417273	1752498	lo braxamsi cu toljinsa		
+417273	4011143	le ve'u xamsi cu to'e jinsa		
+417408	1481464	tolmi'u ru'a lo ta rufsu cmalinsi cu fanmo		@needs native check
+417408	3434608	i ku'i la'acu'i ja'o loi vi cmana fe'eco'a fe'eca'o canci		mansa staile
+418339	1166740	mi kelci la'oi SpaceChem		
+418339	3807242	mi kelci la'o gy.SpaceChem.gy.		
+418503	1669902	ko'a nitcu lo mapku		
+418503	2363232	nictu lo stedu calku po'o		
+418777	2521325	lo djedi ca'o masno .oi prubi'o		
+418777	2521352	lo djedi cu malsno prubi'o		
+419777	1993963	.uecai		
+419777	1993964	cai spaji		
+421146	1989519	.e'anai do cliva		
+421146	1989521	mi tolcru lo nu do cliva		
+424286	1545864	ma poi pagbu le vi cukta cu vasru le jufpau		
+424286	3300516	lo jufra cu zvati ma poi pagbu lo vi cukta		
+425293	724803	lo nu do jai cfari cu sarcu		
+425293	724806	lo nu tu'a do cfari cu sarcu		
+425974	1655880	mi klama fo ma fe lo tatpi cukta barja		
+425974	1655882	ma pluta lo tatpi cukta barja		
+425975	1655884	mi klama fo ma fe lo gusta		
+425975	1655886	ma pluta lo gusta		
+426081	1667669	mi je'a nanmu		
+426081	5182462	mi jetnu prenu		
+426128	5182496	do jai sarcu fai lo ka co'a		
+426128	5184546	ko'oi do jai cfari		
+426128	5184548	ko'oi do pa moi		
+426198	1671777	la'a do vasru ko'a		
+426198	1671778	la'a do jitro ko'a		
+426288	1682838	le nolraitruni'u be la gligu'e cu tamne le nolraitrunau be la .sferies.		
+426288	1683020	lo nolraitru be le gligu'e cu ckini lo nolraitru be la sferies		
+426319	1685991	noda zmarai lo ro nonzau mulna'u		
+426319	1686033	no da zmarai lo ro nonmau mulna'u		
+426322	1686010	ganai su'ore prenu cu banli gi no prenu cu du lo ropa banli prenu		
+426322	1686027	ganai su'o re prenu cu banli gi no prenu cu ropamoi fi lo banli prenu		
+426324	1686023	la'oi Russell na se steci lo ka ce'u finti la'o zoi Principia Mathematica zoi		
+426324	3807325	la'o gy.Russell.gy. na se steci lo ka ce'u finti la'o gy.Principia Mathematica.gy.		
+426328	1686037	fau lo nu do na ka'e kansa lo se prami be do vau ko prami lo se kansa be do		
+426328	1686038	jagi do ka'e kansa le se prami be do gi ko prami le se kansa be do		
+426330	1686055	le ralju be la'oi IBM cu speni lo zvati		
+426330	3807274	lo kagytrujalju be la'o gy.IBM.gy. cu speni lo zvati		
+426330	3807275	lo kagytrujalju be la ibubymys cu speni lo zvati		
+426344	1686170	la kikeron cu du la tulius		
+426344	1686171	ro da go du zei kikeron gi du zei tulius		
+427119	2082055	je'u ma'a se tuple vo da		
+427119	2082056	je'u fe ma'a vo tuple		
+428303	1516800	tcati i pinxe i xamgu		
+428303	2615921	da tcati ije mi pinxe da ije mi gleki		
+429236	1878597	mi mrilu lo se dunda ko'a ki'u lo zi jbesla be ko'a		
+429236	1878600	mi mrilu lo jbesla se dunda ko'a		
+430134	2622578	mi co'a ralte lo mlatu		
+430134	2634821	mi ba cpacu lo mlatu		
+431390	4755633	.e'e nai mi cfifa'i do lau'u		
+431390	4755634	.e'e nai mi cfifi'a do la'e di'u		
+432637	1991851	mi mi na du		
+432637	1991852	mi na du mi		
+438435	2096163	.iu ro'o nai		
+438435	4225346	mi tubypa'i do		
+438691	2113478	ma ca ca'o bajra fe'eso'iroi lo kumfa nenri .i lo si'au smacu		
+438691	2113496	ma ca ca'o bajra fe'eso'iroi lo nenri be lo kumfa .i lo ju'oru'e smacu		
+441042	4433653	la .tom. pu zgana sanli		
+441042	4433675	la .tom. sega'a pu sanli		
+443077	2253944	xu pu na xajmi		
+443077	2253946	je'unaipei pu xajmi		
+443151	2286802	ma se catra		
+443151	2382200	ma pu se catra		
+443171	2382192	ma pu spaji do		
+443171	2382193	ma noi jmive pu spaji do		
+446049	3270824	ko mi na jungau fo lo pu se viska be mi		
+446049	3283716	ko na jungau fi mi fe lo du'u mi pu viska makau		
+447179	2312541	mi pu ja'a binxo lo fengu		
+447179	2312542	mi pu co'a je'asai fengu		
+447508	2318579	mi na'e djuno lo du'u jatna ko'a ta'i ma kau		
+447508	2318585	mi na'e djuno lo du'u .ei spuda ko'a ma kau		
+447508	2318590	spuda ko'a zo'e .uanai		
+447554	2319184	mi tolsanji da poi mi pu denpa		
+447554	2319193	mi na'e sanji da poi mi pu pacna		
+447555	2319202	mi tolsanji da poi mi pu pensi		
+447555	2319204	mi na'e sanji da poi mi pu jinvi		
+447557	2319172	mi za'o tolsanji tu'a da poi mi zukte		
+447557	2319175	mi za'o na'e sanji tu'a da poi mi ca'o zukte		
+448637	2340591	batke fi lo nunbrari'a		
+448637	2340593	ti nunbrari'a batke		
+448740	2348999	ca'e ra me lo nandu poi zgagau fi lo nu lo prenu cu mokau		
+448740	2350847	ca'e lo nandu cu jarco lo bu'a poi lo prenu cu bu'a		
+450537	2368717	da pu fonta'a .i ko smadi lo du'u ma kau go'i		
+450537	4271597	da pu fonjontoi .i ko smadi lo du'u lo go'i cu mintu ma kau		
+450539	2368729	va'o lo nu da'i do viska su'o prenu zo'u ko mi ba zi sai jungau		
+450539	4271608	ko ga nai viska da gi ba zi sai jungau mi		
+450542	2368737	mi na jinvi lo du'u da djuno lo danfu		
+450542	4271603	pe'i no da djuno fi lo danfu		
+450543	2368739	lo banxa catni cu rivbi lo nu jdice da		
+450543	4271601	lo banxa cu rivbi lo ka jdice da		
+456904	2018247	pu zvati fa da'a re lo prenu		
+456904	3695878	da'a re lo prenu pu zvati va		
+457213	1762673	lo'i verba bazi se ctuca le cnino		
+457213	1762689	bazi benji lo'i verba le cnino ctuca		
+460146	2526341	do ka'e tervecnu ma bu'u lo zarci		
+460146	2526343	ma ka'e se vecnu bu'u lo zarci		
+467761	2593119	mi ba smaji		
+467761	2593121	mi ba jai to'e vlile		
+467959	2533741	mi pu jinvi lo du'u la tom mi pendo		
+467959	2572811	mi pu frati fi la tom tai lo nu ri pendo		
+471246	2631789	la saras cu sanga lo se gleki ije fe lo se gleki fa la saras cu sanga		
+471246	5156358	la .salis. cu vecnu lo xamsi danlu calku ku ne'a lo se zbani		
+473982	3692733	ko tu'a mi ze'i denpa		
+473982	3693396	e'o do ze'i denpa		
+475113	4296916	la .tom. cu cliva ca lo ni'u so'o moi'o be lo cacra		
+475113	4297037	la .tom. cu cliva pu za lo cacra be li so'o		@needs native check
+475738	1259260	mi na pacna lodu'u makau se jalge lo cipra		@needs native check
+475738	1506156	le jalge be le nu cipra cu spaji .oi mi'a		
+476983	4225884	ba'a na ziljmina fa lo nabmi		
+476983	4226457	ba'a na za'umoi nabmi		
+483691	5183472	mi se bangu no na me lo fraso jo'u lo glico		
+483691	5184331	lo fraso jo'u lo glico cu ro mei lo bangu be mi		
+483691	5184332	lo fraso jo'u lo glico cu .olkai lo ka bangu mi		
+484605	5183566	mi na nelci lo tarmi be lo dacti bei bu'u ti		
+484605	5183860	mi na nelci ti noi tcini		
+487515	2803593	.ai mi ba mulno ciksi ve cu'u la uikis		
+487515	2805319	.ai mi ba ciksi ve cu'u le uitki		
+493064	3692857	lo bangu zo'u sei ma'a djuno lo remna by finti		
+493064	3692859	lo bangu poi ma'a selsau cu se cupra lo remna		
+494632	645273	ra campa'a lo nu snada		
+494632	645280	ra pacna lo nu va'o ro da snada		
+497751	4755675	pu mrobi'o lo velxai		
+497751	4755676	pu mrobi'o tu'a lo cagna		
+504842	2990205	do na ninmu		
+504842	2990206	do na nixli		
+506700	1506705	pu li'i ko'a cortu		
+506700	1506720	ko'a pu cortu		
+529622	656549	gau vacysai		
+529622	656553	vacysai sepo'i bu'u lo jubme		
+531206	3267089	bu'u lo zdani no'u la .ryli'ex. la .kytxulxus. noi morsi ca'o senva denpa		
+531206	3268180	bu'u lo be vo'a zdani be bu'u la rliex la ktulxus noi morsi ca ca'o denpa fau lo ka senva		
+531416	3269449	li cino ce'o cipa cu iunkoda zo'oi 01		
+531416	3807296	li cino ce'o cipa cu iunkoda zoi .u.01.u.		
+535426	766238	.ui do klama		
+535426	3754426	mi'a gleki lo nu do klama		@needs native check
+547558	3479119	lo rusko bangu cu te valsi fi no da fe lo se zifre		
+547558	3479122	no da valsi lo se zifre lo banru'usu		
+549436	3534250	ne'aunai racli		
+549436	3534251	sai racli		
+551343	3689164	la tom cu kinda lo ka nitcu		
+551343	3944488	la tom cu sorta lo ka nitcu du'e da		
+555476	3699771	bagi mi citka gi mi klama le zarci		
+555476	3744141	pugi mi klama le zarci gi mi citka		
+576886	4755624	.au pei nai do ra vitke		
+576886	4755625	xu nai do djica lo nu do ra vitke		
+587764	3982095	lo valsi cu zmadu lo cladakyxa'i lo ka katna pe'a xo kau da		
+587764	3982096	lo valsi ne se mau lo cladakyxa'i cu katna pe'a za'u da		
+595818	4168177	lo nu mi lebna lo cukta cu se krinu lo nu mi viska cy		
+595818	4168179	mi jai se krinu lo nu mi viska lo cukta kei	4251	
+596039	4210415	iuro'o toi'e uinai		@needs native check
+596039	4210420	uinai mi lifri lo ka prami		
+596908	4296970	bu'u nau'u fasnu ca lo ni'u ci moi'o be lo nanca bei lo ni'u vo moi'o be lo djedi		
+596908	4297038	bu'u nau'u fasnu pu lo nanca be li ci be'o joi lo djedi be li vo		
+597885	4375666	la .tom. cau'a smusku lo jetnu		
+597885	4375670	ja'aku ja naku la .tom. cu smusku lo jetnu		
+599123	4462421	no datpre cu djuno lo du'u makau lizdu'o mi		
+599123	4462423	no datpre cu djuno lo dumdu'o be lo li'imdu be lo kamcedu be mi		
+608708	5786426	i la tom pu ku sazri lo karce gi'e se ta'i bo klama lo stuzi be lo nu jibri vo'a		
+608708	5786433	i la tom pu sazri lo karce lo ka klama lo jai jibri		
+630345	1740838	zo'oi Steve mergu'e cmene		
+630345	1920187	la .stiv. cu merko cmene		
+630345	3807249	zoi gy.Steve.gy. merko glico cmene		
+671526	2701788	lo tcima na ba xamgu		
+671526	2701792	lo za'umei tsani na ba klina		
+707626	601070	la .keit. joi la .braiyn. cu casnu le larxra	257	@needs native check
+707626	623824	la.keit. jo'u la.braiyn. pu casnu lo pixra	257	
+757854	2998641	.e'i nai ro roi jetsku		
+757854	2998642	na bilga lo ka ro roi jetsku		
+769373	7975733	.i mi nelci le nu na dunda le skuselzu'e		
+769373	7975734	.i au nai mi na dunda le skuselzu'e		
+789136	695911	mi vitke ko'a .i ku'i ko'a na zvati lo zdani be vo'a		
+789136	697544	mi vitke ra .i ku'i ri na zvati le zdani		
+799357	5181269	mi viska la djeimyz pu zi		
+799357	5181270	mi pu zi viska la djeimyz		
+800751	2159059	ma satci smuni zo'oi precise		
+800751	3807292	ma satci smuni zoi gy.precise.gy.		
+827982	7579526	.i xu do ba jmini lo xukmi lo mi cidja		
+827982	7579534	.i xu do ba jminxu'i lo mi cidja		
+837278	760229	ra bi'unai mo		
+837278	2470185	da bi'unai jai pu mo		
+845558	1750496	losu'u lacri lo certu cu zmadu losu'u se zanru lo jdaca'i	1098	
+845558	1750499	lo certu se zgana cu zmadu lo jdaca'i se zanru		
+857267	2368771	za'u ko'a mo'u fanva ro da		
+857267	2368772	za'u ko'a pu fanva ro da		
+859575	2379866	xu le gerku cu me lo xekri		
+859575	2379867	xu le gerku ku xekri		
+860744	1581388	lo nu lifri cu saske xamsi pe'a		
+860744	1724042	lo nu lifri cu mamta pe'a be lo saske		
+868183	2307147	pa mai .e'u do ma ko'a djuno		
+868183	2307150	pa mai do ma ko'a djuno		
+952171	1227685	ta sorpeka xu		
+952171	1513846	ta sorprekarce xu		
+952171	1513847	ta basfa xu		
+952209	2480494	.i lo crisa cu citsi lo ka glare dukse fi lo ka lo dunra cu dukse lo ni lenku kei ce'u		
+952209	2480496	.i da zo'u lo crisa fa'u dunra cu citsi lo ka glare fa'u lenku dukse fi da		
+952212	2834853	ro da co'a fenki tai zo'ei lo no'a		
+952212	2834856	ro da co'a fenki tai lo steci be vo'a		

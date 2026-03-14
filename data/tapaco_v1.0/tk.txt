@@ -1,0 +1,1165 @@
+0	3834466	Men iýjek.		
+0	7941307	Men diñe açlykdan edýärin.		
+10	7917246	Iňlisçe gepleýärmi?		
+10	7917247	Iňlisçe gürleýärmi?		
+56	3834465	Men öwrenjek.		
+56	3932491	Men talyby.		
+56	3936595	Men bir kitap okadym.		
+56	3936597	Bir kitap okadym.		
+82	7929696	Açarymyň nirededigini bilýärmisiňiz?		
+82	7929697	Açarymyň nirededigini bilýärsiňizmi?		
+377	7905350	Sen örän batyr / mertsiň.		
+377	7938288	Gaty gaharlysyň.		
+447	7939728	Ol muny isleýär.		
+447	7939730	Ol ony isleýär.		
+537	3954861	Ýagyş ýagýar.		
+537	7907831	Ýagyş gaty erbet ýagyp başlady.		
+576	3720247	Seniň otluçöpüň barmy?		
+576	7898856	Otluçöpüň barmy?		
+576	7898858	Otluçöpüňiz barmy?		
+824	3720694	Men üsgürýärin.		
+824	7888233	Meniň gyzgynym bar.		
+1479	3633450	Mekdebe gitmek islemeýärin.		
+1479	7898984	Mekdebe gidesim gelenok.		
+1485	3834476	Guş jennetde.		
+1485	3834479	Guş gökde.		
+1560	3720392	Bu bir sözlem däl.		
+1560	7898817	Bu sözlem däl.		
+1577	7587506	Meniň ýerimde näme ederdiňiz?		
+1577	7587508	Meniň ýerimde näme ederdiň?		
+1916	3834461	Men synanyşjak.		
+1916	7587511	Men elimden gelenini ederin.		
+1916	7898821	Men synanyşaryn.		
+1916	7915261	Barlap görerin.		
+1916	7915262	Deňärin.		
+1916	7915263	Synanyşaryn.		
+1916	7937928	Men synanysyan.		
+2143	7893018	Kofe içesiň gelýärmi?		
+2143	7893019	Kofe içesiňiz gelýärmi?		
+2335	7939741	Men bu aralygy hasaplap bilmeýän		
+2335	7939743	Men bu aralygy hasaplamagy başaryp bilmeýän		
+2661	7931384	Men pomidory galdyryp otyrn.		
+2661	7931385	Men pomidor alyp otyrn.		
+2949	3936642	Men öýlenemok.		
+2949	3936643	Öýlenemok.		
+2949	7896350	Indi men boş.		
+2951	3720526	Bu meniň welosipedim.		
+2951	3720697	Meniň bir awtomobilim bar.		
+3140	7938595	Köp içýärsiň.		
+3140	7938596	Olar köp içýärler.		
+3397	7929565	Men lukman.		
+3397	7929566	Men doktor.		
+3448	4194523	Sen özyn eneyn söýarsiň?		
+3448	7898810	Ejeňi gowy görýärsiňmi?		
+3448	7898811	Ejeňizi gowy gorýärsiňizmi?		
+3448	7898813	Ejeňi gowy görýäňmi?		
+3828	2942302	Ol meniň aýalym.	775	
+3828	7898829	Ol meniň ýanýoldaşym.		
+3979	7896457	Men mekdebe awtobusly gidýärin.		
+3979	7896459	Men mekdebe awtobusda gidýärin.		
+4138	7940792	Ol çilim çekmekligi bes etmelidir.		
+4138	7940795	Ol çilim çekmekligi taşlamalydyr.		
+4163	7929521	Öň Fuji dagyna çykdym.		
+4163	7929523	Öň Fuji dagyna dyrmyşdym.		
+4269	7929570	Lukman bolmak isleýärin.		
+4269	7929571	Doktor bolmak isleýärin.		
+4269	7929578	Lukman bolmak kararyna geldim.		
+4481	7933038	Bu meniň haçan hem bolsa okan iň gowy kitabym.		
+4481	7933039	Bu meniň şu wagta çenli okan iň gowy kitabym.		
+4830	7917225	Iňlisçe örän gowy gürleýär.		
+4830	7917227	Iňlisçe juda gowy gepleýär.		
+5258	7939724	Onuñ kakasy polisiýa		
+5258	7939727	Ol oglanyñ kakasy polisiýa		
+5439	7939903	Otlaryñ arasynda aýlanma		
+5439	7939904	Otlaryñ üstünde ýöreme		
+5992	3740418	Men aňyp bilemok.		
+5992	3740419	Aňmaýaryn.		
+5992	3740420	Men aňmaýaryn.		
+6021	7929649	Makedonça gürleýärmisiňiz?		
+6021	7929650	Makedonça gürleýärsiňizmi?		
+6025	7929640	Albança gürleýärmisiňiz?		
+6025	7929642	Albança gepleýärsiňizmi?		
+6025	7929647	Albança gürleýärsiňizmi?		
+6571	7579238	Sen haçan geldiň?		
+6571	7579239	Siz haçan geldiňiz?		
+6876	4374815	Meniň sözlügim bar.		
+6876	7898881	Mende sözlük bar.		
+6876	7940929	Meniň onuň bilen gürleşesim gelýär.		
+6977	7929794	Bu syr.		
+6977	7929796	Bu gizlin.		
+7330	7893849	Biz bir zat iýmeli.		
+7330	7898847	Biz biraz iýip-içmeli.		
+7330	7898849	Bize bir zat iýmek gerek.		
+7367	3720695	Meniň garnym agyrýar.		
+7367	7898920	Meniň içagyrym bar.		
+7367	7898922	Içim agyrýar.		
+7454	7936962	Maña lemonly çaý getirip beräý.		
+7454	7936964	Maña lemonly çaý getir haýyşt.		
+7571	7883931	Şu hasabata seret.		
+7571	7883932	Şu hasabaty barla.		
+8058	2771698	Men galmagal edip bilemok. Çaga ýatyr.		
+8058	7917432	Goh edip bilmeýärin. Bäbek uklaýar.		
+8299	7905317	Gyz dostuň barmy?		
+8299	7937520	Seniñ söýgüliñ barmy?		
+8754	7940716	Men başararyn öýdemok		
+8754	7940721	Men başarnykly bolaryn diýp pikir edemok		
+8883	3936644	Ýok. Öýlenemok.		
+8883	7899010	Ýok, men toý etmedik.		
+9215	7940350	Siziň maňa ynanmaýandygyňyzy bilýärin.		
+9215	7940352	Seniň maňa ynanmaýandygyňy bilýärin.		
+9458	7932997	Men edil häzir howa menzilinde.		
+9458	7932998	Men şu wagt howa menzilinde.		
+9563	7937137	Sen gelip kömek edip bilýäñmi?		
+9563	7937139	Siz gelip kömek edip bilýäñizmi?		
+9717	7931697	Haýyş, radiony açyp bilermisiňiz?		
+9717	7931699	Gaýrat et, radiony açarmysyň?		
+9788	7938533	Irden näme etdiň?		
+9788	7938535	Ir bilen näme etdiň?		
+10942	7903270	Syrtaýmak		
+10942	7933618	Ýylgyrmak		
+11110	8022753	Men nähili şowsuz!		
+11110	8022754	Men nähili betbagt!		
+11437	7940644	Haýal etmän lukman çagyryň.		
+11437	7940645	Haýal etmän lukman çagyr.		
+11966	8019416	Sen näme üçin bu ýerde işleýärsiň?		
+11966	8019418	Siz näme üçin bu ýerde işleýärsiňiz?		
+12478	7888389	Bu meniň partam.		
+12478	7888390	Bu meniň stolum.		
+12631	7939158	Gelip bilýeňmi?		
+12631	7939355	Gelip biljekmisiňiz?		
+12968	7889375	Sen almalary halaýaňmy?		
+12968	7889381	Siz almalary halýarsyňyzmy?		
+13559	7897556	Mysal getirip bilersiňizmi?		
+13559	7897558	Mysal getirip bilersiňmi?		
+15413	3720401	Men saz diňleýärin.		
+15413	7899027	Men saz diňläp otyryn.		
+16238	7931106	Bu ýer meniñ ýaşamak isleýän ýerim.		
+16238	7931107	Bu ýer meniñ ýaşasym gelýän ýer.		
+16307	7932929	Şu gezek men saňa soňky ýola gitmäge rugsat berýärin.		
+16307	7932933	Men saňa iň soňky gezek gitmäge rugsat berýärin,		
+16473	7907833	Biz oňa Maýk diýýäris.		
+16473	7907835	Biz ony Maýk diýip atlandyrýarys.		
+17259	7932992	Size tizräk email ýazmandygym üçin meni bagyşlaň.		
+17259	7932993	Saňa tizräk email ýazmandygym üçin ötünç soraýaryn.		
+17358	7938590	Kimiň dosty sen?		
+17358	7938591	Kimiň dostysyňyz?		
+18285	3740412	Men diýip bilemok.		
+18285	7879513	Men aýdyp bilemok.		
+18285	7899019	Men aýdybilemok.		
+25127	7939939	Ol gabanar		
+25127	7939940	Ol gyz gabanar		
+25127	7939941	Ol gabanjañ bolar		
+25127	7939942	Ol gyz gabanjañ bolar		
+25166	7917238	Iňlis dilini öwrenýär.		
+25166	7917239	Iňlis dilini okaýar.		
+26731	3729037	Men Türkmençe öwrenýärin.		
+26731	7898908	Men türkmen dilini öwrenýärin.		
+28627	7888232	Siz Kanadanyň haýsy ýerinden bolarsyňyz?		
+28627	7888239	Sen Kanadan haýsy ýerinden bolarsyň?		
+29137	7938523	Bu ruçka näçeden?		
+29137	7938524	Bu ruçkanyň bahasy näçe?		
+29137	7938527	Bu ruçka näçä durýar?		
+30584	7931691	Bir-ä saç guradýanymy ogurlapdyr.		
+30584	7931692	Saç guradýanymy ogurlapdyr birisi.		
+31311	7999098	Mundan beýläk men seniñ mugallymyñ däl.		
+31311	7999099	Mundan beýläk men siziñ mugallymyñyz däl.		
+32176	7932956	Men telewizor seretdim.		
+32176	7932958	Men telewizora tomaşa etdim.		
+32620	7924659	Bäşinji maý Çagalaryň güni.		
+32620	7924660	Maý aýynyň bäşi Çagalaryň güni.		
+32694	7916223	O taksist.		
+32694	7916226	Ol taksi sürüji.		
+32694	7916227	Ol taksiçi.		
+34009	7896460	Sen nädip hokgabazlyk etmegi bilýärsiňmi?		
+34009	7896461	Siz nädip hokgabazlyk etmegi bilýärsiňizmi?		
+35016	7918378	Mariýa Dostoýewskiniñ hemme eden işlerini okap otyr.		
+35016	7918381	Mariýa Dostoýewskiniñ hemme kitaplaryny okap otyr.		
+35341	7929078	Eurovisiony men şonuñ üçin halaýaryn.		
+35341	7929082	Şonuñ üçin men Eurovisiony gowy görýärin.		
+36056	7939085	Meni söz bilen öldüriň!		
+36056	7939087	Meni söz bilen öldür!		
+39172	7939692	Ol muny etjek däl.		
+39172	7939698	Ol ony etjek däl.		
+43547	7889729	Men bu soraga jogap berip bilmeýärin.		
+43547	7898910	Men şol soraga jogap beribilemok.		
+43841	7896407	Näme üçin siz irräk gelmediňiz?		
+43841	7896408	Näme üçin sen irräk gelmediň?		
+45622	7940799	Olaryň soňky eden işi erbet boldy, hatda meniň normalaryma seredeniňde-de.		
+45622	7940802	Hatda meniň normalaryma seredeniňde-de, olaryň indiki eden işi erbet boldy.		
+45955	7942623	Ol Tomdan romanlaryny alýar.		
+45955	7942625	Ol Tomdan nowellalary alýar.		
+46175	7940434	Meniň bilen tans edeniňiz üçin sag boluň.		
+46175	7940436	Meniň bilen tans edeniň üçin sag bol.		
+46413	7898924	Senem gidersiňmi?		
+46413	7898925	Sizem gidersiňizmi?		
+46691	7911272	Şu öýi seniň özüň gurandygyň çynmy?		
+46691	7911273	Şu öýi siziň özüňiziň gurandygyňyz hakykatmy?		
+46871	7929626	Çalt sagaldyňyz.		
+46871	7929627	Çalt gowylaşdyňyz.		
+48073	7917230	Iňlisçe sapak berýär.		
+48073	7917231	Iňlisçe ders berýär.		
+49225	7940012	Sen ol dünýä ynanýañmy?		
+49225	7940013	Sen olümden soñra boljak dünýä ynanýañmy?		
+50260	7917244	Iňlisçe we ýene swahiliçe gepleýär.		
+50260	7917245	Iňlisçe gepleýär we swahiliçide hem gepleýär.		
+51364	7892926	Men seniň üçin bir gowy nahar bişirjek bolýan.		
+51364	7898969	Men saňa gowy agşamlyk nahary bişirip berjek.		
+51558	7917209	O iňlisçe we fransuzça ikisinde-de gepleýär.		
+51558	7917213	O iňlisçe-de, fransuzça-da gepleýär.		
+51558	7917215	O hem iňlisçe, hem fransuzça gepleýär.		
+54455	7940933	Köp adam ýer titremeden soň öýüni ýitirdi.		
+54455	7940934	Köp kişi ýer titremeden soň öýsüz galdy.		
+55621	8021840	Haçan jaň etjegiňi maňa aýt.		
+55621	8021841	Haçan jaň etjegiňizi maňa aýdyň.		
+55654	7941282	Dogryny ýalñyşdan tapawutlandyrmak añsat däldir.		
+55654	7941283	Dogryny ýalñyşdan tapawutlandyrmak kyndyr.		
+56129	7934525	Sen iş gözläňde, mekdepde alan pes bahalaryň seniň garşyňa hereket eder.		
+56129	7934526	Siz iş gözläňizde, mekdepde alan pes bahalaryňyz siziň garşyňyza hereket eder.		
+56375	7934680	Siz olar bilen nirede tanyşdyňyz?		
+56375	7934681	Sen olar bilen nirede tanyşdyň?		
+57810	7934329	Siz massaž etdirdiňizmi?		
+57810	7934333	Sen massaž etdirdiňmi?		
+57867	7940086	Biz olara kimdigimizi görkezeris		
+57867	7940088	Biz olara özümizi tanadarys		
+57879	7939864	Name üçin gelin-gyzlar sowgatlary gowy görýärler?		
+57879	7939865	Gyz-gelinler näme üçin sowgatlary halaýarlar?		
+59564	7929125	Ol üşäp baranok.		
+59564	7929126	Ol üşemeýär.		
+59564	7929127	Ol oglan üşäp baranok.		
+59564	7929128	Ol oglan üşemeýär.		
+60079	7924652	Olar ýoluň o tarapynda ýaşaýarlar.		
+60079	7924654	Olar ýoluň aňry ýüzünde ýaşaýarlar.		
+61125	7931687	Geljekden gorkmazlygyňyz gerek.		
+61125	7931689	Geljekden gorkmazlygyň gerek.		
+62991	7930713	Ol gyz garaşdy.		
+62991	7930715	Ol garaşdy.		
+63943	7924575	Pizzany üçüňiziň arasynda paýlaşyň.		
+63943	7924578	Pizzany üçüňiz bölüşiň.		
+65273	7938530	Tom oňa gürrüňsiz ses bermedi.		
+65273	7938531	Tom oňa elbetde ses bermedi.		
+65938	7929138	Sen öz aýnegiñi ýitirdiñ.		
+65938	7929140	Siz öz aýnegiñizi ýitirdiñiz.		
+68268	7885408	Bu ýerde sen Fransuzça gürlemeli.		
+68268	7899013	Siz bu ýerde fransuzça gürlemeli.		
+68555	7941513	Döwür üýtgeýär, biz hem onuñ bilen bile üýtgeýäris.		
+68555	8022757	Döwür üýtgeýär, bizem şonuň içinde üýtgeýäris.		
+69718	7915151	Häzir ony görmeseň has gowy.		
+69718	7915152	Häzir ony görmeseň juda gowy.		
+70041	7929031	Ol öz aýalyny urup otyrdy.		
+70041	7929034	Ol adam öz aýalyny urup oturdy.		
+73184	7929567	Men mugallym, ýöne lukman däl.		
+73184	7929568	Men lukman däl, emma mugallym.		
+76195	7995704	Ony sen etdiñ, şeýle dälmi?		
+76195	7995705	Ony siz etdiñiz, şeýle dälmi?		
+76462	7896392	Näme ogurlanan eken?		
+76462	7896394	Näme ogurlanypdyr?		
+76838	7939763	Ol planlary etdi.		
+76838	7939767	Ol planlar etdi.		
+76852	7939805	Ol köwüş satýar.		
+76852	7939817	Olar köwüş satýarlar.		
+76852	7939823	Siz köwüşleri satýarsyñyz		
+76862	7939831	Olar riskleri alypdyrlar.		
+76862	7939835	Olar riskleri aldylar.		
+81733	7931631	Arzan otelde gijämizi geçirdik.		
+81733	7931635	Arzan myhmanhanda gijämizi geçirdik.		
+82372	7918386	Ol gurçuklary halanok.		
+82372	7918388	Ol oglan gurçuklary halanok.		
+82372	7918391	Ol gurçuklary ýigrenýär		
+82372	7918392	Ol oglan gurçuklary ýigrenýär.		
+82372	7918393	Ol ýylanlary halanok.		
+82372	7918394	Ol oglan ýylanlary halanok.		
+82378	7941688	Men siziň puluňyzy alybilmerin.		
+82378	7941689	Men seniň puluňy alybilmerin.		
+83397	7896405	Öýde galmak içgysgynç bolýar.		
+83397	7896406	Öýde galmak içgysgynç.		
+83966	7914472	Bu welosiped oglan doganymyňky		
+83966	7914473	Bu tigir oglan doganymyňky		
+85136	7939894	Sen edil şu wagt başlarsyñ		
+85136	7939895	Siz şu wagt başlarsyñyz		
+85376	7939926	Biz seni bagtly ederis		
+85376	7939927	Biz sizi bagtly ederis		
+86444	7929130	Ol ýekeje söz bilen jogabam bermedi.		
+86444	7929131	Ol ýeke sözem jogap bermedi.		
+86444	7929133	Ol oglan yekeje sözem jogap bermedi.		
+87446	7889730	Şularyň käbirleri saňa gerek bolar.		
+87446	7889731	Şularyň käbirleri size gerek bolar.		
+89522	7888402	Menden soňra oka.		
+89522	7888404	Menden soňra okaň.		
+91765	7885456	Grammatikany biraz öwrenmäge çalyş.		
+91765	7885457	Grammatikany biraz öwrenjek bol.		
+93964	7888630	Masaru şugun öýlenýär.		
+93964	7888633	Masaru şugün durmuşa çykýar.		
+95237	7937208	Sen basketboly gowy oýnap bilýäñmi?		
+95237	7937209	Siz basketboly gowy oýnap bilýäñizmi?		
+95237	7937212	Seniñ basketbol oýnaýyşyñ oñatmy?		
+96933	7940422	Aýaklaryňyzy gönüläň.		
+96933	7940424	Aýaklaryňy gönüle.		
+98090	7885468	Olar barada pikir etme. Olar diňe görip.		
+98090	7898894	Olar barada alada etmäň. Olar bir görip.		
+98090	7898895	Olar barada alada etme. Olar bahyllyk edýärler.		
+98125	7911232	Olara hiç hili ideýa berme.		
+98125	7911233	Olara hiç hili pikir berme.		
+99391	1184273	Asmanda ýyldyzlar petreşip görünýärdi.	775	
+99391	7915267	Ýyldyzlar asmanda ýalpyldaýardy.		
+99391	7942640	Ýyldyzlar asmanda öwüşgin atýardy.		
+99391	7942641	Ýyldyzlar asmanda şöhle saçýardy.		
+101837	7936598	Dyrnaklaryňy kes.		
+101837	7936601	Dyrnaklaryňyzy kiçeldişdiriň.		
+101941	7917378	Tom kompýuterimi ulanmaga bärik geldi.		
+101941	7917380	Tom kompýuterimi ulanmak üçin bärik geldi.		
+103411	3138587	At ak.		
+103411	7898923	Bu at ak.		
+108572	7879468	Hemme kişi üçin ýeterlik nahar barmy?		
+108572	7898901	Hemmelere ýeterlik naharymyz barmy?		
+114983	7896395	Bular çynmy?		
+114983	7896396	Bular hakykymy?		
+117777	7885104	Mende biraz problema ýüze çykdy.		
+117777	7885109	Mende biraz kynçylyk ýüze çykdy.		
+118445	7940808	Bu planlaşdyrylmandy.		
+118445	7940809	By meýilleşdirilmändi.		
+118899	7885431	Seniň etmeli işiň ýokmy?		
+118899	7885433	Seniň edere işiň ýokmy?		
+118899	7898918	Edere başga zadyň ýokmy?		
+118899	7898919	Edere başga zadyňyz ýokmy?		
+119265	7886217	Synanyşanyňyz üçin sag boluň.		
+119265	7886218	Synanyşanyň üçin sag bol.		
+123662	7924626	Meniň saňa on dollar borjum bar.		
+123662	7924628	Meniň size on dollar bergidar.		
+124573	7886178	Aşagrak serediň.		
+124573	7963533	Aşak seret.		
+124589	7889519	Sen hiç zat iýeňok.		
+124589	7889520	Siz hiç zat iýeňzok		
+124694	7941357	Hemmämiz bardyk.		
+124694	7941367	Hemme bu ýerde bar.		
+124744	7940051	Tom entegem yzyna gelenok		
+124744	7940052	Tom entegem yzyna gaýdyp gelenok		
+125242	7903676	Hmmm		
+125242	7922784	Hm.		
+125242	7922786	Him.		
+125242	7922787	Hym.		
+125549	7937082	Sen çöregi kesip otyrsyñ.		
+125549	7937084	Siz çöregi kesip otyrsyñyz.		
+126479	7888459	Eger ruçkaň ýok bolsa, gaam ulan.		
+126479	7888460	Eger ruçkaňyz ýok bolsa, galam ulanyň.		
+127686	7930614	Ol gyz bütin gün aglady.		
+127686	7930615	Ol gyz bütin gününi aglap geçirdi.		
+128522	7886151	Tom uzynly gün işledi.		
+128522	7886152	Tom bütin gün işledi.		
+128522	7898966	Tom uzakly gün işledi.		
+130170	7933629	Tomuň nämä meňzeýändigini bilýärsiňizmi?		
+130170	7933630	Tomuň nämä meňzeýändigini bilýärsiňmi?		
+134169	7929699	Bäh! Maňa görkezäýdä.		
+134169	7929700	Oh! Haýyş, görkez.		
+134195	7929036	Gapyny açyp bilermisiñiz?		
+134195	7929037	Gapyny açyp bilermisiñiz haýyşt.		
+134195	7929038	Haýyşt, gapyny açyp bilermisiñiz?		
+134473	7939668	Bu kitapda örän köp owadan suratlar bar.		
+134473	7939669	Bu kitap owadan suratlardan doly.		
+135943	7893050	Men siziň janköýeriňiz.		
+135943	7893051	Men seniň janköýeriň.		
+136526	7939899	Georgler naçe ýyl ol ýerde ýaşady?		
+136526	7939901	Georgler ol ýerde naçe ýyl ýaşadylar?		
+137849	7941278	Gowyny ýamadan tapawutlandyrmak kyndyr.		
+137849	7941280	Gowyny ýamandan tapawutlandyrmak añsat däldir.		
+138114	7940961	Siz çagalaryň sesini hiç hili kynçylyksyz tanap bilersiňiz.		
+138114	7940964	Sen çagalaryň sesini hiç hili kynçylyksyz parhlandyryp bilersiň.		
+143929	7911136	Eger siz şuny okap bilýän bolsaňyz, onda bu siziň bir dilde gepläp bilýändigiňizi aňladýar!		
+143929	7911138	Eger sen şuny okap bilýän bolsaň, onda bu seniň bir dilde gepläp bilýändigiňi aňladýar!		
+144691	7905240	Tom Meriny ýaňagyndan og		
+144691	7905243	Tom Merini ýaňagyndan ogşady.		
+145238	7940557	Siz kime samsyk diýýärsiňiz?		
+145238	7940558	Sen kime samsyk diýýärsiň?		
+145694	7935915	Sen talanyp gördüňmi?		
+145694	7935918	Siz talanyp gördüňizmi?		
+156146	7917241	Her gün iňlisçe öwrenýär.		
+156146	7917242	Her gün iňlisçe okaýar.		
+160223	7939905	Stoluñ üstünde küýze bar		
+160223	7939906	Küýze stoluñ üstünde		
+161849	7934668	Men kakamyň ýatan ýerine gitdim.		
+161849	7934671	Men kakamyň mazaryna baryp gaýtdym.		
+166703	7915756	Tom meni saklap bilmez.		
+166703	7915759	Tom meni duruzyp bilmez.		
+168134	7938592	Börek halaýarmysyň?		
+168134	7938593	Börek halaýarmysyňyz?		
+168365	7888282	Bu seniň alada etmeli zadyň däl.		
+168365	7888283	Bu siziň alada etmeli zadyňyz däl.		
+170907	7921605	Men çyra yanyk wagty yatyp bilmeýärin.		
+170907	7921608	Eger çyra ýanyp duran bolsa, men ýatyp bilmerin.		
+170929	7938341	Tom üçin häli sowgadym ýok.		
+170929	7938342	Häli Tom üçin sowgadym ýok.		
+171099	7940748	Bu ýassykda ýatmak oñaýly däl		
+171099	7940750	Bu ýassykda ýatmak kyn		
+171104	7940732	Men bu ýol ýalñyşdyr öýdemok.		
+171104	7940734	Meniñ pikirimçe bu ýol ýalñyş däl		
+171105	7940736	Men Tomuñ jogaby ýalñyşdyr öýdemok.		
+171105	7940739	Meniñ pikirimçe Tomuñ jogaby ýalñyş däl		
+171107	7940727	Men muny etmedik bolsam, belki gowy bolardy.		
+171107	7940729	Eger-de men muny etmedik bolsam, belkide gowurak bolardy		
+171109	7940696	Men seniñ üç zadyñam gowy görýärin.		
+171109	7940697	Men sendäki üç zadam gowy görýärin		
+171109	7940698	Men sizdäki üç zadyñ hemmesinem gowy görýärin		
+171112	7940701	Biri gelmezligi başarýarmy?		
+171112	7940702	Biri gelmän bilýärmi?		
+171112	7940704	Birem gelip bilenokmy?		
+171112	7940705	Bir adamam gelip bilenokmy?		
+171123	7940670	Sen hiç haçan Fransuz dilini öwrenmediñ şeýle dämi?		
+171123	7940673	Sen hiç haçan Fransuzça okamadyñ şeýle dämi?		
+171129	7939630	Ol gyz kabul edilmeýär.		
+171129	7939636	Ol gyzy kabul edip bilmeris.		
+171139	7939708	Sen gaty ýalta		
+171139	7939710	Siz örän ýalta		
+171264	7938837	Tom konferensiýa otagynda, duşuşyga taýýarlyk görýär.		
+171264	7938838	Tom konferensiýa otagynda, duşuşyk üçin taýýarlyk görýär.		
+171268	7931795	Tom Günortaly.		
+171268	7931796	Tom Günortadan.		
+171302	7937480	Men tokaýa aýlanmana gidemde ýitirim boldum.		
+171302	7937483	Men tokaýa aýlanmaga gitdim we azaşdym.		
+171312	7937445	Indi maña muny ugratma.		
+171312	7937447	Indi maña iberme muny		
+171353	7937266	Ol däldirän ýaly.		
+171353	7937269	Ol däldiränä meñzeýär.		
+171354	7937260	Biz öz howlymyzy satdyk.		
+171354	7937262	Biz öz bagymyzy satdyk.		
+171365	7937196	Ol musury tokaýa zyñdy.		
+171365	7937200	Ol galyndylary tokaýa zyñdy.		
+171365	7937205	Olar onuñ musury tokaýa zyñanyny gördüler.		
+171394	7940022	Seniñ okamana zadyñ barmy?		
+171394	7940023	Seniñ okar ýaly zadyñ barmy?		
+171394	7940025	Sen okamana bir zatlar aldyñmy?		
+171394	7940026	Siz okamana bir zatlar tapdyñyzmy?		
+171399	7940008	Güýzde baglaryñ yapraklary düşýär		
+171399	7940009	Güýzde agaçlaryñ ýapraklary düşýär		
+171400	7940002	Ol öz kompýuteriniñ öñünde köp wagt geçirýär		
+171400	7940006	Ol köp wagtyny öz kompýuterini oýnap geçirýär		
+171403	7930489	Seniñ hemme zada bir jogabyñ bar.		
+171403	7930490	Siziñ hemme zada bir jogabyñyz bar.		
+171406	7939269	Ol gyz gowuja ýöne howply.		
+171406	7940363	Ol gowuja welin, ýöne howplydyr.		
+171419	7931461	Köçede bir maşynam ýok.		
+171419	7940347	Ýolda ýekeje maşynda ýokdur.		
+171426	7929716	Aýdanlarymyň hemmesi dogry boldy.		
+171426	7940324	Meniň hemme aýdan zatlarym çyndyr.		
+172053	7915765	Umyt edýärin Tom ýadan däldir.		
+172053	7915768	Tom ýadaw däldir diýip umyt edýärin.		
+175434	2502703	Men garry däl.	775	
+175434	7937620	Men gaty garry däl		
+176042	7937028	Men bu ýerde näçe ýyl bäri işläp ýorin.		
+176042	7937030	Men bu ýerde on ýyldan gowurak işläp ýörin.		
+176289	7911130	Gymmatbaha daş gije ogurlandy.		
+176289	7911131	Gymmatbaha daş gije ogurlanypdyr.		
+176615	7929583	Lukmana görünmelidigimi aýtdylar.		
+176615	7929585	Lukmany görmek gerekdigi aýdyldy.		
+181432	7931094	Men özümi aýnada ğörýärin.		
+181432	7940036	Aýnada özümi görýärin.		
+182741	7915229	Ertir Tomuň 30-njy doglan güni.		
+182741	7915233	Ertir Tomuň 30 ýaş doglan güni.		
+182741	7915234	Ertir Tomuň 30 ýaş toýy.		
+187860	7937218	Sen küşt oýnamakda oñatmy?		
+187860	7937220	Sen küşti gowy oýnap bilýäñmi?		
+188487	7933040	Täzeligi eşidip, onuň ýüzi boz-ýaz boldy.		
+188487	7933042	Täzeligi eşidip, onuň ýüzüniň gan-peti gaçdy.		
+191454	7918332	Meñ pikirimçe ol kitap gyzykly.		
+191454	7918339	Menä ol kitap gyzyklymyka diýýän.		
+191454	7918342	Meñ pikirimçe bu kitap gyzykly.		
+204335	7937632	Sen gelmeli bolýañ		
+204335	7937633	Siz şeýlede gelmeli.		
+204335	7937635	Senem gelmeli		
+204335	7937636	Sizem gelmeli		
+209864	7888452	Ol başgalarynyň okaýşyndan çalt terjime edýär.		
+209864	7888453	Ol oglan başgalarynyň okaýşyndan çat terjime edýär.		
+214555	7918204	Öñünden Tañyry ýalkasyn jogap bereniñiz üçin.		
+214555	7918205	Öñünden Tañyry ýalkasyn jogabyñyz üçin.		
+214555	7918206	Oñünden sag boluñ jogabyñyz üçin.		
+216307	7939888	Güýji ýok adamlara beýin hyzmat edýär, beýini ýok adamlara güýç.		
+216307	7939889	Güýji ýok adamlar akylly, akmaklar bolsa güýçli		
+216307	7939891	Güýji ýoklaryñ beýini bar, beýini ýoklaryñ güýji		
+216844	7935916	Men seniň kiçi gabahat syryňy tapdym.		
+216844	7935917	Men siziň kiçi gabahat syryňyzy tapdym.		
+218868	7936623	Meniň gyzymdan daşda duruň!		
+218868	7936625	Meniň gyzymdan daşda dur!		
+221059	7915798	Bu barada öwündi.		
+221059	7915799	Bu barada magtandy.		
+221844	7914440	Tort üçin sag bol		
+221844	7914442	Tort üçin sag boluň		
+222614	7938755	Bärde seniň bilen ylalaşyp biljek däl.		
+222614	7938756	Bärde seniň bilen ylalaşyp bilmeýärin.		
+230394	7936495	Gyz doganyňyz nädip ýogaldy?		
+230394	7936497	Uýaň nädip ýogaldy?		
+243823	7931602	Men düýn ogluňyza duşdym we ol mähirli salamlaşdy.		
+243823	7931609	Düýn ogluňyza duşdym we ýakymly salamlaşdy.		
+244778	7939761	Ol okuwçylara iñlis dilini öwredýär		
+244778	7939768	Ol okuwçylary iñlis dilinden okadýar.		
+252809	7930605	Bagyşlañ! Men gowy düşündirip bilemok.		
+252809	7930607	Bagyşlañ! Meniñ düşündirişim gowy däl.		
+254951	7940871	Maña birnäçe aýnekler gerek öýdýän		
+254951	7940872	Meniñ pikirimçe maña birnäçe aýnek gerek		
+255967	7924640	Tom Bostondaky esasy offise geçirildi.		
+255967	7924641	Tom Bostondaky baş offise geçirildi.		
+256109	7941299	Başga bir hereket görnüşi bilmeýärin		
+256109	7941308	Başka nähili hereket edilýändigini bilmeýärin.		
+261175	7936954	Men bu täze awtomata owrenişip barýaryn.		
+261175	7936960	Men bu täze enjama öwrenişip barýaryn.		
+262309	7939382	Tomuñ atasy dogulandan bäri kördi.		
+262309	7939384	Tomuñ atasy kör bolup doguldy.		
+262309	7939385	Tomuñ atasy doga kör.		
+262560	7918238	Ol ýene öñki zatlardan gürrüñ edip başlady.		
+262560	7918241	Ol oglan ýene bolup geçen zatlardan gürrüñ edip başlady.		
+266203	7896401	Meniň häzir etmäge hiç zadym ýok.		
+266203	7896402	Meniň häzir edere hiç zadym ýok.		
+267164	7939870	Meniñ ejem ajaýypdy		
+267164	7939871	Meniñ ejem gaty gowydy		
+268808	7937216	Den piýaninany çalmakda oñatmy?		
+268808	7937219	Sen piýaninany gowy çalyp bilýäñmi?		
+270406	7888513	Bize garaş.		
+270406	7888515	Bize garaşyň.		
+284045	7940564	Hiç zat aýtmaň.		
+284045	7940565	Hiç zat aýtma.		
+294863	7915808	Hiç kim şagyzyny gülmäge mejbur edip bilmez.		
+294863	7915809	Hiç kim şagyzyny güdürmez.		
+297385	7889639	Men seniň planyňy tassyklap bilmerin.		
+297385	7889641	Men siziň panyňyzy tassyklap bilmerin		
+297846	7931703	Matsuyamada doguldym we ulaldym.		
+297846	7931704	Matsuyamada doguldym we önüp ösdüm.		
+300915	7931236	Adamyñ ömri örän gysga.		
+300915	7931238	Adamyñ ömri gysga.		
+302403	7894526	Meniň äýnegim nirededigini bilýarsiňizmi?		
+302403	7898897	Äýnegimiň nirededigini bilýäňizmi?		
+302403	7898898	Äýnegimiň nirededigini bilýäňmi?		
+302914	7939456	Tom ol seniñ ejeñ		
+302914	7939459	Tom ol aýal siziñ ejeñiz		
+305338	7931524	Tom ýatmak üçin özi aglady.		
+305338	7931525	Tom aglap uklady.		
+306320	7940101	Gygyrmak aýdym aýtmak däl		
+306320	7940103	Çyñkyrmak aýdym aýtmak bolmaýar		
+309987	7930664	Eger-de seniñ aýalyñ diýen bolsa saña, sen nähili jogap bererdiñ?		
+309987	7930668	Eger seniñ aýalyñ saña diýen bolsa sen näme jogap bererdiñ?		
+310634	7918210	Sen gündeligiñe bir zatlar yazdyñmy düýn?		
+310634	7918211	Gündeligiñe bir zat ýazdyñmy düýn?		
+310634	7918213	Ol bir zat lar ýazdymy gündeligine?		
+310634	7918215	Ol gyz bir zat ýazdymy düýn gündeligine?		
+310634	7918218	Ol bir zat ýazdymy gündeligine düýn?		
+314033	7911139	Biz bu ýerde şahsy kompýuterleri bejeremzok.		
+314033	7911141	Biz bu ýerde kompýuterleri bejermeýäris.		
+314033	7999075	Biz bärde kompýuterleri bejeremzok.		
+319438	7937042	Bu gün howa biraz gowy.		
+319438	7937043	Bu gün howa azajyk gowurak.		
+319438	7937047	Bu gün howa gowurak.		
+321757	7940921	Geljegiňe söz berýärsiňmi?		
+321757	7940923	Geljegiňize söz berýärsiňizmi?		
+323213	7941572	Tom tukat görünýär.		
+323213	7941575	Tomuň içi gysýan ýaly görünýär.		
+324031	7935941	Onuň näme diýenini eşitdiňizmi?		
+324031	7935946	Onuň näme diýenini eşitdiňmi?		
+324644	7924638	Tom Meri ýaly göze gelüwli däl.		
+324644	7924639	Tom Meri ýaly gelşikli däl.		
+326319	7580686	Siz meni tanamadyňyzmy?		
+326319	7580688	Sen meni tanamadyňmy?		
+333728	7931480	Men nemes dilinde gürlämok ýöne olary gowy görýärin		
+333728	7931484	Men nemes dilinde gürlemesemem olary halaýan.		
+335154	7924643	Munuň adalatly däldini sen bilýärsiň.		
+335154	7924644	Munuň adalatly däldini siz bilýärsiňiz.		
+340416	7889525	Sýuzanyň eşikleri hapa.		
+340416	7889528	Sýuzanyň eşikleri kirli.		
+348579	7939463	Elbetde bu meniñ hakyky maşgalam. Bu ýerde meniñ pasportym.		
+348579	7939465	Elbetde bu meniñ hakyky maşgalam. Isleseñiz meniñ pasportymdan görup bilersiñiz.		
+355076	7941133	Ysy ýaramazdy.		
+355076	7942319	Yssa çydar ýaly däldi.		
+360446	7933031	Siz munuň nämedigini bilýärsiňiz, şeýle dälmi?		
+360446	7933033	Sen munuň nämedigini bilýärsiň, şeýle dälmi?		
+362374	7940999	Kömek etmek isleýändigiňi oňa aýt.		
+362374	7941000	Kömek etmek isleýändigiňizi oňa aýdyň.		
+365700	7896413	Meniň ruçkamy ulanyp bilersiň.		
+365700	7896414	Meniň ruçkamy ulanyp bilersiňiz.		
+367061	7922733	Içiňe çek.		
+367061	7922735	Içe çek.		
+368272	7931448	Tebigat hiç haçan öz kanunyny bozmaýar.		
+368272	7941186	Tebigat öz kanunlaryny hiç haçan bozmaz.		
+368747	7940789	Bu guş wagtail diýlip atlandyrylýar		
+368747	7940793	Bu guşuñ ady wagtail		
+369407	7911229	Waý, munuň eýjejikdigini!		
+369407	7911230	Waý, onuň gowjadygyny!		
+370147	7897442	Men hiç haçan seni diňlemeli däldim.		
+370147	7897443	Men hiç haçan sizi diňlemeli däldim.		
+373317	7888505	Baltik deňziniň temperaturasy käbir ýerlerde 23 gradus selsiýden geçdi.		
+373317	7898951	Baltika deňzinde suwuň temperaturasy käbir ýerlerde 23°C-dan geçdi.		
+374415	7888375	Seniň romantikidigiňi bilemokdym.		
+374415	7888376	Siziň romantikidigiňizi bilemokdym.		
+388852	7885081	Tom mekdepde erbet okady.		
+388852	7885083	Tom mekdepde gowy okamady.		
+390580	7888470	Sen ol şarfy nireden aldyň?		
+390580	7888471	Siz ol şarfy nireden aldyňyz?		
+390580	7898962	Şol şarfy nireden satyn aldyňyz?		
+391507	7918327	Kämahal etmek kyn düşünmeseñ.		
+391507	7918330	Käwagt ýerime ýetirmek kyn düşünmeseñ.		
+396070	7907836	Meniň jübimden otlyda pullar ogurlandy.		
+396070	7907840	Otlyda meniň jübim boşadyldy.		
+399605	7930560	Köp adamyñ wyždany ýok.		
+399605	7930562	Köp adam ynsapsyz.		
+399649	7929023	Onuñ ýüregi gysýar.		
+399649	7929024	Ol gyzyñ ýüregi gysýar.		
+399650	7929020	Onuñ ýüregi gysýar		
+399650	7929022	Ol oglanyñ ýüregi gysýar.		
+399765	7937327	Sen geçen aý näçe eser okadyñ?		
+399765	7937328	Siz geçen aý naçe eser okadyñyz?		
+399769	7937374	Birinji söýgi onuñ unutmak kyn.		
+399769	7937379	Ol oglan üçin ilkinji söýgi unutmak kyn		
+399793	7937255	Sen bu syýany nirden satyn aldyñ?		
+399793	7937256	Siz bu syýany nirden satyn aldyñyz?		
+399797	7937237	Tom agşamlyk bişirip otyr.		
+399797	7937239	Tom agşamlyk taýýarlap otyr.		
+399797	7937243	Tom oýlänlik taýýarlap otyr.		
+401167	7937455	Meniñ gaty kän öý işim bar.		
+401167	7937456	Meniñ öý işim örän kän.		
+406100	7929574	Lukman bolmak isledim.		
+406100	7929575	Lukman bolmak isläpdim.		
+410061	7896420	Biziň Tom bilen gürleşmegimiz gerek.		
+410061	7896421	Bize Tom bilen gürleşmek gerek.		
+412379	7917362	Tom ýaryşda soňky geldi.		
+412379	7917366	Tom ýaryşda soňunda geldi.		
+412382	7917405	Tom pižamasynda aşak geldi.		
+412382	7917406	Tom pižamasynda aşaky gata geldi.		
+415886	7931569	Tom aýtmaga dogry sözleriň pikirini edip bilmedi.		
+415886	7931570	Tom aýtmaga ýerlikli sözleri oýlap bilmedi.		
+418707	7931581	Hemme adamlar rehimli däl.		
+418707	7931582	Hemme adamlar mähirli däl.		
+418708	7931694	Ol şeýle materialistik adamdy.		
+418708	7931696	Ol şonuň ýaly materialistik adamdy.		
+418709	7931706	Likýordan özüni saklap bilmeýän otagdaşym oturylyşykdan soňra öýe geldi we täze köwşümiň hemmesiniň üstüne gusdy.		
+418709	7931710	Doňup serhoş bolan otagdaşym oturylyşykdan soň öýe gelip, ähli täze aýakgabymyň üstüne gusdy.		
+421276	7917253	Iňlis edebiýatyny okamak maksady bilen Amerika gitdi.		
+421276	7917256	Iňlis edebiýatyny öwrenmek niýeti bilen Amerika gitdi.		
+422978	7940546	Söwda etmäge gelesiňiz gelýärmi?		
+422978	7940547	Söwda etmäge gelesiň gelýärmi?		
+426080	7888558	Howa guranda, suwsadýar we üsgülewige getirýär.		
+426080	7898892	Howa gurak bolanda suwsadýar we üsgürdýär.		
+426223	7936567	Men siziň kakaňyzyň maslahatyna eýermelidim.		
+426223	7936570	Men seniň kakaň maslahatyny almalydym.		
+427131	7888591	Howwa, bu wino.		
+427131	7899017	Hawa, bu şerap.		
+429279	7911178	Nämedigine garamazdan, siz akylyňyzy şoňa berip, hakykatdanam ony isleseňiz, oňa ýetip bilersiňiz.		
+429279	7911179	Nämedigine garamazdan, akylyňy şoňa berip, hakykatdanam ony isleseň, oňa ýetip bilersiň.		
+429450	7885135	Sen iş isleýäňmi?		
+429450	7885136	Sen işlemek isleýäňmi?		
+429450	7885139	Saňa iş gerekmi?		
+430880	7911249	Men işiňizi size yzyna bermegi teklip etmek islärdim.		
+430880	7911251	Men işiňi yzyna saňa bermegi teklip etmek islärdim.		
+431069	7911180	Sen Merini tanamazdyň diýip pikir etdim.		
+431069	7911181	Siz Merini tanamazdyňyz diýip pikir etdim.		
+433839	7888409	Tom seniň Merini öldürmegiňi isleýär.		
+433839	7888410	Tom siziň Merini öldürmegiňizi isleýär.		
+434772	7940317	Men seniň näme edeniňi takyk bilmek isleýärin.		
+434772	7940319	Men siziň näme edeniňizi takyk bilmek isleýärin.		
+435878	7935928	Siz özüňiz üçin meniň Toma içalylyk etmegimi isleýärsiňizmi?		
+435878	7935930	Sen özüň üçin meniň Toma içalylyk etmegimi isleýärsiňmi?		
+440831	7894590	Seniň teoriýaň näme?		
+440831	7894592	Siziň teoriýäňyz näme?		
+442756	7942603	Ol netijeli boldy.		
+442756	7942604	Ol täsirli geçdi.		
+444154	7939397	Bu şol bir şapka.		
+444154	7939400	Bu şol bir papak.		
+445810	7940310	Biz ylalaşyga geldik.		
+445810	7940311	Biz ylalaşdyk.		
+454543	7921631	Men içine gidip barýan öýtýän.		
+454543	7940998	Men içine girermikäm diýýärin.		
+474652	7911205	Tom nirede bukulýardy?		
+474652	7911206	Tom nirede gizlenipdir?		
+481158	7941622	Okuwçylar bir-birden ýerlerinden turup, özleri bilen tanyş etdiler.		
+481158	7941623	Talyplar bir-birden ýerlerinden turup, özlerini tanyşdyrdylar.		
+484735	7924631	Adymyň biri tarapyndan tutulandygyny eşitdim.		
+484735	7924632	Biriniň meniň adymy tutandygyny eşitdim.		
+507203	7930536	Tom Bostondaky uýasyny görmäge gitdi.		
+507203	7930537	Tom Bostondaky gyz doganyny görmäge gitdi.		
+507203	7930538	Tom Bostondaky aýal doganyny görmäge gitdi.		
+509481	7929055	Olaryñ gaty uly aşhanasy bar.		
+509481	7929058	Olaryñ aşhanasy örän uly.		
+515350	7917249	Fransuzça aňyrda dursun, iňlisçe gürläp bilmeýär.		
+515350	7917250	Iňlisçe gürläp bilenok, fransuzça asla.		
+515350	7917251	Iňlisçe gepläp bilmeýär, fransuzça asla.		
+517520	7924548	Ol fakty gizlemäge synanyşdy.		
+517520	7924549	Ol hakykaty ýaşyrmaga synanyşdy.		
+518723	7936627	Tom häzir muny saňa berip bilmez.		
+518723	7936628	Tom häzir muny size berip bilmez.		
+522301	8019431	Biziň häzir işlemegimiz gerek.		
+522301	8019432	Biz häzir işlemeli.		
+524923	7893023	Toma gitmäge taýýardygymyzy aýt.		
+524923	7893024	Toma gitmäge taýýardygymyzy aýdyň.		
+536095	7933537	Biz munuň anygyna ýetdik.		
+536095	7933538	Biz muny kesgitledik.		
+544697	7911227	Bolýar Tom, sen näme ederdiň?		
+544697	7911228	Bolýar Tom, siz näme ederdiňiz?		
+545314	7941560	Haýyş, muny tapan ýeriňizde goýuň.		
+545314	7941564	Haýyş, muny tapan ýeriňde goý.		
+547509	7941698	Şuny edeniň sendigini bilýärin.		
+547509	7941699	Şuny siziň edendigiňizi bilýärin.		
+548280	7888413	Men özümi ýeke duýýaryn. Şol sebäpli hem, Feýsbukda örän köp dostum bar.		
+548280	7898913	Men özümi ýalňyz duýýaryn. Şol sebäpden Facebookda juda köp dostum bar.		
+551268	7942606	Men onuň dogrudygyny nädip bilmeli?		
+551268	7942607	Men onuň hakykatdygyny nädip bilmeli?		
+552640	7935932	Men diňeje seniň üns berýändigiňi ýa bermeýändigiňi görmek isledim.		
+552640	7935933	Men diňeje siziň üns berýändigiňizi ýa bermeýändigiňizi görmek isledim.		
+553504	7889597	Bu öýjükli telefon.		
+553504	7889602	Bu el telefony.		
+554255	7888455	Iň soňunda, islänimizi aldyk.		
+554255	7888456	Iň soňunda islänimizi gazandyk.		
+556205	7940554	Düşünerdiňmi, bilemok.		
+556205	7940555	Düşünerdiňizmi, bilemok.		
+558740	7930543	Tomy nireden tapandygyňy bize görkez.		
+558740	7930544	Tomy nireden tapandygyňyzy bize görkeziň.		
+560657	7938521	Ýyllary alyp biler.		
+560657	7938536	Bu ýyllary alyp biler.		
+575288	7886932	Oturmak isleyanizmi?		
+575288	7898903	Oturmak islärdiňizmi?		
+575288	7898904	Oturmak islärdiňmi?		
+575385	7934649	Bu ys näme? Sen alajagözen tarapyndan sepildiňmi?		
+575385	7934650	Bu ys näme? Siz alajagözen tarapyndan sepildiňizmi?		
+576465	7940631	Sen biziň bilen bäsleşip bilmersiň.		
+576465	7940632	Siz biziň bilen bäsleşip bilmersiňiz.		
+576593	7938981	Her kim olary ünsli gördi.		
+576593	7938986	Her kim olara ünsli tomaşa etdi.		
+576721	7915812	Onuň eşitmegini islemeýärin.		
+576721	7915813	Onuň eşitmegini islämok.		
+580310	7930558	Men hakykatdanam seniň olar bilen tanyşmagyňy isleýärin.		
+580310	7930559	Men hakykatdanam siziň olar bilen tanyşmagyňyzy isleýärin.		
+583144	7896450	Seniň olar üçin işleýändigiňi biz bilýäris.		
+583144	7896451	Siziň olar üçin işleýändigiňizi biz bilýäris.		
+585092	7896462	Polisiýa bizi tussag etdi.		
+585092	7896463	Polisiýa bizi tussaglady.		
+589551	7888457	Seniň Tom bilen oturmagyň hökmançylygy ýok.		
+589551	7888458	Siziň Tom bilen oturmagyňyzynyň hökmançylygy ýok.		
+592151	7934611	O:t üçin biraz odun getirip bilerdiňizmi?		
+592151	7934613	O:t üçin odun getirip bilerdiňmi?		
+594320	7933969	Sen özüňe ynamly görünýärsiň.		
+594320	7933970	Siz özüňize ynamly görünýärsiňiz.		
+597909	8019439	Meriniň enesi dişsiz.		
+597909	8019443	Meriniň mamasynyň dişi ýok.		
+603134	7885092	Bizde çözülmeli 3 sany esasy meselämiz bar.		
+603134	7885094	Bizde 3 sany çözülmeli esasy meselämiz bar.		
+603199	7933542	Ogry gaçyp gutuldy.		
+603199	7933543	Ogry gaçdy.		
+610818	7932914	Hiç kime äpişgeleri açmaga ýol berme!		
+610818	7932916	Hiç kime äpişgeleri açdyrmaň!		
+611772	7936629	Dogrudanam üýtgan zat barmy?		
+611772	7940707	Hakykatdan men üýtgän zat barmy?		
+618936	7940981	Tomuň muny wagtynda etmezligi ahmal.		
+618936	7940982	Tom muny wagtynda etmän biler.		
+623913	7938605	Muny satyn almadym.		
+623913	7938608	Muny almadym.		
+625257	7938633	Tom Marya kömekleşip biler diýip oýlanýaryn.		
+625257	7938634	Tom Marya kömekleşip biler öýdýärin.		
+626404	7911154	Diňeje Tomy görmegiňem ahmal.		
+626404	7911155	Diňeje Tomy görmegiňizem mümkin.		
+628618	7935920	Tomuňam soraglary bar.		
+628618	7935921	Tomuň soraglaram bar.		
+640448	7888487	Howply etraplardan gaça dur.		
+640448	7888488	Howply etraplardan gaça duruň		
+644392	7938783	Tom Mary gaçandyr öýtdi.		
+644392	7938786	Tom Mary gaçandyr diýip pikir etdi.		
+665642	7888442	Meri Tom bilen ýaşdaş.		
+665642	7898957	Meriniň ýaşy edil Tomuňky ýaly.		
+665642	7898959	Meriniň ýaşy Tomuňky bilen deň.		
+668108	7885102	Men ony şu agşam edip biljek däl.		
+668108	7898944	Men ony şu gün agşam edibilmerin.		
+674674	7940995	Siz närazy dälsiňiz diýip umyt edýärin.		
+674674	7940996	Sen närazy dälsiň diýip umyt edýärin.		
+676815	7932917	Laýla öz ornuny ýitirdi.		
+676815	7940706	Laýla öz pozisiyany gaçyrdy.		
+677066	7922713	Çal!		
+677066	7922714	Aýtdyr!		
+677686	7888564	Ol seniň dostlaryňdan biri dälmi?		
+677686	7898795	Ol seniň dostuň dälmi?		
+677686	7898796	Ol siziň dostuňyz dälmi?		
+684004	7941363	Futbola gitjek dälmi?		
+684004	7941371	Futbola gitjek dälmi sen?		
+684007	7941392	Ony satyn aljak dälmi?		
+684007	7941394	Ony aljak dälmi?		
+685596	7936638	Tom şony etse, kime näme?		
+685596	7936639	Kime näme Tom şony etse?		
+692803	7940726	Men bu çagajyklary oýandyrmak islemeýärin.		
+692803	7940728	Men bu çagalary oýandyrasym gelenok.		
+700248	7932938	Gaty giç bolmanka, siziň şony etmegiňiz gerek.		
+700248	7932941	Sen şony gaty giç bolmanka etmeli.		
+701332	7887587	Hemmämiz bileje Bostona gidäýsek nähili bolar?		
+701332	7898845	Näme üçin biziň hemmämiz bile Bostona gidemzok?		
+704119	7896428	Tom maňa ynanmadymyka diýýärin.		
+704119	7896429	Tom maňa ynanan däldir diýip pikir edýärin.		
+708064	7938907	Eger Mary bärde bolsady Tom ýalňyz bolmazdy diýip pikir edýärin.		
+708064	7938920	Eger Mary bärde bolsady Tom ýalňyz bolmaz öýdýärin.		
+708146	7941662	Gel, men seniň köwşüň bagjyklaryny daňyp bereýin.		
+708146	7941664	Geliň, men siziň köwşüňiziň bagjyklaryny daňyp bereýin.		
+708834	7940357	Siz bizi şony etmäge ruhlandyrdyňyz.		
+708834	7940358	Sen bizi şony etmäge ruhlandyrdyň.		
+709390	7938665	Tom dykkatly bolmalydygymy aýtdy.		
+709390	7938667	Tom dykkatly bolmalydygyňy aýtdy.		
+709551	7921642	Tom Mera ony nähili etmelidigini aýtmaly däl.		
+709551	7921643	Tom Mera ol işi nähili ýerine ýetirmelidigi aýtmaly däl.		
+709824	7911159	Siziň pasport nomeriňiz näme?		
+709824	7911161	Seniň pasport nomeriň näme?		
+715179	7885164	Meriniň buny edenini Tom bilenokdy.		
+715179	7885166	Meriniň buny edeninden Tomyň habary ýokdy.		
+715179	7898945	Tom Meriniň şony edendigini bilenokdy.		
+717449	7938576	Tom Maryny köp küýsär.		
+717449	7938580	Tom Maryny örän küýsär.		
+717673	7929743	Oýa batmany bes et.		
+717673	7929744	Pikire çümme.		
+721831	7886120	Näme üçin Tomuň gidesi geldi?		
+721831	7886123	Tom ony eden ilkinji adam bolmaly.		
+722076	7996506	Tomyñ näme üçin agaç ussasy bolasy gelýär?		
+722076	7996508	Näme üçin Tom agaç ussasy bolmak isleýär?		
+723879	8022767	Men seniň fransuz dili boýunça testiňden geçmejegiňi bilýärdim.		
+723879	8022768	Men siziň fransuz dili boýunça testiňizden geçmejegiňizi bilýärdim.		
+731523	7940636	Goşlaryňy ýygnamak üçin on minudyň bar.		
+731523	7940637	Goşlaryňyzy ýygnamak üçin on minudyňyz bar.		
+734091	7887589	Belki Meri ony etmeli däldigini bilenokdyr.		
+734091	7898812	Belki-de Meri özüniň şony etmeli däldigini bilenokdyr.		
+734287	7887574	Mary maňa Bostonda öý satyn alandygyny aýtdy.		
+734287	7898824	Meri Bostonda bir jaý satyn alandygyny maňa aýtdy.		
+734533	7931014	Mery özüniñ kän pul gazanmaýandygyny aýtdy.		
+734533	7931030	Ol özüniñ birahatdygyny aýtdy.		
+734730	7888565	Meri ýany bilem çagalaryny getirdi.		
+734730	7898826	Meri öz çagalaryny ýany bilen getirdi.		
+734921	8022770	Meri şony edibilmezdi, şeýle dälmi?		
+734921	8022771	Meri şony edibilmedi gerek?		
+739806	7896453	Tom biziň ýeňiz gazanyp biljekdigimizi pikir edendigini aýtdy.		
+739806	7896454	Tom biz utup bilerdik diýip pikir edendigini aýtdy.		
+742192	7889626	Tom näçe pul ogurlapdyr?		
+742192	7889629	Tom näçe manat ogurlapdyr.		
+743124	7886910	Saminyn gizlin bir plany bardy		
+743124	7898854	Sämi gizlin bir meýilnama taýýarlady.		
+743887	7924597	Sämi tas öz öýüni ýitiripdi.		
+743887	7924598	Sämi tas öz öýüni elinden gidiripdi.		
+747899	7940396	Men Tom we Merinyň biziň toparymyzda bolmagyny isleýärin.		
+747899	7940397	Tom we Meri biziň toparymyzda bolsadylar.		
+748882	7921572	Tom we Mary ony edip biljekdiklerine ynanýardylar.		
+748882	7921580	Tom we Mary ony ýerine ýetirip biljekdiklerine ynanýardylar.		
+749933	7938353	Fransuzja gepleşip praktika edip biljek ýaly adam tanamok.		
+749933	7938354	Fransuzça gürleşip praktika eder ýaly adam bilemok.		
+749939	7938360	Toma browni bişirdim.		
+749939	7938361	Toma birnäçe browni bişirdim.		
+755627	7940262	Sami hçi hili jenaýat işine goşulmady.		
+755627	7940263	Sami hiç hili jenaýat işini etmedi.		
+757445	7938716	Bir utuk		
+757445	7938722	Bir punkt		
+760430	7885448	Adatça, Tom duşuşyklara wagtynda gelýär.		
+760430	7885449	Tom adatça duşuşyklara wagtynda gelýär		
+760829	7938643	Tom gitmek we kakasyny görmek isleýär.		
+760829	7938645	Tom gidip kakasyny görmek isleýär.		
+760928	7911174	Tom hoşal bolandyr öýdemok.		
+760928	7911175	Men Tom hoşal bolandyr diýip pikir edemok.		
+761055	7907816	Meni köpçülikde düzetseler halamaýaryn.		
+761055	7907821	Men köpçülikde düzeldilsem halamaýaryn.		
+764352	7930499	Men işimiñ golaýynda ýaşamok.		
+764352	7930500	Men işleýän ýerimiñ golaýynda ýaşamok.		
+766545	7940364	Meniň saňa alaý diýen zadymy näme üçin almandygyňy maňa aýt.		
+766545	7940366	Meniň size alaý diýen zadymy näme üçin almandygyňyzy maňa aýdyň.		
+766598	7934656	Näme edilmelidigini maňa aýdyň.		
+766598	7934657	Näme edilmelidigini maňa aýt.		
+767374	7938553	Sami näme bolup geçýänini görýärdi.		
+767374	7938555	Sami näme bolup geçýänine tomaşa edýärdi.		
+772372	7933423	Sen Tomuň gidýän mekdebine gidýärsiňmi?		
+772372	7933427	Siz Tomuň okaýan mekdebinde okaýarsyňyzmy?		
+778588	7907823	Meniň pikirimçe Tom Meria (Mary) jaň eder.		
+778588	7907826	Meniň pikirimçe Tom Meriny çagyrar.		
+780284	7893883	Men bagtly oglan diýip pikir edýärin.		
+780284	7898863	Men özüm bagtly adammykam diýýärin.		
+780284	7898865	Men özüm işi rowaç adammykam öýdýärin.		
+780335	7936631	Siz ony aldap bilmersiňiz.		
+780335	7936632	Sen ony aldap bilmersiň.		
+782465	7896465	Blinçik gowy görýänsiňiz diýip pikir etdim.		
+782465	7896466	Blinçik gowy görýänsiň diýip pikir etdim.		
+783137	7888348	Hiç haçan aldamajagyňa söz berýärsiňmi?		
+783137	7888349	Hiç haçan aldamajagyňyza söz berýärsiňizmi?		
+784263	7938939	Bu bukjany saňa beren kim?		
+784263	7938941	Kim saňa bu bukjany berdi?		
+789433	7911241	Suwly grafini maňa uzadyň.		
+789433	7911242	Suwly küýzäni maňa uzat.		
+791668	7896432	Tom meniň goşulandygymy bildi.		
+791668	7896433	Tom meniň goşulandygymy bilýärdi.		
+793009	7939063	Hepdede bir gezek dostlaryma fransuzça sapak berýärin.		
+793009	7939065	Hepdede bir dostlaryma fransuzça ders öwredýärin.		
+793009	7941013	Men dostlaryma fransuz dilini hepdede bir gezek öwredýärin.		
+794145	7941014	Tom hakda gürleşmäge az salymyň barmy?		
+794145	7941015	Tom hakda gürleşmäge az salymyňyz barmy?		
+794928	7934455	Säminiň hiç zady bolmaz.		
+794928	7934456	Sämi hiç zat almaz.		
+797003	7941016	Sen maňa hatda iki esse artyk tölänem bolsaň, men Awstraliýada işlemezdim.		
+797003	7941017	Eger siz maňa iki esse artyk tölänem bolsaňyz, men Awstraliýada işlemezdim.		
+797649	7886925	Menin Awstraliyadan gaydanyma 3 hepde boldy		@change
+797649	7915257	Üç hepde öň Awstraliýadan gaýtdym.		
+797787	7941666	Siziň Awstraliýadan lezzet aljakdygyňyzy bilýärin.		
+797787	7941667	Seniň Awstraliýadan lezzet aljakdygyňy bilýärin.		
+799108	7940536	Sen çyndanam galan ömrüňi Awstraliýada geçirmek isleýärsiňmi?		
+799108	7940537	Siz çyndanam galan ömrüňizi Awstraliýada geçirmek isleýärsiňizmi?		
+799895	7924646	Sämi horajykdy.		
+799895	7924647	Sämi horjady.		
+799895	7924648	Sämi çepiksijedi.		
+800121	7888418	Men Toma jaň etmeli.		
+800121	7898836	Men Tom bilen jaňlaşmaly.		
+801428	7924540	Şony etmegi meýilleşdirýäniňi Toma aýtmagyň gerek diýip pikir edemok.		
+801428	7924541	Şony etmegi meýilleşdirýäniňizi Toma aýtmagyňyz gerek diýip pikir edemok.		
+802207	7889719	Sen biz barada nädip öwrendiň?		
+802207	7889723	Siz biz barada nädip öwrendiňiz?		
+802688	7896468	Ir säher turmagy halaýan adamlardan tanaýanym diňe sen.		
+802688	7896470	Ir säher turmaklygy gowy görýänlerden meniň bilýänim diňe siz.		
+803038	7921589	Sam öz köp wagtyny ýitirdi.		
+803038	7921590	Sam köp wagtyny geçirdi		
+806734	7885118	Meri özünde hiç ýalňyşlyk ýokdur öýdýär.		
+806734	7885122	Meri özüni ýalňyşsyzdyr öýdýär.		
+806779	7940833	Meri öz iýjek zadyny özi ekleýär.		
+806779	7940834	Meri öz çöregini özi bişirýär.		
+807990	7893858	Ol oglan maşyny almak barada pikirini üýtgetdi.		
+807990	7899000	Ol şol maşyny satyn almaly diýen netijä geldi.		
+809604	7887497	Ol ýatan ýaly görünýärdi.		
+809604	7898932	Ol ukuda ýaly göründi.		
+809857	7940415	Ol özüniň närazydygyny aýtdy.		
+809857	7940418	Ol ylalaşmaýandygyny aýtdy.		
+810539	7942528	Olar özleri hem gidip bilerdiler.		
+810539	7942529	Olar özleri belki gidendir.		
+815113	7893027	Olar ony etmäge taýýardyklaryny aýdýarlar.		
+815113	7898900	Olar özleriniň şony etmäge taýýardyklaryny aýdýarlar.		
+818082	7932897	Näme üçin siz şony etmejegiňizi Toma aýdaňzok?		
+818082	7932898	Näme üçin sen şony etmejegiňi Toma aýdaňok?		
+818407	7938829	Şuny etmek isleýändigiňi aýdan bir Tom däl.		
+818407	7938832	Tom şuny etmek isleýändigiňi aýdanlaryň biri däl.		
+824075	7896443	Tomuň şony edip biljekdigini sen bilmediňmi?		
+824075	7896444	Tomuň şony edip biljekdigini siz bilmediňizmi?		
+824984	7921624	Tom ony etmekde birinji boldy.		
+824984	7921625	Tom ol işi ýerine ýetirmekde birinji boldy.		
+828299	3834270	Meniň üzümim bar.		
+828299	7898926	Mende üzüm bar.		
+828720	7929067	Ol diş lukmanyñ ýanyna gider.		
+828720	7929071	Ol oglan diş lykmanyñ ýanyna gider.		
+834199	7929090	Bu tassyklanmadyk belgi.		
+834199	7929091	Bu tassyklanmadyk habat.		
+835142	7886904	ol menin koynegimi menden soragsyz aldy		
+835142	7898990	Ol meniň maýkamy soraşman aldy.		
+835169	7898986	Bir-birege gowy zatlar aýdyň.		
+835169	7898988	Bir-birege gowy zatlar aýt.		
+836119	7940718	Men bu gezek başararyn öýdemok		
+836119	7940719	Men bu sapar başararyn diýp pikir edemok		
+836119	7940723	Men bu gezek başarnykly bolaryn diýp pikir edemok		
+836241	7938931	Terjime etmek aňsat däl		
+836241	7938932	Terjime etmek ýeňil däl		
+836258	7915221	Bärden pyýada otuz minut töweregi.		
+836258	7915224	Bärden pyýada 30 minut töweregi.		
+836264	7915215	Tomuň Awstraliýadadygy dogry.		
+836264	7915216	Dogry şol Tom Awstraliýada.		
+836338	7918361	Haýyşt, sowadyjynyñ gapysyny ýapaýda.		
+836338	7918364	Sowadyjynyñ gapysyny ýapaýda.		
+836338	7918365	Sowadyjyny ýapaýda, haýýşt.		
+836338	7918368	Sowadyjynyñ gapysyny ýapaýda, haýyşt.		
+836342	7918347	Meniñ şu gün keýpim gowy.		
+836342	7918350	Meniñ şu gün gaty keýpim gowy.		
+836344	7918309	Díñle näçe köp diñläsiñ gelse.		
+836344	7918312	Diñle näçe köp diñlemek isleseñ.		
+836344	7918314	Diñle näçe diñläsiñ gelse.		
+836344	7918319	Diñle näçe diñleseñ.		
+836345	7918244	Men saña düşündireýin birden bilmeseñ.		
+836345	7918273	Men muny düşündirerin birden düşünmeseñ.		
+836345	7918286	Men muny oña düşündirerin birden bilmedik ýagdaýynda.		
+836345	7918288	Men muny saña düşündirerin birden bilmedik ýagdaýyñda.		
+836353	7918208	Men muny barlaryn.		
+836353	7918209	Men muny barlap goýaryn.		
+836356	7918195	Gyz orän uzyn		
+836356	7918197	Bu gyz gaty uzyn.		
+836356	7918199	Bu gyz orän uzyn.		
+836357	7918185	Sen jogaplary berjek diýdiñ.		
+836357	7941590	Siz maňa bir jogap berjegiňizi aýtdyňyz.		
+836357	7941593	Sen maňa bir jogap berjegiňi aýtdyň.		
+836358	7918180	Sen entegem soýgüliñ ene-atasy bilen tanyşañokmy.		
+836358	7918188	Sen enetegem gowy gorýän gyzyñ ene-atasy bilen tanyşañokmy?		
+836413	7940844	Dünýä ol oglan ýaly köp adamyny ulanyp bilerdi		
+836413	7940847	Dünýä onuñ ýaly köp adamlary ulanyp bilýär.		
+836415	7940835	Men seniñ üçin şumy?		
+836415	7940837	Bularyñ hemmesimi men seniñ üçin?		
+836416	7940831	Saña köpüräk praktika gerek		
+836416	7940832	Size köpüräk praktika gerek		
+836432	7940810	Anna: Men seni Şenbe güni doglan günümi gutlamaga kömek etmek üçin çagyrmakçy.		
+836432	7940818	Anna aýtdy: "Men seni Şenbe güni doglan günümi bellemek üçin kömekleşmäne çagyrjak bolýaryn"		
+836434	7939335	Olar näme almady?		
+836434	7939337	Olar nämä düşünmediler?		
+836450	7940755	Adamyñ bedeni ölýär ýöne onuñ eden zatlary müdümilik galýar.		
+836450	7940758	Adamyñ bedeni ölsede, onuñ eden zatlary hemişelik galýar		
+836451	7940741	Aýal iñ süýji zat dünýäde.		
+836451	7940744	Aýal iñ gowy zat dünýäde		
+836451	7940746	Aýal dünýäniñ iñ gowy zady		
+836451	7940747	Gyz dünýäde iñ gowy zat		
+836459	7939694	Ol biýologiýany uly höwes bilen okaýar.		
+836459	7939699	Ol oglan biýologiýany uly híwes bilen okaýar		
+836462	7940867	Seniñ pikiriñçe Toma hat ýazsam gowy bolarmy?		
+836462	7940868	Siziñ pikiriñizçe Toma hat ýazsam gowurak bolarmy?		
+836467	7940709	Bagyşlañ, meniiñ kän bir kömegim degmedigine		
+836467	7940711	Gynansakda men kän bir kömek edip bilmedim		
+836467	7940712	Mem gynanýan size onçakly kömek edip bilmedigime		
+836468	7940694	Meniñ duýgularyma sen nähili düşünýäñ?		
+836468	7940695	Meniñ näme duýýanymy sen nähili bilýärsiñ?		
+836472	7940691	Sen maña bu gün jogap bereniñi aýtdyñ		
+836472	7940693	Bu gün sen maña jogap bereniñi aýtdyñ		
+836474	7940684	Gurbagalar näçe wagt bäri ýaşaýar?		
+836474	7940686	Gurbagalar näçe wagtlap ýaşap ýör?		
+836474	7940689	Gurbagalar näçe wagt ýaşaýar?		
+836476	7940062	Sen pişikleriñe näme berýäñ?		
+836476	7940063	Sen pişikleriñi näme bilen naharlaýañ?		
+836479	7940679	Sen bütin gije näme etdiñ?		
+836479	7940680	Sen bütin gije näme bilen meşgul bolduñ?		
+836479	7940682	Sizi bütin gije näme güýmedi?		
+836479	7940683	Siz bütin gije näme işlediñiz?		
+836512	7940342	Ol tomusyň bir günidi.		
+836512	7940343	Ol tomsuň bir günüdi.		
+836540	7931491	Bu bütinleý başgaça gürrüñ.		
+836540	7940345	Ol eýýäm başga söhbetdeşlikdir.		
+836547	7939785	Ol oña haz ýazdy		
+836547	7939787	Ol oglan ol gyza hat ýazdy		
+836549	7939774	Gije örän sowuk		
+836549	7939777	Gije gaty sowuk bolýar		
+836553	7939747	Ol öz dyrnaklaryny çekip otyr		
+836553	7939750	Ol gyz öz dyrnaklaryny çekip otyr.		
+836553	7939752	Ol gyz öz dyrnaklarynyñ suratyny çekip otyr		
+836582	7929238	Men köp puly gowy görýärin.		
+836582	7929239	Men pully bolmagy gowy görýärin		
+836587	7931406	Men seniñ puluñy almaryn		
+836587	7931407	Men siziñ puluñyzy almaryn.		
+836595	7931381	Biz bu biznes bilen hiç zat edip bilemzok.		
+836595	7931383	Biz bu biznisyzmyz bilen hiç zat edip bilmeýäris.		
+836602	7931332	Onuñ kompýuteri öz ýatagynda.		
+836602	7931336	Ol gyzyñ kompýuteri ýatagynda.		
+836604	7931312	Ol hassahana meni görmane geldi.		
+836604	7931316	Ol oglan hassahana meni görmäne geldi.		
+836605	7931307	Meniñ indi ünsümi bölme.		
+836605	7940373	Meniň ünsümi indiden beýläk çekme.		
+836613	7931247	Men çykaryldym		
+836613	7939272	Men boşadyldym.		
+836614	7931102	Sen ony mana diýdiñými?		
+836614	7931103	Siz ony maña diýdiñizmi?		
+836614	7931246	Sen muny maña aýtdyñmy?		
+836630	7931108	Men seni ol gyzdan daşyrak tutmak isleýärin.		
+836630	7931109	Men seni ondan daşyrak tutmak isleýärin.		
+836641	7931100	Ol düýn doguldy.		
+836641	7931101	Ol gyz düýn doguldy.		
+836683	7930639	Tom Merini tansa çagyrdy.		
+836683	7930642	Tom Meriden ozi bilen tanst etmegini sorady.		
+836686	7930624	Orkid güli ol gyzyñ iñ gowy görýän güli.		
+836686	7930627	Orkid güli onuiñ iñ gpwy görýän güli.		
+836705	7932463	Men gaty sesi esitdim		
+836705	7932464	Men gaty gohy esitdim		
+836711	7929245	Ol ýeriñ hemme ýerinde howsuzlyk üçin kameralar bar.		
+836711	7929246	Ol ýeriñ hemme ýerinde howpsuzlyk kameralary bar.		
+836732	7929186	Gapyny eliñ bilen kakma.		
+836732	7929189	Gapyny eliñiz bilen kakmañ.		
+836733	7929172	Seniñ oýüñde näçe haywan bar?		
+836733	7929173	Siz öýüñizde näçe sany haýwan saklaýarsynyz?		
+836733	7929175	Siziñ oýüñizde näçe sany haýwan bar?		
+836736	7929169	Şlýapalaryñ bu gornüşleri kop görülen.		
+836736	7929170	Bular şlýapalaryñ belli görnüşleri.		
+836760	7929142	Ol köp wagt giç gelýar.		
+836760	7929143	Ol köplenç gijä galýar.		
+836764	7930584	Sen suwy sowadyja goýduñmy?		
+836764	7930585	Siz suwy sowadyja goýduñyzmy?		
+836802	7929027	Eiffel Towerden uzyn agaç ýok.		
+836802	7929028	Eiffel Tower agajyndan uzyn agaç ýok.		
+836803	7930569	Sen maña düşünmediñ.		
+836803	7930570	Siz maña düşünmediñiz.		
+836809	7929025	Seniñ ýüregiñ gysýar.		
+836809	7929026	Siziñ ýüregiñiz gysýar.		
+836816	7929015	Bu seniñ ýalñyşyñdyr öýdemok.		
+836816	7929016	Meniñ pikirimçe bu seniñ ýalñýşyñ däl.		
+836862	7931797	Men ýaňyja özüme täze žaket satyn aldym.		
+836862	7932451	Men edil su wagt ozume taze zemper satyn aldym		
+836865	7930496	Bu gowy kofe.		
+836865	7932450	Bu kofe gowy		
+836870	7930486	Sen ony aýdyp bilýäñmi?		
+836870	7930491	Sen ony boguna bölüp aýdyp bilýäñmi?		
+836893	7931768	Olar balykcy zenanlar		
+836893	7931792	Olar balyklar.		
+836917	7937599	Tom öz ene-atasyny ajaýyp gorýär.		
+836917	7937603	Tomuñ pikiriçe onuñ ene-atasy gowy.		
+836931	7937664	Sen muny olar üçin açmaly.		
+836931	7937667	Siz muny olar üçin açmaga borçly.		
+836931	7937671	Sen muny onuñ üçin açmaly.		
+836931	7937672	Siz muny ol gyz üçin açmaly.		
+836931	7937675	Siz muny ol oglan üçin açmaga borçly.		
+836932	7938762	Bu näme, ezizim?		
+836932	7938763	Bu näme, mähribanym?		
+836935	7937655	Ol saña näçe töleýär?		
+836935	7937658	Ol gyz size näçe töleýär?		
+836936	7937644	Sen muny olara bermeli		
+836936	7937645	Siz muny olara bermäge borçly		
+836936	7937646	Sen muny oña bermeli		
+836936	7937647	Siz muny ol oglana bermeli		
+836936	7937650	Sen muny ol gyza bermeli		
+836942	7937639	Tom ol jogaba garaşanokdy		
+836942	7937640	Tom beýle jogaba garaşanokdy		
+836943	7937637	Meri ol jogaba garaşanokdy.		
+836943	7937638	Meri beýle jogaba garaşanokdy.		
+836949	7937626	Men girmeli.		
+836949	7937627	Men girmäge borçly.		
+836949	7937628	Men girmeli bolýan.		
+836951	7937621	Ol gepi ýaýradýar.		
+836951	7937622	Ol gyz gepi ýaýradýar		
+836951	7937624	Ol oglan gepi ýaýradýar.		
+836983	7937567	Seniñ pikiriñçe haýsysynda witamin C bar, almadamy ýa-da üzümde?		
+836983	7937568	Sen haýsysynda witamin C bardyr öýdýäñ, almadamy ýa-da üzümde?		
+836985	7937561	Men 2:30 - da saña garaşmak üçin bu ýerde bolaryn.		
+836985	7937562	Men bu ýerde sagat 2:30-da saña garaşyp oturaryn.		
+836986	7937557	Saña hemme aýdan zatlarym dogry.		
+836986	7937559	Size hemme aýdanlarym dogry.		
+837001	7937528	Men bu büzmejiñ kiçijik bölejigidir öýdýän		
+837001	7937529	Meniñ pikirimçe bu büzmejiñ kiçijik bölegi.		
+837010	7937397	Näme üçin Tom bärde? Ol mekdepde bolmaly.		
+837010	7937403	Tom näme üçin bärde? Ol okuwda bolmala.		
+837010	7940351	Tom näme üçin bu ýerde?- Ol mekdepde bolmaly.		
+837031	7937343	Meniñ kitaphanamda azajyk fransuz kitaplar bar.		
+837031	7937348	Meniñ kitaphanamda fransuzça kitaplar az.		
+837039	7937304	Men nähili onuñ ynamyny gazanyp bilerin?		
+837039	7937307	Men nähili ol gyzyñ ynamyny gazanyp bilerin?		
+837053	7937226	Men oña garaşmagyny soradym ýöne ol meni taşlap gitdi.		
+837053	7937229	Men ol gyzdan garaşmagyny soradym, ýöne meni ol terk etdi.		
+837067	7937170	Tom hemme kişä ynanyp ýören adama meñzänok.		
+837067	7937171	Tom hemme adam ynanýana meñzänok.		
+837068	7937164	Men ol barada köp arzuw edýärin.		
+837068	7937166	Men ol gyz barada köp arzuw edýärin		
+837068	7937167	Men ony düýşümde kän görýärin.		
+837068	7937168	Men ol gyzy düýşümde kän görýärin.		
+837069	7939324	Sen sözlük bilen terjime edip otyrdyñmy?		
+837069	7939327	Siz sözlügiñ kömegi bilen terjime edip otyrdyñyzmy?		
+837081	7937101	Men hiç haçan Tomdan gowy adamyny görmedim.		
+837081	7937103	Men Tomdan gowy adama hiç haçan duşmadym.		
+837087	7937037	Sen maşyn satyn aldyñmy?		
+837087	7937040	Sen ulag satyn aldyñmy?		
+837091	7937015	Men oña kömek edipdim.		
+837091	7937018	Men oña bir gezek kömek edipdim.		
+837094	7937001	Üç adam ýetenok.		
+837094	7937002	Üç adam ýok.		
+837097	7936944	Protonlar we elektronlar atomyñ esasy elementleri.		
+837097	7940356	Protonlar we elektronlar atomyň esasy düzüm bölekleridir.		
+837098	7936932	Ikinji jahan urşunda gan döküşiklik kän boldy birinji jahan urşundan.		
+837098	7940360	Ikinji jahan uruşy ilkinjä seredeniňde has gan döküşükli boldy.		
+837106	7939876	Bular seniñ üçin gaty kiçi		
+837106	7939878	Bular sizíñ üçin gaty kiçi		
+837106	7939879	Bular size gaty kiçi		
+837106	7939880	Bular saña gaty kiçi		
+837114	7939908	Ýaramazlyk adamlary üýtgedýär		
+837114	7939909	Hassalyk adamlary üýtgedýär		
+837116	7939910	Ol sakalyny syrdy		
+837116	7939911	Ol sakalyny aýyrdy		
+837116	7939912	Ol oglan sakalyny syrdy		
+837118	7939916	Onuñ örän uly gulaklary bar		
+837118	7939917	Onuñ gulaklary gaty uly		
+837118	7939921	Ol gyzyñ gulaklary örän uly		
+837135	7940041	Biz öz dostlarymyza hat ýazyp otyrs		
+837135	7940044	Biz öz dostlarymyza email ýazyp otyrs		
+837140	7940020	Sen okamana zat tapdyñ		
+837140	7940021	Seniñ okamana zadyñ bar		
+837143	7939987	Biziñ eden zadymyza seret		
+837143	7939988	Seret biz näme etdik		
+837143	7939990	Seret biziñ eden zadymyza		
+837143	7939992	Näme edenmize seret		
+837145	7939980	Muny eden biz		
+837145	7939983	Biz muny edenler		
+837151	7939856	Ýumurtgany ýaga çak		
+837151	7939857	Ol ýumurtgany ýaga çakýar		
+837151	7939859	Ol gyz ýumurtgany ýagda çakýar		
+837151	7939863	Ol oglan ýumurtgany ýaga çakýar		
+837155	7940365	Tokioda köp gadymy ybadathanalar bardyr.		
+837155	7940367	Tokionyň kän gadymy ybadathanalary bardyr.		
+842575	7941596	Ruçka - ruhuň dili.		
+842575	7941597	Galam - ýüregiň dili.		

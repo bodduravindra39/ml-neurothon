@@ -1,0 +1,706 @@
+0	1889408	Som veľmi hladný.		
+0	2450718	Lačen sem kot volk.		
+0	7712054	Bol som veľmi hladný.		
+0	7712058	Bol som naozaj hladný.		
+10	564093	Znaš angleško?		familiar
+10	1056357	Hovoríte po anglicky?		
+10	5810487	Govoriš angleško?		
+15	1492261	Burdž Chalífa je v súčasnosti najvyšší mrakodrap na svete.		
+15	1499863	Burdž Kalifa je trenutno najvišji nebotičnik na svetu.		
+50	4742904	Prečo sa bojíš?		
+50	4742905	Prečo sa bojíte?		
+50	4742952	Prečo si smutný?		
+50	4742953	Prečo si smutná?		
+56	1473468	Čítam túto knihu.		
+56	2428443	Som žiak.		
+56	2430446	Čítam knihu.		
+56	2430509	Čítal som knihy.		
+56	4792346	Hľadám prácu.		
+56	4834560	Budem sa učiť.		
+56	7360407	Idem do roboty.		
+56	7663903	Teraz nemám čas.		
+56	7702586	Bol som v práci.		male speaker
+57	1031120	Milujem Okcitánčinu.		
+57	1043104	Všeč mi je okcitanščina.		
+133	1518769	Francúzsko je v západnej Európe.		
+133	1518770	Francija je v Zahodni Evropi.		
+267	5016865	Vieme, že sa narodila v Kanade.		
+267	5806550	Vemo, da se je rodila v Kanadi.		
+287	7715439	Tom žije v Bostone.		
+287	7715443	Tom býva v Bostone.		
+353	6141288	Máš mobil?		
+353	6141289	Máte mobil?		
+355	2914075	Chcel som sa s tebou o niečom porozprávať.		
+355	2926457	Musím ti niečo povedať.		
+383	2914136	Podľa môjho názoru, mýliš sa.		
+383	2914138	Podľa mňa sa mýliš.		
+396	2296790	Kde je môj otec?		
+396	2430531	Kde je tvôj otec?		
+396	2501132	Kje je tvoj oče?		
+486	572301	Môj dom je blízko vlakovej stanice.		
+486	5604157	Môj dom sa nachádza blízko stanice.		
+716	2141757	Cuj mojo skrivnost. Zelo preprosta je: Kdor hoce videti, mora gledati s srcem. Bistvo je ocem nevidno.		
+716	2141765	Tu je moje tajomstvo. Je velmi jednoduché: dobré vidíme iba srdcom. To hlavné je ociam neviditelné.		
+755	1338451	Je doma tvoja matka?		
+755	2330611	Je tvoja mama doma?		
+758	2914723	Čokoľvek povie, never mu.		
+758	2914724	Čokoľvek povie, neverte mu.		
+858	1060004	Zachránil si mi život.		
+858	1548426	Zachránil mi život.		
+906	2634748	Nie som lekár.		
+906	2634867	Jaz nisem zdravnik.		
+1302	2413017	Imam dve mački.		
+1302	2429437	Mám dve mačky.		
+1479	1065460	Nechcem ísť do školy.		
+1479	3633427	Nechcem chodiť do školy.		
+1479	3633428	Nočem iti v šolo.		
+1479	3633430	Nočem v šolo.		
+1480	3664069	Na morju so otoki.		
+1480	3669139	V mori sú ostrovy.		
+1484	536992	Jeden, dva, tri, štyri, päť. šesť, sedem, osem, deväť, desať.		
+1484	7918785	Ena, dve, tri, štiri, pet, šest, sedem, osem, devet, deset.		
+1525	4739554	Vitajte v projekte Tatoeba.		
+1525	4739555	Vitajte na Tatoebe.		
+1598	4795578	Napísal si túto knihu?		
+1598	4795580	Napísali ste túto knihu?		
+1707	1060177	Prečo plačeš?		
+1707	1317914	Prečo plačete?		
+1730	7584415	Tomáš spal.		
+1730	7710654	Tom spal.		
+1737	2429439	Jablko leží na stole.		
+1737	2684962	Na stole je jablko.		
+1737	5529553	Na mizi je jabolko.		
+1854	1058183	Prečo sa pýtaš?		
+1854	6598958	Zakaj vprašaš?		
+1856	5303081	Kedy príde domov?		
+1856	5356580	Kedy odchádzaš?		
+1856	7132806	Kedy príde?		
+1900	2716882	Je päť.		
+1900	2716883	Je päť hodín.		
+2143	1044870	Dal by som si šálku kávy.		
+2143	1168709	Pijete kávu?		
+2143	1168710	Pijete kavo?		
+2143	2788489	Hočeš čaj?		
+2143	5759966	Dali by ste si čaj?		
+2248	2229128	Jedia jablká.		
+2248	2428681	Zjedol celé jablko.		
+2248	4915313	On je jablko.		
+2248	4915318	Jeme jablká.		
+2415	4988554	Veríme mu.		
+2415	4988556	Dôverujeme mu.		
+2422	2921857	Jeho angličina je vynikajúca.		
+2422	2927691	Jej znalosť angličtiny je skvelá.		
+2467	3004540	Ali sprejemate kreditne kartice?		
+2467	5312578	Môžem zaplatiť kreditkou?		
+2500	2431775	Banány sú žlté.		
+2500	2501121	Banane so rumene.		
+2503	7303426	Plačam z gotovino.		
+2503	7577742	Platím v hotovosti.		
+2504	6366955	On bol zaneprázdnený.		
+2504	6366972	Ona je veľmi zaneprázdnená.		
+2615	1336525	Urobil skúšku.		
+2615	1336539	Urobila skúšku.		
+2648	2915859	Rád športujem.		
+2648	2915860	Rada športujem.		
+2654	2428692	Kde je kúpeľňa?		
+2654	2430468	Kde je toaleta?		
+2665	5975770	Grem na plažo.		
+2665	5975777	Idem na pláž.		
+2951	2430479	Mám auto.		
+2951	3005129	To je moj avto.		
+2962	2429350	Ona je učiteľka.		
+2962	2429351	On je učiteľ.		
+2962	2429365	On je lekár.		
+3084	1044730	Zostávam doma.		
+3084	6132879	Vrátim sa.		
+3326	1548453	Bolí ma hlava.		
+3326	3005193	Glava ga boli.		
+3370	2926364	Môžem bežať.		
+3370	2926366	Môžem behať.		
+3373	2716886	Sú tri.		
+3373	2716887	Sú tri hodiny.		
+3400	2428509	Volám sa Jack.		
+3400	5702057	Jaz sem Jack.		
+3400	7531117	Moje meno je Jack.		
+3410	1065106	Som mladý.		
+3410	1065107	Som mladá.		
+3410	2428691	Som človek.		
+3447	2428532	Ja som mačka.		
+3447	2428559	Ja som krásna.		
+3448	3982348	Milujete svoju matku?		
+3448	3987437	Miluješ svoju matku?		
+3461	2226144	Hovorte pomalšie!		
+3461	2431683	Hovorte pomalšie, prosím.		
+3778	1449846	Nikdy ťa neopustím.		
+3778	6316319	Nikdy vás neopustím.		
+3781	1056377	Idem do kina.		
+3781	7360361	Poďme do kina!		
+3836	1044662	Neboj sa. Môžeš mi dôverovať.		
+3836	1543733	Ne skrbi. Lahko računaš name.		
+4023	2921864	Daj mi šancu!		
+4023	2921865	Dajte mi šancu!		
+4150	1338211	Nemám brata.		
+4150	1338460	Nemám sestru.		
+4150	2115959	Nimam nobenih sester.		
+4605	4742896	Jeme.		
+4605	7584399	Budeme jesť.		
+4605	7584403	Jedli.		
+4605	7584407	Jedla si.		
+4605	7584408	Jedli ste.		
+5106	564096	Ali ste Ujgur?		
+5106	564097	Ali si Ujgur?		
+5616	4199779	Mám veľmi rád plávanie.		
+5616	4199802	Veľmi sa mi páči plávanie.		
+5737	3005086	Ali si utrujen?		
+5737	5510938	Si ospalý?		
+5809	4785831	Už si jedol?		
+5809	7584617	Už si dnes obedoval?		
+5809	7584619	Už si dnes obedovala?		
+5854	2155071	Knjiga je mala.		
+5854	2155072	Kniha je malá.		
+5990	4403590	Nie som smädný.		
+5990	4403591	Nie som smädná.		
+5992	4834573	Zabudol som na to.		
+5992	5749505	Nemôžem si spomenúť.		
+6091	1548474	Zavolám im zajtra ked´ prídem domov.		
+6091	1548475	Brnknem im zajtra ked príd´em domov.		
+6091	6598945	Poklical jih bom jutri, ko se vrnem.		
+6093	1548460	Uvidím ťa zajtra?		
+6093	1548462	Stretneme sa zajtra?		
+6248	5672077	Ideš do kostola?		
+6248	5768770	Chodíš do kostola?		
+7067	5013369	Nikto u mňa nie je.		
+7067	7247896	Nikto nebol doma.		
+7264	2428463	Sú niektoré knihy na stole.		
+7264	2428467	Kniha leží na stole.		
+7267	2439100	Nočem delati pod temi pogoji.		
+7267	2439101	Nechcem pracovať za týchto podmienok.		
+7344	2621583	Ty nepočúvaš.		
+7344	2926354	Nie si opatrný.		
+7344	2926356	Nedávaš si pozor.		
+7715	2620599	Jaz sem v restavraciji.		
+7715	2624033	Som v reštaurácii.		
+7730	5780224	Moje ime je Ricardo.		
+7730	5785739	Moje meno je Ricardo.		
+7732	2413020	Kruh ni svež.		
+7732	2429451	Chlieb nie je čerstvý.		
+7776	2429387	Slnko svieti.		
+7776	2618435	Vreme je sončno.		
+8222	2914740	Chcem napísať knihu.		
+8222	2914787	Hočem napisati knjigo.		
+8523	1036127	Nerozumiem tomu slovu.		
+8523	3061349	Ne razumem to besedo.		
+8640	2428516	Ja som nízky.		
+8640	2428518	Ja som nízka.		
+9293	4748516	Ty nie si náš priateľ.		
+9293	4748518	Ty nie si naša priateľka.		
+10065	2788472	Lev je kráľ džungle.		
+10065	2788473	Lev je kralj džungle.		
+10977	1058177	Nie, nie som to ja! Si to ty!		
+10977	6598954	Jaz nisem; ti si!		
+11016	1753298	Kde máš školu?		
+11016	2429474	Kde je tvoja škola?		
+11149	2927661	Zapnite si pásy.		
+11149	2927663	Zapni si pásy.		
+11336	1443978	Na nebe plno hviezd.		
+11336	4708595	Obloha je plná hviezd.		
+11823	2430792	Ty si tenista.		
+11823	2430793	Ty si teniska.		
+11942	6366950	Bol si zaneprázdnený.		
+11942	6366961	Boli ste zaneprázdnený?		
+11942	6366963	Boli ste zaneprázdnení?		
+11966	7700099	Prečo tu pracuješ?		
+11966	7700106	Prečo tu pracujete?		
+12107	4798604	Čo si kúpil?		
+12107	4798605	Čo si kúpila?		
+12302	2202459	Kdaj se boš poročil?		
+12302	2202460	Kdaj se boš poročila?		
+12302	2202461	Kdaj se boste poročili?		
+12302	2202462	Kdaj se boste poročile?		
+12469	2115880	Približno koliko knjig imaš?		
+12469	2115881	Približno koliko knjig imata?		
+12469	2115882	Približno koliko knjig imate?		
+12474	5724615	Má tri deti.		
+12474	7578370	On má troch synov.		
+12536	1548468	Bol som na horách.		
+12536	1548470	Bol som na hore.		
+12737	4199849	Kto by čítal takú hrubú knihu?		
+12737	4199860	Kto bude čítať takú hrubú knihu?		
+12789	878928	Radšej by som umrel, než by som sa mal vzdať.		
+12789	5052415	Radšej zomriem ako by som sa vzdal.		
+13224	2914227	Tom zakričal.		
+13224	3811400	Tom je kričal.		
+13224	3811403	Tom se je drl.		
+13224	3811405	Tom je vpil.		
+13224	3811406	Tom je jokal.		
+13252	3811455	Govori pet jezikov.		
+13252	4734777	Hovorí piatimi jazykmi.		
+13605	3667432	Vzemi kolikor hočeš.		
+13605	3667433	Vzemite kolikor hočete.		
+15092	2914684	Nie som spokojný s tým, čo si spravil.		
+15092	2914685	Nemám radosť z toho, čo si spravil.		
+15674	594996	Niekedy chcel som biť astrofyzikom.		
+15674	1058171	Kedysi som chcel byť astrofyzikom.		
+16021	2921848	Nenapadlo ti zavrieť okná?		
+16021	2921849	Nenapadlo vám zavrieť okná?		
+16470	2913660	Je toto tvoj dáždnik?		
+16470	2913661	Je toto váš dáždnik?		
+17429	949384	Jaz rabim vaš nasvet!		
+17429	1543777	Potrebujem tvoj nasvet.		
+17526	1548455	Chcem vedieť kto s nami ide.		
+17526	1548459	Chcem vediet kto s nami ostáva.		
+17993	2914679	On je v mojej triede.		
+17993	6601199	On je v mojem razredu.		
+17993	7556501	Ona je moja spolužiačka.		
+19712	1548464	Stratil sa bezostopy.		
+19712	5356575	Zmizol bez stopy.		
+19892	2926416	On vyzerá šťastne.		
+19892	2926417	On vyzerá byť šťastný.		
+20290	2915851	Páčilo by sa ti to.		
+20290	2915852	Páčilo by sa vám to.		
+22495	7584507	Všetko je v Božích rukách.		
+22495	7584529	Všetky veci sú v Božích rukách.		
+22880	7584491	Možno som si zabudol kľúče.		
+22880	7584492	Možno som si zabudla kľúče.		
+22882	7584508	Som rada, že som tu nebola.		
+22882	7584509	Som rád, že som tu nebol.		
+23612	719096	Bezfarebné zelené nápady spia razantne.		
+23612	719097	Brezbarvne zelene ideje spijo besno.		
+26181	2921754	Ja som detektív.		
+26181	4403651	Som detektív.		
+26215	7783617	Beduíni žijú v púšti.		
+26215	7800358	Beduini živijo v puščavi.		
+27862	949110	Moje ime je Sally.		
+27862	1046966	Volám sa Sally.		
+27941	937848	Ja chcem zomrieť s Getter Jaani.		
+27941	948463	Jaz želim umreti z Getter Jaani.		
+28632	1044706	Išiel som do Paríža.		
+28632	2912702	Bol som v Paríži.		
+29806	2921826	Tom príde tiež.		
+29806	2921827	Príde aj Tom.		
+29806	2921830	Tom tiež príde.		
+30353	2603478	Alkohol nerieši žiadne problémy.		
+30353	2603479	Alkohol ne reši nobenega problema.		
+30583	2428557	Ja som škaredý.		
+30583	2428558	Ja som škaredá.		
+30601	5765429	Som na dovolenke.		
+30601	5765430	Bol som na dovolenke.		
+30928	2149764	Ja som Gregor.		
+30928	2149767	Jaz sem Gregor.		
+31406	2202456	Litva se pridruži Evropski uniji.		
+31406	2202457	Litva vstopi v Evropsko unijo.		
+31406	2202458	Litva je članica Evropske unije.		
+31746	3087116	Nemám bicykla.		
+31746	3087118	Nimam kolesa.		
+31944	4403584	Ony nepomáhajú.		
+31944	4403585	Oni nepomáhajú.		
+32125	3941299	Stehlík je veľmi zaujímavý vták.		
+32125	3941312	Lišček je zelo zanimiva ptica.		
+32270	2914114	Myslím, že si zaslúžiš viac než toto.		
+32270	5013371	Myslím, že si zaslúžite viac než to.		
+32378	3810556	Nisem razumel tvojega vprašanja.		
+32378	3811331	Nisem razumela tvojega vprašanja.		
+32494	2716895	Je desať.		
+32494	2716897	Je desať hodín.		
+32833	2912411	Máš rád New York?		
+32833	2912412	Páči sa ti New York?		
+33057	2151984	Jaz ljubim sir.		
+33057	2151987	Milujem syr.		
+33057	3294439	Mam rad syr.		
+33516	1168617	Jedna vdova mala dve dcéry.		
+33516	1168618	Ena vdova je imela dve hčeri.		
+33830	1533127	Kristus vstal z mŕtvych!		
+33830	1533129	Kristus je vstal!		
+34069	2206316	Nikdar ne napiši besedi "boršč" in "šči" v nemščini!		
+34069	2209085	Nikdy nepíš slov "boršč" a " šči" po nemecky!		
+34106	2515800	Vitajte vo Wikipédii, slobodnej encyklopédii, ktorú môže upravovať každý.		
+34106	2515802	Pozdravljeni v Wikipediji, prosti spletni enciklopediji, ki jo lahko ureja vsakdo.		
+34107	2535606	Je to žrebec alebo kobyla?		
+34107	2594225	Je to žrebec ali kobila?		
+35446	2921757	Vy ste policajt?		
+35446	2921760	Ty si policajt?		
+37164	566062	Poljubi me.		
+37164	1318513	Pobozkaj ma.		
+37544	2394446	Imam veliko knjig.		
+37544	4722432	Mám veľa kníh.		
+39435	1036395	Myslím, teda som.		
+39435	2577833	Mislim, torej sem.		
+39437	6824288	Ja som Ricardo.		
+39437	6824289	Som Ricardo.		
+39437	6824290	Jaz sem Ricardo.		
+39437	6824291	Sem Ricardo.		
+40246	2115884	To knjigo sem dobil od njega.		
+40246	2115885	To knjigo sem dobila od njega.		
+41914	3004541	Kakšno je menjalno razmerje?		
+41914	3004546	Aký je výmenný kurz?		
+47337	2225986	Robím to, pretože to chcem.		
+47337	2229083	Robím to, pretože sa mi chce.		
+48895	948442	Izgubil sem moj potni list!		
+48895	1047011	Stratil som svoj pas!		
+48895	7303425	Na žalost, sem izgubil moj potni list.		
+52306	4787555	Otec je ešte v posteli.		
+52306	5810485	On je zgolj gledalec.		
+52306	5845793	Oče je še vedno v postelji.		
+53966	2428689	Mám rád vašej mačku.		
+53966	2428690	Mám rád tvoju mačku.		
+55600	4952298	Hľadám svojich priateľov.		
+55600	5364295	Hľadám svojich kamarátov.		
+55816	2117481	Svojemu očetu sem pomagal zaliti rože.		
+55816	2117482	Svojemu očetu sem pomagala zaliti rože.		
+59860	7584468	Mária mala nočnú moru.		
+59860	7584469	Márii sa sníval zlý sen.		
+60761	6861095	Máš súrodencov?		
+60761	6861096	Máte súrodencov?		
+62288	5845794	Bil sem debel.		
+62288	5845795	Bila sem debela.		
+62329	3811417	Samozavestna sem bila.		
+62329	3811419	Samozavesten sem bil.		
+63958	2294798	To je trojuholník.		
+63958	2294804	To je trikotnik.		
+64318	3932340	Nekaj mesecev sem se učila italijanščine.		
+64318	4734713	Niekolko mesiacov som sa učil taliančinu.		
+66792	7584404	Študovali.		
+66792	7584405	Študovala si.		
+66792	7584406	Študovali ste.		
+66792	7584437	Vy ste študovali.		
+67078	7584378	Mária sa priblížila.		
+67078	7584416	Mária sa približovala.		
+69879	3005153	Ali si bil v Kjoto?		
+69879	5303044	Už si bol v Kyote?		
+70154	2912356	On pozná New York naspamäť.		
+70154	2912358	On pozná New York ako vlastnú dlaň.		
+70982	5845840	Nisem bila grozna.		female speaker
+70982	5845841	Nisem bil grozen.		male speaker
+71739	2929908	Tom zabudol zobrať dáždnik so sebou.		
+71739	2929909	Tom si zabudol zobrať dáždnik.		
+75080	2716880	Sú dve.		
+75080	2716881	Sú dve hodiny.		
+75195	1336597	Hral si včera ráno tenis?		
+75195	1336606	Hral si tenis včera ráno?		
+75595	4740851	Tom miluje psov.		
+75595	4740865	Tom ľúbi psov.		
+75908	3932357	Šla sem v supermarket.		
+75908	3932359	Šla si v supermarket.		
+75908	4404857	Šla som do supermarketu.		
+77092	4785700	Tom nemohol vidieť nič.		
+77092	4785702	Tom nevidel nič.		
+79719	7584411	Modlili ste sa.		
+79719	7584412	Modlila si sa.		
+79719	7584413	Modlil si sa.		
+79719	7584414	Modlili sa.		
+82488	5793716	Predal som televízor.		
+82488	5793717	Predala som televízor.		
+82970	6597621	Ne moreš me poraziti!		
+82970	6597648	Ne moreš me premagati.		
+83560	1317993	Ja som ešte nič nenašiel.		
+83560	7485736	Ešte som nič nenašiel.		
+84011	2225994	Dávame si cukor do čaju.		
+84011	2229081	Čaj si sladíme.		
+87318	2788484	Ti si zelo eleganten.		
+87318	2788485	Vi ste zelo eleganten.		
+87318	2788486	Ti si zelo elegantna.		
+87318	2788487	Vi ste zelo elegantna.		
+88027	2927698	My sme blázniví.		
+88027	2927699	My sme šialení.		
+90454	2921785	Ľudia zvykli bývať na dedinách.		
+90454	2921786	Ľudia zvykli bývať v dedinách.		
+91290	6597457	Jaz sem zver.		
+91290	6598577	Sem pošast		
+91874	6598415	Sovražniki smo.		
+91874	6598566	Mi smo sovražniki		
+91874	6598567	Midva sva sovražnika/ Mi smo sovražniki		
+91879	7584481	Mŕtveho neoživíš.		
+91879	7584482	Mŕtvych neoživíš.		
+91891	7584423	Mal by si prísť.		
+91891	7584425	Mali by ste prísť.		
+92114	4767181	Si dobrý novinár.		
+92114	4767183	Ste dobrý novinár.		
+93272	1338445	Kde je tvoja čapica?		
+93272	5011763	Kde máš čiapku?		
+94319	2914695	Teraz môžeš ísť dnu.		
+94319	2914696	Teraz môžeš vojsť.		
+94319	2914697	Teraz môžeš ísť dovnútra.		
+94402	2716898	Je jedenásť.		
+94402	2716899	Je jedenásť hodín.		
+94565	2915878	Budem o tebe snívať.		
+94565	2915879	Bude sa mi o tebe snívať.		
+94837	2431778	Včera byla nedeľa.		
+94837	2501118	Včeraj je bila nedelja.		
+97746	2927693	Oni mi neplatili.		
+97746	2927695	Oni mi nezaplatili.		
+98909	7584604	Tento raz je to iné.		
+98909	7584605	Tento krát je to inak.		
+101194	855372	Mám rada čokoládovú zmrzlinu!		
+101194	1223457	Mám rád čokoládovú zmrzlinu!		
+110346	3667530	Želiš vedeti zakaj sem lagal Tomu?		
+110346	3667531	Želiš vedeti zakaj sem lagala Tomu?		
+116059	4199716	Tom zakričal na Mary.		
+116059	4199718	Tom začal kričať na Mary.		
+117911	7584363	Mrmleš.		
+117911	7584364	Mrmlal si.		
+117911	7584365	Mumlali ste.		
+117911	7584366	Mumlala si.		
+117911	7584367	Mumlal si.		
+118794	4270123	Ďakujem za lichôtku!		
+118794	4270124	Ďakujem za kompliment!		
+120395	1790235	Moj oče ni še nikoli bil v tujini.		
+120395	2927685	Môj otec nikdy nebol mimo krajiny až doteraz.		
+120477	3811289	Si že kdaj bil v Teheranu?		
+120477	3811290	Si že kdaj bila v Teheranu?		
+120806	7584387	Začni trénovať!		
+120806	7584388	Začnite trénovať!		
+124129	2716900	Je dvanásť.		
+124129	2716902	Je dvanásť hodín.		
+124452	2716875	Je jedna.		
+124452	2716876	Je jedna hodina.		
+124453	2716878	Je sedem.		
+124453	2716879	Je sedem hodín.		
+126141	5222825	Vstani in se predstavi prosim.		
+126141	5222826	Vstanite in se predstavite prosim.		
+127101	2148619	Nenávidím tie slová.		
+127101	4403690	Neznášam tie slová.		
+127931	3811458	Hrana ni bila preveč okusna.		
+127931	4734933	Jedlo nebolo príliš dobré.		
+129546	2914721	Chceš to počuť?		
+129546	2914722	Chcete to počuť?		
+129832	2926327	Zoberiem ťa tam.		
+129832	2926328	Vezmem ťa tam.	8723	
+129907	5845842	Oni so pili kavo.		
+129907	5845843	Pili so kavo.		
+131154	949422	To je moj poštni naslov.		
+131154	2149739	Toto je moja e-mailová adresa.		
+132553	2921861	Sicília je v lete horúca.		
+132553	2921862	Na Sicílii je v lete horúco.		
+133474	6141807	Vývoz stúpol o tridsať miliárd dolárov.		
+133474	6141808	Vývoz stoupl o třicet miliard dolarů.		
+135651	2915853	Nemôžeš tú vetu preložiť doslovne.		
+135651	2915854	Vetu nemôžeš preložiť doslovne.		
+138743	1036067	Boli opustení ich matkou.	8723	
+138743	1036068	Matka ich opustila.		
+138915	1474274	Zem je menšia ako Slnko.		
+138915	1474275	Zemlja je manjša od Sonca.		
+139219	2202465	Ali ni nadležno?		
+139219	2202466	Ali ni zoprno?		
+139219	2202467	Kaj ni nadležno?		
+139219	2202468	Kaj ni zoprno?		
+143419	2716890	Je osem.		
+143419	2716892	Je osem hodín.		
+147509	2913697	Mal si pravdu?		
+147509	2913700	Mali ste pravdu?		
+151939	2117483	Moj oče mi bo pomagal finančno.		
+151939	3285528	Môj otec mi pomôže finančne.		
+153030	2914689	Tá majonéza je samá chemikália!		
+153030	2914690	Tá majonéza nie je nič iné, len chemikálie!		
+153524	3811477	Če nočeš odgovoriti, ti ni treba.		
+153524	5756477	Ak nechcete, nemusíte odpovedať.		
+153527	2915870	Prečo si myslíš, že na teba myslím?		
+153527	2915871	Prečo si myslíte, že na vás myslím?		
+153540	2914701	Ja nediskriminujem.		
+153540	2914702	Ja nerozlišujem.		
+153541	7584594	Vždy som bola na Vás hrdá.		
+153541	7584595	Vždy som bol na Vás hrdý.		
+153541	7584596	Vždy som na teba bol hrdý.		
+153541	7584597	Vždy som na teba bola hrdá.		
+153543	2921789	Ty si originálny.		
+153543	2921790	Ty si originálna.		
+153543	2921792	Vy ste originálny.		
+153543	2921793	Vy ste originálna.		
+153543	2921795	Vy ste originálni.		
+153555	4706192	Každý ví, co to znamená, být sám.		
+153555	4706193	Každý vie, čo to znamená, byť sám.		
+153562	5228662	Oni nikdy neklamú.		
+153562	5228674	Oni nikdy nelužú.		
+153574	4404915	Ja viem niečo!		
+153574	4404916	Ja niečo viem!		
+153583	3811504	Iz Nemčije smo.		
+153583	3811506	Iz Nemčije sva.		
+153583	4734967	Sme z Nemecka.		
+153583	4734968	Obaja sme z Nemecka.		
+153603	5729209	Čo počuješ?		
+153603	7623336	Čo ste počuli?		
+153603	7623337	Čo si počul?		
+153634	2915848	Minulý rok zmenil školu.		
+153634	2915849	Vlani zmenil školu.		
+153635	7584470	Veľa jej klamal.		
+153635	7584471	Povedal jej veľa klamstiev.		
+153665	6140523	Včas som stihol vlak.		
+153665	6140524	Včas som stihla vlak.		
+153670	7584544	Často som spávala na lavičke, keď som bola bezdomovkyňa.		
+153670	7584545	Často som spával na lavičke, keď som bol bezdomovec.		
+153673	949075	Maja Keuc je dobra pevka.		
+153673	1044705	Maja Keuc je dobrá speváčka.		
+153699	949389	Sovražim teroristične organizacije.		
+153699	1044666	Nenávidím teroristické organizácie.		
+153777	7584533	Nie som dosť bohatá, aby som si kupovala lacné veci.		
+153777	7584534	Nie som dosť bohatý, aby som si kupoval lacné veci.		
+153867	4404942	Ona je iba malé dievča.		
+153867	4404943	Ona je iba dievčatko.		
+153875	6370562	Si zamilovaný.		
+153875	6370563	Si zamilovaná.		
+153893	2912427	Tom má silný hlas.		
+153893	2912428	Tom hovorí hlasno.		
+153977	878671	Získal cenu. Presne ako sme očakávali.		
+153977	878677	Získal cenu presne tak, ako sme očakávali.		
+154869	2914677	Je jasné, čo musí byť vykonané.		
+154869	2914678	Je jasné, čo sa musí spraviť.		
+156496	4834642	Ženy sa o neho nezaujímajú.		
+156496	4834643	Ženy o neho nemajú záujem.		
+159125	1338043	Zdá sa, že sa ponáhľa.		
+159125	1338057	Zdá sa, že nemal čas.		
+160364	2145437	Je vaša žena ešte v Amerike?		
+160364	2145443	Je vaša žena še vedno v Ameriki?		
+160686	2448244	Mož je šel mimo njega.		
+160686	2448248	Prešiel popri ňom muž.		
+160722	2431770	Áno, volám sa Karen Smith.		
+160722	2501127	Da, ime mi je Karen Smith.		
+160726	2618474	Nekateri ljudje verjamejo, da številka trinajst prinaša nesrečo.		
+160726	2913932	Niektorí ľudia veria, že číslo trinásť prináša smolu.		
+163405	2926450	Pretože som bol vyľakaný.		
+163405	2926451	Pretože som mal strach.		
+164441	4404858	Som príliš lenivý.		
+164441	4404859	Som príliš lenivá.		
+166139	3811491	Človek pije vodo.		
+166139	3811492	Moški pije vodo.		
+166139	4734757	Človek pije vodu.		
+166141	3811497	Spremeniti moraš besedni red.		
+166141	3811498	Besede moraš preurediti.		
+166164	3811319	Je že avgust.		
+166164	4747291	Už je august.		
+166408	2431658	Vidím ružu.		
+166408	2501130	Vidim vrtnico.		
+167696	6597627	Zajemalko drži v njeni desni roki.		
+167696	6597628	Zajemalko drži z njeno desno roko.		
+167696	6597654	V desni roki drži zajemalko.		
+167696	6597655	Z desno roko drži zajemalko.		
+169136	3119715	Njegov govor me je zelo navdušil.		
+169136	5011715	Bol som ohromený jeho prejavom.		
+187468	6598410	Ali bi lahko psa sprehajal?		
+187468	6598561	Lahko ti pelješ psa na sprehod?		
+187468	6598563	Bi lahko ti peljal psa na sprehod?		
+198526	2915840	Naľakala ho.		
+198526	2915841	Vyplašila ho.		
+237051	1317905	Kde sú kniha a ceruzka?		
+237051	3013280	Kje sta knjiga in svinčnik?		
+247568	6598558	Eno veliko porcijo riža prosim.		
+247568	6598930	Veliko porcijo riža, prosim.		
+251307	3667417	Poznam vse detajle.		
+251307	3667418	Poznam vse malenkosti.		
+270847	6597452	Tom je v resnih težavah.		
+270847	6598568	Tom je v hudih težavah.		
+284114	2921779	Dievča povedalo, že o takej osobe nikdy nepočulo.		
+284114	2921780	Dievča povedalo, že nikdy nepočulo o takej osobe.		
+288498	5793722	Predal som byt.		
+288498	5793723	Predala som byt.		
+288499	5793750	Toto spoločenstvo nasleduje svoje vlastné zákony.		
+288499	5793754	Táto komunita nasleduje svoje vlastné pravidlá.		
+296092	3811466	Njihova iskrenost je dvomljiva.		
+296092	3811468	Njihova iskrenost je vprašljiva.		
+296133	3811389	Spet sem zamudil rok!		
+296133	3811391	Spet sem zamudila rok!		
+307616	2716888	Je šesť.		
+307616	2716889	Je šesť hodín.		
+311316	2921767	Tom je platený od hodín.		
+311316	2921769	Tom je platený na hodiny.		
+348789	6597624	Ali se tvoj pes pusti božati?		
+348789	6597667	Se tvoj pes dovoli božati ?		
+355364	6598414	Dan verjame, da ta kravata pripada ljubimcu njegove žene.		
+355364	6598571	Dan misli, da ta kravata pripada ženinemu ljubimcu.		
+355368	6597657	Prosim pelji psa na sprehod.		
+355368	6597686	Prosim, da sprehodiš psa.		
+355368	6598581	Sprehodi psa prosim		
+355376	6598641	Hočem da mi obljubiš da ne boš komurkoli povedal tega kar si videl zadnje čase.		
+355376	6598933	Želim, da mi obljubiš, da ne boš nikoli nikomur povedal, kaj si videl.		
+355426	6601176	Marija je tudi skrbela za živali.		
+355426	6601261	Marija je prav tako skrbela za živela.		
+379166	6597661	Tom je odvisnik.		
+379166	6597688	Tom je odvisnež		
+394782	2926335	Tom šiel na pláž.		
+394782	2926336	Tom odišiel na pláž.		
+415494	7584472	Tomáš verí v svoju intuíciu.		
+415494	7584473	Tomáš dá na intuíciu.		
+430901	2229065	Rada by som Tomáša lepšie spoznala.		
+430901	2229067	Rád by som Tomáša lepšie spoznal.		
+438079	2914089	Aspartam je umelý cukor.		
+438079	2914091	Aspartam je umelé sladidlo.		
+441133	2921742	Tom si obliekol toto.		
+441133	2921744	Tom mal oblečené toto.	8723	
+442788	2929938	To je oveľa lepšie.		
+442788	7676261	Je to oveľa lepšie.		
+464288	3667525	To je rešitev, kajne?		
+464288	3667526	To je rešitev, ali ne?		
+474025	2915876	Kde je Tom zadržiavaný?		
+474025	2915877	Kde držia Toma?	8723	
+480945	2716884	Sú štyri.		
+480945	2716885	Sú štyri hodiny.		
+480946	2716893	Je deväť.		
+480946	2716894	Je deväť hodín.		
+485111	4990616	Som citovo vyčerpaný.		male speaker
+485111	4990617	Som citovo vyčerpaná.		female speaker
+587681	2913726	Tundra má drsné podnebie.		
+587681	2913727	Tundra má drsnú klímu.		
+590889	6597677	Kaj je ta neznosen hrup?		
+590889	6597710	Kaj je ta grozni hrup?		
+590889	6598591	Kaj je ta obupen zvok?		
+597213	5965441	Če bi te želel ubiti, bi te lahko ubil.		
+597213	5965445	Če bi te želela ubiti, bi te lahko ubila.		
+598386	4404902	Nemám ďalšie veci na štúdium.		
+598386	4404904	Nemám ďalšie veci, ktoré by som mohla študovať.		
+613022	6597679	Popraskaj me po hrbtu		
+613022	6598592	Zmasiraj mi hrbet		
+613022	6598594	Masiraj mi hrbet.		
+757644	6597694	Kaj meniš o recikliranju?		
+757644	6597743	Kaj si misliš o recikliranju?		
+757658	6597675	Nihče ne želi priznati.		
+757658	6597703	Nihče noče priznati.		
+757659	6597775	"Riž in kvinoja sta varni žiti" je rekla Mary.		
+757659	6597778	"Riž in kvinoja sta varni žiti", je rekla Mary. "Kaj? Zakaj?" je rekel Tom.		
+757660	6597673	Streha mora biti popravljena.		
+757660	6597772	Streha je potrebna popravila.		
+757660	6598589	Streho je treba popraviti.		
+757663	6597669	Odvedli so nas do sodišča.		
+757663	6597700	Odpeljali so nas na sodišče.		
+757663	6598586	Tožili so nas.		
+757664	6597668	Na tem milu so obtičali lasje.		
+757664	6597695	Na tem milu je las.		
+757665	6597664	Večerja se je ohladila.		
+757665	6598585	Večerja se je shladila.		
+757667	6597660	Svoje telefone pustite zunaj.		
+757667	6598584	Telefone pustite zunaj		
+757671	6597682	Postajaš zaspan.		
+757671	6597734	Postajaš vedno bolj zaspan.		
+757673	6597732	Zakaj točno si storil to?		
+757673	6598580	Zakaj točno si to storil?		
+757678	6597620	Pojdimo v park igrat košarko.		
+757678	6597662	Pojdimo igrati košarko v park.		
+757678	6598422	Pojdimo v park igrati košarko.		
+757680	6597454	Grem v LA.		
+757680	6597461	Grem v Los Angeles.		
+757680	6597647	Grem v LA(ško).		
+757680	6598420	Jaz grem v LA.		
+757682	6597460	Počutil se je prazno.		
+757682	6597619	Znotraj se je počutil praznega.		
+757682	6598575	V sebi je čutil praznino.		
+757683	6597618	Ne držim se moje dijete.		
+757683	6597644	Ne sledim svoji dieti!		
+757684	6597720	Resno, da ti ne bom prdnil na tvojo juho.		
+757684	6597768	Resno, ne pripravi me do tega, da ti prdnem na juho.		
+757685	6597456	Najdi Boga, če zmoreš.		
+757685	6597459	Poišči Boga, če lahko.		
+757685	6597615	Najdi boga, če ga lahko.		
+757686	6597640	Nihče dejansko ne doživlja resničnosti zahvaljujoč oligarhiji miljarderjev.		
+757686	6597752	Nihče ne živi v resničosti, zahvaljujoč oligarhiji miljarderjev.		
+757688	6598409	Ali bi lahko prosim peljal psa na sprehod?		
+757688	6598564	Lahko prosim pelješ psa na sprehod?		
+757694	5806539	Šla je sama v kino.		
+757694	6598936	V kino je šla sama.		
+757695	3559519	Boš navijala zame?		
+757695	6598935	Boš navijal zame?		
+757695	6599704	A boš navijal zame?		
+757698	6598700	Kupili si bomo avto.		
+757698	6599696	Mi si bomo kupili avto		
+824974	7584385	Ľahni si.		
+824974	7584386	Ľahnite si.		
+824977	7584344	Klaun!		
+824977	7584345	Pajác!		
+824977	7584346	Gašpar!		
+824977	7584347	Šašo!		

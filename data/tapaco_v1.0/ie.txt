@@ -1,0 +1,488 @@
+0	2810248	Yo es tre setosi.		
+0	3923992	Yo es fameat.		
+0	3967833	Yo ne trinca bir.		
+0	4480197	Yo trinca aqua.		
+0	5632994	Yo vole manjar.		
+5	2562392	It es lunedí.		
+5	4333748	Hodie es lunedí.		
+56	2795688	Yo leet.		
+56	2810324	Yo leet un libre.		
+56	3092776	Yo besona un labor.		
+56	3098224	Yo lee un libre.		
+56	3268045	Yo ha leet ti libre.		
+56	3298793	Yo ea in li scola.		
+56	4725052	Yo es ocupat in ti moment.		
+56	5368289	Yes, yo ha leet li libre.		
+88	2472615	To es mi filia.		
+88	3605102	Tu es mi amico.		
+88	4840673	Tu es mi amica.		
+336	5368414	Ella es yun.		
+336	5368415	Ella es ancor yun.		
+355	3628564	Yo deve narrar vos alquó.		
+355	4528288	Yo vole dir te alquó.		
+355	4528290	Yo vole dir vos alquó.		
+447	2863233	Ella admirat le.		
+447	4470793	Il es inamorat in ella.		
+447	4806380	Il ama la.		
+447	5782584	Tu ama le!		
+493	3106888	Il esset trivez in Francia.		
+493	3106909	Il visitat Francia trivez.		
+493	4722148	Il visitat trivez Francia.		
+537	2169832	It pluviat.		
+537	3076128	It pluvia.		
+539	4080790	Yo cluder per clave li porta.		
+539	4080791	Yo clave-cludet li porta.		
+599	3615643	Li bebé indormit.		
+599	4333754	Li bebé dormi.		
+705	3107273	It esset su decision.		
+705	3107283	It es su decision.		
+810	2364408	Li natura es plen de misteries.		
+810	3109453	Li universe es plen de secretes.		
+849	3149484	Tom va parlar.		
+849	4528369	Tom parla.		
+896	983276	Yo have un filia.		
+896	3934931	Yo have un amico.		
+896	4780483	Yo have un filio.		
+1434	3140086	Il ne es un fumator.		
+1434	3571506	Fumar interdictet.		
+1434	4874419	Ne fuma.		
+1523	5633075	Vu va comprender it strax.		
+1523	7432226	Participation es obligatori.		
+1539	3180957	U es tui mamá?		
+1539	3180959	U es tui matre?		
+1594	3571501	It es un complicat afere.		
+1594	3613410	It es un desfacil question.		
+1602	2852720	Mi sestra lude con pupés.		
+1602	2852733	Mi sestra lude con un pupé.		
+1607	4930785	It esset un bon die.		
+1607	4931000	It esset un perfect die.		
+1786	4333745	Esque vu fuma?		
+1786	5373037	Esque tu fuma?		
+1825	3180994	Il promesset que il va donar a me un anelle.		
+1825	3180996	Ella promesset donar a me un anelle.		
+1989	3719477	Mannes ne plora.		
+1989	4470608	Mannes nequande plora.		
+2248	2457554	Yo manjat li pom.		
+2248	2457556	Li pom esset manjat de me.		
+2248	2810270	Ella manjat un pom.		
+2248	3155797	Il manjat li tot pom.		
+2248	3850845	Noi manja pomes.		
+2248	4470638	Yo manja li pom.		
+2248	4473312	Yo manja un fungo.		
+2248	6982850	Yo manja un pom.		
+2296	3563629	Qui scrit li libre?		
+2296	3628423	De qui es li libre?		
+2504	3659533	Ella esset ocupat.		
+2504	4481615	Ella es diligent quam un ape.		
+2654	4235276	U es li toilette?		
+2654	4235278	U es li closete?		
+2688	7497534	It suffla.		
+2688	7497536	Li vente suffla.		
+2819	1003772	Noi incontrat les per hasarde.		
+2819	1003775	Noi incontrat la per hasarde.		
+2949	3190438	Nu yo have témpor.		
+2949	3298848	Yo es un solitari mann.		
+2949	4528364	Yo es líber.		
+2951	3005131	To es mi auto.		
+2951	5632892	To es mi biciclette.		
+2962	2968336	Tu es un instructor.		
+2962	5632950	Il es instructor.		
+3084	3656434	Yo es in hem.		
+3084	4935486	Yo va restar hodie in hem.		
+3088	2462511	Avies vola.		
+3088	2853730	Li avies vola.		
+3214	3109495	Li libre es ci.		
+3214	3155973	To es un libre.		
+3214	3859257	It es ti libre.		
+3215	4751346	Il have un auto.		
+3215	4751347	Il have du autos.		
+3279	3302666	Yo vole haver li libre.		
+3279	5633028	Yo vole un libre.		
+3370	3270638	Yo posse currer.		
+3370	4489669	Yo posse ear.		
+3377	1504451	Mi nómine es John.		
+3377	3605103	Yo es John.		
+3407	4698591	Noi studiat francesi.		
+3407	4698593	Noi aprendet francesi.		
+3428	3189957	Il es old.		
+3428	3841699	Tu es old.		
+3428	4960004	Il ne es yun.		
+3563	3144179	Il regardat tra li fenestre.		
+3563	3147286	Il regardat ex li fenestre.		
+3797	6310619	Lass nos dansar.		
+3797	6310620	Noi va dansar.		
+3799	4633633	Qui es Tom?		
+3799	5368357	Quo fa Tom?		
+3828	4528269	To es mi marita.		
+3828	4722398	Ella es un sponsa.		
+4176	3105246	Tu parla rapidmen.		
+4176	4470600	Ella parla rapidmen.		
+5596	3613455	Li lettre esset scrit de ella.		
+5596	3613456	Ella scrit li lettre.		
+5653	952845	To es un bell robe.		
+5653	1503369	Un bell costume.		
+5929	1503367	Il es vor patre.		
+5929	3110516	Il es mi patre.		
+5980	4483531	Aperte li fenestre.		
+5980	4483535	Ella aperte li fenestre.		
+6027	4382792	Esque tu parla nederlandesi?		
+6027	4382793	Esque vu parla nederlandesi?		
+6151	2562375	It es frigid hodie!		
+6151	3831635	It es hodie tre frigid.		
+6569	2365977	It es tro litt.		
+6569	4795033	Tom es tre yun.		
+6876	4476228	Yo have un dictionarium.		
+6876	4476234	Yo have li dictionarium.		
+6984	4470697	Tom ha mentit.		
+6984	4722145	Tom mentit.		
+7224	3286688	U es tui cane?		
+7224	4473262	U es su cane?		
+7856	3098236	Il lee su libre.		
+7856	3230494	Yo lee lor libre.		
+7888	3560275	Esque tu ama me?		
+7888	5633002	Esque vu ama me?		
+7986	3766417	Yo va cantar.		
+7986	4470652	Yo canta.		
+8096	3109554	U es mi filio?		
+8096	5783772	U es mi fratre?		
+8471	3769200	To es un tre bell flor.		
+8471	4470796	Ti flores es bell.		
+8479	3098220	It es evident que tu ha mentit.		
+8479	4874411	Es evident que il ha mentit.		
+9047	4332209	Yo ea a hem.		
+9047	4332211	Yo va ear a hem.		
+9055	3661800	Yo comprat la un horloge.		
+9055	4383783	Yo comprat le un horloge.		
+9168	3517136	Pro quo tu menti?		
+9168	4720614	Pro quo tu ha mentit?		
+9363	3850820	Yo have solmen un sestra.		
+9363	4481652	Yo have un sestra.		
+9363	4481654	Yo have un fratre.		
+9761	4080816	Quande vu aprende?		
+9761	4080817	Quande tu aprende?		
+9884	3967821	Til deman.		
+9884	7497142	A revidentie, til deman.		
+9936	3230521	Yo deve trovar la.		
+9936	3850835	Noi deve trovar it.		
+9936	3850836	Noi deve trovar les.		
+9936	4311400	Yo deve incontrar le.		
+10081	2555517	Yo comensat plorar.		
+10081	3613408	Ella comensat plorar.		
+10190	3144115	Bob ha auxiliat me.		
+10190	4965762	Bob auxiliat me.		
+10214	3107617	Ella parla mult.		
+10214	4723267	Vu parla tro mult.		
+10292	7666331	Esque tu lude football?		
+10292	7666332	Esque vu lude football?		
+10292	7666334	Esque ili lude football?		
+10292	7666335	Esque illos lude football?		
+10292	7666337	Esque ellas lude football?		
+10548	3773734	Ci es vor clave.		
+10548	3773737	To es tui clave.		
+10548	3773739	Ci es tui claves?		
+10641	7654260	Mi sport preferet es football.		
+10641	7666460	Football es mi lude preferet.		
+10952	3605163	Muriel have nu 20 annus.		
+10952	3605165	Muriel es nu in li etá de 20 annus.		
+12460	4856058	Mi amico parla mult.		
+12460	4856061	Mi amico es tre comunicativ.		
+12474	4476711	Il have tri infantes.		
+12474	7943341	Il have 3 filios.		
+12936	3138778	Noi es felici.		
+12936	5370486	Noi standa bon.		
+13105	2472475	Ella es de Francia.		
+13105	3155723	Ella veni de Francia.		
+13142	3190302	Esque vu have un plan?		
+13142	3923990	Esque vu have un carte geografic?		
+13175	4332134	To es tro lontan.		
+13175	4332135	To es tro distant.		
+13224	3873666	Tom plorat.		
+13224	6305614	Tom comensat plorar.		
+13354	3248231	Esque tu ne have pecunie?		
+13354	4872233	Esque vu have moné?		
+13354	4872235	Esque tu have moné?		
+13463	3025792	Li cane aboya.	657	
+13463	3190378	Canes aboya.		
+13463	6611145	Un lupo ulula.		
+13463	6611146	Li lupo ulula.		
+13468	4316884	U es vor pecunie?		
+13468	4316885	U es vor moné?		
+13578	937094	Yo ne comprende german.		
+13578	3076145	Yo ne parla german.		
+13692	4476233	Sercha it in li dictionarium.		
+13692	4476240	Sercha it in tui dictionarium.		
+14197	985926	U es li surtida?		
+14197	2364398	U es li exeada?		
+14348	7943429	Il havet 3 filias.		
+14348	7943430	Il have 3 filias.		
+14914	2950915	Qualmen standa Mary?		
+14914	4722146	Qualmen standa Maria?		
+15338	4396962	Qui va consolar le?		
+15338	4396964	Qui va consolar la?		
+18004	2770264	Il battet la.		
+18004	4470703	Il ha battet la.		
+18083	2462504	Il esset brav.		
+18083	2462505	Ella esset brav.		
+19734	7654241	Yo ama necun sport.		
+19734	7654243	Yo exerci necun sport.		
+19891	3262198	Tom save it.		
+19891	5782581	Tom conosse te.		
+19891	5782582	Tom conosse la.		
+19891	5782583	Tom conosse le.		
+19919	5629269	Yo ha videt vor patre.		
+19919	5629282	Yo ha videt tui patre.		
+19980	4758034	Ili veni de Svedia.		
+19980	4758035	Ili es de Svedia.		
+21413	2364394	Yo trincat lacte.		
+21413	3140020	Yo trinca lacte.		
+25372	2993965	Esque tu besona li claves?		
+25372	3773730	Esque tu besona tui claves?		
+28029	937102	Yo va luder football deman.		
+28029	7669186	Deman yo va lude football.		
+28029	7669224	Yo va lude deman football.		
+28037	3785894	Yo ha comensat scrir un libre.		
+28037	4396996	Yo comensat li libre.		
+28037	4806439	Yo scrit ti libre.		
+28484	4722401	Esque tu have condomes?		
+28484	4722402	Esque tu have preservatives?		
+28484	4722403	Esque vu have condomes?		
+28710	4528272	Yo es un entuasiaste de football.		
+28710	7654290	Yo ama football.		
+28710	7666463	Yo lude football con plesura		
+28969	3769223	Qualmen standa tui familie?		
+28969	4382787	Qualmen standa vor genitores?		
+29411	3286596	Il es tui filio.		
+29411	7943349	Il es tu filio.		
+30173	3076143	Maria es bell.		
+30173	4721248	Maria es jolli.		
+30344	3769176	Li vive es desfacil.		
+30344	5633052	Li vive es dur.		
+30729	3109492	Il es tro old.		
+30729	3252599	Il esset tre old.		
+30926	3148173	Esque vu have infantes?		
+30926	4777016	Esque ella have infantes?		
+31338	3613760	Quo ella hat dit vos?		
+31338	3613762	Quo ella dit te?		
+31338	3613763	Quo il ha dit vos?		
+32067	4397970	Yo have gemelles.		
+32067	4397976	Yo es un gemelle.		
+32067	4397977	Yo have un gemelle.		
+32169	3873652	Yo ha ja provat it.		
+32169	4316856	Yo ha ja trovat to.		
+32186	3288777	Il sercha un labore.		
+32186	4081438	Ella sercha un labor.		
+32210	4333811	Li bebé plora.		
+32210	4730249	Li infante plora.		
+32211	4333779	To es li buró de Tom.		
+32211	4333780	To es li oficia de Tom.		
+32262	3109553	Il es un trahitor.		
+32262	4528385	Il es un rebello.		
+32265	4942520	Il es bisexual.		
+32265	4942521	Ella es bisexual.		
+32292	2463188	Tom es yun.		
+32292	3139973	Tom esset yun.		
+32419	3485695	Yo va besonar tui auxilie.		
+32419	3485697	Yo va besonar vor auxilie.		
+32419	4793450	Yo va besonar lor auxilie.		
+32591	4472793	Yo es de Siria.		
+32591	4472794	Yo veni de Siria.		
+33269	4480213	On va punir me.		
+33269	4480216	Yo va esser punit.		
+33840	3286682	Il habita éxter li cité.		
+33840	3615641	Ella habita in li campania.		
+34234	2967452	Yo apen conosse la.		
+34234	2967453	Yo apen conosse le.		
+36241	3383215	Esque tu vermen ha fat to?		
+36241	3383217	Esque vu vermen hs fat to?		
+36348	2865675	Il advertit te.		
+36348	2865683	Ella advertit te.		
+37432	2554173	Yo lava li bluse.		
+37432	5042574	Yo lava ti bluse.		
+37550	3197060	Ella comprat pane.		
+37550	4725060	Ella compra pane.		
+37679	3143395	Yo es tre timid.		
+37679	3144082	Yo es tre discret.		
+40571	952842	Il lude football.		
+40571	7666341	Ella lude football.		
+41612	937093	Mary es un tre pretti puella.		
+41612	2950905	Mary es un tre bell puella.		
+42916	3873683	Tom anhelat.		
+42916	3966971	Tom anhela.		
+44751	7480270	Pro quo vole vu devenir infirmera?		
+44751	7480273	Pro quo vole tu devenir infirmero?		
+49544	4397863	Yo ne have infantes.		
+49544	4840679	Yo ne have un infante.		
+49739	4481591	Un ape picat me.		
+49739	4481599	Yo esset picat de un abe.		
+50659	4794842	Esque tu ha bon dormit?		
+50659	4794843	Esque tu dormit bon?		
+52269	7943335	Il have 12 filios.		
+52269	7943336	Il have 12 enfantes.		
+52285	988505	Bon die senioretta!		
+52285	7497137	Bon die, mi senioretta!		
+52342	952840	Quam yo pensat, ella es un virgina!		
+52342	2555538	Quam yo ha pensat, ella es un vírgina!		
+52596	4961055	In li refrigidator es lacte.		
+52596	4961077	Li lacte es in li refrigidator.		
+52889	3766453	Vu odia me.		
+52889	5635112	Il ne ama me.		
+57999	3098214	Yo ne audit te.		
+57999	3850846	Yo ne ha audit vos.		
+58775	2398907	Il vole un avocate.		
+58775	2398912	Vu vole un avocate,		
+60761	983362	Esque vu have sestras?		
+60761	989168	Esque tu have sestras?		
+60761	3233649	Esque tu have fratres e sestras?		
+61010	2554100	Il ama ti lude.		
+61010	2554120	Il amat ti lude.		
+61103	988497	Deman il va luder football.		
+61103	7669206	Ili deman va lude football.		
+61103	7669207	Illos va lude deman football.		
+66184	4758004	Tom ne ha morit.		
+66184	4758010	Tom ne es mort.		
+66809	6303335	Ella frenat.		
+66809	6303338	Il frenat.		
+71696	4840659	Adío, Sayoko!		
+71696	7497145	A revidentie, Sayoko.		
+73738	4756470	Yo es li avo de Tom.		
+73738	4756471	Yo es li grand-patre de Tom.		
+74850	3769173	Li mare esset calm.		
+74850	3769174	Li ocean esset calm.		
+75121	3233622	Yo ama homes.		
+75121	3233623	Yo ama li mannes.		
+76743	2863228	Ella odia me.		
+76743	2863238	Il odia me.		
+76748	2863256	Yo perdit it.		
+76748	3186083	Yo ha perdit it.		
+76754	2863337	Ella dit no.		
+76754	2863341	Il dit no.		
+76852	2865641	Il vendi sapates.		
+76852	4873408	Ella vendi sabates.		
+76852	4873409	Tu vendi sabates.		
+76852	4873411	Vu vendi sabates.		
+77030	4476185	Il explicat it.		
+77030	4476187	Ella explicat it.		
+80833	3197137	Yo va ci atender a vu.		
+80833	3197139	Yo va atender ci a te.		
+80847	3098228	Yo deve restar ci.		
+80847	4722400	Yo deve restar.		
+83965	4964640	Il possede deci vaccas.		
+83965	4964641	Il have deci vaccas.		
+84452	2797864	Tom dormi sempre.		
+84452	2797866	Tom ancor dormi.		
+84516	3773748	Tom es surd.		
+84516	4840677	Tom es mut.		
+85330	4722137	Vu va maritar.		
+85330	4722138	Tu va maritar le.		
+88714	3560232	Tu es debil.		
+88714	3560234	Vu es debil.		
+88714	4760536	Tu es ínpotent.		
+88939	3324735	Qualmen ha Tom reactet?		
+88939	4803110	Quo esset li response de Tom?		
+89799	2463177	Qui compra it?		
+89799	2463178	Qui compra?		
+91426	3859244	Il ha destructet mi vive.		
+91426	4242852	Tu ha ruinat mi vive.		
+93920	1005182	Hodíe noi es in hem.		
+93920	3658976	Noi es hodie in hem.		
+94376	4752180	Yo es ci nu.		
+94376	4756480	Nu yo es ci.		
+94856	4873337	Yo suporta li proposition.		
+94856	4873339	Yo subtene li proposition.		
+99305	3349469	Esque tu ama canes?		
+99305	3349470	Esque vu ama canes?		
+110726	2977920	Tom ne ama Mary.		
+110726	2977945	Tom odia Mary.		
+112422	4823667	Pro quo vu dormi?		
+112422	4823669	Pro quo tu dormi?		
+116752	1790577	Yo deve saver li veritá.		
+116752	4752188	Yo besona li veritá.		
+118553	4786897	Tom ne ignora te.		
+118553	4786898	Tom ne ignora vos.		
+120495	7497505	It fulmina.		
+120495	7497506	It fulminat.		
+122403	3276014	Yo ne vole que tu fa to.		
+122403	3613790	Ples ne far it!		
+122403	4725081	Ples ne far to!		
+123239	4397967	Ella parturit gemelles.		
+123239	4397968	Ella dat nascentie a gemelles.		
+123239	4397985	Ella dat nascentie a gemelles, du puellas.		
+125724	4398034	Mi sestra es famosi.		
+125724	4398036	Mi sestra es celebri.		
+126069	3785899	Yo vide un mann.		
+126069	3785902	Yo vide un hom.		
+127269	2949396	Roses odora bon.		
+127269	3349495	Li roses odora bon.		
+127520	4904157	Il ganiat omnicos.		
+127520	4904158	Ella ganiat omnicos.		
+132801	2852736	Li puella have un bell pupé.		
+132801	3613849	Ti puella have un graciosi pupé.		
+136693	2457558	Ta esset tro mult gente.		
+136693	3890266	Mult homes esset ta.		
+136946	2825892	Yo ne vole aprender tui lingue.		
+136946	2825929	Yo ne vole aprender vor lingue.		
+138602	3383167	To es mi amico de Japan.		
+138602	3383171	To es mi amica de Japan.		
+143364	3745795	Esque tu trinca bir?		
+143364	3745796	Esque vu trinca bir?		
+144012	4472762	Yo ne vole luder plu.		
+144012	4528277	Yo ne vole plu luder.		
+144770	5042567	Noi ha trovat le.		
+144770	5042568	Noi ha trovat la.		
+152315	3613794	Ella canta soprano.		
+152315	3613796	Il canta soprano.		
+155816	7654307	Il lude bon football.		
+155816	7654327	Il es bon in football.		
+155816	7654328	Il lude football bon.		
+158333	4235293	Tu es nequande satisfat.		
+158333	4235294	Vu nequande es satisfat.		
+160014	3180944	U es tui genitores?		
+160014	3180946	U es vor genitores?		
+164463	4228079	Pro quo tu odia le?		
+164463	4228083	Pro quo vu odia le?		
+165786	3197074	Yo es un studianta de Italia.		
+165786	3197075	Yo es un studiante de Italia.		
+167459	4840681	Tom es extrano.		
+167459	4840682	Tom es foreno.		
+176119	4469160	Quo tu pensa pri ti homes?		
+176119	4469162	Quo tu opine pri ti homes?		
+177499	3563632	Seniora Smith parturit su duesim bebé.		
+177499	3563633	Seniora Smith dat nascentie a su duesim bebé.		
+178192	6312168	Il ama ludettes.		
+178192	6312169	Ella ama ludettes.		
+180376	4876102	Esque tu es polit?		
+180376	4876104	Esque tu es cortesi?		
+268164	6100894	Vamos trincar café.		
+268164	6100895	Lassa nos trincar café.		
+276998	3517123	Tom es in un terribil dangere.		
+276998	5783763	Tom es in grav dangere.		
+277495	3242482	Yo esset testimon.		
+277495	3242484	Yo esset un testimon.		
+281527	3383206	Spott		delete
+281527	3383209	Sport es stult.		
+281660	3383199	Esque tu vole parlar?		
+281660	3383201	Esque vu vole parlar?		
+287334	3517138	Noi have tre poc témpor.		
+287334	5783756	Noi vermen ne have témpor.		
+289196	3563625	Tu have mult ínamicos.		
+289196	3563626	Tu have mult adversarios.		
+308525	4481647	Deniz es mi fratre.		
+308525	4481649	Deniz es mi sestra.		
+314263	4959996	Yo pensa que tu conosse la.		
+314263	4959997	Yo pensa que vu conosse la.		
+316048	4876127	Yet it grelat.		
+316048	7497496	Yer it grelat.		
+326343	4633658	Li cat chassa li scurel.		
+326343	5347316	Li cat chassat li scurel.		
+331091	5629258	Ella escuta un nov canzon.		
+331091	5629259	Ella escuta li nov canzon.		
+338935	3613485	It es un desfacil lingue.		
+338935	5968642	It es un complicat lingue.		
+346728	6303372	Vu demanda mult.		
+346728	6303373	Tu demanda mult.		
+356168	4396709	Tom esset polit.		
+356168	4396718	Tom esset cortesi.		
+418702	3628400	Il reactet furiosimen.		
+418702	3628401	Ella reacted furiosimen.		
+898489	4874384	Ples devestir li abdómine.		
+898489	4874386	Ples devestir vor abdómine.		

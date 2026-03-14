@@ -1,0 +1,241 @@
+0	2786823	Ma joon vett.		
+0	2787053	Ma olen näljane!		
+56	957336	Ma olen kolledži üliõpilane.		
+56	1307273	Ma olen üliõpilane.		
+56	1473361	Ma loen seda raamatut.		
+56	2431811	Nüüd, ma olen hõivatud.		
+56	2709592	Ma õpin.		
+56	2786826	Ma loen raamatu.		
+56	3454939	Ma töötan.		
+68	2431802	Ma ei ole haige.		
+68	5076907	Ma pole idioot.		
+183	4432803	Tee lahti.		
+183	4432804	Suu lahti!		
+347	5089091	Mitte keegi ei tulnud.		
+347	5089103	Mitte kedagi ei tulnud.		
+537	4425919	Sadas tugevat vihma.		
+537	4434480	Sadas.		
+771	3709994	Mul on kaks last.		
+771	3710000	Mul on kaks poega.		
+1594	2710686	See ei ole lihtne küsimus.		
+1594	4442370	See on raske küsimus.		
+1662	983699	Isa on hea inimene.		
+1662	2536205	Isa on hea.		
+1916	4432633	Ma proovin		
+1916	4449533	Ma kavatsen proovida.		
+1916	4450126	Ma tahaks proovida.		
+1963	4430393	Ära püüa teha kahte asja korraga		
+1963	5092160	See on parem kui mitte midagi.		
+1995	4433602	Ma olen häbelik.		
+1995	4433604	Ma olen tagasihoidlik.		
+2143	2710662	Kas sa sooviksid tassikest kohvi?		
+2143	4429869	Kuidas oleks ühe tassikese kohviga?		
+2467	2979207	Kas ma saan kaardiga maksta?		
+2467	3004519	Kas te aktsepteerite krediitkaarte?		
+2519	4432764	Kallista mind.		
+2519	4432765	Võta mul ümbert kinni.		
+2717	469131	Ta on minu õde.		
+2717	4427219	Ta on mu noorim vend.		
+2893	466853	See on minu raamat.		
+2893	2886220	See raamat kuulub mulle.		
+2990	4425789	Ma armastan kana.		
+2990	4425790	Mulle meeldib kana.		
+3084	2786841	Ma olen kodus.		
+3084	2979190	Me oleme kodus.		
+3370	4427264	Ma suudan joosta.		
+3370	4427269	Ma saan joosta.		
+3370	4427277	Ma oskan joosta.		
+4171	3325922	Ta oskab hästi lugeda.		
+4171	3325923	Ta oskab päris hästi lugeda.		
+4269	2432854	Ma otsustasin saada arstiks.		
+4269	3858753	Ma tahan saada arstiks.		
+4465	4690568	Nad on tõenäoliselt ameeriklased.		
+4465	4690569	Arvatavasti on nad ameeriklased.		
+5961	3090712	Kuidas sõit läks?		
+5961	5077919	Kuidas reis läks?		
+6033	1566298	Kas sa räägid türgi keelt?		
+6033	1566299	Kas te räägite türgi keelt?		
+7983	2710719	Ma nägin koera.		
+7983	6734167	Ma näen seda koera.		
+9618	2536118	Minu isa on arst.		
+9618	2536124	Minu isa on doktor.		
+9884	2432875	Kohtume homme.		
+9884	3772489	Homseni!		
+9884	3772491	Homme näeme!		
+9937	4432650	Miks mina?		
+9937	4432651	Miks just mina?		
+10075	4432731	Olen üheksateistkümnene.		
+10075	4432732	Olen 19.		
+10075	4432733	Olen 19 aastat vana.		
+11016	4721288	Kus sa koolis käisid?		
+11016	4721290	Millises koolis sa käisid?		
+11948	5077100	Ma pole sinu peale vihane.		
+11948	5139178	Ma ei kanna su vastu vimma.		
+12395	3709974	Mul on kaks vennatütart.		
+12395	3709985	Mul on kaks nõbu.		
+12395	3709991	Mul on kaks vennapoega.		
+12966	1566337	Ma tundsin ta kohe ära.		
+12966	1566338	Ma tundsin ta otsekohe ära.		
+13157	4430559	Tal on päikeseprillid.		
+13157	4696592	Ta kannab prille.		
+17962	5089126	Proovi uuesti.		
+17962	5089127	Proovige uuesti.		
+18052	1567143	Ta sai klaverimängijaks.		
+18052	1567144	Temast sai klaverimängija.		
+18052	1567145	Temast sai pianist.		
+25735	3856148	Kas sul on kodulooma?		
+25735	3856149	Kas sul on lemmiklooma?		
+25735	4426004	Kas sul on lemmikloom?		
+26240	620531	Aegajalt ta külastab mind.		
+26240	4430855	Palun tule mind aeg-ajalt vaatama.		
+28366	4427279	Mul on selle kohta vist teooria.		
+28366	4427280	Arvan, et mul on selle kohta teooria.		
+30632	4440091	Ma tean, milles asi on.		
+30632	4440093	Ma tean millest see räägib.		
+32489	3651622	Teil on liha.		
+32489	3651623	Sul on liha.		
+33191	5089119	Kõnni aeglaselt.		
+33191	5089120	Kõndige aeglaselt.		
+37164	4432876	Suudle mind.		
+37164	4432877	Anna mulle musi.		
+37691	3772581	Ma tahan elada Itaalias.		
+37691	3772583	Tahan elada Itaalias.		
+39456	3480520	Mida sa teed homme?		
+39456	5077881	Mida sa homme teed?		
+39465	3858785	Sa suudad ju seda?		
+39465	3858786	Sa suudad seda, eks?		
+40381	3480523	Tema poeg on kaheksa aastane.		
+40381	5077893	Ta poeg on kaheksa aastat vana.		
+40904	1567152	Ta on minust kolm aastat vanem.		
+40904	1567153	Ta on kolm aastat vanem kui mina.		
+42820	5092163	Tom mängib sinu pojaga.		
+42820	5092166	Tom mängib Teie pojaga.		
+43523	2526566	Seda ma ei tellinud.		
+43523	2801354	Ma ei tellinud seda.		
+46870	4691696	Aptsihh!		
+46870	4691697	Atsihh!		
+48073	957312	Ta õpetab inglise keelt.		
+48073	2786243	Ta on inglise keele õpetaja.		
+50755	344674	Kannatlikkus viib sihile.		
+50755	345060	Oota, kord koidab päev, mil paras on ilm.		
+63992	4649135	Tom on pikem kui mina.		
+63992	4649136	Tom on minust pikem.		
+63993	3772569	Ma olen vanem kui Tom.		
+63993	3772570	Ma olen Tomist vanem.		
+63994	3772576	Sa oled Tomist vanem.		
+63994	3772578	Sa oled vanem kui Tom.		
+68127	3772574	Ma oskan prantsuse keelt.		
+68127	3772579	Ma valdan prantsuse keelt.		
+69540	4649046	Meil pole teda vaja.		
+69540	4649048	Me ei vaja teda.		
+70532	1567151	Mulle meeldib astronoomia.		
+70532	5141106	Ma armastan astronoomiat.		
+76044	4427292	Ma tunnen seda.		
+76044	4427293	Ma suudan seda tunda.		
+89582	3651620	Teil on vett.		
+89582	3651621	Sul on vett.		
+91128	4427283	Poisid on mõnikord kummalised.		
+91128	4427284	Poisid on mõnikord veidrad.		
+91128	4427285	Poisid on mõnikord naljakad.		
+91336	4441501	Laual on süüa.		
+91336	4441502	Laual on toitu.		
+94478	4434544	Tal ei olnud pliiatsit.		
+94478	4434545	Tal ei olnud ühtegi pliiatsit.		
+95173	4721334	Kas sul õlut on?	4492	
+95173	4721338	Kas teil õlut on?		
+96247	4340594	Mis on su abieluseis?		
+96247	4340595	Mis on teie abieluseis?		
+104245	3858767	Ma soovin, et ma oleksin sinuga.		
+104245	3858769	Ma sooviksin, et ma oleksin su kõrval.		
+104245	3858770	Ma sooviksin su kõrval olla.		
+121146	1566293	Ära noid aknaid lahti tee.		
+121146	1566294	Ärge noid aknaid avage.		
+121787	2709530	Korv oli maasikatega täidetud.		
+121787	2709540	Karp oli maasikaid täis.		
+123196	2536145	Minu isa jalutab igal hommikul.		
+123196	4430852	Mu isa käib igal hommikul jalutamas.		
+124698	4433605	Tom astus tuppa.		
+124698	4433606	Tom astus sisse.		
+127279	2788500	Mulle meeldib mängida klaverit.		
+127279	5077925	Mulle meeldib klaverit mängida.		
+131551	5139208	Kui sa räägiksid vähem ja kuulaksid rohkem, võiksid sa midagi õppida.		
+131551	5141091	Kui sa vähem räägiksid ja rohkem kuulaksid, siis sa võibolla õpiksid ka midagi.		
+132256	5139213	Kass püüdis rotid kinni.		
+132256	5141102	Kass püüdis hiired kinni.		
+133544	1566300	Ta on lootustandev üliõpilane.		
+133544	1566301	Ta on lootustandev tudeng.		
+133544	1566302	Ta on lootustandev õpilane.		
+136891	3855917	Ma olen sotsiaaltöötaja.		
+136891	4649157	Mina olen sotsiaaltöötaja.		
+151105	4681172	Minust sai tema sõber.		
+151105	4681173	Ma sain tema sõbraks.		
+161275	4340537	Nähes mind alasti, puhkes ta naerma.		
+161275	4340538	Kui ta mind alasti nägi, puhkes ta naerma.		
+172274	5139211	Mõrvar on ikka veel vabaduses.		
+172274	5141098	Mõrvar on ikka vabaduses.		
+177364	4425024	Mul ei ole hobisid, jalgpall välja arvatud.		
+177364	4425040	Mul ei ole teisi hobisid peale jalgpalli.		
+178336	5139234	Ma igatsen oma kassi.		
+178336	5139235	Ma tunnen oma kassist puudust.		
+183865	4439941	Võib-olla oligi Tom selle ära teeninud.		
+183865	4439942	Ehk oligi see Tomile paras.		
+202537	4430847	Ma kohtun temaga korra nädalas.		
+202537	4430848	Ma kohtun temaga kord nädalas.		
+215871	5139206	Me sünnime kõik hulluna.		
+215871	5141094	Me sünnime kõik hulludena.		
+225211	3855934	Grupp püüdis lahendada sotsiaalseid probleeme.		
+225211	3855935	Grupp püüdis lahendada sotsiaalprobleeme.		
+242258	4439993	Palun vannita lapsed ära.		
+242258	4439994	Palun vannita lapsed.		
+267461	3855884	Tomi käed on mustad.		
+267461	3855886	Tomi käed on räpased.		
+277589	2801334	Kas keegi tundis minust puudust?		
+277589	2801335	Kas keegi igatses mind?		
+285150	3480445	Sina oled nimekirjas.		
+285150	3480446	Sa oled nimekirjas.		
+286641	3454764	Ärge kasutage uuesti.		
+286641	3454765	Ära kasuta uuesti.		
+292911	3858801	Kas sa ei märganud seda?		
+292911	3858802	Kas sa ei pannud seda tähele?		
+296361	3858726	Tomil on armas pruut.		
+296361	3858727	Tomi tüsdruksõber on armas.		
+306745	4649138	Kas sa jääksid korraks vait?		
+306745	4649139	Kas sa võiksid korraks vait jääda?		
+410064	4721408	Tom ei saanud mu küsimustele vastata.		
+410064	4721410	Tom ei suutnud mu küsimustele vastata.		
+424700	1566288	Me arvame, et on aeg rohkem naeratada.		
+424700	1566290	Me usume, et on aeg tihedamini naeratada.		
+442632	3856112	Palun andesta meile.		
+442632	3856113	Palun anna meile andeks.		
+443196	4696578	Sa võid alustada.		
+443196	4696580	Te võite alustada.		
+449831	4649077	Ma loodan, et sa saad meid aidata.		
+449831	4649078	Ma loodan, et te saate meid aidata.		
+459285	1567183	Peale sinu ei ole mul ühtegi tõelist sõpra.		
+459285	1567184	Mul ei ole ühtegi tõelist sõpra peale sinu.		
+471811	4223238	Tom on siin ainus, kes oskab rääkida prantsuse keelt.		
+471811	4721243	Tom on siin ainuke, kes prantsuse keelt räägib.		
+473469	4721246	Sa oled valel korrusel.		
+473469	4721247	Te olete valel korrusel.		
+512794	4436739	Vaatame mis me teha saame.		
+512794	4437784	Las ma vaatan mis me teha saaksime.		
+514846	4436734	Ma nägid millega sa tegelesid.		
+514846	4436735	Ma nägin mis sa tegid.		
+522227	4440011	Maga natuke, kui sa suudad.		
+522227	4440013	Ürita natuke magada.		
+543700	4439950	Tom ütles seda üsna selgesti.		
+543700	4439953	Tom tegi selle üsna selgeks.		
+560220	4440048	Sul on asjad tagurpidi.		
+560220	4440049	Sul on asjadest täiesti vale arusaamine.		
+563210	3772460	Kuidas sa Tomi tapsid?		
+563210	3772466	Kuidas te Tomi tapsite?		
+567187	3858828	Elu pole kunagi lihtne.		
+567187	3858829	Elu pole kunagi kerge.		
+573492	4436740	See oli siin, kus Tom suri.		
+573492	4436741	Siin on see koht, kus Tom suri.		
+593043	4440058	Kas ma saaksin su tähelepanu?		
+593043	5141095	Kas ma saaksin teie tähelepanu?		
+616593	5139202	See kõlab nagu Hollywoodi filmi süžee.		
+616593	5139203	See kõlab nagu Hollywoodi film.		
+843269	5139179	Minu isa on sinu isast tugevam.		
+843269	5141076	Minu isa on tugevam kui sinu isa.		

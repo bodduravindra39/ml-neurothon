@@ -1,0 +1,327 @@
+50	5313236	¿Áno it' rason hit' íya duro nga kaisugon?		
+50	5313250	¿Kay-ano duro it iya pag-inisog?		
+50	5313270	¿Ura-ura man it' iya isog?		
+50	5313276	¿Duro man it' ísog 'ton?		
+789	6455670	Maraksot iton hin duro.		
+789	6455671	Karaksut hin duro.		
+1302	5867567	May-ada akó duha nga misay.		
+1302	5867569	Duhá iton ákòn misay.		
+1455	5230928	Kun ako ha imo, mapakadto ako.		
+1455	5230929	Kun ak’ ha im', ma'kadto ak’.		
+1455	5230931	Malargo ako, kun ako ha imo.		
+1455	5230933	Kun ak' ha im', malakat ak'.		
+1916	5226751	Karuyag ko proybahan ini.		
+1916	5226752	Karuyag ko testingan ini.		
+1916	6391072	Pruybahan ko gadla.		
+2142	5181272	Mauran ada.		
+2142	5181274	Bangin umuran.		
+2893	6454615	Akon iton nga libro.		
+2893	6454616	Iton nga libro akon.		
+4484	5229084	¿Ayos la ha imo abrehan ko iton bintana?		
+4484	5229085	¿Puydi ko abrehan iton bintana?		
+6519	5313135	Ayáw kabaraka. Babantayan ko ikaw.		
+6519	5313141	Ayáw kabaraka. Atamanon ko ikáw.		
+8170	5225814	Kumadto hiya ha London han tuig 1970.		
+8170	5225822	Napakadto hiya ha London dida han 1970.		
+9057	5313149	Kinakaragan mo it' imo oras.		
+9057	6393056	Nagkakarag ka oras.		
+9662	5229286	Nabaton hiya nga nagluluha.		
+9662	5229288	Natuok hiya nga nabaton.		
+9724	6392286	Umabot na gihapon hiya!		
+9724	6392287	Adi na hiya!		
+10276	5813845	Nagpapadayon hiyá nga madìg-on ha iya mga prinsipyo.		
+10276	5813846	Nagpapadayon hiyá nga matádong ha íya mga prinsipyo.		
+11245	6455185	Diri ako mabubuhi hin waray TV.		
+11245	6455186	Diri ako mailob hin waray TV.		
+12949	6389768	Matatapuran hiya?		
+12949	6389769	Puydi hiya matapuran?		
+13064	5176523	Kinahanglan naton pahuyuon ini.		
+13064	5176528	Kinahanglan ta paundangon ini.		
+13705	5242185	Karuyag niya iton iya eskuylahan hin duro.		
+13705	5242191	Karuyag gud niya iton iya eskuylahan.		
+14893	5176499	In' nga munyika regalo t'ak' dada.		
+14893	5176505	Inin nga munyika regalo hit akun dada.		
+15084	4677475	Máydà dulaw nga alehandriya dinhi.	4863	
+15084	4677478	Máydà dulaw nga rosas dinhi.	4863	
+15781	5170827	An makina diri naandar.		
+15781	5170828	An makina diri naganar.		
+15781	5232570	Iton makina diri tig-andar.		
+18039	5320850	Libro ini ni Tony.		
+18039	5320851	Kan-Tony ini líbro.		
+19923	4677296	Riko it akon amay.	4863	
+19923	4677298	Riko it akon tatay.	4863	
+20993	6392279	Naghinimo-himo hin report hi Layla.		
+20993	6392280	Naghimo hin sayup nga report hi Layla.		
+32509	5168604	Dámu it dugo nga nawawara ha at.		
+32509	5168605	Dámu it namamatay ha at.		
+32619	5181308	Mahilig ko magpinannaka hin kahuy han bata ako.		
+32619	5181310	Naruruyag ako magpinansaka hin kakahuyan han bata pa ako.		
+33419	5177330	Bisibsi anay it mga bukad san-o ka manmahaw.		
+33419	5177331	Bisibsi anay it mga tanum san-o ka ma'mahaw.		
+33419	5177333	Panbisibsi anay iton mga bukad san-o ka ma'mahaw.		
+37990	5311559	Dírì niya apong makapalit hin bag-o nga kotse.		
+37990	5311562	Dírì niya sadang makapalit hin bág-o nga kotse.		
+37990	5311567	Dírì hiyá makaparalit hin bág-o nga kotse.		
+39432	4652238	Waray hi akó misay.	4863	Waray
+39432	4652239	Waray hi akó uding.	4863	Waray
+39432	4652240	Waray ak misay.	4863	Waray
+39432	4652241	Waray ak uding.	4863	Waray
+39443	5323018	Ikadto.		
+39443	5323021	Ibutang ngadto.		
+39443	5323024	Dídto ibutang.		
+39443	5323027	Ikada.		
+40140	6400929	Kay-ano kinahanglanon nimo iton?		
+40140	6400930	Para ano man iton?		
+41461	5225844	Duha nga bata iton nalingkod ha igbaw han alasid.		
+41461	5225851	Duha nga mga bata iton nalingkod bawbaw han alasid.		
+41461	5225858	Duha kabata it ada igbaw han alasid.		
+41464	5336269	¿Nagpa-doktor ka?		
+41464	5336271	¿Nakigkita ka hin doktor?		
+41464	5336272	¿Bumisita ka ha doktor?		
+41464	5336274	¿Kumadto ka doktor?		
+41662	5321661	¿Makigkita ka pa ha ámon?		
+41662	5321663	¿Karuyag mo pa makigkita ha am'?		
+45867	5170953	Una pangaun anay kita, tapos lakát na kita.		
+45867	5170959	Pangaun anay kita, tapos larga na kita.		
+45867	5170962	Mangaun anay kita,.tapos kaná na.		
+46993	5230914	Damu iton tawo ha parke.		
+46993	5230915	Dadamuro't tawo ha plaza.		
+46993	5230916	Kadamo hin duro iton tawo ha plaza.		
+51902	5225880	Iton ira trabaho iton pagprito hiton patatas.		
+51902	5225883	Pagpinan-prito hin patatas iton ira pakabuhi.		
+52129	5176404	Kay ano lapis it imo iginsusurat?		
+52129	5176407	¿Lapis man it imo iginsusurat?		
+52803	5313796	Dírì hirá interesado ha iba nga lingwahe.		
+52803	5313797	Waráy nira interes ha iba nga yinaknan.		
+53332	5333346	Waráy naruruyag mangaranan it' ákòn nasod.		
+53332	5333350	Waráy naruruyag magngaran hit' ákòn nasod.		
+55294	6457650	Panan-o ko ikaw makikit'an?		
+55294	6457652	Ano man iton akon pakakita ha imo?		
+55383	5176782	Dámu tat miyembro.		
+55383	5176785	Dámu iton aton miyembro.		
+55383	5176789	Dámu iton amun miyembro.		
+55383	5176792	Dámu tam miyembro.		
+55383	5176795	Kadámu hiton amun miyembro.		
+67344	5176738	Pag-abat ko perpekto na inin.		
+67344	5176743	It akun paghuna-huna perpekto na inin.		
+67344	5176746	Perpekto na inin.		
+67344	5176749	Perpekto na ini.		
+67836	6390104	Abrehi iton imo libro ha pahina dyes.		
+67836	6390105	Paklia iton imo libro ha ika-dyes nga pahina.		
+71160	6391704	Matatapuran ko hi Tom.		
+71160	6391706	Natapod ako kan Tom.		
+74542	5867589	Nadak'pan namon an bola.		
+74542	5867595	Nakuha nam' an bóla.		
+81180	6392303	Adi ako ha prisohan.		
+81180	6392304	Adi ako ha karsel.		
+82036	5310744	Utro ko hiyá nakita.		
+82036	5310745	Nakit-an ko hiyá utro.		
+83796	6454638	Pakanhi daw Tom.		
+83796	6454639	Pakadi daw Tom.		
+83796	6454640	Kana ngadi Tom.		
+89759	6398310	Waray pa ako uminom hin beer.		
+89759	6398311	Diri pa ako nakakatilaw hin beer.		
+89759	6398312	Waray pa ako tumilaw hin beer.		
+89929	5177509	Kana na ngan pamilinga ta hi Tom.		
+89929	5177510	Kana na ngan bilinga naton hi Tom.		
+90946	5323032	Hiyá la nga usá.		
+90946	5323034	Mag-usahan la hiyá.		
+90946	5323035	Waráy niya kaupod.		
+92331	5313607	¿Áada ka ha Australya?		
+92331	5313608	¿Áda ka Australya?		
+93355	5230925	Kinahanglan naton protektahan iton kagugob-an.		
+93355	5230926	Protektahi naton gud iton kagugob-an.		
+93355	5230927	Angay gud naton hatagan proteksyon iton kagugob-an.		
+104808	6457636	Ako an bumulig ha imo.		
+104808	6457640	Ako an nag-salbar ha imo.		
+106580	6400931	Kay-ano hira maaram nga diri ako taga-Canada?		
+106580	6400932	Panan-o nira nasabutan nga diri ako Taga-Canada?		
+108046	5171050	Makakailub kita ha búlig hiton Guinoo.		
+108046	5171051	Makakatalwas kita pinaagi hiton búlig hiton Guinoo.		
+115012	6389752	Ginhahagkutan ka?		
+115012	6389753	Gintataghuman ka?		
+117897	5176769	Diri na iton sekreto.		
+117897	5176774	Diri na ini sekreto.		
+117897	5176779	Diri na in' sekreto.		
+117897	5176780	Diri na 'ton sekreto.		
+122004	6393282	Ano iton numero?		
+122004	6393284	Ano an numero?		
+126087	4674448	Mahúsay hin duro nga syudad an Mostar.	4863	
+126087	4674449	An Mostar mahúsay hin duro nga syudad.	4863	
+129275	5230923	Nawad-an na ako hin gana.		
+129275	5230924	Nawara na akon gana.		
+129954	5320713	Hi Tom sumaka ha káhoy.		
+129954	5320715	Nagsaklang hi Tom ha kahoy.		
+129954	5320719	Hi Tom sinaka ha kahoy.		
+129954	5320720	Ginsaka ni Tom an káhoy.		
+133739	5229362	Nakanta an duha nga babaye.		
+133739	5229366	Duha nga babaye an nakanta.		
+134502	6392933	Waray hiya magpakita ha party ngan waray maaram kun kay-ano.		
+134502	6392934	Waray may-maaram kun kay-ano waray hiya kitaa han kadamo.		
+136817	5171006	Waray ako kadtu ha Hong Kong nga nakairuplanu.		
+136817	5171009	Waray ako magiruplanu pakadto Hong Kong.		
+139091	5172134	Makaarawud an iya ginyakan.		
+139091	5172136	Nagmakaarawud ako han iya ginyakan.		
+145956	5313591	Ayáw kabarak-i it' ibà.		
+145956	5313592	Ayáw pagbinaraka hit' ibà.		
+149926	5309822	¿Makakakúha akó hin taxi dínhi dapit?		
+149926	5309835	¿Puyde akó dínhi dapit makakúha hin taxi?		
+149926	5309847	¿Puyde akó makakúha hin taxi harani nganhi?		
+158725	4677501	Naikakalagiw an áyam.	4863	
+158725	4677503	Nakikalagiw an idô.	4863	
+168780	5311534	Binuligan ak' ni Tom han pakanhi.		
+168780	5311541	Binuligan ak' ni Tom pamiling han dálan pagkánhi.		
+170659	5335998	Makadto kami ha mga bukid.		
+170659	5335999	Tipakadto kami ha kabub'kiran.		
+170972	5225864	Waray pa iton natabo nga nagbuwa ha ak hi Tom.		
+170972	5225870	Waray pa magbinuwa ha ak hi Tom.		
+173415	6392936	Masayon iton Swedish.		
+173415	6392937	Iton Swedish masayon.		
+178901	5331003	Kunta dírì ka magselos.		
+178901	5331005	Dírì mo kinahánglan magselos.		
+188214	5176373	Magkasapit nga naglalakat hira ha dalan.		
+188214	5176379	Magkadungan hira nga naglalakat ha dalan.		
+188614	5176483	Kun maaram la'k han iya adres nagsurat na'k unta ha iya.		
+188614	5176486	Kun maaram la ako han iya adres nagsurat na ako unta ha iya.		
+204758	5163805	Tulo nga misyonaryo an pinátay ngan kináun han ira igkasi tawo.		
+204758	5163808	Tulo nga misyonaryo an pinamatay ngan pinangaun han mga kanibal.		
+207048	5168557	¿Hin-o an nagsumát haim nga masakít ako?		
+207048	5168559	¿Hin-o an nagsumàt haim nga nagkasakít ako?		
+208142	4722210	Nakatokar hi akó han sista.	4863	
+208142	4722211	Nakatokar ak hit sista.	4863	
+221868	5320696	Nagin maúpay an ádlaw.		
+221868	5320698	An kaádlawon naging maúpay.		
+237202	5171353	Gintagu niya iton ha ak.		
+237202	5171355	Gintagu niya adto ha akun.		
+237661	5333399	¿Áno it' mga iginbabaligya na produkto yana?		
+237661	5333402	¿Áno it' mga napapalit yanâ?		
+245883	5331010	Madugayay na nga bakante an kwárto.		
+245883	5331014	Bagá karokanina pa bakante an kwárto.		
+248148	5310765	Dírì iton magdudugay.		
+248148	5310768	Dírì iton permanente.		
+256075	5165421	Daru-daku iton iya sweldo ha ak.		
+256075	5165423	Daru-damu it iya nakakarawat nga salape kontra ha ak.		
+265486	5171085	Ginhuhubya na ako hiton mga museyo - lulubngan hit sining.		
+265486	5171089	Ginsusumhan na ako hiton museyo - lulubngan hiton mga sining.		
+270030	5176384	Yakan niya may-ada niya mas importante nga hirimuon.		
+270030	5176394	Yakan niya may mas importante niya na buruhaton.		
+279802	5313909	Waráy na makit-i an iya láwas.		
+279802	5313916	Waráy na mabilngi an íya láwas.		
+283055	5225887	Bangin karuyag mo magpabulig kan Tom.		
+283055	5225892	Bangin karuyagon mo magpa-alayon kan Tom.		
+285663	5313515	¿Kay-ano dírì mo pakianhan it' imo kalugaringon?		
+285663	5313516	¿Pakianhi man it' im' kalugaríngon?		
+293927	5170734	¿Kay ano todo bantay ka?		
+293927	5170735	¿Kay ano uraura iton imo pag-alaga?		
+296175	5177518	Nagdesisyon na kami.		
+296175	5177519	Gindesisyonan na namun.		
+296175	5177520	Nagdesisyon na kita.		
+296175	5177521	Gindesisyonan na natun.		
+300026	6455625	Iton pagtutdo nanginginahanglan hin damo nga pasensya.		
+300026	6455628	Naaro hin damo nga pasensya iton pagtutdo.		
+300213	4749182	Kakulop an kirigta.	4863	
+300213	4749184	Kakulop nahinabô an kirigta.		
+302322	5170727	Yakan ni Tom diri na hiya mautro.		
+302322	5170729	Siríng ni Tom diri na niya adto bubuhaton utro.		
+323384	5229032	Diri namamati hi Tom kan Mary.		
+323384	5229034	Waray pagbali ni Tom kan Mary.		
+351692	5229298	Ginpaandar namon an radyo.		
+351692	5229302	Nagpatukar kami hin radyo.		
+365072	5813849	Waray nagbubuhat hiton.		
+365072	5813850	Waray naghihimo hiton.		
+387341	5335980	Ngaru-karuyag ko hi Tom.		
+387341	5335983	Naaruayun akó kan Tom.		
+409186	5232635	Kapoy na hira kitaun.		
+409186	5232637	Guol na hira pagkitaun.		
+412343	5229379	Diri ni Tom akus pagbakasyon yana.		
+412343	5229381	Diri makabakasyon yana hi Tom.		
+424787	5177345	¿Maupay ini nga lugar para magtanum hin kahuy?		
+424787	5177348	¿Maupay ini nga lugar pagtamnan hin kahuy?		
+429639	5336282	¿Napakain gud kamó?		
+429639	5336284	¿Kumaín gud kamó?		
+431038	5311324	Kasing ko masige hi Tom.		
+431038	5311325	Kasing ko matangdo hi Tom.		
+449588	6393286	Madugay ko na iton nga kilala hi Tom.		
+449588	6393287	Hadto ko pa iton kilala hi Tom.		
+464783	5320706	Proybahan ko mahiabot ngadto hiton 2:30.		
+464783	5320711	Testingan ko makakadto hit' 2:30.		
+470417	6454660	Diri ako nakakagawas.		
+470417	6454661	Diri ako puydi gumawas.		
+472446	5172104	Diri nakapaha hi Tom yana nga adlaw.		
+472446	5172105	Diri nakasul-ot hin paha yana hi Tom.		
+475152	5867574	Mabug-at gud iton.		
+475152	5867577	Mabug-at gud ádto.		
+478474	5176730	Ayaw pataka pag-insultuha tim mayor.		
+478474	5176736	Ayaw pataka pag-insultuha it imo mayor.		
+479633	5313827	An lamrag nagluya ngan nagluya.		
+479633	5313836	An lamrag nagtitikalinuya.		
+481532	5170977	Diri ini maupay nga kompanya nga nan-uuwat hin tawo.		
+481532	5170985	Diri maupay ini nga kompanya nga nanlulurong hin mga tawo.		
+482343	6389871	An giyera an nagruba han nasud.		
+482343	6389872	Ginruba han giyera an nasud.		
+494624	5177512	Nahitabu na an pinakamaraut hiton.		
+494624	5177513	Nahitabu na an pinakamaraut hiton nga puydi mahitabu.		
+495442	5336276	Nahingaruyag hiyá nga nakit-an ka.		
+495442	5336278	Nahingaruyag hiyá pagkita ha im'.		
+507348	6405394	Makadto hi Tom ha Boston buwas.		
+507348	6405395	Makadto ha Boston buwas hi Tom.		
+507348	6405396	Buwas mapa-Boston hi Tom.		
+525321	5227007	Sumati ako utro kay ano karuyag mo hi Tom.		
+525321	5227008	Estoryahi akoak utro kay ano naruruyag ka kan Tom.		
+525321	5227009	Saysayi ako utro rason hiton imo pagkaruyag kan Tom.		
+528013	6443711	Amo ini iton imo una nga kombensyon?		
+528013	6443713	Una mo ini nga kombensyon?		
+533960	5310864	Iton kasál magpapadayon bisan áno pa iton panahón.		
+533960	5310866	Iton kasál pagbubuhaton bísan áno it' panahón.		
+537899	5177342	Bukara ta na iton mga lasuna.		
+537899	5177343	Pagbukara ta na it' mga lasuna.		
+539596	5170724	Amu iton an amon pinili.		
+539596	5170725	Amu iton an amun ginpili.		
+542204	5230918	Kinahanglan naton paundangon na ini yna.		
+542204	5230919	Kinahanglan huyoan ta na ini.		
+558601	5226754	Pabay-i iton, Tom.		
+558601	5226755	Pasagdi iton Tom.		
+563465	5313952	¿San-o mo it' kuhaon?		
+563465	5313954	¿San-o mo man it' hapiton?		
+566269	5168198	Pag-ábat ko mabubulîgan mo kmi.		
+566269	5168202	Pag-ábat ko bangin mabulígan mo kami.		
+570146	5230936	Diri mo gud iton hihimuon.		
+570146	5230938	Diri mo gud 'ton 'himuon.		
+570146	5230940	Diri mo gud it' pag'buhaton.		
+570398	5177515	Diri natun kinahanglan paggutumon.		
+570398	5177516	Diri kinahanglan nga panggut-asun kita.		
+583933	6455182	Ayaw kami disturbuha.		
+583933	6455183	Ayaw kami samuka.		
+584744	5177382	Waray ko pa hiya pakianhi.		
+584744	5177384	Waray pa ako magpakiana ha iya.		
+587100	6389756	Pruybahi pakadi ha amo nga oras buwas.		
+587100	6389757	Pruybahi pagkanhi hin isakto nga oras buwas.		
+590300	6391086	Anay daw.		
+590300	6391087	Anay ha.		
+596088	6455187	Ayaw kabaraka, ilob ko iton.		
+596088	6455188	Ayaw kabaraka, kaya ko iton.		
+597466	5170739	¿Kinahanglanun ko na ba hin postiso?		
+597466	5170740	¿Kinahanglan ko ba hin postiso?		
+603903	5170736	Duro tak pagduda.		
+603903	5170737	Nag-aalang ak hin duro.		
+604851	5177336	Iba ini nga lugar.		
+604851	5177337	Ini nga lugar iba.		
+604851	5177339	Ini nga lugar láin.		
+612930	5232640	Ig-iwas iton biseklita ha aragian.		
+612930	5232641	Iwasa iton bisekleta ha aragian.		
+623634	5225946	Hi Tom mapakanhi buwas.		
+623634	5225953	Mapakanhi hi Tom buwas.		
+636762	6391098	Kinahanglan naton magin aruagresibo.		
+636762	6391099	Kinahanglan naton magin mas agresibo.		
+639436	6391735	Amo ini iton may-garugamit ha duha.		
+639436	6391736	Amo ini iton mas may-gamit ha duha.		
+655621	6389878	Kamapaso gud liwat ha gawas.		
+655621	6389879	Kamapaso gud liwat didto.		
+677848	6392276	Diri la magturutdo hi Tom.		
+677848	6392277	Hi Tom diri la maestro.		
+684186	6457644	Waray bumulig ha akon.		
+684186	6457645	Ngatanan dumiri pagbulig ha akon.		
+687497	6398315	Ginbubuligan mo unta hi Tom.		
+687497	6398318	Dapat ginbubuligan nimo hi Tom.		
+778259	5171325	An ira maung diri naigu.		
+778259	5171326	An ira maung diri sakto ha ira.		

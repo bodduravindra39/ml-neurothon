@@ -1,0 +1,1328 @@
+0	1979993	Yma sehes dhymm.	1199	
+0	2981134	Yma seghes dhymm.		
+0	5205305	Yma nown dhymm.		
+0	5978596	My a vynn dybri.		
+0	5978626	My a vynn eva.		
+0	5979038	Yth esov vy ow tybri.		
+0	6031184	Yth esa nown dhymm.		
+0	6031200	Yma nown bras dhymm.		
+0	6031216	Yth esa seghes dhymm.		
+0	6031218	Yma seghes bras dhymm.		
+0	6078005	My a dheber.		
+0	6078010	My a yv.		
+0	6078013	My a wra eva.		
+0	6078023	My a wra dybri.		
+10	1979966	A wodhesta kewsel Sowsnek?	1199	
+10	5978014	A wre'ta kewsel Sowsnek?		
+56	1979039	Yth esen vy ow redya lyver.	1199	
+56	2999794	My a vynn oberi.		
+56	3018808	Studhyer ov.		
+56	3280774	Yth esov vy ow hwilas hwel dhe wul.		
+56	5976316	My a ober.		
+56	5976326	My a red.		
+56	5977505	Res yw dhymm kavos ober.		
+56	5978018	Studhyores ov.		
+56	5978023	My a wra mos dhe ober.		
+56	5978033	My a red lyver.		
+56	5978034	My a redas lyver.		
+56	5979036	Yth esov vy ow studhya.		
+56	5979037	Yth esov vy owth oberi.		
+56	5979153	My re bia ow redya an lyver ma.		
+56	5979155	My re bia owth oberi.		
+56	6078003	My a studh.		
+56	6078021	My a wra studhya.		
+56	6078033	My a wrug oberi.		
+56	6078035	My a oberas.		
+88	3280995	Ow hothman yw.		
+88	3281035	Ow myrgh yw hi.		
+88	5978011	Ow myrgh yw homma.		
+167	3289369	Yma’n ki dhymmo vy.		
+167	3289371	My a bew an ki.		
+167	3289375	Yma’n ki ma dhymmo vy.		
+167	3289376	Ow hi yw.		
+167	3289377	Ow hi vy yw.		
+167	5976867	Ow gi yw henna.		
+183	6059634	Ygor an darasow na!		
+183	6059670	Ygor an darasow ma.		
+447	5976558	Da o gensi henna.		
+447	5976559	Da o gensi honna.		
+447	6112820	Yth esa hi ow mires orto.		
+537	3289805	Yma ow kul glaw.		
+537	3289806	Glaw a wra.		
+537	5976404	Hi a wra ergh yn-mes.		
+537	5976443	Yth esa hi ow kul glaw.		
+537	5976454	Yma hi ow kul glaw yn-mes.		
+537	5976739	Hi a wrug glaw.		
+537	5976784	Glawek yw an gewer.		
+537	5977142	Yma hi ow kul glaw kathes ha keun.		
+665	5977256	Yw da genes an vleujen ma?		
+665	5977257	Yw da genowgh an vleujen ma?		
+800	3018496	Ny vynnav ankevi henna.		
+800	3018497	Ny vynnav ankevi hemma.		
+824	6031226	Yma anwos warnav.		
+824	6031227	Yma anwos warnav lemmyn.		
+896	2980721	Yma dhymm kothman.		
+896	2980722	Yma dhymm koweth.		
+896	5978029	Yma kares dhymm.		
+896	5978039	Yma karer dhymm.		
+906	3313840	Nyns ov medhek.		
+906	6052836	Nyns ov medhoges.		
+925	3280890	A yllowgh hwi gweles an lymnans?		
+925	3280894	A yllons i gweles an lymnans?		
+1298	3323434	Ny allav koska.		
+1298	3323435	Ny yllyn koska.		
+1298	3323441	Ny yllis koska.		
+1302	3081386	Yma diw gath dhybm.		
+1302	3972924	Yma diw gath dhymm.		
+1302	5977169	Yma ki ha kath dhyn.		
+1621	3296993	Nyns ov skwith.		
+1621	5978710	Ny vynnav vy koska.		
+1643	5978727	Ny vynnav vy y glewes.		
+1643	5978747	Ny vynnav vy klewes henna.		
+1644	5978734	Ny vynnav vy y weles.		
+1644	5978741	Ny vynnav vy gweles henna.		
+1656	5978702	Ny vynnav vy mos.		
+1656	5978707	Ny vynnav vy diberth.		
+1678	3289780	Pur yeyn o.		
+1678	3289781	Pur yeyn o hi.		
+1705	3289895	Herwydh my yth yw tybyans da.		
+1705	3289898	Tybyans da yw, dell brederav.		
+1768	5977243	Yw da genes studhya?		
+1768	5977244	Yw da genowgh studhya?		
+1769	6052792	An gador ma yw hager.		
+1769	6052793	Hager yw an gador ma.		
+1818	6076155	Res yw dhis godhvos.		
+1818	6076156	Res yw dhywgh godhvos.		
+1893	6075992	Res yw dhyn mos arta.		
+1893	6077014	Res vydh dhyn dos arta.		
+1916	5978610	My a vynn assaya.		
+1916	5979040	Yth esov vy owth assaya.		
+1916	6078018	My a wra assaya.		
+2017	2981096	Glyb yw Tomm.		
+2017	3972776	Glyb yw Tom.		
+2142	3289839	Martesen y hwra glaw kyns pell.		
+2142	3289840	Martesen y hwra glaw yn skon.		
+2143	3298159	A vyn’ta eva koffi?		
+2143	3298164	A garses ta eva koffi?		
+2143	5976747	Koffi, mar pleg.		
+2143	5978581	My a vynn kavos koffi.		
+2211	5977411	Res yw dhis oberi moy.		
+2211	5977412	Res yw dhywgh oberi moy.		
+2211	5977415	Res yw dhis studhya moy.		
+2211	5977416	Res yw dhywgh studhya moy.		
+2248	2999779	Ymons i ow tybri avalow.		
+2248	2999784	Yth esov vy ow tybri aval.		
+2248	2999785	Yma va ow tybri aval.		
+2248	2999789	Yth eson ni ow tybri avalow.		
+2248	5978025	My a wra dybri aval.		
+2299	3298181	Losow a dyv.		
+2299	3298185	Yma’n losow ow tevi.		
+2462	6077311	Nyns yw res dhis gowleverel.		
+2462	6077314	Nyns yw res dhywgh gowleverel.		
+2575	5976473	Da yw genev tesen.		
+2575	6059206	Da y genev dybri tesen.		
+2654	6054948	Ple'ma an stevel-omwolghi?		
+2654	6054949	Ple'ma an bisva?		
+2717	3301868	Hemm yw ow broder.		
+2717	3301871	Ow broder yw ev.		
+2717	3301873	Homm yw ow whor.		
+2717	3301876	Ow broder yw henna.		
+2717	3301877	Ow broder yw hemma.		
+2717	3301879	Honn yw ow hwor.		
+2717	3301880	Ow hwor yw honna.		
+2717	3301881	Ow hwor yw homma.		
+2717	3301883	Ow hwor yw hi.		
+2893	6059074	Henn yw ow lyver.		
+2893	6059075	Ow lyver yw henna.		
+2893	6059637	An re na yw ow lyvrow.		
+2893	6059676	An re ma yw ow lyvrow.		
+2981	3033696	Gwynn yw ow heun.		
+2981	5976841	Gwynn yw ow hi.		
+2992	3290419	Pes bloodh os ta?		
+2992	3290420	Pes bloodh owgh?		
+2992	5978013	Pes bloodh yw ev?		
+3012	3017264	Yma dhymm kath ha ki.		
+3012	3017265	Yma dhymm ki ha kath.		
+3012	3017267	Yma dhymm unn ki hag unn gath.		
+3012	3017268	Yma dhymm unn gath hag unn ki.		
+3087	3039179	An ydhyn a gana.		
+3087	3039193	Yma’n ydhyn ow kana.		
+3214	3018768	Hemm yw lyver.		
+3214	3972850	Lyver yw hemma.		
+3214	5978010	Lyver yw.		
+3214	5978017	Lyver yw henna.		
+3326	6052842	Yma drog penn dhymm.		
+3326	6052846	Yma drog penn dhodho.		
+3326	6052847	Yma drog penn dhedhi.		
+3326	6052848	Yma drog penn bras dhymm.		
+3326	6074949	Yma drog penn euthyk dhymm!		
+3329	6059045	Honn yw agan skol.		
+3329	6059046	Agan skol yw honna.		
+3329	6059053	Honn yw ow skol.		
+3393	3042200	Yth esov vy ow skrifa lyver.		
+3393	3972878	Yth esov ow skrifa lyver.		
+3411	3323442	Benyn ov.		
+3411	5978021	Benyn ov vy.		
+3429	3289148	Yma’n venyn ow tybri bara.		
+3429	3289153	An venyn a dheber bara.		
+3433	3325209	Ny vynnav merwel.		
+3433	3325213	Nyns ov marow.		
+3435	3326796	My yw dyskador ynwedh.		
+3435	3326797	My yw dyskadores ynwedh.		
+3461	3321261	Kows yn lent!		
+3461	5979880	Kows lenta, mar pleg.		
+3499	5205354	dy'Gwener yw hedhyw.		
+3499	6052827	An jydh ma yw dy Gwener.		
+3499	6052831	Dy Gwener yw an jydh ma.		
+3517	6054710	Hemm yw dha lyver.		
+3517	6054711	Hemm yw agas lyver.		
+3517	6059052	Dha lyver yw henna.		
+3519	5205357	dy'Sul yw hedhyw.		
+3519	6052828	An jydh ma yw dy Sul.		
+3519	6052832	Dy Sul yw an jydh ma.		
+3608	2980279	Yth esa an den ow tybri bara.		
+3608	2980285	An maw a dheber bara.		
+3724	5976629	Nyns yw da genev koffi.		
+3724	5977532	Drog yw genev koffi.		
+3724	5978867	Ny allav vy eva koffi.		
+3776	5977688	Res o dhis studhya Sowsnek.		
+3776	5977691	Res o dhywgh studhya Sowsnek.		
+3776	5977695	Res o dhymm studhya Sowsnek.		
+3828	3018746	Ow gwreg yw hi.		
+3828	3018748	Hi yw ow gwreg.		
+3828	3972848	Ow gwreg yw homma.		
+3828	5978027	Ow gwreg yw honna.		
+4400	3280577	Yw da gensi owravalow?		
+4400	3280582	Yw da ganso owravalow?		
+4400	3280584	Yw da genes owravalow?		
+4400	5977341	Yw da gansa owravalow?		
+4407	3067130	Res yw dhis mos dhe’n skol.		
+4407	3067150	Res yw dhywgh hwi mos dhe’n skol.		
+4407	3067156	Res yw dhedha mos dhe’n skol.		
+4421	3289506	Piw a dhysk dhywgh?		
+4421	3289507	Piw a dhysk dhis?		
+4421	3289508	Piw yw dha dhyskador?		
+4421	3289509	Piw yw agas dyskador?		
+4605	3289176	Ni a wre dybri.		
+4605	3289177	Ni a dhybri.		
+4750	3313750	Nyns yw boghosek.		
+4750	5978042	Nyns yw hi boghosek.		
+4751	6077368	Nyns yw res dhis gul hemma.		
+4751	6077369	Nyns yw res dhywgh gul hemma.		
+4751	6077380	Nyns yw res dhis y wul.		
+4751	6077382	Nyns yw res dhywgh y wul.		
+4816	3313665	Usi ev tre?		
+4816	3313667	Usi hi tre?		
+4816	5977996	Esos ta tre?		
+4926	6052829	Prenn yw an voos ma.		
+4926	6052830	An voos ma yw prenn.		
+5023	3280850	Ny wor ev henna.		
+5023	3280853	Ny wor.		
+5078	6059063	Henn yw ow gerlyver.		
+5078	6059064	Ow gerlyver yw henna.		
+5190	6075123	Eth bloodh yw ev.		
+5190	6075124	Eth bloodh yw hi.		
+5246	2993795	Es’ta owth eva gwin?		
+5246	5978026	A wre'ta eva gwin?		
+5246	5978041	A wruss'ta eva gwin?		
+5506	6031187	Yth esa nown dhedha.		
+5506	6031190	Yma nown dhedha.		
+5506	6031192	Yth esa nown dhodho.		
+5506	6031198	Yma nown dheda.		
+5573	3344656	Noth o an baban.		
+5573	3344658	Noth o an babi.		
+5625	5977198	Yw da genes skol?		
+5625	5977199	Yw da genowgh skol?		
+5854	6052797	Byghan yw an lyver ma.		
+5854	6052798	An lyver ma yw byghan.		
+5854	6059067	An lyver na yw byghan.		
+5876	5979890	Dha dro yw.		
+5876	5979892	Agas tro yw.		
+5929	3298329	Hemm yw ow thas.		
+5929	3298330	Ow thas yw.		
+5929	3973071	Ow thas yw hemma.		
+5929	5978037	Ow thas yw ev.		
+5929	6059084	Henn yw agan tas.		
+5929	6059086	Agan tas yw henna.		
+5957	3321235	Kerys ov gans ow mamm.		
+5957	3321239	Ow mamm a’m kar.		
+5992	5978832	Ny allav vy perthi kov.		
+5992	6052707	Nyns eus kov dhymm a henna.		
+5992	6078001	My a ankovas.		
+5992	6078019	My a wrug ankevi.		
+6037	5976445	Hi a wra glaw ena.		
+6037	5976460	Yma hi ow kul glaw omma.		
+6076	6076194	Res yw dhis dos genev.		
+6076	6076195	Res yw dhywgh dos genev.		
+6153	3280561	A Frynk yth ov devedhys.		
+6153	3280563	Devedhys ov a Frynk.		
+6153	3280564	Devedhys ov a Bow Frynk.		
+6273	3289837	Ev a’s tollas.		
+6273	3289838	Ev a wrug hy tholla.		
+6564	5977449	Res yw dhis kavos ober.		
+6564	5977450	Res yw dhywgh kavos ober.		
+6565	5977451	Res yw dhodho kavos ober.		
+6565	5977452	Res yw dhedhi kavos ober.		
+6665	6054447	Yw hemma nowydh?		
+6665	6059109	Yw henna nowydh?		
+6788	3319721	Ow hothman a’m gweresas.		
+6788	3319725	Ow gweres a wrug ow hothman.		
+6876	5978613	My a vynn kewsel.		
+6876	6075836	Res yw dhymm kewsel genes.		
+6911	3320849	Ple y’s gwelsys?		
+6911	3320851	Ple y’s gwelsowgh?		
+7083	3344669	Ny wor den vyth hy hanow.		
+7083	3344674	Ny wor den vyth y hanow.		
+7083	3344683	Ny wor den vyth aga hanow.		
+7224	5976848	Ple'ma dha gi?		
+7224	5976899	Ple'ma y gi?		
+7224	5976901	Ple'ma hy hi?		
+7758	3280972	Ny allav dybri.		
+7758	5978893	Ny allav vy dybri hemma.		
+7760	5977174	Da yw genes avalow.		
+7760	5977175	Da yw genowgh avalow.		
+7776	3319764	Yma’n howl ow splanna.		
+7776	5205251	Howlyek yw hi.		
+7776	5976779	Howlyek yw an gewer.		
+7836	5976817	Bras yw an keun ma.		
+7836	5976818	An keun ma yw bras.		
+7836	5976822	Bras yw an ki ma.		
+7836	5976825	An keun na yw bras.		
+7836	5977033	Hemm yw ki bras.		
+7836	5977034	Ki bras yw hemma.		
+7856	3299662	My a red y lyver.		
+7856	3299663	My a redyas y lyver.		
+7856	3299664	My a red hy lyver.		
+7856	3299666	Yth esov ow redya y lyver.		
+7978	5977397	Res yw dhis dehweles.		
+7978	5977398	Res yw dhywgh dehweles.		
+7978	6075438	Res yw dhymm mos arta.		
+7978	6076135	Res yw dhis mos arta.		
+7978	6076136	Res yw dhywgh mos arta.		
+7983	5976855	My a welas an ki.		
+7983	5976857	My a wel an ki.		
+7983	5977028	My re welas ki.		
+7986	3339204	My a gan.		
+7986	3339205	Yth esov ow kana.		
+7986	5978007	Yth esov vy ow kana.		
+8102	6052774	Desk yw hemma.		
+8102	6052775	Hemm yw desk.		
+8102	6059048	Honn yw moos.		
+8102	6059049	Moos yw honna.		
+8231	1979974	Yma genev lyver.	1199	
+8231	5978035	Yma lyver dhymm.		
+8258	6054527	Hemm yw aga chi.		
+8258	6054528	Aga chi yw hemma.		
+8258	6054713	Hemm yw dha ji.		
+8258	6054715	Hemm yw agas chi.		
+8258	6059038	Henn yw hy chi.		
+8258	6059039	Hy chi yw henna.		
+8258	6059040	Henn yw y ji.		
+8258	6059041	Y ji yw henna.		
+8327	3987409	Bras o an chi.		
+8327	6059061	Bras yw an chi na.		
+8327	6059062	An chi na yw bras.		
+8393	5976411	Da yw ganso ergh.		
+8393	5976412	Da yw gensi ergh.		
+8393	5976571	Da yw gensi dehen rew.		
+8474	3043992	Py liw yw hy blew?		
+8474	3043993	Py liw yw y vlew?		
+8474	5978047	Py liw yw ow gols?		
+8483	6054443	Yw hemma frynkek?		
+8483	6054444	Yw homma frynkek?		
+8483	6059102	Yw henna frynkek?		
+8559	5977218	Yw da genes keus?		
+8559	5977219	Yw da genowgh keus?		
+8591	2997821	Ple’ma ow harr-tan?		
+8591	2997823	Ple’ma ow harr?		
+8627	3303542	Hemm yw kig da.		
+8627	3303550	Da yw an kig-ma.		
+8640	1979344	My yw re verr.	1199	
+8640	3290488	Re vyghan ov.		
+8640	3972736	Re verr ov.		
+8801	6075357	Yma tri broder dhymm.		
+8801	6075359	Yma tri broder dhodho.		
+8801	6075376	Yma tri broder dhedhi.		
+9047	5979072	Yth esov vy ow mos tre.		
+9047	5979080	Yth esov vy ow tos tre.		
+9166	6112811	Yth esa hi ow mires orthis.		
+9166	6112813	Yth esa ev ow mires orthis.		
+9283	6052803	An hwedhel ma yw gwir.		
+9283	6052804	Gwir yw an hwedhel ma.		
+9443	6052690	Eus kov dhis?		
+9443	6052691	Eus kov dhywgh?		
+9443	6052702	Eus kov dhis a henna?		
+9443	6052704	Eus kov dhywgh a henna?		
+9567	3280836	Martesen y hwra glaw a-vorow.		
+9567	5976469	Hi a vydh glaw a-vorow.		
+9624	3280612	My a gar viajya.		
+9624	5978020	Da yw genev viajya.		
+9624	5978631	My a vynn viajya.		
+9686	5979046	Nyns esov vy owth oberi.		
+9686	5979047	Nyns esov vy ow studhya.		
+9747	3290055	Piw a dorras hemma?		
+9747	3290056	Piw a’n torras?		
+9747	3290057	Piw a’s torras?		
+9747	3290059	Piw a dorras henna?		
+9884	3051689	My a vynn dha weles a-vorow.		
+9884	3051691	My a vynn agas gweles a-vorow.		
+9884	5977994	Dha weles a-vorow.		
+9970	3303428	Yma lies kothman dhe Wella.		
+9970	3303430	Yma lies koweth dhe Wella.		
+9970	3303436	Yma lies kowethes dhe Wella.		
+9989	3319826	A nyns yw hi medhoges?		
+9989	3319828	A nyns yw a medhek?		
+10081	2997797	Yma va owth ola.		
+10081	2997798	Yma hi owth ola.		
+10176	6052801	Koth yw an lyver ma.		
+10176	6052802	An lyver ma yw koth.		
+10176	6059088	An lyver na yw henna.		
+10202	3280735	Nos da, Mammik.		
+10202	3280737	Nos dha, Mammik.		
+10202	5976734	Nos da, Mamm.		
+10314	6054451	Yw hemma dha garr?		
+10314	6054452	Yw hemma agas karr?		
+10314	6059112	Yw henna dha garr?		
+10314	6059113	Yw henna agas karr?		
+10317	3321252	Ev a bew an karr-tan na.		
+10317	6059042	Henn yw y garr.		
+10317	6059043	Y garr yw henna.		
+10317	6059068	Henn yw hy harr.		
+10317	6059069	Hy harr yw henna.		
+10354	6052781	Homm yw pluven.		
+10354	6052782	Pluven yw homma.		
+10355	6054453	Yw homma dha bluven?		
+10355	6054454	Yw homma agas pluven?		
+10356	6075353	Yma teyr fluven dhis.		
+10356	6075354	Yma teyr fluven dhywgh.		
+10631	2997790	Ple’ma ow lyver?		
+10631	2997791	Ple’ma ow lyvrow?		
+10809	6075951	Res yw dhedha gorthebi an govyn.		
+10809	6076169	Res yw dhis gorthebi an govyn.		
+10809	6076176	Res yw dhywgh gorthebi an govyn.		
+10908	6077219	Yw res dhis eva gwin?		
+10908	6077220	Yw res dhywgh eva gwin?		
+10988	5977190	Yw da genes ilow?		
+10988	5977191	Yw da genowgh ilow?		
+10990	3280813	A wodhes ta neuvya?		
+10990	3280814	A wodhes ta neyja?		
+10990	3280816	A wodhowgh hwi neyja?		
+10990	3280817	A wodhowgh hwi neuvya?		
+10990	3280823	A yll’ta neuvya?		
+10990	3280824	A yll’ta neyja?		
+10990	3280825	A yllowgh hwi neyja?		
+10990	3280826	A yllowgh hwi neuvya?		
+10990	3972979	A wodhes neuvya?		
+10990	3972983	A wodhowgh neuvya?		
+10990	5979031	Ty a yll neuvya, a ny yll'ta?		
+10995	2980439	Yma dhis lies lyver.		
+10995	3101798	Yma dhywgh lies lyver.		
+11016	3298397	Ple’ma dha skol?		
+11016	3298406	Ple’ma’gas skol?		
+11047	3051687	Ny allav gul henna.		
+11047	5978043	Ny allav vy y wul.		
+11047	5978827	Ny allav.		
+11105	5977261	Yw da genes kana?		
+11105	5977262	Yw da genowgh kana?		
+11125	3355483	Sowsnek yw yeth an bys.		
+11125	3355486	Sowsnek yw taves an bys.		
+11131	3290501	My a wel dha gath y’n lowarth.		
+11131	3290506	My a wel agas kath y’n lowarth.		
+11152	3280770	Yw hemma dha dhiwros?		
+11152	3972969	Yw homma dha dhiwros?		
+11152	6059129	Yw henna agas diwdros?		
+11152	6059130	Yw henna dha dhiwros?		
+11153	3355466	Yw hemma dha lyver?		
+11153	3355468	Yw hemma agas lyver?		
+11153	6054462	Yw hemma dha lyther?		
+11236	3321262	Dewdhek bloodh ov.		
+11236	3321265	Dewdhek bloodh ov vy.		
+11260	5977403	Res yw dhis assaya.		
+11260	5977404	Res yw dhywgh assaya.		
+11909	3319767	Ple hwelsys ta Nancy?		
+11909	3319769	Ple hwruss’ta gweles Nancy?		
+12021	6076895	Nyns yw res dhodho oberi.		
+12021	6076923	Nyns yw res dhedhi oberi.		
+12274	3298195	My a wor neuvya.		
+12274	3298198	My a yll neuvya.		
+12399	5979940	Yw hi dha hwor?		
+12399	6059126	Yw henna dha hwor?		
+12399	6059127	Yw henna agas hwor?		
+12415	3289354	Nyns eus dhyn marnas te.		
+12415	3289355	Nyns eus genen marnas te.		
+12462	6077236	Yw res dhis prena neppyth?		
+12462	6077237	Yw res dhwygh prena neppyth?		
+12474	6075364	Yma tri flogh dhodho.		
+12474	6075384	Yma tri flogh dhedhi.		
+12624	1979985	Fatel yw an gewer?	1199	
+12624	5976792	Fatel o an gewer?		
+12916	3326801	Gwynn yw an ki.		
+12916	5976814	Gwynn yw keun.		
+12916	5976912	Gwynn yw an keun.		
+12936	3014889	Lowen on ni.		
+12936	6078100	Ni a allas gul henna.		
+12968	5977186	Yw da genes avalow?		
+12968	5977187	Yw da genowgh avalow?		
+12968	5977235	A nyns yw da genes avalow?		
+12968	5977236	A nyns yw da genowgh avalow?		
+12973	3034059	Yma dha gi omma.		
+12973	3034061	Yma dha gi ena.		
+12973	3034065	Ottomma dha gi.		
+12973	5978015	Dha gi yw hemma.		
+12973	5978028	Ottomma agas ki.		
+13128	3018491	Ny yll ev dos; klav yw.		
+13128	3018493	Ny yll ev dos drefen y vos klav.		
+13149	6075397	Yma dew vroder dhis.		
+13149	6075398	Yma dew vroder dhywgh.		
+13252	6075183	My a gews pymp yeth.		
+13252	6075285	My a wor kewsel pymp yeth.		
+13354	2997812	Eus mona dhedhi?		
+13354	2997813	Eus mona dhodho?		
+13354	2997814	Eus mona ganso?		
+13354	2997815	Eus mona gensi?		
+13354	3345425	Eus arghans dhedha?		
+13354	3345426	Eus mona dhedha?		
+13354	3345427	Eus arghans dhis?		
+13354	3345428	Eus mona dhis?		
+13354	3345429	Eus arghans dhywgh?		
+13354	3345430	Eus mona dhywgh?		
+13354	3345434	Eus arghans genes?		
+13354	3345435	Eus mona genes?		
+13354	3345436	Eus arghans genowgh hwi?		
+13354	3345437	Eus mona genowgh hwi?		
+13361	6059155	Honn yw ow hath.		
+13361	6059156	Ow hath yw honna.		
+13715	5976931	Dha gi yw pur vras.		
+13715	5976932	Pur vras yw dha gi.		
+13735	5977182	Yw da genes pysk?		
+13735	5977183	Yw da genowgh pysk?		
+14201	2980360	Py liw yw?		
+14201	6059658	Py liw yw an re na?		
+14536	3280782	Ottawa yw penncita Canada.		
+14536	3280784	Penncita Canada yw Ottawa.		
+14672	6077348	Nyns yw res dhis oberi hedhyw.		
+14672	6077349	Nyns yw res dhywgh oberi hedhyw.		
+14799	6077440	Nyns o res dhis dos.		
+14799	6077441	Nyns o res dhywgh dos.		
+14799	6077457	Nyns o res dhedha dos.		
+15489	5977508	Res yw dhis gweles medhek.		
+15489	5977509	Res yw dhywgh gweles medhek.		
+15821	6059081	An fos na yw yeyn.		
+15821	6059082	Yeyn yw an fos na.		
+15824	6052805	Teg yw an avon ma.		
+15824	6052806	An avon ma yw teg.		
+16470	6054493	Yw homma hy glawlen?		
+16470	6054494	Yw homma y lawlen?		
+16470	6054495	Yw honna y lawlen?		
+16470	6054496	Yw honna hy glawlen?		
+16508	3113540	My a wel lion.		
+16508	3972936	My a wel lew.		
+16508	5978019	My a wra gweles lew.		
+16959	6076165	Res yw dhis gweres dha vamm.		
+16959	6076166	Res yw dhywgh gweres agas mamm.		
+16976	6077271	Nyns yw res dhis studhya.		
+16976	6077273	Nyns yw res dhywgh studhya.		
+16979	5977689	Res o dhis dos de.		
+16979	5977690	Res o dhywgh dos de.		
+17228	6075390	Yma dew lyver dhis.		
+17228	6075391	Yma dew lyver dhywgh.		
+17299	3299886	Na red y’n stevel-ma.		
+17299	3299887	Na redyewgh y’n stevel-ma.		
+17299	3299888	Na red y’n stevel-na.		
+17299	3299889	Na redyewgh y’n stevel-na.		
+17470	5978783	Prag y fynn'ta diberth hedhyw?		
+17470	5978796	Prag y fynn'ta mos hedhyw?		
+17569	6077346	Nyns yw res dhis dos a-vorow.		
+17569	6077347	Nyns yw res dhywgh dos a-vorow.		
+17758	5979912	Lowen yw ev.		
+17758	5979914	Lowen yw hi.		
+18057	5977008	Hemm yw ki Mary.		
+18057	5977009	Ki Mary yw hemma.		
+18057	5977038	Ottomma ki Mary.		
+18128	3295695	Da yw gans Maria mires orth an bellwolok.		
+18128	3295697	Maria a gar mires orth an bellwolok.		
+18144	3290465	Trigys ov yn Nihon.		
+18144	3290466	Yn Nihon yth ov vy trigys.		
+18150	3310720	Nyns yw da ganso koffi.		
+18150	5976623	Nyns yw da gensi koffi.		
+18158	6059180	Yw honna dha stevel?		
+18158	6059181	Yw honna agas stevel?		
+18273	6059024	Henn yw glyb.		
+18273	6059026	Honn yw glyb.		
+18273	6059028	Glyb yw henna.		
+18273	6059029	Glyb yw honna.		
+18285	5978829	Ny allav vy leverel.		
+18285	5978833	Ny allav vy kewsel.		
+18650	6052784	Karr yw hemma.		
+18650	6052785	Hemm yw karr.		
+19118	3313631	A garses ta kavos nebes sugra?		
+19118	3313632	A garsewgh hwi kavos nebes sugra?		
+19404	5977245	Yw da genes viajya?		
+19404	5977246	Yw da genowgh viajya?		
+19848	5977565	Kas yw genev gwav.		
+19848	5977616	Kas yw genev an gwav.		
+19861	3290450	Tomm yw.		
+19861	5205247	Tomm yw hi.		
+19861	5976776	Pooth yw an gewer.		
+19861	5977993	Pooth yw.		
+19861	6075028	An gewer yw pooth.		
+19862	6052735	Nowydh yw homma.		
+19862	6052736	Nowydh yw hemma.		
+19862	6052737	Hemm yw nowydh.		
+19862	6052738	Homm yw nowydh.		
+19862	6059674	An re ma yw nowydh.		
+19891	3994149	Tomm a wor henna.		
+19891	5976753	Tom a wor.		
+19904	5979095	Yth eson ni ow mires orth.		
+19904	5979102	Yth eson ni ow koslowes.		
+19910	5979941	Yw hi dha vamm?		
+19910	6059117	Yw henna agas mamm?		
+19910	6059118	Yw henna dha vamm?		
+19914	3039155	Nowydh yw an lyver ma.		
+19914	3039158	Lyver nowyth yw an lyver na.		
+19914	3039162	Lyver nowydh yw.		
+19914	5978024	An lyver ma yw nowydh.		
+20563	3319726	Yma dhodho seyth mab.		
+20563	3319728	Yma dhedhi seyth mab.		
+20563	6075136	Yma seyth flogh dhis.		
+20563	6075138	Yma seyth flogh dhywgh.		
+20563	6075139	Yma seyth mab dhis.		
+20563	6075141	Yma seyth mab dhywgh.		
+20643	5976466	Da yw gensi an glaw.		
+20643	5976467	Da yw ganso an glaw.		
+20698	6031228	Yma anwos warnodho.		
+20698	6031229	Yma anwos warnedhi.		
+21151	6076076	Res yw dhis gweres.		
+21151	6076077	Res yw dhywgh gweres.		
+21413	3304444	Yth esov owth eva leth.		
+21413	3304446	My a yv leth.		
+21413	5978008	My a wra eva leth.		
+21413	5979212	Yth esen vy owth eva leth.		
+21580	6077240	Yw res dhis oberi dy Sul?		
+21580	6077241	Yw res dhywgh oberi dy Sul?		
+27979	6052779	Pluven blomm yw homma.		
+27979	6052780	Homm yw pluven blomm.		
+28037	3033695	My a dhallathas skrifa an lyver.		
+28037	3323298	My a skrifas an lyver ma.		
+28037	3323306	An lyver ma a skrifis.		
+28046	3280692	25 bloodh ov.		
+28046	3280708	Pymp bloodh warn ugens ov.		
+28098	3289849	Hemm yw an diwettha tren.		
+28098	3289850	An diwettha tren yw.		
+28289	5977131	Res yw dhymm maga an ki.		
+28289	5977132	Res yw dhymm maga ow hi.		
+28318	3290425	Yma jynn-amontya dhymm.		
+28318	3290426	My a’m beus jynn-amontya.		
+28318	3290427	My a bew jynn-amontya.		
+28674	6074958	Res yw dhis gorwedha.		
+28674	6074959	Res yw dhywgh gorwedha.		
+28875	6054972	Ple'ma medhek?		
+28875	6054974	Ple'ma medhoges?		
+28876	6054976	Ple'ma klavji?		
+28876	6054978	Ple'ma an klavji?		
+29134	2983144	Jori a wor kewsel peder yeth.		
+29134	2983145	Jori a wor kewsel peswar tavas.		
+29148	7788724	Na wra studhya.		
+29148	7788725	Na wrewgh studhya.		
+29853	3278313	Hi a wor kewsel Spaynek.		
+29853	5978012	Hi a gews Spaynek yn ta.		
+29856	3051692	Frynk ov.		
+29856	5977990	Frynk ov vy.		
+30044	3289814	Pan vinhwerthydh, lowen ov vy.		
+30044	3289819	Mar minhwerthydh, lowen vedhav.		
+30044	3289821	Mar kwre’ta minhwerthin, lowen vedhav.		
+30175	6059186	Teg o henna.		
+30175	6059187	Henn o teg.		
+30175	6059188	Honn o teg.		
+30175	6059189	Teg o honna.		
+30212	6052807	Bras yw an pysk ma.		
+30212	6052808	An pysk ma yw bras.		
+30253	3297066	Farshad yw ow hanow.		
+30253	3297069	Farshad ov.		
+30272	6059160	Henn o y hanow.		
+30272	6059161	Y hanow o henna.		
+30300	3323431	Ov, demedhys ov.		
+30300	3323432	Ov, pries ov.		
+30331	3299891	Ty re gollas dha lawlen.		
+30331	3299892	Hwi re gollas agas glawlen.		
+30567	3201434	Yma dhedhy bleujyow rudh.		SWF-T
+30567	3972938	Yma dhedhi bleujyow rudh.		
+30579	2499509	Ple’ma’n ostel?		
+30579	3421263	Ple’ma’n bosti?		
+30890	5977614	Kas yw genev an dre ma.		
+30890	5977644	Kas yw genev an cita ma.		
+30896	5976478	Da yw genev avalow.		
+30896	5976538	Da yw genev dybri avalow.		
+31068	3320852	Ple y’n gwelydh?		
+31068	3320853	Ple y’n gwelowgh?		
+31209	3296956	Ny yll Tom dha weres lemmyn.		
+31209	3296958	Ny yll Tom agas gweres lemmyn.		
+31392	4003491	Na skrifis, ny skrifis henna.		
+31392	4003492	Na skrifis, ny’n skrifis.		
+31507	6052795	Drog yw an aval ma.		
+31507	6052796	An aval ma yw drog.		
+31512	6059093	Bras yw an aval na.		
+31512	6059094	An aval na yw bras.		
+31512	6059686	An avalow ma yw bras.		
+31534	3327153	Yw hemma dha erlyver?		
+31534	3327155	Yw hemma agas gerlyver?		
+31631	6075372	Yma teyr hath dhis.		
+31631	6075374	Yma teyr hath dhywgh.		
+31955	3323326	Ny vynnons dos.		
+31955	3323327	Ny wrons dos.		
+31955	5978036	Nyns esons i ow tos.		
+32033	4003513	Nyns eus owravalow war an voos.		
+32033	4003514	Nyns eus owraval war an voos.		
+32285	6052822	Glan yw an voos ma.		
+32285	6052824	An voos ma yw glan.		
+32296	5977546	Kas yw genev Tom.		
+32296	5977552	Kas o genev Tom.		
+32308	3355488	Hemm yw klavji.		
+32308	3355489	Klavji yw hemma.		
+32391	3280676	Ny gonvedhas Tom.		
+32391	3280680	Ny gonvedhas Tom tra vyth.		
+32490	6031194	Yma nown dhis.		
+32490	6031196	Yma nown dhywgh.		
+32767	6059707	Nyns yw hemma arghans.		
+32767	6059708	Nyns yw homma arghans.		
+32774	6075351	Yma tri harr dhis.		
+32774	6075352	Yma tri harr dhywgh.		
+33396	5977252	Yw da genes gwin gwynn?		
+33396	5977253	Yw da genowgh gwin gwynn?		
+33652	5977267	Yw da genes an cita?		
+33652	5977268	Yw da genowgh an cita?		
+33671	3319843	My a garsa kewsel orth Judy.		
+33671	3319844	A allav vy kewsel orth Judy?		
+33695	2981345	Prag yth es’ta owth eva dowr?		
+33695	3101830	Prag yth esowgh hwi owth eva dowr?		
+33853	5977254	Yw da genes choklet gwynn?		
+33853	5977255	Yw da genowgh choklet gwynn?		
+33901	3323420	Tekka ov agesos sy.		
+33901	3323421	Tekka ov agesowgh hwi.		
+34456	5977292	Yw da genes y ganow?		
+34456	5977293	Yw da genowgh y ganow?		
+35083	3289941	Helen, homm yw ow heniterow.		
+35083	3289943	Helen, hemm yw ow henderow.		
+35083	3973035	Helen, ow heniterow yw homma.		
+35083	3973036	Helen, ow henderow yw hemma.		
+35087	6059158	Henn yw y vargh.		
+35087	6059159	Y vargh yw henna.		
+35185	5976444	Hi a wrug glaw de.		
+35185	5976449	Yth esa hi ow kul glaw de.		
+35202	3298720	Yma dhodho mab aral.		
+35202	3298721	Yma dhedhi mab aral.		
+35313	2980396	Hi yw pymp bloodh.		
+35313	6075170	Pymp bloodh yw hi.		
+35366	3327206	My a allsa amma dhis.		
+35366	3327213	My a ylli amma dhis.		
+35801	5976526	Da yw genev ponya.		
+35801	5976528	Da yw genev kerdhes.		
+35802	3344623	My a vynn ri dhodho an lyver a-vorow.		
+35802	3344624	A-vorow y fynnav ri dhodho an lyver.		
+35970	3290519	Y hwra ergh a-vorow.		
+35970	3290526	A-vorow y hwra ergh.		
+36164	5977044	Hanow an ki yw Ken.		
+36164	5977158	Hanow an ki na yw Ken.		
+36618	6054471	Yw hemma dha ji?		
+36618	6054472	Yw hemma agas chi?		
+36618	6059115	Yw henna dha ji?		
+36618	6059116	Yw henna agas chi?		
+37664	5977369	Res yw dhis oberi.		
+37664	5977370	Res yw dhywgh oberi.		
+37664	5977420	Res yw dhis gul ober.		
+37664	5977422	Res yw dhywgh gul ober.		
+37946	5979893	Gwren gul henna arta.		
+37946	6076026	Res yw dhyn y wul arta.		
+38032	3296963	Ny goskav yn ta.		
+38032	3296966	Ny allav koska yn ta.		
+38828	5977206	Yw da genowgh kathes?		
+38828	5977207	Yw da genes kathes?		
+38854	5977389	Res yw dhis dos.		
+38854	5977390	Res yw dhywgh dos.		
+39394	6076104	Res yw dhis goslowes orthiv.		
+39394	6076105	Res yw dhywgh goslowes orthiv.		
+39417	5977239	Yw da genes kathes du?		
+39417	5977240	Yw da genowgh kathes du?		
+39418	5977196	Yw da genes te?		
+39418	5977197	Yw da genowgh te?		
+39456	2995440	Pandr’a vyn’ta dhe wul a-vorow?		
+39456	5978050	Pandr'a wre'ta a-vorow?		
+39466	6077299	Nyns yw res dhis gorthebi.		
+39466	6077305	Nyns yw res dhwygh gorthebi.		
+40617	6076992	Res vydh dhis dos a-vorow.		
+40617	6076993	Res vydh dhywgh dos a-vorow.		
+43387	3018488	Na wra ankevi skrifa dhymm.		
+43387	3972844	Na ankov skrifa dhymm.		
+43512	5976772	Kewer drog yw.		
+43512	5976786	Drog yw an gewer.		
+43638	5977285	Yw da genes dha garr?		
+43638	5977286	Yw da genowgh agas karr?		
+44767	3304381	Dy’gol vydh a-vorow.		
+44767	3304382	A-vorow y fydh dy’gol.		
+45014	5976424	yw da genes ergh?		
+45014	5976425	yw da genowgh ergh?		
+45868	5977457	Res yw dhis dybri neppyth.		
+45868	5977460	Res yw dhywgh dybri neppyth.		
+45972	6077282	Nyns yw res dhis dybri.		
+45972	6077283	Nyns yw res dhywgh dybri.		
+46366	6052811	Tomm yw an kota ma.		
+46366	6052812	An kota ma yw tomm.		
+46367	6052809	Da yw an desk ma.		
+46367	6052810	An desk ma yw da.		
+46373	6052772	Mappa yw hemma.		
+46373	6052773	Hemm yw mappa.		
+46415	5976638	Nyns yw da genev oyow.		
+46415	5977533	Drog yw genev oyow.		
+46754	6052799	An lyver ma yw poos.		
+46754	6052800	Poos yw an lyver ma.		
+46772	6052816	Tomm yw an gwav ma.		
+46772	6052817	An gwav ma yw tomm.		
+46882	6075034	Kewer euthyk o.		
+46882	6075058	Euthyk yw an gewer.		
+46882	6075060	An gewer yw euthyk.		
+46882	6075077	Euthyk o an gewer.		
+47073	5976584	Nyns yw da ganso pysk.		
+47073	5976620	Nyns yw da gensi pysk.		
+47286	5976636	Nyns yw da genev ober tre.		
+47286	5977593	Kas yw genev ober tre.		
+47990	7788735	Na wra gortos.		
+47990	7788736	Na wrewgh gortos.		
+48148	5977465	Res yw dhymm gwelesTom.		
+48148	5977471	Res yw dhymm metya Tom.		
+48840	3306693	Pyth yw hanow dha vyrgh?		
+48840	3306694	Pyth yw hanow agas myrgh?		
+51439	6054680	Homm yw y digen.		
+51439	6054682	Homm yw hy thigen.		
+51717	5977277	Yw da genes dha hwor?		
+51717	5977278	Yw da genowgh agas hwor?		
+52015	5976635	Nyns yw da genev keun.		
+52015	5976812	Kas yw genev keun.		
+52215	5976574	Da yw gensi kana.		
+52215	5977342	Da yw gansa kana.		
+52909	6052776	Liwans yw hemma.		
+52909	6052777	Hemm yw liwans.		
+53237	3313655	Ev a dhybris frutys ha losow-kegin.		
+53237	3313657	Ev a dhybris frooth ha losow-kegin.		
+53739	6052825	Poos yw an gweli ma.		
+53739	6052826	An gweli ma yw poos.		
+55514	6075393	Yma diw vleujen dhis.		
+55514	6075394	Yma diw vleujen dhywgh.		
+57830	3323517	Ny’m beus tokyn.		
+57830	3323518	Nyns eus tokyn dhymm.		
+59419	6112551	Skrif dhymm.		
+59419	6112552	Skrifewgh dhymm.		
+59512	3319756	Yma own dhodho.		
+59512	3319758	Ev a borth own.		
+59512	3319759	Ownek yw.		
+59609	3014363	Nyns eus dhedha nown.		
+59609	3323424	Nyns yw gwag.		
+59633	6031212	Yma seghes dhis.		
+59633	6031214	Yma seghes dhywgh.		
+60761	3101788	Eus dhis hwerydh?		
+60761	3101790	Eus dhywgh hwerydh?		
+61548	5976447	Hi a wra glaw lemmyn.		
+61548	5976462	Yma hi ow kul glaw lemmyn.		
+61811	6059121	Yw henna ragov?		
+61811	6059122	Yw honna ragov?		
+62269	5979200	Yth esen vy ow megi.		
+62269	5979779	My a wre megi.		
+62272	6078029	My a wrug neuvya.		
+62272	6078031	My a neuvyas.		
+62924	5977176	Da o genes choklet.		
+62924	5977177	Da o genowgh choklet.		
+62944	3339311	Hi a gelwis hy whor.		
+62944	3339317	Hi a gelwi hy hwor.		
+63074	3323377	I a gana.		
+63074	3323378	Yth esens ow kana.		
+64081	5977212	Da yw genes neuvya.		
+64081	5977213	Da yw genowgh neuvya.		
+66211	5977674	Res o dhymm mos.		
+66211	5977682	Res o dhymm diberth.		
+66235	5978995	Ny yll'ta mos.		
+66235	5978996	Ny yll'ta diberth.		
+66280	5978845	Ny allav vy mos.		
+66280	5978851	Ny allav vy kerdhes.		
+66280	5978854	Ny allav vy diberth.		
+66720	4003498	Pyth yw hanow dha das?		
+66720	4003503	Pyth yw hanow agas tas?		
+67442	2980450	My a vynn skrifa lyther.		
+67442	2980451	Y fynnav skrifa lyther.		
+68137	5977474	Res yw dhymm dyski Frynkek.		
+68137	6075844	Res yw dhymm studhya Frynkek.		
+68280	3319881	My a breder y kews Tom Frynkek yn ta.		
+68280	3319882	Tom a gews Frynkek yn ta, dell brederav.		
+68657	5976450	Yw da genes glaw?		
+68657	5976451	Yw da genowgh glaw?		
+68699	5977263	Py semlans eus genes?		
+68699	5977264	Py semlans eus genowgh?		
+69468	3323344	Yma karer nowydh dhe Jane, dell hevel.		
+69468	3323345	Y hevel bos karer nowydh dhe Jane.		
+69684	3321241	A nyns eus dhis pluven?		
+69684	3321243	A nyns eus dhywgh pluven?		
+70276	5978778	Prag y fynn'ta mos?		
+70276	5978781	Prag y fynn'ta diberth?		
+70888	4003478	Ow eskar os.		
+70888	4003479	Ow eskar owgh.		
+70896	5977391	Res yw dhis dybri.		
+70896	5977392	Res yw dhywgh dybri.		
+71024	3008602	Nyns yw ow thas.		
+71024	3008603	Nyns yw ev ow thas.		
+71024	3008604	Nyns yw a ow thas.		
+71722	6077476	Nyns o res dhis dri dha lawlen.		
+71722	6077479	Nyns o res dhywgh dri agas glawlen.		
+73117	6077285	Nyns yw res dhis dos.		
+73117	6077286	Nyns yw res dhywgh dos.		
+73125	6076192	Res yw dhis dos omma a-vorow.		
+73125	6076193	Res yw dhywgh dos omma a-vorow.		
+73183	3323076	Medhogyon on.		
+73183	5977983	Medhogyon on ni.		
+73183	5977984	Medhogesow on ni.		
+73239	3280792	I a gewsi Frynkek.		
+73239	3280793	I a gewsis Frynkek.		
+73739	3040227	Mamm Tomm ov vy.		
+73739	3972873	Mamm Tom ov.		
+75713	3313635	I a’n ewnas.		
+75713	3313636	I a’s ewnas.		
+75751	5977554	Kas yw genev kevewiow.		
+75751	5977590	Kas yw genev dygolyow.		
+76188	5977571	Kas yw ganso kevewiow.		
+76188	5977572	Kas yw gensio kevewiow.		
+76238	5976407	Da yw genev ergh.		
+76238	6044582	Da yw genev dehen rew.		
+76242	5976415	Da yw genen ergh.		
+76242	5976430	Da yw genen an ergh.		
+76678	3966613	Tomm a’n gwelas.		
+76678	3966614	Tomm a’s gwelas.		
+76678	3966618	Tomm re’n gwelas.		
+76678	3966619	Tomm re’s gwelas.		
+76893	5976563	Da yw gensi fav.		
+76893	5977180	Da yw genes fav.		
+76893	5977181	Da yw genowgh fav.		
+77082	5976564	Da yw gensi mowesi.		
+77082	5977178	Da yw genes mowesi.		
+77082	5977179	Da yw genowgh mowesi.		
+77088	3289984	Yma edhom dhedhi a daksi.		
+77088	3289985	Yma edhom dhodho a daksi.		
+79673	3304387	Tom a omwolghas.		
+79673	3304388	Tom re omwolghas.		
+80847	5977445	Res yw dhymm gortos omma.		
+80847	5977486	Res yw dhymm bos ena.		
+82311	5977325	O da genes an dhiwros?		
+82311	5977326	O da genowgh an dhiwros?		
+82978	5979007	Ny yll'ta diberth lemmyn.		
+82978	5979015	Ny yll'ta mos lemmyn.		
+83300	5977265	Yw da genes lewya?		
+83300	5977266	Yw da genowgh lewya?		
+83970	6059196	Skrif Spaynek.		
+83970	6059197	Skrifewgh Spaynek.		
+84116	3297042	My a vetyas orth koweth.		
+84116	3297050	My a vetyas orth ow hothman.		
+84578	5977258	Yw da genes an lowarth ma?		
+84578	5977259	Yw da genowgh an lowarth ma?		
+85668	3322703	A welsys ta Tom?		
+85668	3322704	A welsowgh hwi Tom?		
+85772	5977399	Res yw dhis ponya.		
+85772	5977400	Res yw dhywgh ponya.		
+85780	5977454	Res yw dhis leverel dhymm.		
+85780	5977455	Res yw dhywgh leverel dhymm.		
+85792	5977478	Res yw dhis y wertha.		
+85792	5977479	Res yw dhywgh y wertha.		
+85795	6076137	Res yw dhis oberi war-barth.		
+85795	6076138	Res yw dhywgh oberi war-barth.		
+85798	6076143	Res yw dhis gweles hemma.		
+85798	6076145	Res yw dhywgh gweles homma.		
+85814	5977413	Res yw dhis praktisya gramer.		
+85814	5977414	Res yw dhywgh praktisya gramer.		
+85828	6077387	Nyns yw res dhis leverel henna.		
+85828	6077388	Nyns yw res dhywgh leverel henna.		
+85856	6076110	Res yw dhis goslowes orto.		
+85856	6076111	Res yw dhywgh goslowes orto.		
+85961	6077392	Nyns yw res dhis mos a-ji.		
+85961	6077393	Nyns yw res dhywgh mos a-ji.		
+87531	3319786	Prag y studhydh Frynkek?		
+87531	3319788	Prag y hwre’ta studhya Frynkek?		
+87873	5978769	Res o dhymm dybri.		
+87873	6075425	Res yw dhymm dybri.		
+88083	6052644	Eus marth dhis?		
+88083	6052645	Eus marth dhywgh?		
+88730	3319823	A wre’ta convedhes Frynkek?		
+88730	3319825	A wrewgh hwi konvedhes Frynkek?		
+88741	6076078	Res yw dhis dalleth.		
+88741	6076079	Res yw dhywgh dalleth.		
+89579	6075872	Res yw dhedha eva dowr.		
+89579	6076196	Res yw dhis eva dowr.		
+89579	6076197	Res yw dhywgh eva dowr.		
+89847	2981287	I a vynn agan kavos.		
+89847	2981288	Y fynnons agan kavos.		
+89847	2981290	I a wra agan kavos.		
+89847	2981291	Y hwrons agan kavos.		
+90625	6052850	Eus drog penn dhis?		
+90625	6052851	Eus drog penn dhywgh?		
+90948	5976830	Yma peswar ki dhis.		
+90948	5976832	Yma peswar ki dhywgh.		
+90950	5976960	Eus ki dhymm?		
+90950	5976982	Eus ki dhedhi?		
+90950	5976983	Eus ki dhodho?		
+90964	5976916	Yw hemma ki?		
+90964	5976919	Yw henna ki?		
+91023	5976876	Yw hemma dha gi?		
+91023	5976880	Yw henna dha gi?		
+91048	3280846	Teg yw dha vargh.		
+91048	3280847	Teg yw agas margh.		
+91350	3001046	Ple’ma dha fleghes?		
+91350	3972833	Ple'ma agas fleghes?		
+91690	5977313	Yw da genes an bagas ma?		
+91690	5977314	Yw da genowgh an bagas ma?		
+92038	3326875	Py par lyver a brensys?		
+92038	5978048	Py lyver a wruss'ta prena?		
+94365	6077224	Yw res dhis mos lemmyn?		
+94365	6077225	Yw res dhwygh mos lemmyn?		
+94365	6077228	Yw res dhis diberth lemmyn?		
+94365	6077229	Yw res dhywgh diberth lemmyn?		
+95248	5977327	O da genes an lyver na?		
+95248	5977328	O da genowgh an lyver na?		
+96516	5977228	Yw da genes enevales?		
+96516	5977229	Yw da genowgh enevales?		
+96522	5977230	Yw da genes arghpedrevanes?		
+96522	5977231	Yw da genowgh arghpedrevanes?		
+96626	5977302	Yw da genes keus glas?		
+96626	5977303	Yw da genowgh keus glas?		
+97076	3034194	Nyns ov dha vab.		
+97076	3034196	Nyns ov agas mab.		
+99129	6052739	Hemm yw yey.		
+99129	6052740	Yey yw hemma.		
+99305	5976888	Yw da genes keun?		
+99305	5976889	Yw da genowgh keun?		
+101535	3327073	Ow hothmans owgh hwi.		
+101535	5978031	Ow howethesow owgh hwi.		
+103423	3280981	Yma dhedhi kath wynn.		
+103423	3280982	Yma dhodho kath wynn.		
+103428	5977029	Ki Tom yw gwynn.		
+103428	5977030	Gwynn yw ki Tom.		
+103496	3278332	Tom a vynna y brena.		
+103496	3278333	Tom a vynna hy frena.		
+111373	3296906	Hi a gegin ragdho.		
+111373	3296909	Yma hi ow kegina ragdho.		
+113409	5976446	Kas yw genev glaw.		
+113409	5976463	Kas yw genev an glaw.		
+113436	3323496	Yma diwros koth dhymm.		
+113436	3323498	My a’m beus diwros koth.		
+114502	5977017	Hemm ky ki Tom.		
+114502	5977018	Ki Tom yw hemma.		
+116230	3280988	A vynn’ta prena krys?		
+116230	3280990	A vynnowgh hwi prena krys?		
+118389	3925147	Ny’gas gwelas Tomm.		
+118389	3925148	Ny’n gwelas Tomm.		
+118624	6077333	Nyns yw res dhis diberth.		
+118624	6077334	Nyns yw res dhywgh diberth.		
+119381	3327223	Pandr’a vynnyn dhe dhybri?		
+119381	3327224	Pandr’a wren dhe dhybri?		
+119991	6059095	Hir yw an losten na.		
+119991	6059098	An losten na yw hir.		
+120904	6075185	Yma pymp koweth dhymm.		
+120904	6075187	Yma pymp kowethes dhymm.		
+121998	5979006	Ny yll'ta mos hwath.		
+121998	5979008	Ny yll'ta diberth hwath.		
+122101	3050384	Yma dhedhi deg flogh.		
+122101	3050385	Yma dhodho deg flogh.		
+123623	5977238	Yw da genes gwin frynkek?		
+123623	5977291	Yw da genowgh gwin frynkek?		
+124637	3355934	Nyns ov dha eskar.		
+124637	3355935	Nyns ov agas eskar.		
+125299	3310729	Eus, yma dew.		
+125299	3310730	Eus, yma diw.		
+125651	5977208	Yw da genes koffi?		
+125651	5977209	Yw da genowgh koffi?		
+126026	3290492	My a gavas Tony.		
+126026	3290499	My re gavas Tony.		
+126069	3326897	My a wel an maw.		
+126069	3326898	My a wel maw.		
+126086	5976972	Nyns yw ki.		
+126086	5976978	Nyns yw henna ki.		
+126086	5977035	Nyns yw hemma ki.		
+126434	3298347	Ny allav y ygeri!		
+126434	3298348	Ny allav hy ygeri!		
+129055	5977188	Yw da genes Sowsnek?		
+129055	5977189	Yw da genwogh Sowsnek?		
+129568	5977321	Yw da genes ow eskisyow?		
+129568	5977323	Yw da genowgh ow eskisyow?		
+129583	5978743	Ny vynnyn ni gul henna.		
+129583	6077376	Nyns yw res dhyn gul henna.		
+129627	6075404	Yma diw hwor dhedhi.		
+129627	6075407	Yma diw hwor dhodho.		
+129843	3323379	My a dhybris an kig.		
+129843	3323380	An kig a dhybris.		
+130951	5976370	A wre'ta gweles an ebron?		
+130951	5976383	A wrav vy gweles an ebron?		
+130951	5976386	A wrewgh hwi gweles an ebron?		
+133009	5977269	Yw da genes an lyver ma?		
+133009	5977270	Yw da genowgh an lyver ma?		
+138773	6112802	Ke gansa!		
+138773	6112803	Kewgh gansa!		
+139621	3280870	Gwren ni prenassa.		
+139621	5979864	Yma edhomm dhymm a brena boos.		
+146437	6077342	A nyns yw res dhis oberi?		
+146437	6077343	A nyns yw res dhywgh oberi?		
+147606	3001023	Skrif dhymm lyther, mar pleg.		
+147606	3001024	Skrif dhymm lyther, my a’th pys.		
+149947	6077410	Nyns yw res dhis bos ena.		
+149947	6077412	Nyns yw res dhywgh bos ena.		
+150788	5977761	Res o dhodho glanhe an stevel.		
+150788	6076887	Res yw dhodho glanhe y stevel.		
+151018	6052820	Hwerow yw an korev ma.		
+151018	6052821	An korev ma yw hwerow.		
+151335	6059070	Gell yw an gath na.		
+151335	6059071	An gath na yw gell.		
+152350	6076160	Res yw dhis kavos hansel.		
+152350	6076161	Res yw dhywgh kavos hansel.		
+153109	6052814	Hweg yw an desen ma.		
+153109	6052815	An desen ma yw hweg.		
+160488	6059200	Skrif dha hanow.		
+160488	6059201	Skrifewgh agas hanow.		
+160715	5977289	Yw da genes te hweg?		
+160715	5977290	Yw da genowgh te hweg?		
+162130	5977200	Yw da genes Tom?		
+162130	5977201	Yw da genowgh Tom?		
+163404	3326102	My a vynn gweles dha ji.		
+163404	3326103	My a vynn gweles agas chi.		
+163739	6112763	Kows dhodho.		
+163739	6112765	Kewsewgh dhodho.		
+163739	6112767	Kows dhedhi.		
+163739	6112769	Kewsewgh dhedhi.		
+164250	6077291	Nyns yw res dhis gortos.		
+164250	6077293	Nyns yw res dhywgh gortos.		
+165393	3289986	Medhow o Tom, dell grysav.		
+165393	3289987	My a grys yth o Tom medhow.		
+165890	3298331	Yma ev ow mires orthowgh.		
+165890	3298332	Ev a vir orthowgh.		
+169619	5979213	Yth esen vy ow kwari omma.		
+169619	5979786	My a wre gwari omma.		
+169629	5979797	Ni a wre kesvewa.		
+169629	5979798	Ni a wre triga war-barth.		
+170744	5976591	Nyns yw da gans Tom keun.		
+170744	5976816	Kas yw gans Tom keun.		
+171231	5976771	Drog yw genev kewer yeyn.		
+171231	6075017	Nyns yw da genev kewer yeyn.		
+171276	6076126	Ny vynnav goslowes orthis.		
+171276	6076127	Ny vynnav goslowes orthowgh.		
+172972	3289961	Bythkweth ny leveris dhedhi my dh’y hara.		
+172972	3289962	Bythkweth ny leveris dhedhi y’s karen.		
+175664	5977287	Yw da genes leth choklet?		
+175664	5977288	Yw da genowgh leth choklet?		
+179564	5977226	Yw da genes mergh?		
+179564	5977227	Yw da genowgh mergh?		
+180724	3051695	Gwreg Alan yw.		
+180724	3972913	Gwreg Alan yw hi.		
+181869	5977316	Yw da genes ow gols?		
+181869	5977317	Yw da genowgh ow gols?		
+182084	5977184	Yw da genes hav?		
+182084	5977185	Yw da genowgh hav?		
+184967	3289745	Pur goth yw Tom.		
+184967	3289747	Ass yw Tom koth!		
+187142	5977241	Nyns yw da genes ilow.		
+187142	5977242	Nyns yw da genowgh ilow.		
+187446	5976926	Tom a gerdh an ki.		
+187446	5977027	Yma Tom ow kerdhes y gi.		
+191051	6059076	Honn yw skath.		
+191051	6059077	Skath yw honna		
+191051	6059078	Henn yw gorhel.		
+191051	6059079	Gorhel yw henna.		
+195823	5976585	Nyns yw da ganso owravalow.		
+195823	5976622	Nyns yw da gensi owravalow.		
+206669	5977513	Yw res dhymm mos tre lemmyn?		
+206669	6077244	Yw res dhymm dos tre lemmyn?		
+217124	6077384	Nyns yw res dhis bos omma.		
+217124	6077385	Nyns yw res dhywgh bos omma.		
+217603	6077373	Nyns yw res dhis sevel.		
+217603	6077374	Nyns yw res dhywgh sevel.		
+222880	6076885	Res yw dhodho y wul lemmyn.		
+222880	6076920	Res yw dhedhi y wul lemmyn.		
+223183	3298338	Yma marghas y’n dre.		
+223183	3298339	Yma marghas y’n dre-na.		
+225522	5979017	Ny yll'ta kavos henna.		
+225522	5979018	Ny yll'ta kavos honna.		
+227935	6135882	Gorthargyadow yw an govyn ma.		
+227935	6135883	An govyn ma yw gorthargyadow.		
+228074	5977271	Yw da genes ow howeth?		
+228074	5977272	Yw da genowgh ow howeth?		
+234349	6059104	Yw henna hweg?		
+234349	6059105	Yw honna hweg?		
+236281	6054477	Yw homma dha gath?		
+236281	6054478	Yw homma agas kath?		
+237026	5977512	Yw res dhymm y wul lemmyn?		
+237026	6077251	Yw res dhymm gul hemma lemmyn?		
+239933	3280698	Ev a verwis warleni.		
+239933	3280699	Ev a verwis warlena.		
+244112	5977523	Gwell yw genes koffi.		
+244112	5977524	Gwell yw genowgh koffi.		
+245714	6077449	Nyns o res dhis govyn.		
+245714	6077450	Nyns o res dhywgh govyn.		
+245715	6077451	Nyns o res dhis diberth.		
+245715	6077452	Nyns o res dhywgh diberth.		
+245716	6077454	Nyns o res dhis gowleverel.		
+245716	6077455	Nyns o res dhywgh gowleverel.		
+249505	3299890	Tom, es’ta omma?		
+249505	3973073	Tom, esos omma?		
+250653	3280501	Emily a vynn dyski Greka.		
+250653	3280502	Emily a garsa dyski Greka.		
+255739	3018972	Eus seghyer y’n gwerthji ma?		
+255739	3018973	Eus seghyer y’n shoppa-ma?		
+256953	3323187	Tom a vynn y pren y das hoba ragdho.		
+256953	3323190	Tom a vynn y das dhe brena hoba ragdho.		
+259500	5977294	Yw da genes an kanow ma?		
+259500	5977295	Yw da genowgh an kanow ma?		
+262379	3289988	O Tom bysi?		
+262379	3289989	O Tom pur vysi?		
+270569	3033536	Ev a wel dha vargh.		
+270569	3033542	Hi a wel agas margh.		
+274621	6077417	Nyns yw res dhis gorthebi hedhyw.		
+274621	6077418	Nyns yw res dhywgh gorthebi hedhyw.		
+281185	6077319	Nyns yw res dhis kewsel.		
+281185	6077320	Nyns yw res dhywgh kewsel.		
+289044	5977306	O da genes an gwydhyow ma?		
+289044	5977307	O da genowgh an gwydhyow ma?		
+289193	6077226	Yw res dhis gul henna?		
+289193	6077227	Yw res dhywgh gul henna?		
+289418	6135880	Gorthargyadow yw an tybyans ma.		
+289418	6135881	An tybyans ma yw gorthargyadow.		
+290255	3289920	Ev a dheuth omma rag ow gweres.		
+290255	3289921	Ev a dheuth omma dhe’m gweres.		
+290533	6077335	Nyns yw res dhis gweres.		
+290533	6077337	Nyns yw res dhywgh gweres.		
+308920	6052818	Kosel yw an stevel ma.		
+308920	6052819	An stevel ma yw kosel.		
+312750	5977743	Res o dhis bos ena.		
+312750	5977745	Res o dhywgh bos ena.		
+315201	6077025	Res vydh dhis gortos omma.		
+315201	6077026	Res vydh dhywgh gortos omma.		
+324958	5976677	Nyns yw da genev an hatt ma.		
+324958	5977628	Kas yw genev hy hatt.		
+324958	5977629	Kas yw genev y hatt.		
+333361	5977279	Yw da genes dha vroder?		
+333361	5977280	Yw da genwogh dha vroder?		
+334345	6076107	Res yw dhis goslowes orta.		
+334345	6076108	Res yw dhywgh goslowes orta.		
+335162	6076133	Res yw dhis esedha.		
+335162	6076134	Res yw dhywgh esedha.		
+335467	5977309	Yw da genes an liwyow?		
+335467	5977310	Yw da genowgh an liwyow?		
+338876	6077246	Yw res dhis gul hemma lemmyn?		
+338876	6077247	Yw res dhywgh gul hemma lemmyn?		
+338876	6077248	Yw res dhis gul henna lemmyn?		
+338876	6077249	Yw res dhywgh gul henna lemmyn?		
+355738	6077035	Res vydh dhis dos genen.		
+355738	6077036	Res vydh dhywgh dos genen.		
+357490	5977296	A nyns yw da genes Tom?		
+357490	5977297	A nyns yw da genowgh Tom?		
+357494	5977216	Yw da genes an re ma?		
+357494	5977217	Yw da genowgh an re ma?		
+360469	6077022	Res vydh dhis dos omma.		
+360469	6077023	Res vydh dhywgh dos omma.		
+360528	6059633	An re na yw da.		
+360528	6059672	An re ma yw da.		
+366890	5979023	Ny yll'ta prena henna.		
+366890	5979024	Ny yll'ta prena honna.		
+366890	5979025	Ny yll'ta prena hemma.		
+366890	5979026	Ny yll'ta prena homma.		
+374470	6078048	My a wra neuvya.		
+374470	6078050	My a neuv.		
+378427	5977214	Yw da genes benenes?		
+378427	5977215	Yw da genowgh benenes?		
+394910	6075051	Yw an gewer hweg?		
+394910	6075065	Yw an gewer teg?		
+396354	5977319	Yw da genes kevewya?		
+396354	5977320	Yw da genowgh kevewya?		
+404579	5976966	An ki a vynn diberth.		
+404579	5977043	An ki a vynn mos yn-mes.		
+408527	6135884	An apposyans yw es.		
+408527	6135885	Es yw an apposyans.		
+408528	6135886	An apposyans yw kales.		
+408528	6135887	Kales yw an apposyans.		
+409516	5977221	Yw da genes gwin?		
+409516	5977222	Yw da genowgh gwin?		
+410281	6076095	Goslow orta.		
+410281	6076096	Goslowewgh orta.		
+421290	6059166	Henn yw hy harer.		
+421290	6059167	Hy harer yw henna.		
+425053	3323172	My a dheuth dh’y ladha.		
+425053	3323174	My a dheuth rag y ladha.		
+426128	6077002	Res vydh dhis dalleth.		
+426128	6077003	Res vydh dhywgh dalleth.		
+427135	6054674	Homm yw aga thigen.		
+427135	6054675	Aga thigen yw homma.		
+427136	6054684	Homm yw dha digen.		
+427136	6054685	Homm yw agas tigen.		
+428051	6077222	Yw res dhis oberi haneth?		
+428051	6077223	Yw res dhywgh oberi haneth?		
+438336	6075818	Res yw dhymm leverel nebonan.		
+438336	6076055	Res yw dhyn leverel nebonan.		
+442712	6112774	Kows dhyn.		
+442712	6112775	Kewsewgh dhyn.		
+443161	3319949	Yth eses tre de.		
+443161	3319951	Yth esewgh tre de.		
+444471	3326982	A ny gerydh kathes?		
+444471	3326983	A ny wre’ta kara kathes?		
+444472	5977298	A nyns yw da genes kevewiow?		
+444472	5977299	A nyns yw da genowgh kevewiow?		
+445829	6077317	Nyns yw res dhis kana.		
+445829	6077318	Nyns yw res dhywgh kana.		
+445833	6077331	Nyns yw res dhis godhvos.		
+445833	6077332	Nyns yw res dhywgh godhvos.		
+465883	6076102	Res yw dhis goslowes orthyn.		
+465883	6076103	Res yw dhywgh goslowes orthyn.		
+467066	6077004	Res vydh dhis diberth.		
+467066	6077005	Res vydh dhywgh diberth.		
+474192	6077264	O res dhis gul henna?		
+474192	6077265	O res dhwygh gul henna?		
+474639	6076185	Res yw dhis bos ena.		
+474639	6076186	Res yw dhywgh bos ena.		
+475041	6077216	Yw res dhis gortos?		
+475041	6077217	Yw res dhywgh gortos?		
+487272	5977210	Yw da genes choklet?		
+487272	5977211	Yw da genowgh choklet?		
+488869	3280954	Tom a vynn orthiv gweres Maria.		
+488869	3280955	Tom a vynn my dhe weres Maria.		
+519979	6078269	Hi a bareusis li.		
+519979	6078270	Hi a bareusis kroust.		
+523746	6077067	Res vydh dhis gortos y'n karrji.		
+523746	6077069	Res vydh dhywgh gortos y'n karrji.		
+532869	3280468	Yma’n eglos na war vre.		
+532869	3280472	Yma’n eglos war an vre.		
+538550	6077020	Res vydh dhis diberth lemmyn.		
+538550	6077021	Res vydh dhywgh diberth lemmyn.		
+541140	6077394	Nyns yw res dhis mos a-vorow.		
+541140	6077395	Nyns yw res dhywgh mos a-vorow.		
+541559	5977223	Da o genes neuvya.		
+541559	5977225	Da o genowgh neuvya.		
+542181	6077397	Nyns yw res dhis diberth lemmyn.		
+542181	6077398	Nyns yw res dhywgh diberth lemmyn.		
+555532	6077338	Nyns yw res dhis assaya.		
+555532	6077339	Nyns yw res dhywgh assaya.		
+569710	6077233	Yw res dhis oberi hedhyw?		
+569710	6077234	Yw res dhwygh oberi hedhyw?		
+573323	6074970	Yw res dhis gorwedha?		
+573323	6074971	Yw res dhywgh gorwedha?		
+573487	6135889	Kales o an apposyans.		
+573487	6135890	An apposyans o kales.		
+576350	6112792	Ke ganso.		
+576350	6112793	Kewgh ganso.		
+576350	6112796	Ke gensi.		
+576350	6112797	Kewgh gensi.		
+577300	6112779	Skrif dhedha.		
+577300	6112780	Skrifewgh dhedha.		
+577301	6112760	Skrif dhodho.		
+577301	6112762	Skrifewgh dhodho.		
+577301	6112770	Skrif dhedhi.		
+577301	6112771	Skrifewgh dhedhi.		
+577439	6112777	Kows dhedha.		
+577439	6112778	Kewsewgh dhedha.		
+597461	5977249	O da genes an lyver?		
+597461	5977250	O da genowgh an lyver?		
+672251	5977232	Yw da genes tesen?		
+672251	5977233	Yw da genowgh tesen?		
+673976	6059137	Yw henna lowarn?		
+673976	6059139	Yw henna lostek?		
+678460	6059171	Henn yw hy hares.		
+678460	6059172	Hy hares yw henna.		
+679638	6077266	O res dhis gortos termyn hir?		
+679638	6077267	O res dhwygh gortos termyn hir?		

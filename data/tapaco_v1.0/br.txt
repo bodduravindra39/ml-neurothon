@@ -1,0 +1,2536 @@
+0	428099	Sec'hed am eus.		
+0	734026	Naon am eus.		
+0	5400688	Debriñ a ran.		
+0	5669486	Debriñ a rin.		
+15	1499828	Burj Khalifa eo ar skraber-oabl uhelañ ar bed hiziv an deiz.		@needs native check
+15	2331238	Burj Khalifa eo ar skraber-oabl uhelañ er bed.		
+56	5598030	Studial a ran.		
+56	5669534	Lenn a ran.		
+56	5669543	O lenn emaon.		
+56	5669544	Emaon o lenn.		
+56	5669595	O labourat e vin.		
+56	5669597	Labourat a rin.		
+75	428392	Ne gomzan ket japaneg.		
+75	935654	Komz a ra saozneg.		
+159	509017	Tomm eo hiziv.		
+159	5984998	Hiziv eo tomm.		
+159	5985000	Tomm-kenañ eo hiziv.		
+183	5291588	Digor.		
+183	5400192	Digorit !		
+183	5668690	Digor-din!		
+188	5242546	Biskoazh n'em eus klevet anezhañ o kanañ.		
+188	5242547	N'em eus klevet gwezh ebet anezhañ o kanañ.		
+188	5242548	N'em eus klevet anezhañ o kanañ gwezh ebet.		
+272	6023508	Kousket a blij d'ar c'hazh.		
+272	6023510	Ar c'hazh a blij dezhañ kousket.		
+361	5928786	Penaos e kemerit ho kafe?		
+361	5928789	Ho kafe a gemerit penaos?		
+535	5896275	Fall eo ar c'hafe.		
+535	5896276	Ar c'hafe 'zo fall.		
+535	5896277	Ar c'hafe a zo fall.		
+535	5910352	Ar c'hafe 'zo fall-put.		
+535	5910359	A c'hafe 'zo fall-tre.		
+537	428502	Glav a ra.		
+537	5598027	Glav a rae.		
+755	1033633	Er ger emañ da vamm?		
+755	6022900	Da vamm 'zo er gêr?		
+813	5668756	Butuniñ a lazh.		
+813	5668757	Lazhañ a ra butuniñ.		
+813	6334139	Butuniñ a c'hall lazhañ.		
+813	6334141	Lazhañ a c'hall butuniñ.		
+914	5515857	Ro din an holen, mar plij.		
+914	5515859	Reiñ a ri an holen din ?		
+942	428172	Respontit mar plij.		
+942	1040121	Respont din mar plij.		
+1298	5845405	N'em eus ket kousket.		
+1298	6334077	Ne oan ket kousket.		
+1301	882059	N’eo ket a-walc’h gwech ebet ur yezh hepken.		
+1301	1023660	Ur yezh hepken n’eo ket a-walc’h morse.		
+1301	1959750	Ur yezh hepken n'eo ket a-walc'h.		
+1301	5978136	Or lañgaj 'uè ked jaméz traoalh.		
+1302	3081380	Daou gazh am eus.		
+1302	6023575	Daou gazh em eus.		
+1434	1557253	Ne vutun ket.		
+1434	6334145	Na vutun ket.		
+1434	6334147	Na vutunit ket.		
+1434	6334152	Chomit hep butuniñ.		
+1434	6334155	Chom hep butuniñ.		
+1434	6334239	Difennet eo butuniñ.		
+1434	6334241	Arabat butuniñ.		
+1434	6334295	Paouez a ran da vutuniñ.		
+1525	1016208	Donemat deoc’h e Tatoeba.		
+1525	1016210	Degemer mat war Tatoeba.		
+1545	6023602	Plijout a ra dezhañ ar c'hizhier.		
+1545	6023603	Ar c'hizhier a blij dezhañ.		
+1546	6023430	Kavit ar c'hazh.		
+1546	6023431	Kav ar c'hazh.		
+1553	4635626	Bet out e Paris ur wezh bennak?		Breton - Tregerieg
+1553	4645517	Bet out bet e Pariz dija?		Breton - Leoneg
+1554	4635737	N'em eus ket ezhomm seurt ebet.		Breton - Tregerieg
+1554	4645519	Me, n'em eus ezhomm eus netra.		Breton - Leoneg
+1555	4635775	’N em wisket e oa 'vel ur plac'h.		Breton - Tregerieg
+1555	4645520	Gwisket e oa evel ur vaouez.		Breton - Leoneg
+1556	4636647	Ur bane kafe c'hoazh, mar-plij.		Breton - Tregerieg
+1556	4645523	Muioc'h kafe, mar plij.		Breton - Leoneg
+1557	4639668	Me 'zo sur ec'h ez da lavaret nann.		Breton - Tregerieg
+1557	4645527	Gouzout a ran ervat e vo lavaret ket ganeoc'h.		Breton - Leoneg
+1558	4639939	Tom en doa aon da vat.		Breton - Tregerieg
+1558	4645528	Aonik e oa Tom.		Breton - Leoneg
+1559	4641832	Deuet e oa ur c'hazh eus dindan an daol.		Breton - Tregerieg
+1559	4645531	Dont a reas ur c'hazh eus dindan an daol-skrivañ.		Breton - Leoneg
+1560	4642393	Homañ n'eo ket ur frasenn.		Breton - Tregerieg
+1560	4645534	Se n'eo ket ur frazenn.		Breton - Leoneg
+1609	5260026	Dour a ev.		
+1609	5260027	Evañ a ra dour.		
+1609	5260036	Dour a vez evet gantañ.		
+1694	1031674	Komz a rez galleg?		
+1694	1031675	Komz a rit galleg?		
+1768	921480	Plijout a ra dit studial?		
+1768	921481	Plijout a ra deoc’h studial?		
+1786	5400541	Butun a rez ?		
+1786	5598004	Butun' a rit ?		
+1786	5598148	Butun' a ra ?		
+1786	6022888	Butuniñ a rit?		
+1786	6334111	Butuniñ a ra-hi?		
+1786	6334114	Hi a vutun?		
+1786	6334115	Butuniñ a rez?		
+1802	5914817	Un tasad kafe c'hoazh?		
+1802	5914818	C'hoazh un tasad kafe?		
+1806	5896263	Kafe pe te?		
+1806	5896264	Kafe pe de?		
+1855	5846108	Abaoe peur?		
+1855	5846109	Abaoe pevare?		
+1855	5846110	Abaoe pegoulz?		
+1856	5801994	Da bet eur ez it kuit?		
+1856	5801997	Mont a rit kuit da bet eur?		
+1856	5802000	Da bet eur ez eoc'h kuit?		
+1856	6020951	Peur e teuez?		
+1856	6020952	Pevare e teuez?		
+1856	6020953	Pegoulz e teues?		
+1893	5291531	Distroomp !		
+1893	5400094	Deomp e-barzh !		
+1916	5400451	Klask a rin.		
+1916	5400697	Klask a ran.		
+1925	5669342	Kenober a ran.		
+1925	5669344	Kemer a ran perzh.		
+1963	827677	Gwell eo ur gad tapet evit div o redek.		
+1963	5895806	Deskiñ a ra deoc'h ar baourentez da zebriñ ho para hep amann.		
+1963	5895811	Ar baourentez a zesk deoc'h debriñ ho para hep amann.		
+1963	6072744	Skoed em dorn a dalv din-me muioc'h eget daou o vale.		
+1988	5846423	Leñvañ a rez?		
+1988	5846424	Leñvañ a rit?		
+2143	428553	Kafe ho po?		
+2143	924189	Un tasad kafe am bo.		
+2143	1006029	Kafe az po?		
+2143	5896269	Ur banneig kafe?		
+2143	5896270	Ur banne kafe?		
+2143	5896282	C'hoant ho peus kafe?		
+2143	5896296	C'hoant em befe kafe.		
+2143	5898377	Kafe 'm befe c'hoant.		
+2143	5898403	Evañ a rez kafe?		
+2143	5898405	Kafe a evez?		
+2143	5898428	C'hoant 'po kafe?		
+2143	5898429	C'hoant 'to kafe?		
+2143	5898431	Kafe 'po c'hoant?		
+2143	5898432	Kafe 'to c'hoant?		
+2143	5898450	Kafe a evit?		
+2143	5898452	Kafe a evoc'h?		
+2143	5898453	Evañ a reoc'h kafe?		
+2143	5898454	Evañ a rit kafe?		
+2143	5898467	Ur banne kafe 'po?		
+2143	5898472	Be' 'po ur banne kafe?		
+2143	5910402	Ha kafe a evez?		
+2143	5910405	Daoust hag-eñ ec'h evez kafe?		
+2143	5911821	Kafe em befe c'hoant.		
+2143	5911843	Ev a ra kafe?		
+2143	5911844	Kafe a ev?		
+2143	5911846	Ha kafe a ev?		
+2143	5911847	Ha kafe a vez evet gantañ?		
+2143	5911852	Daoust hag-eñ e ev kafe?		
+2143	5922636	C'hoant em befe da evañ kafe.		
+2143	5922638	Kafe am befe c'hoant da evañ.		
+2143	5922924	C'hoant em befe un tasad kafe.		
+2143	5922926	Un tasad kafe em bo.		
+2143	5925315	Kafe, mar-plij.		
+2143	5925316	Kafe, mar-plij ganeoc'h.		
+2143	5925317	Kafe, mar-plij ganit.		
+2143	5925338	Ur c'hafe a gemerfec'h a-walc'h?		
+2143	5925340	Kemer a rafec'h a-walc'h ur c'hafe?		
+2143	5954671	Ezhomm em eus kafe.		
+2143	5954672	Kafe em eus ezhomm.		
+2248	428913	Me zo o tebriñ un aval.		
+2248	2676218	Me a zebr un aval.		
+2268	5946044	Karout a ran ma mammvro.		
+2268	5946046	Ma mammvro a garan.		
+2540	6035926	Dijuniñ a reomp.		
+2540	6035927	Lein-vintin a zebromp.		
+2674	5669464	Sin amañ.		
+2674	5846102	Sinit amañ.		
+2948	5946047	Karout a ran ma mamm.		
+2948	5946048	Ma mamm a garan.		
+2951	428246	Va marc'h-houarn eo.		
+2951	644787	Ur c'harr-tan am eus.		
+2951	2331154	Din eo ar c'harr-se.		
+2951	5895495	Ma marc'h-houarn eo.		
+2951	5895496	Ma belo eo.		
+2951	5945981	Ma c'harr-tan eo.		
+2951	5945982	Ma c'harr-tan-me ez eo.		
+2951	5945983	Ma c'harr-tan din-me eo.		
+2951	5945984	Ma c'harr-tan din-me ez eo.		
+2951	5945987	Ma c'harrigell eo.		
+2951	5945988	Ma c'harrigell-me eo.		
+2951	5945991	Ma c'harrigell ez eo.		
+2951	5945992	Ma c'harrigell-me ez eo.		
+2951	5945994	Ma c'harrigell din eo.		
+2951	5945996	Ma c'harrigell din ez eo.		
+2951	5946000	Ma c'harrigell din-me eo.		
+2951	5946004	Ma c'harrastell eo.		
+2951	5946007	Ma c'harrastell-me eo.		
+2951	5946009	Ma c'harrastell ez eo.		
+2951	5946012	Ma c'harrastell-me ez eo.		
+2951	5946014	Ma c'harrastell din eo.		
+2951	5946022	Ma c'harrastell din-me eo.		
+3018	6333995	Ur c'harr az peus?		
+3018	6333998	Be peus ur c'harr?		
+3084	5400343	Distreiñ a rin.		
+3084	5668702	Dont a ran en-dro.		
+3095	5260052	Dour a vez evet gant al laboused.		
+3095	5260054	Al laboused a ev dour.		
+3095	5260056	Emañ al laboused oc'h evañ dour.		
+3095	5260057	Emañ an evned oc'h evañ dour.		
+3131	6023604	Hag ur c'hazh eo?		
+3131	6023605	Ur c'hazh eo?		
+3163	5945756	Ma mignonez a ouele.		
+3163	5945757	Ma mignonez a leñve.		
+3217	5946065	Koant eo ma c'hoar.		
+3217	5946066	Koant eo va c'hoar.		
+3217	5946068	Ma c'hoar a zo koant.		
+3326	428077	Poan benn am eus.		
+3326	5945822	Emañ ma fenn o tarzhañ.		
+3326	5945823	Ma fenn 'zo o tarzhañ.		
+3326	5945824	O tarzhañ emañ ma fenn.		
+3326	6334057	Poan e-barzh ma fenn em eus.		
+3336	6020962	Emaon o paouez en em gavout.		
+3336	6020963	O paouez en em gavout emaon.		
+3428	898362	Kozh eo.		
+3428	5668746	Koshaat a rae.		
+3428	5845542	Kozh out.		
+3428	5845543	Te 'zo kozh.		
+3428	5845544	Te a zo kozh.		
+3429	5872832	Ar vaouez a zebr bara.		
+3429	5872837	Bara a zebr ar vaouez.		
+3447	6023528	Ur c'hazh on.		
+3447	6023530	Me 'zo ur c'hazh.		
+3447	6023531	Me a zo ur c'hazh.		
+3487	6023455	Du eo ar c'hazh.		
+3487	6023456	Ar c'hazh 'zo du.		
+3521	6334054	Paour-kenañ e oa.		
+3521	6334055	Paour-razh e oa.		
+3521	6334058	Eñ a oa paour-razh.		
+3521	6334059	Eñ a oa paour-kenañ.		
+3521	6334060	Eñ a oa paour-du.		
+3521	6334061	Eñ a oa paour-tre.		
+3521	6334062	Eñ a oa paour meurbet.		
+3521	6334063	Paour-du e oa.		
+3521	6334064	Paour meurbet e oa.		
+3521	6334065	Paour-tre e oa.		
+3584	5898426	Ober a ran kafe.		
+3584	5898427	Kafe a ran.		
+3584	5911831	Kafe a aozan.		
+3584	5911832	Oc'h ober kafe emaon.		
+3584	5911833	Emaon oc'h ober kafe.		
+3584	5911880	Mont a ran da aozañ kafe.		
+3584	5911882	Emaon o vont da aozañ kafe.		
+3584	5922626	Emaon o vont d'ober kafe.		
+3584	5922628	Kafe emaon o vont d'ober.		
+3608	2331236	O tebriñ bara e oa an den.		
+3608	5872710	Debriñ 'ra an den bara.		
+3608	5872712	Bara a zebr an den.		
+3608	5872714	Bara a vez debret gant an den.		
+3608	5872790	Ar bugel a zebr ar bara.		
+3608	5872791	Debriñ a ra ar bugel ar bara.		
+3608	5872794	Ar bara a zo debret gant ar bugel.		
+3608	5872796	Gant ar bugel e vez debret ar bara.		
+3608	5872873	Debret en deus an den bara.		
+3608	5872876	Bara en deus debret an den.		
+3608	5872877	An den en deus debret bara.		
+3608	5875960	Ar paotr a zebr bara.		
+3608	5875963	Debriñ a ra ar paotr bara.		
+3608	5875965	Debriñ a ra an den bara.		
+3608	5875966	Debriñ a ra bara an den.		
+3608	5892191	O tebriñ bara emañ an den.		
+3608	5892194	An den 'zo o tebriñ bara.		
+3608	5892195	Emañ an den o tebriñ bara.		
+3608	5892880	An den a oa o tebriñ bara.		
+3608	5892881	Bara e oa o tebriñ an den.		
+3679	5898415	Kavout a ran gwelloc'h kafe.		
+3679	5898417	Kafe a gavan gwelloc'h.		
+3679	5898487	Kavout a ran gwelloc'h ar c'hafe.		
+3679	5910714	Me a gav gwelloc'h ar c'hafe.		
+3679	5910716	Me 'gav gwelloc'h ar c'hafe.		
+3699	5598007	Deiz mat, Mike.		
+3699	5598008	Demat, Mike.		
+3724	5896271	Gavan ket mat ar c'hafe.		
+3724	5896281	Ar c'hafe a zisplij din.		
+3724	5898189	Ar c'hafe na gavan ket mat.		
+3724	5923008	Ne evan ket a gafe.		
+3724	5923010	N'evan ket kafe.		
+3767	5922641	Ober a rin kafe deoc'h.		
+3767	5922642	Kafe a rin deoc'h.		
+3767	5922643	Deoc'h e rin kafe.		
+3767	5922646	Kafe a rin dit.		
+3797	5291649	C'hoariomp.		
+3797	5362126	Dañsomp.		
+3797	5362127	Korrollomp.		
+3797	5668526	Festomp!		
+3797	5669309	Lidomp!		
+3797	6020884	Deus, c'hoariomp!		
+3848	5323841	Diwar Laou ne deu ket c'hwen.		
+3848	5669029	Trucher!		
+3848	5669030	Kopier!		
+3848	5669031	Eiler!		
+3848	5669033	Trucherez!		
+3848	5669035	Kopierez!		
+4138	6334244	Tard da vutuniñ.		
+4138	6334245	Paouez da vutuniñ.		
+4138	6334290	Tardit da vutuniñ!		
+4138	6334292	Paouezit da vutuniñ!		
+4138	6334293	Ehanit da vutuniñ!		
+4268	1063687	Pe oad eo da dad?		
+4268	1063688	Pe oad eo ho tad?		
+4498	5946028	Komz a rez ma yezh.		
+4498	5946029	Ma yezh a gomzez.		
+4605	5362118	Koanomp.		
+4605	5400043	Koaniomp !		
+4605	5668774	Deomp da zebriñ.		
+4605	5812241	Deomp da dapout merenn.		
+4662	5862705	Debriñ a reont bara.		
+4662	5862706	Bara a zebront.		
+4662	5862712	Me a zebr bara.		
+4662	5862716	Bara a zebran.		
+4662	5911308	Bara a vez debret ganin.		
+4742	5877077	Lavar din peseurt bara a vefes plijet da zebriñ.		
+4742	5890326	Lavarit din peseurt bara a blijfe deoc'h debriñ.		
+4742	5890328	Lârit din peseurt bara a fellfe deoc'h debriñ.		
+4742	5890333	Lavarit din peseurt bara ho pefe c'hoant da zebriñ.		
+4811	6021048	Deus ma c'hallez!		
+4811	6021223	Deus ma c'hellez.		
+4816	5240628	Amañ emaout ?		
+4816	5240644	Amañ emaoc'h ?		
+4816	5240647	Amañ emañ ?		
+4816	5240649	Amañ emaomp ?		
+4816	5240656	Aze emaout ?		
+4816	5240662	Aze emañ ?		
+4816	5240664	Aze emaomp ?		
+4816	5240668	Aze emaoc'h ?		
+4816	5240697	Eno emaout ?		
+4816	5240698	Eno emañ ?		
+4816	5240701	Eno emaomp ?		
+4816	5240702	Eno emaoc'h ?		
+4816	5291559	Aze ?		
+4816	5291560	Eno ?		
+4816	5291561	Di ?		
+4816	5291562	Hont ?		
+4816	5400264	Amañ ?		
+5077	6020890	Deus da welet ac'hanon.		
+5077	6020891	Deus d'am gwelet.		
+5246	5934385	Evañ a rit gwin?		
+5246	5934386	Evañ a reoc'h gwin?		
+5246	5934387	Gwin a evit?		
+5246	5934388	Gwin a evoc'h?		
+5246	5934389	Gwin a vez evet ganeoc'h?		
+5246	5934390	Ganeoc'h e vez evet gwin?		
+5734	6036070	Peskig bihan a vo bras		
+5734	6036071	Peskig bihan a zeuio da vezañ bras.		
+5737	1255870	Skuizh oc’h?		
+5737	1255874	Skuizh out?		
+5755	5400591	Stlakañ a raen va daouarn.		
+5755	5400592	Edon o stlakañ va daouarn.		
+5780	5240711	Goañv 'zo tont.		
+5780	5400375	Emañ Nedeleg o tont.		
+5780	5400484	Dont a rae Nedeleg.		
+5780	5400537	Nedeleg a-benn nebeut.		
+5997	428203	Komz a rez alamaneg?		
+5997	428568	Komz a rit alamaneg?		
+6018	1557203	Komz a rit esperanteg?		
+6018	1557204	Komz a rez esperanteg?		
+6076	1250347	Ret eo dit dont ganin.		
+6076	1250348	Ret eo deoc’h dont ganin.		
+6125	5668648	Goulennomp 'ta!		
+6125	5668649	Goulennomp.		
+6380	1689585	Ar c’hizhier a blij din.		
+6380	5898161	Plijout a ra din ar c'hizhier.		
+6555	5846362	Servijout a ra-hi.		
+6555	5846363	Hi a servij.		
+6555	5846364	Gortoz a ra.		
+6555	5846365	Gortoz a ra-hi.		
+6555	5846366	Hi a c'hortoz.		
+6555	5846367	Servijout a ra-eñ.		
+6555	5846368	Servijout a ra.		
+6555	5846369	Eñ a servij.		
+6555	5846370	Gortoz a ra-eñ.		
+6555	5846371	Eñ a c'hortoz.		
+6556	5846507	Tom a c'hortoz.		
+6556	5846509	Gortoz a ra Tom.		
+7143	5934374	Degas gwin.		
+7143	5934378	Degasomp gwin.		
+7143	5934379	Degasit gwin.		
+7143	5934391	Kasit gwin ganeoc'h.		
+7143	5934392	Kasomp gwin ganeomp.		
+7143	5934393	Kas gwin ganit.		
+7146	5400307	Distroit warc'hoazh.		
+7146	5846253	Deus en-dro warc'hoazh!		
+7146	5846255	Deuit en-dro warc'hoazh!		
+7206	6023493	Gwelet a ra ar c'hizhier en noz.		
+7206	6023494	Ar c'hizhier a wel en noz.		
+7232	1067004	Dihun out?		
+7232	5400507	Hag-eñ emañ o kousk ?		
+7232	5846500	Kousket out?		
+7264	428215	Bez' ez eus ul levr war an daol.		
+7264	2345992	Al leor ema war an daol.		
+7521	5291530	Marv ?		
+7521	5291542	Marvet ?		
+7787	5922651	Kafe em eus evet.		
+7787	5922652	Evet em eus kafe.		
+7787	5922653	Kafe a zo bet evet ganin.		
+7787	5922654	Ganin ez eus bet evet kafe.		
+7787	5922661	Evet em eus ar c'hafe.		
+7787	5922663	Ar c'hafe am eus evet.		
+7787	5922665	Ar c'hafe 'zo bet evet ganin.		
+7787	5922669	Evet eo bet ganin ar c'hafe.		
+7855	5934474	Evañ a raen gwin.		
+7855	5934478	Gwin a even.		
+7986	5242415	Kanañ a ran.		
+7986	5242416	Emaon o kanañ.		
+7986	5242420	Kanañ a rin.		
+7986	5242534	O kanañ emaon.		
+7986	5242535	Me 'zo o kanañ.		
+8087	5898463	Tom a ev kafe.		
+8087	5898464	Kafe a ev Tom.		
+8087	5911865	Tom a vez evet gantañ kafe.		
+8087	5911866	Kafe a vez evet gant Tom.		
+8087	5911870	Tom a gemer kafe.		
+8087	5911872	Kemer a ra Tom kafe.		
+8087	5911875	Tom a vez kemeret gantañ kafe.		
+8087	5911877	Kafe a vez kemeret gantañ.		
+8087	5922649	Tom a ev nebeut a gafe.		
+8087	5925321	Tom a vez evet nebeut a gafe gantañ.		
+8178	5845388	Kollet o deus adarre.		
+8178	5845389	Kollet o deus c'hoazh.		
+8183	5922408	Bras-mat on.		
+8183	5922411	Bras a-walc'h on.		
+8263	5260014	Kafe a vez evet gant Eve hepken.		
+8263	5260016	Eve a ev kafe hepken.		
+8317	5896274	Yen eo ar c'hafe.		
+8317	5896279	Ar c'hafe 'zo yen.		
+8317	5896280	Ar c'hafe a zo yen.		
+8317	5910706	Ar c'hafe-mañ 'zo yen.		
+8317	5910708	Yen eo ar c'hafe-mañ.		
+8591	5945864	Pelec'h emañ ma c'harr-tan?		
+8591	5945866	Ma c'harr-tan 'zo pelec'h?		
+8640	2331377	Re vihan on.		
+8640	6035921	Bihan on.		
+8783	5945869	Bras eo ma zi.		
+8783	5945871	Ma zi 'zo bras.		
+8783	5945872	Ma zi a zo bras.		
+9113	5669513	Petra e oac'h o lavaret...?		
+9113	5669514	Petra 'oac'h oa lavaret...?		
+9285	5945951	Medisin eo ma gwreg.		
+9285	5945953	Ma gwreg a zo medisin.		
+9563	6020901	Deus da reiñ an dorn deomp.		
+9563	6020902	Deus da reiñ sikour deomp.		
+9563	6020903	Deus da sikour ac'hanomp.		
+9671	5400400	Perak pas ?		
+9671	5400402	Perak na ?		
+9686	925670	Ne labouran ket.		
+9686	5845401	Labouran ket.		
+9808	5872701	Piv en deus debret ar bara?		
+9808	5872703	Piv 'zo bet debret ar bara gantañ?		
+9871	5956167	Tenn da votoù.		
+9871	5956168	Tennit ho potoù.		
+9871	5956172	Tenn da votoù kuit.		
+9871	5956223	Tennit kuit ho potoù mar-plij.		
+9880	5956564	Da biv eo ar botoù-mañ?		
+9880	5956565	Ar botoù-mañ a zo da biv?		
+9880	5956566	Ar botoù-mañ 'zo da biv?		
+9884	2351421	Gwelet a rin ac'hanout a-benn warc'hoazh.		
+9884	2351422	Da welet a rin a-benn warc'hoazh.		
+9884	5400473	Ken warc'hoazh.		
+9884	5400474	A-benn àrc'hoazh.		
+10029	6021171	Deus amañ ha ro an dorn din.		
+10029	6021173	Deus amañ ha ro sikour din.		
+10081	5598040	C'hoarzhin a rae.		
+10081	5598043	Gouelañ a rae-hi.		
+10081	5598143	Gouelañ a reas.		
+10081	5671089	Leñvañ a rae-hi.		
+10081	5671092	Eñ a leñve.		
+10081	5671094	Bez e oa o ouelañ.		
+10081	5671527	Leñvañ a reas.		
+10081	5671528	Hi a leñvas.		
+10081	5671529	Hi a ouelas.		
+10081	5671533	Hi a ouele.		
+10081	5671534	Hi a leñve.		
+10081	5671538	Gouelañ a rae.		
+10081	5671540	Eñ a ouele.		
+10081	5671570	Leñvañ a ra.		
+10081	5671573	Gouelañ a ra.		
+10081	5671575	Emañ hi o leñvañ.		
+10081	5671576	Emañ hi o ouelañ.		
+10081	5671578	Bez emañ o ouelañ.		
+10081	5671580	Bez emañ o leñvañ.		
+10081	5671583	O ouelañ emañ.		
+10081	5671585	O ouelañ emañ-hi.		
+10081	5671586	O leñvañ emañ.		
+10081	5671588	O leñvañ emañ-hi.		
+10081	5802443	Mousc’hoarzhin a ra.		
+10081	5846410	Huchal a reas.		
+10081	5846411	Krial a reas.		
+10081	5846412	Huchal a reas-hi.		
+10081	5846414	Krial a reas-hi.		
+10081	5846416	Hi a huchas.		
+10081	5846418	Hi a grias.		
+10340	5925350	Me a gav mat ar c'hafe tomm-berv.		
+10340	5925423	Ar c'hafe tomm-berv a gavan mat.		
+10340	5925424	Ar c'hafe tomm-gor a gavan mat.		
+10340	5925425	Ar c'hafe tomm-tomm a gavan mat.		
+10340	5925426	Ar c'hafe tomm-suilh a gavan mat.		
+10340	5925429	Ar c'hafe tomm-skaot a gavan mat.		
+10340	5925433	Ar c'hafe tomm-poazh a gavan mat.		
+10340	5925435	Ar c'hafe tomm-losk a gavan mat.		
+10340	5925436	Ar c'hafe tomm-tre a gavan mat.		
+10340	5925437	Ar c'hafe tomm-kenañ a gavan mat.		
+10340	5925438	Mat e kavan ar c'hafe tomm-berv.		
+10387	5956560	C'hoant em boa da lakaat botoù ruz.		
+10387	5956562	Botoù ruz am boa c'hoant da lakaat.		
+10427	5400405	Demat, Chicago !		
+10427	5668768	Nozvezh vat Chicago.		
+10427	5668769	Salud Chicago!		
+10861	2123887	Emaon o chom amañ.		
+10861	2123888	Amañ emaon o chom.		
+10942	5291529	Mousc'hoarzhit !		
+10942	5400109	Minc'hoarzh.		
+10942	5802105	Chom mousc'hoarzhus.		
+10942	5812292	Chomit mousc’hoarzhus.		
+11015	5956177	Amañ emañ da votoù.		
+11015	5956178	Da votoù 'zo amañ.		
+11015	5956179	Da votoù a zo amañ.		
+11099	5669639	C'hoarzhin a raen.		
+11099	5669640	Bez e oan o c'hoarzhin.		
+11099	5669642	O c'hoarzhin e oan.		
+11291	428213	Da garr-tan a blij din.		
+11291	5898159	Plijout a ra din da gar-tan.		
+11299	938245	Pelec’h emañ va montr?		
+11299	5945947	Pelec'h emañ ma eurier?		
+11299	5945949	Pelec'h emañ ma montr?		
+11824	5765742	Te 'zo ma mignon muiañ-karet!		
+11824	5765746	Ma mignon gwellañ out!		
+11824	5765747	Ma mignon muiañ-karet out!		
+12011	5956563	Ar botoù-mañ a zo e re dezhañ.		
+12011	5956592	Din eo ar votez-mañ.		
+12011	5956593	Ar votez-mañ a zo din.		
+12011	5956594	Ar votez-mañ 'zo din.		
+12017	5892802	Petra a blij dit ar muiañ, riz pe bara?		
+12017	5892805	Petra 'gavez gwelloc'h, riz pe bara?		
+12272	5922494	Kavout a ra mat e gafe du.		
+12272	5922495	E gafe du a gav mat.		
+12272	5923036	Kavout a ra mat ar c'hafe hep sukr.		
+12272	5923037	Ar c'hafe a gav mat hep sukr.		
+12272	5923038	Hep sukr e kav mat ar c'hafe.		
+12285	5922806	Kavout a ran gwelloc'h ar c'hafe evit an te.		
+12285	5922809	Ar c'hafe a gavan gwelloc'h evit an te.		
+12285	5931822	Ar c'hafe a vez kavet gwelloc'h ganin eget an te-du.		
+12481	5872221	C'hwek eo ar bara-mañ.		
+12481	5872223	Ar bara-mañ 'zo c'hwek.		
+12481	5876722	Ar bara-mañ a zo saourus-kenañ.		
+12481	5876726	Ar bara-mañ a zo gwall vat.		
+12838	6023562	Ur c'hazh he doa Mari.		
+12838	6023563	Mari he doa ur c'hazh.		
+12838	6023564	Bez he doa Mari ur c'hazh.		
+12855	5892006	Ar bara-mañ a zo ken kalet hag ur maen.		
+12855	5892010	Ken kalet hag ur maen eo ar bara-mañ.		
+13045	5845446	C'hoarezed oc'h?		
+13045	5845448	C'hoarezed emaoc'h?		
+13161	5946037	Orañjez eo ma c'hravatenn.		
+13161	5946038	Ma c'hravatenn a zo orañjez.		
+13181	5669609	Ha glav a ra ?		
+13181	5669610	Daoust hag-eñ e ra glav?		
+13181	5669611	Glav a ra?		
+13224	5671256	Leñvañ a rae Tom.		
+13224	5671258	O leñvañ e oa Tom.		
+13224	5671259	Bez e oa Tom o ouelañ.		
+13224	5671541	Tom a ouele.		
+13224	5671544	Tom a leñve.		
+13224	5846121	Tom a leñv.		
+13224	5846124	Tom a ouel.		
+13224	5846128	Leñvañ a ra Tom.		
+13239	5760605	Deuet eo en ur redek.		
+13239	5760606	En ur redek eo deuet.		
+13312	5898423	Pelec'h emañ ar c'hafe?		
+13312	5922992	Pelec'h emañ stal ar c'hafe?		
+13312	5922998	Stal ar c'hafe 'zo pelec'h?		
+13312	5923000	Stal ar c'hafe a zo pelec'h?		
+13361	5945963	Ma c'hazhez eo.		
+13361	6023447	Ma c'hazh eo.		
+13361	6023448	Ma c'hazh din-me eo.		
+13361	6023449	Ma c'hazh din eo.		
+13463	6023413	Miaoual a ra ar c'hizhier.		
+13463	6023417	Ar c'hizhier a viaoual.		
+13463	6023426	Ar c'hizhier a viniaoual.		
+13463	6023446	Ar c'hazh a viaoual.		
+13463	6023572	Ar c'hazh a ra "miniaou".		
+13525	6334045	N'am eus ket selaouet.		
+13525	6334046	Ne oan ket o selaou.		
+13578	428333	Ne gomprenan ket alamaneg.		
+13578	1710545	Ne gomzan ket alamaneg.		
+13731	5669248	Pebezh memor!		
+13731	5669249	Pebezh eñvor!		
+13849	6333983	Pegemet eo an horolaj-mañ?		
+13849	6333986	Pegement eo ar montr-mañ?		
+13849	6333988	Pegement eo an eurier-mañ?		
+14470	6020462	Kafe a vank.		
+14470	6020464	Mankout a ra kafe.		
+14470	6020515	Ar c'hafe a vank.		
+14470	6020516	Mankout a ra ar c'hafe.		
+14526	5895251	Ro din un tamm bara, mar plij ganit.		
+14526	5895252	Ro un tamm bara din, mar-plij ganit.		
+14526	5895607	Roit din un tamm bara, mar-plij.		
+14526	5895611	Roit un tamm bara din mar-plij.		
+14531	6021222	Deus ken buan ha ma c'hellez.		
+14531	6021238	Deus pa c'hallez.		
+14699	6023472	Debriñ a ra ar c'hazh.		
+14699	6023473	Ar c'hazh a zebr.		
+15168	5846134	Tom a ziwad.		
+15168	5846136	Diwadañ a ra Tom.		
+15369	5845433	C'hoant en doa an dra-mañ Tom.		
+15369	5845435	Tom a c'hoantae an dra-mañ.		
+15517	5891902	Ar bara a vez graet diwar gwinizh.		
+15517	5891907	Graet e vez ar bara diwar gwinizh.		
+15591	5845418	Deuet on ma unan.		
+15591	5845419	Deuet on va unan.		
+15619	5945817	Leñvañ a rae ma mamm.		
+15619	5945818	Ma mamm a leñve.		
+15789	5911826	Klet eo an ostaleri-mañ.		
+15789	5911827	An ostaleri-mañ 'zo klet.		
+15789	5911828	An ostaleri-mañ a zo klet.		
+15856	5677083	Tro-dro d'al lenn omp bet.		
+15856	5677084	Bet omp bet tro-dro d'al lenn.		
+16978	5898507	Evañ a rez re a gafe.		
+16978	5898510	Re a gafe a evez.		
+16978	5898512	Kafe a vez re.		
+16978	5925462	Evañ a rit re a gafe.		
+16978	5925464	Evañ a reoc'h re a gafe.		
+17952	5598085	Hogos tri.		
+17952	5671340	Kazimant tri.		
+17952	5671341	Tost tri.		
+17952	5671343	Hogozik tri.		
+17962	5291551	Adkrog.		
+17962	5291558	Adgra.		
+17962	5400345	Klask en-dro.		
+17962	5671721	Gra en-dro!		
+17962	5671739	Adgrit en-dro!		
+17962	5671740	Adgrit!		
+17962	5802406	Klask adarre.		
+17962	5802407	Klask c'hoazh.		
+17962	5846258	Klaskit c'hoazh!		
+18022	6334041	C'hoant em eus da gaout ur gitar.		
+18022	6334042	Ur gitar am eus c'hoant da gaout.		
+18144	1641624	Emaon o chom e Bro-Japan.		
+18144	6333982	Bevañ a ran e bro-Japan.		
+18150	5922847	Ne gav ket mat ar c'hafe.		
+18150	5922856	Ar c'hafe na gav ket mat.		
+18150	5922858	Ne vez ket kavet mat ar c'hafe gantañ.		
+18163	5845403	Kanet en deus ur ganaouenn.		
+18163	5845404	Ur ganaouenn en deus kanet.		
+18272	891592	Al levrioù-mañ a zo din, an hini a zo dezhañ.		
+18272	2256316	Ma levrioù eo ar re-mañ, dezhañ eo ar re-se.		
+18775	5669197	Pellgomz din !		
+18775	5669198	Galv ac'hanon !		
+19714	5872862	Gounit a ra e vara en ur skrivañ.		
+19714	5872865	E vara a vez gounezet gantañ en ur skrivañ.		
+19714	5872868	En ur skrivañ e c'hounez e vara.		
+19904	5669545	Sellout a reomp.		
+19904	5669547	Emaomp o sellout.		
+19904	5669548	O sellout emaomp.		
+19966	6021039	Dont a rez pe ne zeuez ket?		
+19966	6021041	Dont a rez pe get?		
+21414	5898395	Kafe a evan.		
+21414	5898396	Evañ a ran kafe.		
+21414	5898435	Evañ a rin ar c'hafe.		
+21414	5898437	Ar c'hafe a evin.		
+22416	5846196	Rechetiñ a ran.		
+22416	5846197	Dislonkañ a ran.		
+22416	5846201	Bomisañ a ran.		
+22416	5846203	C'hwediñ a ran.		
+23226	5668754	Stal Linux!		
+23226	5846100	Staliit Linux!		
+25425	5846470	Te a vutune.		
+25425	5846471	Butuniñ a raes.		
+25425	6334099	Butuniñ a rae-hi.		
+25425	6334100	Hi a vutune.		
+25425	6334103	Butuniñ a rae-eñ.		
+25425	6334104	Eñ a vutune.		
+25425	6334117	O vutuniñ e oac'h.		
+25425	6334119	Bez e oac'h o vutuniñ.		
+25425	6334176	Te az peus butunet.		
+25425	6334177	Butunet az peus.		
+25425	6334184	Butunet 'z peus.		
+25425	6334188	Te teus butunet.		
+25425	6334190	Butunet en deus.		
+25425	6334192	Butunet en deus-eñ.		
+25425	6334194	Eñ en deus butunet.		
+25425	6334202	Butunet he deus.		
+25425	6334213	Butunet eo bet ganti.		
+25425	6334216	Butunet eo bet gantañ.		
+25425	6334218	Butunet eo bet ganit.		
+25425	6334221	Butunet eo bet ganeoc'h.		
+25425	6334223	Butunet ho peus.		
+25425	6334224	C'hwi ho peus butunet.		
+25483	5886175	Ne brenont ket bara.		
+25483	5886176	Ne brenont ket int-hi bara.		
+25483	5887223	Ne vez ket prenet bara ganto.		
+25483	5889369	Ne brenint ket bara.		
+25483	5889815	Bara na brenint ket.		
+25708	5400443	Korf ebet.		
+25708	5400445	Kelan ebet.		
+26181	6334085	Enklasker on-me.		
+26181	6334086	Enklasker on.		
+26318	5931943	Kaoc'h! Kollet em eus ma alc'hwezioù!		
+26318	5931946	Kaoc'h! Kollet ma alc'hwezioù ganin!		
+27808	5668693	Komzomp saozneg.		
+27808	5668694	Pregomp saozneg.		
+27808	5668696	Safaromp saozneg.		
+27941	921486	Fellout a ra din mervel gant Getter Jaani.		
+27941	923034	C’hoant am eus da vervel gant Getter Jaani.		
+27984	5946040	Ma friñsez out.		
+27984	5946041	Te a zo ma friñsez.		
+28113	5922632	Graet em eus kafe.		
+28113	5922633	Kafe am eus graet.		
+28136	6023460	Ma c'hazh a harzh.		
+28136	6023461	Harzhal a ra ma c'hazh.		
+28532	5400175	Divin 'ta !		
+28532	5668631	Divin!		
+28714	6334033	Lavar din ar pezh az peus c'hoant da gaout.		
+28714	6334038	Lâr din pezh peus c'hoant da gaout.		
+29106	5892216	Desket em eus da vMari penaos ober bara.		
+29106	5895260	Desket em eus penaos ober bara da vMari.		
+29106	5895261	Penaos ober bara am eus desket da vMari.		
+29147	5898388	Kavout a ran mat-tre ar c'hafe.		
+29147	5898389	Ar c'hafe a gavan mat-tre.		
+29147	5898390	Sot on gant ar c'hafe.		
+29147	5898391	Ar c'hafe on sot gantañ.		
+29147	5914800	Kavout a ran mat-kenañ ar c'hafe.		
+29440	6023547	Tev eo da gazh.		
+29440	6023549	Da gazh a zo tev.		
+29538	5242576	C'hoant em eus da zeskiñ kanañ eveldeoc'h.		
+29538	5242577	Faot a ra din deskiñ kanañ eveldeoc'h.		
+29538	5242586	Fellout a rafe din deskiñ kanañ gisdeoc'h.		
+29681	5845523	Gouzout a ran e ouzez.		
+29681	5845524	Me oar e ouzez.		
+29681	5845527	Me 'oar e oarez.		
+30027	6023482	Ar c'hazh a zo dudius.		
+30027	6023483	Dudius eo ar c'hazh.		
+30316	5242466	Fellout a rafe din kanañ ur ganaouenn.		
+30316	5242477	C'hoant em eus da ganañ ur ganaouenn.		
+30362	5872823	Ar plac'h a zebr bara.		
+30362	5872825	Bara a zebr ar plac'h.		
+30362	5872855	Debriñ a ra bara ar grennardez.		
+30645	5956603	Lakaet em eus kerkent ma botoù.		
+30645	5956604	Kerkent em eus lakaet ma botoù.		
+30645	5956605	Ma botoù am eus lakaet kerkent.		
+30736	6023500	Gleb eo ma c'hazh.		
+30736	6023501	Ma c'hazh a zo gleb.		
+30927	5898173	Hi a gav mat ar c'hafe.		
+30927	5898176	Ar c'hafe a gav mat.		
+30927	5898379	Kavout a ra mat ar c'hafe.		
+30927	5898380	Kavout a rez mat ar c'hafe.		
+30927	5898382	Ar c'hafe a gavez mat.		
+30927	5898392	Sot eo-hi gant ar c'hafe.		
+30927	5898393	Hi 'zo sot gant ar c'hafe.		
+31317	5242506	Kanañ a ran gant ma bugale.		
+31317	5242507	Gant ma bugale e kanan.		
+31621	6023496	Susan a blij dezhi ar c'hizhier.		
+31621	6023498	Ar c'hizhier a blij da Susan.		
+31624	6023597	Fin eo ar c'hizhier.		
+31624	6023598	Ar c'hizhier a zo fin.		
+31630	6023477	Daou gazh en deus Ken.		
+31630	6023478	Ken en deus daou gazh.		
+31631	6023451	Tri c'hazh ho peus.		
+31631	6023487	Bez ho peus tri c'hazh.		
+31872	5845398	Ne c'hortozan ket.		
+31872	5845399	Gortozan ket.		
+31872	5845400	'C'hortozan ket.		
+31951	6334074	Derc'hel a rin.		
+31951	6334075	Kenderc'hel a rin.		
+32145	5932088	Mat eo an dour.		
+32145	5932089	An dour 'zo mat.		
+32145	5932090	An dour a zo mat.		
+32147	5932092	Treuzwelus eo an dour.		
+32147	5932093	An dour a zo treuzwelus.		
+32369	1796949	Glas eo ar c’harr-tan.		
+32369	1796950	Ar c’harr-tan a zo glas.		
+33056	5896260	Gra kafe.		
+33056	5896285	Aoz kafe.		
+33320	5259994	Ne ev ket Tom gwin.		
+33320	5259995	Tom na ev ket gwin.		
+34615	5242434	Kan, me da bed !		
+34615	5242437	Kan, mar-plij !		
+34615	5242438	Kanit, me ho ped !		
+34617	5400215	Kanomp !		
+34617	6021057	Deus da ganañ ganin.		
+35073	5400700	Ken disul !		
+35073	5400701	A-benn disul !		
+36129	5922928	Ma zad a gav mat e gafe kreñv.		
+36129	5922937	Kavout a ra ma zad mat e gafe kreñv.		
+36129	5922938	E gafe kreñv a gav mat ma zad.		
+36129	5922940	Ma zad a vez kavet mat gantañ e gafe kreñv.		
+36236	6023576	Da gazh a zo du.		
+36236	6023577	Du eo da gazh.		
+36236	6023579	Du eo ho kazh.		
+36770	6020912	Ya, dont a ran!		
+36770	6020914	Ya, emaon o tont!		
+37093	5400433	Deraouiñ a ran.		
+37093	5400435	Kregiñ a ran.		
+37164	5400532	Pok din.		
+37164	5400533	Pokit din.		
+37501	5669262	Demat Aotrou!		
+37501	5812606	Demat Mestr!		
+37550	5862525	Prenañ a raes bara.		
+37550	5862528	Bara a brenes.		
+37550	5862530	Prenañ a rae bara.		
+37550	5862531	Bara a brene.		
+37550	5862532	Prenañ bara a rae.		
+37550	5862537	Prenañ a rae-hi bara.		
+37550	5862539	Hi a brene bara.		
+37550	5862540	Bara a brene-hi.		
+37550	5862577	Prenañ a raec'h bara.		
+37550	5862580	Bara a brenec'h.		
+37550	5862581	Prenañ bara a raec'h.		
+37550	5862582	Prenañ a raent bara.		
+37550	5862583	Bara a brenent.		
+37550	5862585	Prenañ bara a raent.		
+37550	5862609	Prenañ a raent-hi bara.		
+37550	5862610	Bara a brenent int-hi.		
+37550	5862625	Prenañ a rez bara.		
+37550	5862626	Bara a brenez.		
+37550	5862627	Prenañ bara a rez.		
+37550	5862628	Prenañ bara a ra.		
+37550	5862630	Bara a bren.		
+37550	5862631	Prenañ a ra bara.		
+37550	5862648	Prenañ a ra-hi bara.		
+37550	5862649	Bara a bren-hi.		
+37550	5862650	Hi a bren bara.		
+37550	5862669	Prenañ a reoc'h bara.		
+37550	5862672	Prenañ a rit bara.		
+37550	5862676	Bara a brenit.		
+37550	5862677	Prenañ bara a reoc'h.		
+37550	5862678	Prenañ bara a rit.		
+37550	5862684	Prenañ a reont bara.		
+37550	5862686	Bara a brenont.		
+37550	5862691	Prenañ bara a reont.		
+37550	5862692	Prenañ a reont int-hi bara.		
+37550	5862699	Bara a brenont int-hi.		
+37550	5871499	Prenañ a raio bara.		
+37550	5871500	Bara a breno.		
+37550	5871504	Prenañ a raio-hi bara.		
+37550	5871505	Hi a breno bara.		
+37550	5871514	Prenañ a reot bara.		
+37550	5871515	Bara a brenot.		
+37550	5871516	Bara a brenoc'h.		
+37550	5872736	Bara az peus prenet.		
+37550	5872738	Bara az teus prenet.		
+37550	5872739	Prenet 'teus bara.		
+37550	5872741	Prenet 'peus bara.		
+37550	5872743	Prenet en deus bara.		
+37550	5872744	Bara en deus prenet.		
+37550	5875969	Bara 'zo bet prenet gantañ.		
+37550	5875972	Bara a zo bet prenet gantañ.		
+37550	5875973	Prenet he deus bara.		
+37550	5875974	Bara he deus prenet.		
+37550	5876005	Prenet ho peus bara.		
+37550	5876006	Bara ho peus prenet.		
+37550	5876018	Prenet o deus bara.		
+37550	5876019	Bara o deus prenet.		
+37550	5876057	Prenet ez eus bet bara ganto.		
+37550	5876059	Prenet o deus int-hi bara.		
+37550	5876060	Bara o deus int-hi prenet.		
+37550	5876064	Int-hi o deus prenet bara.		
+38095	6021120	Deus em burev.		
+38095	6021122	Deus en ma burev.		
+38095	6021123	Deus en va burev.		
+38313	1036455	Kanañ a rez bepred.		
+38313	1036457	Kanañ a rit bepred.		
+38514	5871643	Debriñ a raimp da vara.		
+38514	5871644	Da vara a zebrimp.		
+38514	5871646	Da vara a vo debret ganeomp.		
+38514	5871677	Debriñ a raimp ho para.		
+38514	5871679	Ho para a zebrimp.		
+38514	5871681	Debret e vo ho para ganeomp.		
+38558	5956173	Lakait ho potoù.		
+38558	5956174	Gwiskit ho potoù.		
+38828	6023614	Plijout a ra dit ar c'hizhier?		
+38828	6023615	Hag e plij dit ar c'hizhier?		
+38828	6023617	Plijout a ra deoc'h ar c'hizhier?		
+38828	6023618	Hag e plij deoc'h ar c'hizhier?		
+39397	5845449	Ha gwarizius out?		
+39397	5845450	Ha jalous out?		
+39397	5845452	Gwarizius out?		
+39397	5845453	Jalous out?		
+39401	5677088	Daoust hag-eñ emaoc'h war Facebook?		
+39401	5677089	Ha war Facebook emaoc'h?		
+39401	5677091	War Facebook emaoc'h?		
+39424	5668721	Debr kement-tra.		
+39424	5802391	Debrit toud.		
+39563	5669363	Neuze piv?		
+39563	5669364	Piv neuze?		
+39563	5671263	Piv 'ta?		
+39765	5812294	Bez eürus!		
+39765	5812613	Bezit eürus!		
+39940	6036041	Flaerius e oa an aneval bihan.		
+39940	6036042	Flaerius e oa al loen bihan.		
+39940	6036044	An aneval bihan a oa flaerius.		
+40174	5945749	Emañ ma mignonez o leñvañ.		
+40174	5945751	O leñvañ emañ ma mignonez.		
+40174	5945754	Ma mignonez a leñv.		
+40174	5945755	Ma mignonez a ouel.		
+40546	5242461	Fellout a rafe din e kanfes.		
+40546	5242537	C'hoant em eus e kanfes ur ganaouenn.		
+41387	5923040	Ur c'hafe am eus kemeret dija.		
+41387	5923041	Kemeret em eus ur c'hafe dija.		
+42283	5895796	Manket az peus da lavarout din da brenañ bara.		
+42283	5895798	N'ez teus ket lavaret din da brenañ bara.		
+42326	1402522	Ne blijo ket dezhañ.		
+42326	1402523	Ne blijo ket dezhi.		
+42822	5846505	Tom a gan.		
+42822	5846506	Kanañ a ra Tom.		
+42827	5671239	Emañ Tom o soñjal.		
+42827	5671242	O soñjal emañ Tom.		
+42827	5671244	Tom a soñj.		
+42828	5671219	Tom a bed.		
+42828	5671220	O pediñ emañ Tom.		
+42828	5671222	Bez emañ o pediñ Tom.		
+42828	5671237	Emañ Tom o pediñ.		
+42831	5846153	Pasaat a ra Tom.		
+42831	5846155	Tom a bas.		
+42831	5846159	Tom a beud.		
+42831	5846162	Tom a beuk.		
+42831	5846181	Tom a beus.		
+42831	5846185	Tom a boursal.		
+42832	5846142	Dislonk a ra Tom.		
+42832	5846143	Tom a zislonk.		
+42832	5846147	Tom a rechet.		
+42993	6334130	Butuniñ a ra Tom.		
+42993	6334132	Tom a vutun.		
+43045	5871581	Pobiñ a ran bara.		
+43045	5871582	Bara a boban.		
+43045	5871591	Bara a boazhan.		
+43045	5892045	Emaon o poazhañ bara.		
+43045	5892046	O poazhañ bara emaon.		
+43202	6023427	Rouzmouzat a ra ar c'hazh.		
+43202	6023429	Ar c'hazh a rouzmouz.		
+43239	6020576	Klevout a ran ur vouezh.		
+43239	6020577	Ur vouezh a glevan.		
+43255	5669672	Gagiñ a raen.		
+43255	5669673	O kagiñ e oan.		
+43255	5669674	Bez e oan o kagiñ.		
+43740	5911895	A, berv eo ar c'hafe!		
+43740	5911896	A, skaot eo ar c'hafe!		
+43740	5911897	A, tomm-berv eo ar c'hafe!		
+43740	5911898	A, tomm-skaot eo ar c'hafe!		
+43740	5911901	A, tomm-gor eo ar c'hafe!		
+43740	5911903	A, tomm-suilh eo ar c'hafe!		
+43740	5911905	A, tomm-poazh eo ar c'hafe!		
+43740	5911906	A, tomm-tomm eo ar c'hafe!		
+43740	5911907	A, ar c'hafe a zo tomm-tre!		
+43740	5911908	A, tomm-kenañ eo ar c'hafe!		
+43740	5911909	A, tomm eo ar c'hafe!		
+43740	5911911	A, ar c'hafe 'zo tomm!		
+43740	5922434	Ah, ar c'hafe 'zo tomm-tomm!		
+45062	5898496	Re c'hwerv eo ar c'hafe-mañ.		
+45062	5898502	Ar c'hafe-mañ a zo re c'hwerv.		
+45062	5914816	Ar c'hafe-mañ 'zo re greñv.		
+45093	5889506	Lardañ a reas amann war ar bara.		
+45093	5889510	Amann a ledas war ar bara.		
+45093	5889512	War ar bara e ledas amann.		
+45250	5890025	Ha gwerzhañ a reer bara er stal-mañ?		
+45250	5890027	Ha bara a werzher er stal-mañ?		
+45724	6023195	Kavout a rez-se farsus?		
+45724	6023196	Te 'gav-se farsus?		
+45724	6023197	Kavout a rez-se fentus?		
+45724	6023198	Te 'gav-se fentus?		
+46394	5362261	Prenañ a reomp pladennoù.		
+46394	5362264	Pladennoù a brenomp.		
+46828	5876906	C'hwezh vat 'zo gant ar bara-mañ.		
+46828	5876909	Ar bara-mañ 'zo c'hwezh vat gantañ.		
+46870	5291642	Itichi !		
+46870	5318533	Itchi !		
+47148	5895724	Loued eo dija ar bara. N'eo ket mat da zebriñ ken.		
+47148	5895978	Louedet eo dija ar bara. N'haller ket debriñ anezhañ e gwir.		
+47148	5895980	Ar bara a zo louedet dija. N'haller ket debriñ anezhañ evit gwir.		
+47483	5242526	Gellout a ran deskiñ dit kanañ.		
+47483	5242527	Me a c'hall deskiñ dit kanañ.		
+47483	5242528	Deskiñ kanañ dit a c'hellan.		
+48061	5895246	An urzhiataerioù a vez gwerzhet da vat evel krampouezh.		
+48061	5895247	Gwerzhet e vez da vat an urzhiataerioù evel krampouezh.		
+48061	5895248	Da vat evel krampouezh e vez gwerzhet an urzhiataerioù.		
+48239	6021045	Gant ma teuio.		
+48239	6021225	Gortoz a ran ma teufe.		
+48357	5668677	C'hwi adarre?		
+48357	5669536	Te c'hoazh?		
+48357	5669537	Te adarre?		
+48565	6021042	Dont a ran e miz Gouere.		
+48565	6021044	Dont a rin e miz Gouere.		
+48625	5242768	Kanit, me ho ped, ur ganaouenn en ho yezh.		
+48625	5242771	Kanit ur ganaouenn en ho yezh me ho ped !		
+48625	5242773	Kanit, mar-plij, ur ganaouenn en ho yezh !		
+49277	6036052	Ur vec'hadenn vihan c'hoazh.		
+49277	6036054	Ur striv bihan c'hoazh.		
+49277	6036059	Ur giadenn vihan c'hoazh.		
+49371	5242720	Klevet em eus anezhañ o kanañ e-pad ar sonadeg.		
+49371	5242725	E-pad ar sonadeg em eus klevet anezhañ o kanañ.		
+49767	5598041	Distreiñ a raio.		
+49767	5598042	Distreiñ a ray.		
+49864	5956237	Lakait ho potoù-mat.		
+49864	5956238	Lak da votoù-mat.		
+49962	5898482	Ao. Smith a ev kafe.		
+49962	5898484	Kafe a ev Ao. Smith.		
+50237	5956169	Stag da votoù.		
+50237	5956170	Skoulm da votoù.		
+50237	5956171	Skoulm da votez.		
+50237	5956175	Skoulmit ho potez.		
+50609	5765669	Klañv e oan dec'h.		
+50609	5765670	Dec'h e oan klañv.		
+50721	5911892	Ober a rez kafe din?		
+50721	5911893	Kafe a rez din?		
+52044	5400631	Edon o pellgomz.		
+52044	5400632	Pellgomz a raen.		
+52044	5598118	Pellgaoz a raen.		
+52245	5910395	N'hall ket bezañ evet ar c'hafe-mañ.		
+52245	5910397	Ar c'hafe-mañ n'hall ket bezañ evet.		
+52245	5910400	N'eo ket evus ar c'hafe-mañ.		
+52519	5891871	Ezhomm em eus eus bara ha laezh.		
+52519	5891872	Bara ha laezh em eus ezhomm.		
+52564	5892112	Roet en deus din bara ha laezh.		
+52564	5892126	Bara ha laezh en deus roet din.		
+52564	5892131	Roet eo bet gantañ din bara ha laezh.		
+52564	5892133	Bara ha laezh a zo bet roet gantañ din.		
+52619	5892176	Bez 'zo trawalc'h a vara evidoc'h holl.		
+52619	5892177	Trawalc'h a vara a zo evidoc'h holl.		
+52621	5876897	N'hon eus bara ebet ken.		
+52621	5889395	N'eus bara ebet ganeomp ken.		
+52621	5891672	Ne chom bara ebet ganeomp.		
+52622	5895935	C'hoant em befe muioc'h a vara, mar plij ganeoc'h.		
+52622	5895936	Muioc'h a vara em befe c'hoant, mar plij ganeoc'h.		
+52626	5872638	Prenet em eus div varaenn.		
+52626	5872640	Div varaenn am eus prenet.		
+52628	5892107	Ar bara a vez graet diwar bleud.		
+52628	5892116	Graet e vez ar bara diwar bleud.		
+52628	5892122	Diwar bleud e vez graet bara.		
+52629	5891726	Poazhañ a reer ar bara er forn.		
+52629	5891728	Er forn e poazher ar bara.		
+52629	5891730	Ar bara a boazher er forn.		
+52630	5889405	Kresket eo ar bara eus dek yen.		
+52630	5889409	Ar bara a zo kresket eus dek yen.		
+52633	5895952	N'em eus debret netra war-bouez bara-amann.		
+52633	5895971	N'em eus debret netra war-bouez bara hag amann.		
+52635	5891968	Krignet o deus ar razhed hanter ar bara.		
+52635	5891971	Ar razhed o deus krignet hanter ar bara.		
+52635	5891974	Hanter ar bara a zo bet krignet gant ar razhed.		
+52635	5891975	Ar bara a zo bet krignet dre an hanter gant ar razhed.		
+52650	5895244	Debret em eus un tamm bara hepken.		
+52650	5895245	Un tamm bara am eus debret hepken.		
+52652	5876685	Me a gav gwelloc'h ar riz evit ar bara.		
+52652	5876695	Ar riz a blij din muioc'h evit ar bara.		
+52652	5891945	Plijout a ra din muioc'h ar riz evit ar bara.		
+52653	5891875	Prenet em eus bara e ti ar baraer.		
+52653	5891878	E ti ar baraer em eus prenet bara.		
+52653	5891880	Bara a zo bet prenet ganin e ti ar baraer.		
+52654	5891852	Ar mintin-mañ em eus debret bara amanennet.		
+52654	5891853	Debret em eus ar mintin-mañ bara amanennet.		
+52654	5891855	Debret em eus bara amanennet ar mintin-mañ.		
+52654	5891858	Bara amanennet em eus debret ar mintin-mañ.		
+52654	5895766	Debret em eus bara hag amann ar mintin-mañ.		
+52654	5895769	Bara hag amann am eus debret ar mintin-mañ.		
+52654	5895774	Bara hag amann a zo bet debret ganin ar mintin-mañ.		
+52657	5876713	Treusfurmet e vez ar bleud e bara.		
+52657	5876714	Ar bleud a vez treuzfurmet e bara.		
+52657	5876715	E bara e vez treuzfurmet ar bleud.		
+52657	5892879	Diouzh ar bleud e reer bara.		
+52662	5895966	Ken paour e oa ma n'halle ket prenañ bara.		
+52662	5895967	N'halle ket prenañ bara ken paour ma oa.		
+52667	5895968	Poazhet he deus bara ha gwastilli er forn.		
+52667	5895970	Bara ha gwastilli he deus poazhet er forn.		
+52667	5898132	Er forn he deus poazhet bara ha gwastilli.		
+52669	5890304	Prenet he deus ur choanenn vara.		
+52669	5890308	Ur choanenn vara he deus prenet.		
+52669	5890312	Prenet he deus ur vouchenn vara.		
+52669	5890313	Bez he deus prenet ur choanenn vara.		
+52681	5872644	Bara ha c'hoarioù.		
+52681	5911301	Bara ha sirkoù.		
+52695	5892197	Amann war bara a zo mat-tre.		
+52695	5892207	Mat-tre eo an amann war bara.		
+52697	5891896	Ne vev ket an den diwar bara hepken.		
+52697	5891899	An den na vev ket diwar bara hepken.		
+52697	5895963	N'eo ket gant bara hepken e vevo an den.		
+52729	5872889	Prenet em eus bara fresk.		
+52729	5872891	Bara fresk em eus prenet.		
+52729	5876717	Bara fresk 'm'eus prenet.		
+52729	5876718	Prenet 'm'eus bara fresk.		
+52741	5891947	Ar bara gall a zo poblek-kenañ e Bro-Vrazil.		
+52741	5891949	Poblek-kenañ eo ar bara gall e Bro-Vrazil.		
+52750	5871493	Bara a brenin.		
+52750	5871494	Prenañ a rin bara.		
+52750	5872719	Mont a ran da brenañ bara.		
+52750	5872723	Ez an da brenañ bara.		
+52751	5862514	Ar bara a zo kaletaet.		
+52751	5862515	Kaletaet eo aet ar bara.		
+52964	1234295	Mont a ran d’ar skol bemdez.		
+52964	1234297	Bemdez ez an d’ar skol.		
+52964	6022878	D'ar skol ez an bemdez.		
+53524	6023518	Petra en deus c'hoant ar c'hazh?		
+53524	6023521	Petra 'venn ar c'hazh?		
+53589	5259998	E-pelec'h ec'h evit kafe?		
+53589	5260002	Da gafe ac'h evez pelec'h?		
+53589	5260004	E pelec'h ec'h evez da gafe ?		
+53589	5922738	E pelec'h ec'h evoc'h kafe?		
+53946	5956291	Ho potoù a blij din.		
+53946	5956292	Plijout a ra din ho potoù.		
+53946	5956293	Plijout a ra din da votoù.		
+53966	6023607	Da gazh a blij din.		
+53966	6023608	Plijout a ra din da gazh.		
+54469	5946030	Ma maouez a garan.		
+54469	5946031	Karout a ran ma maouez.		
+54469	5946032	Ma maouez a zo karet ganin.		
+54469	5946033	Ma gwreg a garan.		
+55426	5598120	Va dihun.		
+55426	5598121	Dihun ac'hanon.		
+55426	5598122	Ma dihun.		
+55426	5598123	Ma dihunit.		
+55426	5598124	Va dihunit.		
+55426	5598126	Dihunit ac'hanon.		
+55834	5923019	Kavout a ran gwelloc'h an te evit ar c'hafe.		
+55834	5923022	An te a gavan gwelloc'h evit ar c'hafe.		
+57148	5876781	Ne droc'han ket o bara.		
+57148	5876791	O bara na droc'han ket.		
+57440	5876798	N'amanennan ket o bara.		
+57440	5876801	O bara na lardan ket.		
+57440	5876802	O bara n'amanennan ket.		
+57441	5891922	Ne amanennan ket o bara gant amann.		
+57441	5891934	Ledan ket o bara gant bara.		
+58950	5259558	Daoust dezhañ bezañ kozh, yac'h emañ atav.		
+58950	5259564	Yac'h emañ atav daoust dezhañ bezañ kozh.		
+58950	5259569	Yac'h pesk emañ atav evitañ da vezañ kozh.		
+59419	5846421	Skriv din!		
+59419	5846422	Skrivit din!		
+60617	5862519	Bara a brenen.		
+60617	5862522	Prenañ a raen bara.		
+60617	5862524	Prenañ bara a raen.		
+60617	5872728	Bara em eus prenet.		
+60617	5872730	Prenet em eus bara.		
+60618	5862533	Prenañ a rae bara Tom.		
+60618	5862534	Tom a brene bara.		
+60618	5862535	Bara a brene Tom.		
+60618	5862632	Tom a bren bara.		
+60618	5862634	Bara a bren Tom.		
+60618	5862636	Prenañ a ra Tom bara.		
+60618	5862639	Prenañ a ra bara Tom.		
+60618	5862661	Prenañ bara a ra Tom.		
+60618	5872745	Prenet en deus Tom bara.		
+60618	5872746	Bara en deus prenet Tom.		
+60618	5872747	Tom en deus prenet bara.		
+60618	5875970	Bara a zo bet prenet gant Tom.		
+60619	5862554	Mari a brene bara.		
+60619	5862556	Bara a brene Mari.		
+60619	5862558	Prenañ a rae bara Mari.		
+60619	5862561	Prenañ bara a rae Mari.		
+60619	5875991	Mari he deus prenet bara.		
+60619	5875992	Bara he deus prenet Mari.		
+60619	5875993	Prenet he deus Mari bara.		
+60619	5875994	Prenet he deus bara Mari.		
+60619	5875995	Prenet ez eus bet bara gant Mari.		
+60619	5875996	Mari 'zo bet prenet ganti bara.		
+60619	5875997	Bara 'zo bet prenet gant Mari.		
+60620	5862568	Prenañ a raemp bara.		
+60620	5862570	Bara a brenemp.		
+60620	5862574	Prenañ bara a raemp.		
+60620	5862663	Prenañ a reomp bara.		
+60620	5862664	Bara a brenomp.		
+60620	5862667	Prenañ bara a reomp.		
+60620	5875998	Prenet hon eus bara.		
+60620	5875999	Bara hon eus prenet.		
+60620	5876000	Prenet ez eus bet bara ganeomp.		
+60620	5876001	Bara 'zo bet prenet ganeomp.		
+60620	5876002	Bara a zo bet prenet ganeomp.		
+60621	5876803	Ne brenen ket bara.		
+60621	5876929	N'em eus ket prenet bara.		
+60622	5876850	Ne brenes ket bara.		
+60622	5876852	Ne oa ket prenet bara ganit.		
+60622	5876854	Ne brene ket bara.		
+60622	5876857	Ne brene ket-hi bara.		
+60622	5876939	N'en deus ket prenet bara.		
+60622	5886147	Ne brenec'h ket bara.		
+60622	5886148	Ne brenent ket bara.		
+60622	5886151	Ne brenent ket int-hi bara.		
+60622	5890374	Bara n'he deus ket prenet.		
+60622	5890386	N'eo ket bet prenet bara ganti.		
+60622	5890409	N'o deus ket int-hi prenet bara.		
+60623	5876807	Tom na brene ket bara.		
+60623	5876809	Ne brene ket bara Tom.		
+60623	5876810	Ne brene ket Tom bara.		
+60623	5876941	Tom n'en deus ket prenet bara.		
+60623	5876944	N'en deus ket prenet bara Tom.		
+60623	5876948	Tom n'eus ket prenet bara.		
+60624	5876876	Mari na brene ket bara.		
+60624	5876879	Ne brene ket bara Mari.		
+60624	5876882	Ne veze ket prenet bara gant Mari.		
+60624	5876885	Bara na veze ket prenet gant Mari.		
+60625	5886142	Ne brenemp ket bara.		
+60625	5889334	Ne veze ket prenet bara ganeomp.		
+60625	5890403	N'hon eus ket prenet bara.		
+60625	5890404	N'eo ket bet prenet bara ganeomp.		
+60626	5890389	Mari n'he deus ket prenet bara.		
+60626	5890392	N'he deus ket prenet bara Mari.		
+60626	5890395	Bara n'he deus ket prenet Mari.		
+60627	5862612	Prenañ a ran bara.		
+60627	5862613	Bara a brenan.		
+60627	5862615	Prenañ bara a ran.		
+60627	5892098	Emaon o prenañ bara.		
+60627	5892100	O prenañ bara emaon.		
+60720	5862652	Mari a bren bara.		
+60720	5862653	Bara a bren Mari.		
+60720	5862656	Prenañ a ra Mari bara.		
+60720	5862659	Prenañ bara a ra Mari.		
+60720	5862660	Prenañ a ra bara Mari.		
+60721	5886158	Ne brenan ket bara.		
+60721	5886178	Ne brenin ket bara.		
+60721	5887222	Ne vo ket prenet bara ganin.		
+60722	5886161	Ne brenez ket bara.		
+60722	5886164	Ne bren ket bara.		
+60722	5886169	Ne bren ket hi bara.		
+60722	5886172	Ne brenit ket bara.		
+60722	5886173	Ne brenoc'h ket bara.		
+60722	5886184	Ne breni ket bara.		
+60722	5886186	Ne breno ket bara.		
+60722	5886193	Ne breno ket-hi bara.		
+60722	5887218	Ne vo ket prenet bara ganti.		
+60722	5889367	Ne brenot ket bara.		
+60723	5886166	Tom na bren ket bara.		
+60723	5886189	Tom na breno ket ket bara.		
+60723	5887219	Ne vo ket prenet bara gant Tom.		
+60724	5886170	Mari na bren ket bara.		
+60724	5887104	Mari na breno ket bara.		
+60724	5887217	Ne vo ket prenet bara gant Mari.		
+60724	5889381	Ne breno ket bara Mari.		
+60725	5886171	Ne brenomp ket bara.		
+60725	5887107	Ne brenimp ket bara.		
+60725	5887109	Ne vo ket prenet bara ganeomp.		
+60726	5871496	Prenañ a ri bara.		
+60726	5871498	Bara a breni.		
+60727	5871501	Tom a breno bara.		
+60727	5871502	Bara a breno Tom.		
+60728	5871506	Mari a breno bara.		
+60728	5871508	Prenañ a raio Mari bara.		
+60729	5871511	Prenañ a raimp bara.		
+60729	5871512	Prenañ a rimp bara.		
+60729	5871513	Bara a brenimp.		
+60730	5871518	Prenañ a raint bara.		
+60730	5871519	Bara a brenint.		
+60730	5871520	Prenañ a raint int-hi bara.		
+60730	5871521	Int-hi a breno bara.		
+60730	5871522	Bara a brenint int-hi.		
+60758	5914804	Peur e vez evet kafe ganeoc'h?		
+60758	5914806	Pevare e vez evet ganeoc'h kafe?		
+60758	5914807	Peur ec'h evoc'h kafe?		
+60758	5914811	Peur ec'h evit kafe?		
+60758	5922499	Peur ec'h evez kafe?		
+60758	5922593	Kafe a vez evet peur ganit?		
+60758	5922594	Kafe a vez evet ganit peur?		
+60758	5922598	Pevare ec'h evec'h kafe?		
+60758	5922601	Kafe a vez evet pegoulz ganit?		
+60758	5922603	Kafe a vez evet pevare ganit?		
+60758	5922614	Kafe a vez evet ganeoc'h peur?		
+61145	5956337	Me 'blij din ar botoù-skañv.		
+61145	5956339	Me a blij din ar botoù-skañv.		
+61145	5956341	Ar botoù skañv a blij din.		
+61145	5956344	Plijout a ra din ar botoù skañv.		
+61145	5956346	Plijout a ra ar botoù skañv din.		
+61152	5956516	Ha prenet 'peus ar botoù-mañ?		
+61152	5956519	Ha prenet az peus ar botoù-mañ?		
+61152	5956523	Ar botoù-mañ az peus prenet?		
+61152	5956524	Ar botoù-mañ 'peus prenet?		
+61152	5956526	Ha prenet 'teus ar botoù-mañ?		
+61152	5956529	Ha prenet az teus ar botoù-mañ?		
+61152	5956531	Ar botoù-mañ az teus prenet?		
+61152	5956532	Ar botoù-mañ 'teus prenet?		
+61156	5956513	Koaret en deus e votoù.		
+61156	5956514	E votoù 'zo bet koaret gantañ.		
+61156	5956515	E votoù a zo bet koaret gantañ.		
+61170	5956202	Uzet eo ar botoù.		
+61170	5956204	Ar botoù 'zo uzet.		
+61170	5956206	Ar botoù a zo uzet.		
+61173	5956553	Re vihan eo ar botoù-mañ.		
+61173	5956555	Ar botoù-mañ a zo re vihan.		
+61182	5956225	Dilaset eo da votoù.		
+61182	5956226	Da votoù a zo dilaset.		
+61182	5956227	Da votoù 'zo dilaset.		
+61188	5956570	Plijout a ra din kalz da votoù.		
+61188	5956572	Da votoù a blij din kalz.		
+61188	5956573	Da votoù a blij kalz din.		
+61196	5956567	Kavet em eus botoù.		
+61196	5956568	Botoù am eus kavet.		
+61196	5956569	Kavet eo bet ganin botoù.		
+61199	5956232	Ar botoù-mañ a blij dit.		
+61199	5956233	Plijout a ra dit ar botoù-mañ.		
+61208	5956235	Ar botoù-mañ a zo dic’hizet.		
+61208	5956236	Dic'hizet eo ar botoù-mañ.		
+61217	5956585	Me a blij din ar botoù du.		
+61217	5956587	Ar botoù du a blij din.		
+61226	5956239	Peseurt botoù a blij deoc'h?		
+61226	5956240	Peseurt botez a blij dit?		
+61227	5956241	Tennañ a ris ma botoù.		
+61227	5956242	Ma botoù a dennis.		
+61227	5956580	Tennet em eus ma botoù.		
+61227	5956582	Ma botoù am eus tennet.		
+61227	5956606	Me am eus tennet ma botoù.		
+61240	5956504	Lasañ a reas he botoù.		
+61240	5956505	He botoù a lasas.		
+61260	5956599	Rankout a ran prenañ botoù.		
+61260	5956607	Ret eo din prenañ botoù.		
+62269	6334108	Butuniñ a raen.		
+62269	6334109	Me a vutune.		
+62269	6334174	Butunet em eus.		
+62269	6334175	Me am eus butunet.		
+62269	6334182	Butunet 'm eus.		
+62269	6334220	Butunet eo bet ganin.		
+62286	5669633	Espern a raen.		
+62286	5669634	Bez e oan oc'h espern.		
+62286	5669635	Oc'h epsern e oan.		
+62287	5669636	O chaseal e oan.		
+62287	5669637	Chaseal a raen.		
+62287	5669638	Bez e oan o chaseal.		
+62291	5669644	Lammat a raen.		
+62291	5669647	Bez e oan o lammat.		
+62291	5669648	O lammat e oan.		
+62298	5669662	Kouezhañ a raen.		
+62298	5669663	Bez e oan o kouezhañ.		
+62298	5669664	O kouezhañ e oan.		
+62299	5669677	Krenañ a raen.		
+62299	5669678	O krenañ e oan.		
+62299	5669679	Bez e oan o krenañ.		
+62303	5669683	Alterañ a raen.		
+62303	5669684	Oc'h alterañ e oan.		
+62303	5669685	Bez e oan oc'h alterañ.		
+62303	5669686	Alfoiñ a raen.		
+62303	5669687	Oc'h alfoiñ a raen.		
+62303	5669690	Berlobiañ a raen.		
+62303	5669691	O perlobiañ e oan.		
+62303	5669692	Bez e oan o perlobiañ.		
+62525	5242500	Kanañ a raen ar ganaouenn-vroadel.		
+62525	5242504	Ar ganaouenn-vroadel a ganen.		
+62570	5956253	O koarañ e oan ma botoù.		
+62570	5956255	Ma botoù a oan o koarañ.		
+62570	5956256	Ma botoù 'oan o koarañ.		
+62570	5956257	Bez e oan o koarañ ma botoù.		
+62570	5956290	Ma botoù a oa koaret ganin.		
+62660	6023540	Mougañ a raen ar c'hizhier.		
+62660	6023543	Ar c'hizhier a vougen.		
+62660	6023545	Ar c'hizhier a dagen.		
+62881	5846515	Harzhal a rae		
+62881	5846562	Harzhal a rae-eñ.		
+62881	5846564	Eñ a harzhe.		
+62881	5846571	Harzhal a rae-hi.		
+62881	5846572	Hi a harzhe.		
+62881	5846580	Harzhal a raec'h.		
+62881	5846581	Harzhal a raec'h-c'hwi.		
+62881	5846583	C'hwi a harzhe.		
+62930	5846546	Reiñ a rae bronn.		
+62930	5846550	Laezhañ a rae.		
+62930	5846551	Hi a laezhe.		
+62930	5846552	Bronnañ a rae.		
+62930	5846554	Hi a vronne.		
+62930	5846556	Hi a roe bronn.		
+62930	5846557	Reiñ a rae da zenañ.		
+62930	5846559	Bronn a roe.		
+62962	5890412	Ledañ a raen ar fourmaj war ar bara.		
+62962	5890413	Ar fourmaj a leden war ar bara.		
+62962	5890414	War ar bara e leden ar fourmaj.		
+62963	5890415	Ledañ a raes ar fourmaj war ar bara.		
+62963	5890416	Ar fourmaj a ledes war ar bara.		
+62963	5890418	War ar bara e ledes ar fourmaj.		
+62964	5891977	Ledet em eus ar fourmaj war ar bara.		
+62964	5891978	Ar fourmaj am eus ledet war ar bara.		
+62964	5891981	War ar bara em eus ledet ar fourmaj.		
+62964	5891983	Ar bara am eus ledet fourmaj warnañ.		
+63017	6023556	Ur c'hazh en doa.		
+63017	6023557	Bez en doa ur c'hazh.		
+63017	6023560	Ur c'hazh he doa.		
+63017	6023561	Bez he doa ur c'hoazh.		
+63017	6023568	Ur c'hazh ho poa.		
+63017	6023569	Bez ho poa ur c'hazh.		
+63032	5872229	Bruzunañ a raen ar bara.		
+63032	5872230	Ar bara a vruzunen.		
+63032	5876114	Bruzunet em eus ar bara.		
+63032	5876115	Ar bara am eus bruzunet.		
+63032	5876117	Ar bara a zo bet bruzunet ganin.		
+63032	5876118	Ar bara 'm eus bruzunet.		
+63033	5872231	Bruzunañ a raes ar bara.		
+63033	5872236	Ar bara a vruzunes.		
+63499	5846437	Dañsal a raes.		
+63499	5846438	Te a zañse.		
+64211	6021068	Deus da welet ac'hanon warc'hoazh.		
+64211	6021069	Deus d'am gwelet warc'hoazh.		
+64673	5931680	Kavout a ra gwelloc'h an te evit ar c'hafe.		
+64673	5931686	An te a gav gwelloc'h evit ar c'hafe.		
+64673	5931688	An te a vez kavet gantañ gwelloc'h evit ar c'hafe.		
+64674	5931706	Kavout a ra-hi gwelloc'h an te evit ar c'hafe.		
+64674	5931714	An te a gav-hi gwelloc'h evit ar c'hafe.		
+64674	5931736	An te a vez kavet ganti gwelloc'h evit ar c'hafe.		
+64675	5931732	Kavout a ra Mari gwelloc'h an te evit ar c'hafe.		
+64675	5931734	Gwelloc'h e kav Mari an te eget ar c'hafe.		
+64675	5931741	An te a vez kavet gant Mari gwelloc'h evit ar c'hafe.		
+65853	5931776	Evet em eus dija tri c'hafe.		
+65853	5931778	Tri c'hafe am eus evet dija.		
+65853	5931780	Tri c'hafe a zo bet evet ganin dija.		
+65853	5931782	Evet ez eus bet tri c'hafe ganin dija.		
+66292	5242442	Klevet em eus anezhañ o kanañ.		
+66292	5242443	Klevet em eus anezhi o kanañ.		
+66369	5846565	Tom a harzhe.		
+66369	5846568	Harzhal a rae Tom.		
+66370	5846573	Mari a harzhe.		
+66370	5846575	Harzhal a rae Mari.		
+66371	5846576	Harzhal a raemp.		
+66371	5846577	Harzhal a raemp-ni.		
+66371	5846578	Ni a harzhe.		
+66372	5846584	Harzhal a raent.		
+66372	5846586	Int a harzhe.		
+66556	5846517	Laezhañ a rae Mari.		
+66556	5846519	Mari a laezhe.		
+66556	5846521	Mari a vage.		
+66556	5846523	Mari a vronne.		
+66556	5846527	Mari a roe bronn.		
+66556	5846532	Mari a roe da zenañ.		
+66556	5846533	Reiñ a rae da zenañ Mari.		
+68337	6023452	Daou gazh en deus.		
+68337	6023488	Bez en deus daou gazh.		
+68337	6023580	Daou gazh o deus.		
+69550	5898418	Prest eo ar c'hafe.		
+69550	5898419	Ar c'hafe 'zo prest.		
+69550	5898421	Ar c'hafe a zo prest.		
+69832	5928790	Ma mamm a vez perc'hennet ganti ur c'hafe.		
+69832	5928792	Perc'hennet e vez gant ma mamm ur c'hafe.		
+69832	5928793	Ur c'hafe a vez perc'hennet gant ma mamm.		
+69832	5928795	Gant ma mamm e vez perc'hennet ur c'hafe.		
+69846	5668775	"Jamez!" "Deo."		
+69846	5668777	"Morse!" "Eo."		
+69846	5668778	"Biken!" "Yo."		
+69941	6023558	Ur c'hazh en doa Tom.		
+69941	6023559	Tom en doa ur c'hazh.		
+69942	6023566	Ur c'hazh hon doa.		
+69942	6023567	Bez hon doa ur c'hazh.		
+71912	5400454	Neuial a rae.		
+71912	5400459	Neuial a raent.		
+72044	5945875	Klask a ran war-lerc'h ma alc'hwez.		
+72044	5945877	Ma alc'hwez a glaskan war he lerc'h.		
+74903	6035937	Tom 'zo bihan.		
+74903	6035938	Bihan eo Tom.		
+75406	6023454	Trizek kazh em eus.		
+75406	6023490	Bez em eus trizek kazh.		
+76850	5956328	Gwerzhañ a ran botoù.		
+76850	5956332	Botoù a werzhan.		
+76850	5956333	Botoù a vez gwerzhet ganin.		
+76850	5956335	Me a werzh botoù.		
+78646	5845489	Kanañ a rae Tom.		
+78646	5845490	Tom a gane.		
+79616	6334101	Butuniñ a rae Tom.		
+79616	6334102	Tom a vutune.		
+79616	6334199	Tom en deus butunet.		
+79616	6334214	Butunet eo bet gant Tom.		
+79617	6334097	Mari a vutune.		
+79617	6334098	Butuniñ a rae Mari.		
+79617	6334204	Mari he deus butunet.		
+79617	6334205	Butunet he deus Mari.		
+79617	6334212	Butunet eo bet gant Mari.		
+79618	6334207	Butunet hon eus.		
+79618	6334208	Ni hon eus butunet.		
+79618	6334210	Butunet eo bet ganeomp.		
+79619	6334123	Bez e oant o vutuniñ.		
+79619	6334124	O vutuniñ e oant.		
+79619	6334127	Bez e oant-hi o vutuniñ.		
+79619	6334227	Butunet o deus.		
+79619	6334231	Butunet eo bet ganto.		
+79619	6334233	Int o deus butunet.		
+79619	6334236	Butunet o deus int-hi.		
+79619	6334237	Butunet eo bet ganto-hi.		
+80385	1785522	Bara a zo?		
+80385	5872920	Bara 'zo?		
+80385	5876368	Ha bara 'zo?		
+80385	5876372	Daoust-hag-eñ ez eus bara?		
+80385	5876374	Ha bara a zo?		
+80814	5846464	Pebezh urzhiataer!		
+80814	5931922	Kaoc'h a urzhiater!		
+81381	6334066	Kollet em eus ma c'hreion.		
+81381	6334067	Ma c'hreion am eus kollet.		
+82309	5845460	O komz e oa Tom.		
+82309	5845461	Tom a oa o komz.		
+82309	5845465	Prezeg a rae Tom.		
+82309	5845466	Tom a brezege.		
+82309	5845468	Tom a brege.		
+82309	5845474	Tom a safare.		
+83354	6035950	Anvet on gantañ Pete.		
+83354	6035952	Pete on anvet gantañ.		
+83354	6035953	Me 'zo anvet Pete gantañ.		
+83354	6035954	Gantañ on anvet Pete.		
+83354	6035956	Pete a ra ac'hanon.		
+83354	6035957	Eñ a ra ac'hanon-me Pete.		
+83354	6035962	Pete on galvet gantañ.		
+83354	6035964	Gantañ on galvet Pete.		
+83354	6035965	Me 'zo galvet Pete gantañ.		
+83398	5922941	Servijet he deus din ur c'hafe.		
+83398	5922943	Ur c'hafe he deus servijet din.		
+83970	5668771	Skriv e spagnoleg.		
+83970	5668773	Skrivet e spagnoleg.		
+84206	5669036	Dieuredomp.		
+84206	5669037	Dibriedomp.		
+84206	5669038	Divorsomp.		
+84576	5242422	Kanañ a ran mat.		
+84576	5242425	Emaon o vont da ganañ.		
+84576	5242426	Gellout a ran kanañ.		
+84576	5242427	Me a c'hall kanañ.		
+84576	5242429	Kanañ a c'hellan.		
+85315	5845421	Labourat a rin ma unan.		
+85315	5845422	Labourat a rin va unan.		
+85315	5845424	Ma unan e labourin.		
+87851	5911858	Klevout a ran ar c'hafe.		
+87851	5911859	Ar c'hafe a glevan.		
+87851	5911860	Klevout a ran kafe.		
+87851	5911862	Kafe a glevan.		
+87851	5914795	Ar c'hafe a santan.		
+87851	5914797	Kafe a santan.		
+88586	5671344	Leñvañ a reomp.		
+88586	5671346	Emaomp o leñvañ.		
+88586	5671347	Ni a leñv.		
+88586	5671349	Bez emaomp o leñvañ.		
+88892	5846111	Gortoz a raio.		
+88892	5846112	Gortoz a ray.		
+89348	5400091	Komzomp !		
+89348	5400226	Kaozeomp.		
+89348	5668640	Divizomp!		
+89348	5668641	Divizomp 'ta!		
+89348	5668643	Komzomp 'ta!		
+89348	5668644	Tabutomp!		
+89348	5668645	Tabutomp 'ta!		
+89465	5260029	Kafe a ev.		
+89465	5260031	Kafe a vez evet ganti.		
+89465	5260033	Evañ a ra kafe.		
+89465	5896265	Kemer kafe!		
+89465	5896286	Kemerit kafe!		
+89779	5871527	Poazhañ a reas-hi bara.		
+89779	5871528	Hi a boazhas bara.		
+89779	5871529	Bara a boazhas-hi.		
+89779	5871531	Bara a reas-hi.		
+89779	5871584	Bara a bobas-hi.		
+89779	5871585	Hi a bobas bara.		
+89779	5871614	Baraiñ a reas-hi.		
+89779	5871615	Hi a varaaes.		
+89779	5872839	Graet he deus bara.		
+89779	5872841	Bara he deus graet.		
+89779	5876130	Bara 'zo bet graet ganti.		
+89779	5876131	Bara a zo bet graet ganti.		
+89779	5876132	Ganti ez eus bet graet bara.		
+89779	5876134	Bara he deus pobet.		
+89779	5876135	Pobet ez eus bet bara ganti.		
+89779	5876137	Bara he deus poazhet.		
+89781	5875942	Ar bara a blij din.		
+89781	5875945	Sot on gant ar bara.		
+89781	5875947	Plijout a ra kalz din ar bara.		
+89781	5875967	Me 'blij din kalz debriñ bara.		
+90121	5846458	Pebezh gwetur!		
+90121	5846459	Pebezh karr-tan!		
+90128	5846460	Pebezh belo!		
+90128	5846461	Pebezh marc'h-houarn!		
+90147	5846393	Klev-se!		
+90147	5846394	Sant-se!		
+90147	5846395	Klevit-se!		
+90147	5846396	Santit-se!		
+90147	5846397	Touch-se!		
+90147	5846398	Touchit-se!		
+91187	5765674	Kollet en deus e vontr nevez.		
+91187	5765677	Kollet eo bet e vontr nevez gantañ.		
+91571	5928781	Kavout a ran mat ma c'hafe skañv.		
+91571	5928783	Mat e kavan ma c'hafe skañv.		
+91571	5928784	Ma c'hafe a gavan mat skañv.		
+92501	5242555	Kanañ a rin pa vo o tiskuizhañ.		
+92501	5242557	Pa vo o tiskuizhañ e kanin.		
+94192	5876918	Roit deomp hor bara bemdeziek.		
+94192	5892857	Roit deomp hiziv hon bara pemdeziek.		
+99288	5668685	Aoi a zañs.		
+99288	5668687	Dañsal a ra Aoi.		
+99288	5668688	Emañ Aoi o tañsal.		
+99288	5668689	O tañsal emañ Aoi.		
+99918	5802318	Sellout a reont.		
+99918	5802319	Sellet a reont.		
+99918	5802321	Sell a reont.		
+103096	5954687	Tom n'en deus ket c'hoant kafe ken.		
+103096	5954689	N'eus ket c'hoant kafe ken Tom.		
+103410	6023619	Gwenn eo ma c'hazh.		
+103410	6023620	Ma c'hazh a zo gwenn.		
+103723	5797971	Debriñ a ran kig ral a wech.		
+103723	5797973	Kig a zebran ral a wech.		
+103723	5797976	Ral a wech e tebran kig.		
+103723	5797980	Ne vez ket debret ganin kig alies.		
+104173	5760619	Krog da redek.		
+104173	5760623	Krogit da redek.		
+104374	5669453	Ezhomm em eus eus un ali.		
+104374	5669454	Un ali em eus ezhomm.		
+104978	5595547	Bountit !		
+104978	5595548	Bount !		
+106390	5637335	A-bouez bras e oa.		
+106390	5637337	A-bouez-tre e oa.		
+108777	5846440	C'hoarvez a ray.		
+108777	5846441	C'hoarvez a raio.		
+109471	5892250	Ne oar ket lardañ e vara dezhañ e unan zoken.		
+109471	5892254	Ne oar ket amanennañ e vara dezhañ e-unan zoken.		
+110209	6023352	Pelec'h an diaoul em eus e lakaet?		
+110209	6023353	Pelec'h an diaoul em lakaet anezhañ?		
+110330	5400241	Peur ?		
+110330	5400243	Pegoulz ?		
+110330	5400245	Pevare ?		
+110742	5845476	Hag en em gavet emañ Tom?		
+110742	5845477	Tom 'zo en em gavet?		
+110742	5845480	Hag erruet emañ Tom?		
+110742	5845483	Tom 'zo erruet?		
+110941	2571664	Taolet on bet er-maez eus ar skol.		
+110941	6022881	Me zo bet taolet e-maez eus ar skol.		
+111168	6023463	Ho kazh a chomo bev.		
+111168	6023464	Chom a raio bev ho kazh.		
+111168	6023466	Chom a ray bev ho kazh.		
+111168	6023468	Chom a raio bev da gazh.		
+111168	6023470	Chom a ray bev da gazh.		
+111169	6023432	Ya ma c'hazh.		
+111169	6023433	Eya ma c'hazh.		
+111384	5845537	Gouzout a ran keginañ.		
+111384	5845538	Keginañ a ouzan.		
+111384	5845539	Keginañ a ouian.		
+111384	5845540	Keginañ a ouezan.		
+111807	6023534	Eürus eo ma c'hazh.		
+111807	6023536	Ma c'hazh a zo eürus.		
+114992	5240641	Amañ emaint ?		
+114992	5240679	Aze emaint ?		
+114992	5240704	Eno emaint ?		
+115267	5242567	Laouen e vefen da ganañ evidout.		
+115267	5242569	Laouen e vin da ganañ evidout.		
+115321	6020910	Deus da sikour ac'hanon.		
+115321	6020911	Deus da reiñ an dorn din.		
+122384	5637354	Disoñjet em eus da lavaret dit un dra bennak.		
+122384	5637376	Un dra bennak am eus disoñjet da lavaret deoc'h.		
+122617	2331345	Hag hunvreal a ra ar c'hizhier?		
+122617	6023524	Ar c'hizhier a hunvre?		
+123170	5362220	Einstein a blije dezhañ seniñ violoñs.		
+123170	5362221	Plijout a rae da Einstein seniñ violoñs.		
+123899	5946049	Mont a ra gwelloc'h gant ma mamm.		
+123899	5946050	Ma mamm az a gwelloc'h ganti.		
+123899	5946051	Gwelloc'h ez a gant ma mamm.		
+123899	5946053	Gant ma mamm ez a gwelloc'h.		
+123899	5946054	Gwelloc'h e ya gant ma mamm.		
+123899	5946055	Gant ma mamm e ya gwelloc'h.		
+123899	5946057	Gant ma mamm ec'h a gwelloc'h.		
+123899	5946060	Ma mamm ez a gwelloc'h ganti.		
+123899	5946062	Ma mamm ac'h a gwelloc'h ganti.		
+123899	5946063	Ma mamm a ya gwelloc'h ganti.		
+124023	5845414	Gwelout a ran un dra bennak.		
+124023	5845415	Un dra bennak a welan.		
+124023	5845416	Me a wel un dra bennak.		
+124552	5845428	Ne fazian gwech ebet.		
+124552	5845429	Ne fazian morse.		
+124614	5898383	Kavout a reomp mat ar c'hafe.		
+124614	5898384	Ar c'hafe a gavomp mat.		
+124614	5910726	Sot omp gant ar c'hafe.		
+124614	5910728	Ar c'hafe omp sot gantañ.		
+124614	5910732	Ni 'zo sot gant ar c'hafe.		
+124685	5934469	Gwin em eus.		
+124685	5934470	Gwin 'm eus.		
+125076	1039058	Glas eo va daoulagad.		
+125076	2109111	Glas eo ma daoulagad.		
+125076	2109112	Ma daoulagad a zo glas.		
+125101	1701769	Prim eo da garr-tan.		
+125101	1708672	Prim eo ho karr-tan.		
+125111	2351425	Tom ne c'hall ket disoñjal Mari.		
+125111	2351426	Tom n'eo ket evit disoñjal Mari.		
+125111	2351427	N'eo ket Tom evit disoñjal Mari.		
+125125	4142021	Gwalc'hiñ a raemp ar gambr a-beb-eil		
+125125	4142050	En em bebeilet hon eus da naetaat ar gambr.		
+125126	4142022	Lakaomp ar gaoz war se! Mat eo dit?		
+125126	4142043	Daoust petra eo an teilad-se?		
+125135	4142091	Pet bannac'h bier hoc'h eus evet?		
+125135	4142092	Pet bannac'h bier az peus evet?		
+125144	4142158	Ken genaouek out?		
+125144	4142162	Ken genaouek oc'h?		
+125151	4142204	Ur beuz eo ar bara-mañ. E pelec' ec'h eus prenet anezhañ?		
+125151	5895734	Ar bara-mañ a zo c'hwek da vat. Pelec'h eo bet prenet ganit?		
+125151	5895737	Ar bara-mañ a zo c'hwek-mat. Pelec'h az peus prenet anezhañ?		
+125151	5895738	C'hwek-kaer eo ar bara-mañ. Pelec'h eo bet prenet ganit?		
+125169	5194244	Torret eo ar voest.		
+125169	5194245	Ar voest a zo torret.		
+125173	5194375	Koust a raio din kalz amzer.		
+125173	5194376	Kalz amzer e kousto din.		
+125175	5210046	A-du emaon gant ar pezh a zo bet skrivet ganeoc'h.		
+125175	5210048	A-du emaon gant ar pezh ho peus skrivet.		
+125176	5239714	Trugarez, Yukina.		
+125176	5239716	Mersi, Yukina.		
+125176	5239718	Bennozh, Yukina.		
+125190	5240725	Tost emaon ?		
+125190	5240726	Ha tost emaon ?		
+125191	5240727	Tost out ?		
+125191	5240728	Ha tost out ?		
+125191	5240729	Tost emaout.		
+125191	5240736	Ha tost emaoc'h ?		
+125191	5240737	Tost emaoc'h.		
+125192	5240731	Ha tost emañ ?		
+125192	5240732	Tost emañ ?		
+125192	5264538	Ha tost emañ hi ?		
+125194	5240734	Tost emaomp ?		
+125194	5240735	Ha tost emaomp ?		
+125196	5240740	Ha tost emaint ?		
+125196	5240741	Tost emaint ?		
+125197	5240755	Ha pell emaon ?		
+125197	5240756	Pell emaon ?		
+125198	5240757	Pell emaout ?		
+125198	5240758	Ha pell emaout ?		
+125198	5240768	Ha pell emaoc'h ?		
+125198	5240769	Pell emaoc'h ?		
+125199	5240759	Pell emaout.		
+125199	5240767	Pell emaoc'h.		
+125200	5240760	Ha pell emañ ?		
+125200	5240761	Pell emañ ?		
+125203	5240764	Ha pell emaomp ?		
+125203	5240765	Pell emaomp ?		
+125205	5240772	Ha pell emaint ?		
+125205	5240773	Pell emaint ?		
+125207	5242484	Divarrek on da ganañ.		
+125207	5242492	N'on ket kad da ganañ.		
+125207	5242496	N'ouzan ket kanañ.		
+125208	5242501	Kanañ a ran ur ganaouenn vrav.		
+125208	5242502	Kanañ a ran ur vrav a ganaouenn.		
+125208	5242503	Ur ganaouenn vrav a ganan.		
+125208	5242505	Ur vrav a ganaouenn a ganan.		
+125209	5242508	Gellout a ran kanañ an dra-mañ e saozneg.		
+125209	5242509	An dra-mañ a c'hellan kanañ e saozneg.		
+125209	5242510	E saozneg e c'hallan kanañ an dra-mañ.		
+125210	5242512	Paouez da ganañ, mar-plij !		
+125210	5242514	Paouezit da ganañ, mar-plij ganeoc'h !		
+125210	5242516	Paouez da ganañ, me da bed !		
+125210	5242520	Tardit da ganañ, me ho ped !		
+125212	5242529	Kanañ a ran alies dindan ar strinkadenn.		
+125212	5242530	Alies e kanan dindan ar strinkadenn.		
+125212	5242532	Dindan ar strinkadenn e kanan alies.		
+125213	5242542	Ne 'blij ket din kanañ dirak an dud.		
+125213	5242543	N'on ket douget da ganañ dirak an dud.		
+125216	5242622	Kanañ a ran mat ar ganaouenn-mañ ?		
+125216	5242625	Ha mat e kanan ar ganaouenn-mañ ?		
+125216	5242627	Kanañ mat a ran ar ganoauenn-mañ ?		
+125216	5242628	Daoust-hag-eñ e kanan mat ar ganaouenn-mañ ?		
+125217	5242637	Chom a rin azezet amañ e-pad ma vo o kanañ.		
+125217	5242643	E-pad ma vo o kanañ e chomin azezet amañ.		
+125218	5242660	Gouzout a ran kanañ ar ganaouenn-mañ hep an destenn.		
+125218	5242665	Kanañ ar ganaouenn-mañ a ouzan hep an destenn.		
+125218	5242670	Hep an destenn e ouzan kanañ ar ganaouen-mañ.		
+125218	5242671	Ar ganaouenn-mañ a ouzan kanañ hep an destenn.		
+125219	5242682	Klevet em eus anezhi o kanañ en he c'hambr.		
+125219	5242686	En he c'hambr em eus klevet anezhi o kanañ.		
+125221	5242710	Ne ouzon nemet karout, kaout poan ha kanañ.		
+125221	5242714	Karout, kaout poan ha kanañ na ouzan nemet ober.		
+125222	5242730	N'em eus c'hoant ebet da ganañ.		
+125222	5242732	Ne vennan ket kanañ.		
+125222	5242766	N'on ket imoret da ganañ.		
+125223	5242733	Me a gav din e c'hallan kanañ dereadik.		
+125223	5242734	Kanañ dereadik a c'hellan da va soñj.		
+125223	5242735	Me a c'hall kanañ da va soñj dereadik.		
+125223	5242742	D'am soñj e c'hallan kanañ dereadik.		
+125223	5242743	Kanañ dereadik a c'hellan d'am soñj.		
+125223	5242744	Dereadik a c'hellan kanañ da va soñj.		
+125223	5242745	Dereadik a c'hellan kanañ me a gav din.		
+125223	5242746	Dereadik a c'hellan kanañ d'am soñj.		
+125223	5242747	Kanañ dereadik a c'hellan a gav din.		
+125224	5242748	Amañ emaon evit kanañ ar ganaouenn-vroadel.		
+125224	5242751	Evit kanañ ar ganaouenn-vroadel emaon amañ.		
+125224	5242753	Amañ emaon da ganañ ar ganaouenn-vroadel.		
+125227	5259944	Ha klask a rit da gomz gant an den-mañ ?		
+125227	5259947	Daoust-hag-eñ emaoc'h o klask komz gant an den-mañ ?		
+125228	5259969	Labourat a rit evit netra.		
+125228	5259970	Labourat a rez evit netra.		
+125229	5259973	Ne labourit ket ken evit netra.		
+125229	5259976	Ne labourit ket evit netra ken.		
+125230	5259980	Fav a zebran.		
+125230	5259983	Debriñ a ran fav.		
+125230	5259985	Emaon o tebriñ fav.		
+125232	5260006	Evañ a ra gwin a wezhoù.		
+125232	5260007	Gwin a ev a wezhoù.		
+125233	5260009	Tom na ev ket te.		
+125233	5260012	Ne ev ket Tom te.		
+125235	5285500	Mat-tre e oa ar film.		
+125235	5285501	Ar film a oa mat-tre.		
+125236	5285508	N'eo ket gwerc'h ken.		
+125236	5285512	Gwerc'h n'eo ken.		
+125237	5285523	Tom a oar e vo kastizet.		
+125237	5285544	Gouzout a ra Tom e vo kastizet.		
+125242	5291643	Mm....		
+125242	5291674	Mhm.		
+125242	5400286	Eu...		
+125245	5296549	Rankout a ran tapout an tren-mañ.		
+125245	5296552	An tren-mañ a rankan tapout.		
+125250	5323826	NAF, ken farsus ez eo.		
+125250	5323827	NAF, ken fentus ez eo.		
+125250	5323828	NAF, na farsus eo.		
+125250	5323829	NAn, pegen farsus eo.		
+125265	5361758	Bara a zebr Yann.		
+125265	5637698	Yann a zebr bara.		
+125265	5862768	Debriñ a ra Yann bara.		
+125268	5361761	Bara a zebro Yann.		
+125268	5875944	Bara a vo debret gant Yann.		
+125287	5362227	An dartezenn sitroñs a zo mat-tre.		
+125287	5362238	Mat-tre eo an dartezenn-sitroñs.		
+125289	5362231	Dastumet en deus Tom koad evit an tan.		
+125289	5362234	Koad en deus dastumet Tom evit an tan.		
+125289	5362236	Evit an tan en deus dastumed Tom koad.		
+125290	5362244	Na skrivit ket gant inkr ruz.		
+125290	5362247	Arabat eo skrivañ gant inkr ruz.		
+125291	5362250	Tom n'en deus ket respontet d'e bellgomz.		
+125291	5362253	N'en deus ket Tom respontet d'e bellgomz.		
+125292	5362266	Ar vuhez a zo kalet a-wezhoù.		
+125292	5362268	Kalet e vez ar vuhez a-wezhioù.		
+125292	5362274	A-wezhioù e vez kallet ar vuhez.		
+125295	5400290	Miniaou !		
+125295	5400294	Pismagnoñ.		
+125295	5400295	Bismagnoñ.		
+125299	5400392	Ya, daou.		
+125299	5400393	Ya, div.		
+125305	5400626	Hervez eo.		
+125305	5400628	Depant a ra.		
+125307	5400673	Mousfent, kuir ?		
+125307	5400674	Mousfent, hañ ?		
+125311	5411523	Ne vez ket kozh un den keit ha ma c'hall labourat.		
+125311	5411527	Un den na vez ket kozh keit ha ma c'hell labourat.		
+125348	5637323	Ha rankout a rez hen ober alies?		
+125348	5637326	Hag alies e rankez hen ober?		
+125354	5637343	Anat e oa marteze.		
+125354	5637344	Marteze e oa anat.		
+125359	5637402	Komzet em eus gant Tom ar mintin-mañ just a-raok an emgav.		
+125359	5637404	Ar mintin-mañ just a-raok an emgav em eus komzet gant Tom.		
+125382	5668565	Goulenn!		
+125382	5668566	Goulenn 'ta!		
+125382	5668568	Goulennit!		
+125382	5668569	Goulennit 'ta!		
+125387	5668628	Pignomp!		
+125387	5668630	Pignomp 'ta!		
+125390	5668673	C'hoarzhin a ra Mike.		
+125390	5668674	Mike a c'hoarzh.		
+125392	5668713	Skornus.		
+125392	5668714	Yen-tre.		
+125399	5668831	Ro un tamm anezhañ.		
+125399	5668832	Ro un tamm anezhi.		
+125401	5669043	Siler!		
+125401	5669045	Silour!		
+125401	5669047	Langacher!		
+125402	5669170	Flu.		
+125402	5669172	Trikon.		
+125402	5669174	Stek.		
+125403	5669180	Chaok!		
+125403	5669183	Krogit!		
+125403	5669184	Chaokit!		
+125405	5669446	Piv en deus debret an holl gookies?		
+125405	5669448	Gant piv eo bet debret an holl gookies?		
+125406	5669449	Glav a ra em c'halon.		
+125406	5669450	Emaén oc'h ober glav e-barzh va c'halon.		
+125406	5669451	E-barzh va c'halon e ra glav.		
+125409	5669539	Kouezhañ a ran.		
+125409	5669541	Emaon o kouezhañ.		
+125409	5669542	O kouezhañ emaon.		
+125414	5671596	Leñvañ a ra Eliza.		
+125414	5671599	Emañ Eliza o leñvañ.		
+125414	5671602	Emañ Eliza o ouelañ.		
+125414	5671607	O ouelañ emañ Eliza.		
+125414	5671609	O leñvañ emañ Eliza.		
+125414	5671611	Eliza a zo o leñvañ.		
+125414	5671615	Eliza a leñv.		
+125414	5671617	Eliza a ouel.		
+125416	5671697	Krenit 'ta, frazennoù!		
+125416	5671699	Frazennoù krenit 'ta!		
+125429	5672648	Eviti eo e savan.		
+125429	5672651	Sevel a ra din eviti.		
+125430	5672655	Bandennoù-treset a lennan.		
+125430	5672657	Lenn a ran bandennoù-treset.		
+125432	5672663	Me oar ez oc'h amañ, tud laosk!		
+125432	5672665	Gouzout a ran emaoc'h amañ, tud laosk!		
+125434	5672674	Me oar n'hoc'h ket gouest da ober netra, tud laosk!		
+125434	5672678	Gouzout a ran n'hoc'h ket gouest d'ober netra, tud laosk!		
+125435	5672683	Lenn a ran alies bandennoù-treset e-pad va amzerioù-vak el labour.		
+125435	5672686	Bez e vezan alies o lenn bandennoù-treset e-pad ma amzerioù-vak el labour.		
+125435	5672689	E-pad va amzerioù-vak el labour e vezan alies o lenn bandennoù-treset.		
+125448	5677093	Hanter ar meloñsoù a zo bet debret.		
+125448	5677096	Debret ez eus bet hanter ar meloñsoù.		
+125467	5760607	Paouez da redek!		
+125467	5760609	Tard da redek!		
+125467	5760610	Paouezit da redek!		
+125467	5760612	Tardit da redek!		
+125468	5765646	Ranket en defe gouzout Tom.		
+125468	5765648	Tom en dije ranket gouzout an dra-se.		
+125469	5765654	Hor c'helenner en deus lavaret deomp peur kregiñ ganti.		
+125469	5765656	Lavaret en deus deomp hor c'helenner peur kregiñ ganti.		
+125470	5765713	Na ev ket re, ok?		
+125470	5765714	Arabat evañ re, ok?		
+125471	5765759	Bet out bet ar c'hi gwellañ a c'heller kaout!		
+125471	5765760	Ar c'hi gwellañ a c'heller kaout out bet!		
+125475	5797939	Deskiñ a rin dit kanañ.		
+125475	5797940	Kanañ a zeskin dit.		
+125475	5797942	Kanañ a zeskin deoc'h.		
+125475	5797944	Deskiñ a rin deoc'h kanañ.		
+125477	5797946	Den na gano amañ, fenoz.		
+125477	5797947	Fenoz, ne gano den amañ.		
+125482	5797983	Ha gouzout a rit gant piv eo bet evet ma banne kafe?		
+125482	5797984	Daoust-hag-eñ e ouzit gant piv eo bet evet ma bane kafe?		
+125484	5801895	Torret eo pod ar bleunioù.		
+125484	5801897	Pod ar bleunioù a zo torret.		
+125488	5801926	Naon em eus bremañ.		
+125488	5801929	Bremañ em eus naon.		
+125489	5801959	Gouzout a raen petra am boa d'ober.		
+125489	5801964	Gouzout a ouien petra em boa d'ober.		
+125490	5801974	Hag heuliet out?		
+125490	5801979	Heuliet out?		
+125491	5801984	Pelec'h e oa da dad?		
+125491	5801987	Da dad a oa pelec'h?		
+125491	5801989	E pelec'h e oa ho tad?		
+125493	5802402	Bremañ, debromp.		
+125493	5802403	Debromp, bremañ.		
+125498	5812242	Sko ganin.		
+125498	5812243	Skoit ganin.		
+125500	5845430	Tom a c'hoari rugby.		
+125500	5845431	Rugby a c'hoari Tom.		
+125500	5845432	C'hoari a ra Tom rugby.		
+125501	5845457	Mont a raint kuit.		
+125501	5845458	Mont a raint diwar-wel.		
+125503	5845501	Gwelet em eus Tom du-se.		
+125503	5845504	Tom am eus gwelet du-se.		
+125504	5845505	Kelenn a blij din.		
+125504	5845507	Plijout a ra din kelenn.		
+125506	5845519	Anavezout a ran Tom mat-tre.		
+125506	5845520	Tom a anavezan mat-tre.		
+125506	5845522	Anavezout a ran mat-tre Tom.		
+125507	5845528	Kollet em eus ma fellgomzer.		
+125507	5845529	Ma fellgomzer am eus kollet.		
+125508	5845531	C'hoarzhet em eus kalz.		
+125508	5845532	Kalz em eus c'hoarzhet.		
+125509	5846087	Ket, tata!		
+125509	5846088	Ket, tadig!		
+125511	5846222	Analit, dianalit.		
+125511	5846224	Alanit, dialanit.		
+125511	5846227	Sachit hoc'h anal, dianalit.		
+125515	5846627	Hir a zevezh?		
+125515	5846629	Devezh hir?		
+125517	5862203	Tom a bren bananez.		
+125517	5862204	Bananez a bren Tom.		
+125517	5862205	Tom a vez prenet gantañ bananez.		
+125517	5862206	Bananez a vez prenet gant Tom.		
+125519	5862236	Tom a zo chomet kousket war ar gourvez-vank.		
+125519	5862238	Chomet eo kousket Tom war ar gourvez-vank.		
+125519	5862240	War ar gourvez-vank eo chomet kousket Tom.		
+125523	5862516	Bihan eo ar bara-mañ.		
+125523	5862517	Ar bara-mañ a zo bihan.		
+125524	5862702	Bara o deus.		
+125524	5862704	Int o deus bara.		
+125524	5871686	Bara a zo ganto.		
+125525	5862718	Debriñ a ran ma bara.		
+125525	5862720	Ma bara a zebran.		
+125526	5862723	Debriñ a rez da vara.		
+125526	5862724	Da vara a zebrez.		
+125526	5862727	Debriñ a reoc'h ho para.		
+125526	5862728	Debriñ a rit ho para.		
+125526	5862729	Ho para a zebrit.		
+125526	5871620	Da vara a zebri.		
+125526	5871621	Debriñ a ri da vara.		
+125526	5871623	Debriñ a reot ho para.		
+125526	5871625	Ho para a zebrot.		
+125526	5871627	Ho para a zebroc'h.		
+125526	5871649	Ho para a vo debret ganeoc'h.		
+125526	5871651	Debret e vo ho para ganeoc'h.		
+125526	5871653	Da vara a vo debret ganit.		
+125526	5871656	Debret e vo ganit da vara.		
+125527	5862755	Chan a zebr bara.		
+125527	5862757	Bara a zebr Chan.		
+125527	5862759	Debriñ a ra Chan bara.		
+125527	5862762	Debriñ a ra bara Chan.		
+125528	5862789	Yann a zebr e vara.		
+125528	5862790	Debriñ a ra Yann e vara.		
+125528	5862805	E vara a zebr Yann.		
+125529	5862808	Debriñ a ra Yann da vara.		
+125529	5862809	Da vara a zebr Yann.		
+125529	5862810	Yann a zebr da vara.		
+125529	5862811	Yann a zebr ho para.		
+125529	5862818	Debriñ a ra Yann ho para.		
+125529	5862820	Debriñ a ra ho para Yann.		
+125530	5862824	Debriñ a raen bara.		
+125530	5862825	Bara a zebren.		
+125530	5862826	Me a zebre bara.		
+125530	5862832	Bara a zebris.		
+125530	5862833	Debriñ a ris bara.		
+125530	5872776	Debret em eus bara.		
+125530	5872777	Bara em eus debret.		
+125531	5862883	Debriñ a raen ma bara.		
+125531	5862884	Ma bara a zebren.		
+125531	5862887	Ma bara a zebris.		
+125531	5862889	Debriñ a ris ma bara.		
+125531	5872779	Ma bara am eus debret.		
+125531	5872780	Debret em eus ma bara.		
+125532	5862891	Debriñ a raen da vara.		
+125532	5862892	Da vara a zebren.		
+125532	5862894	Debriñ a raen ho para.		
+125532	5862895	Ho para a zebren.		
+125532	5862898	Debriñ a ris da vara.		
+125532	5862899	Da vara a zebris.		
+125532	5862901	Debriñ a ris ho para.		
+125532	5862902	Ho para a zebris.		
+125532	5872781	Debret em eus da vara.		
+125532	5872783	Da vara am eus debret.		
+125532	5872786	Debret em eus ho para.		
+125532	5872787	Ho para em eus debret.		
+125533	5862906	Debriñ a rin bara.		
+125533	5862908	Bara a zebrin.		
+125534	5862909	Da vara a zebrin.		
+125534	5862911	Debriñ a rin da vara.		
+125534	5862912	Debriñ a rin ho para.		
+125534	5862913	Ho para a zebrin.		
+125535	5862916	Debriñ a rin e vara.		
+125535	5862918	Debriñ a rin he bara.		
+125535	5862919	He bara a zebrin.		
+125535	5862920	E vara a zebrin.		
+125536	5862922	Bara a zebri.		
+125536	5862924	Debriñ a ri bara.		
+125536	5862929	Bara a zebrot.		
+125536	5862932	Bara a zebroc'h.		
+125536	5862936	Debriñ a reot bara.		
+125536	5862937	Debriñ a reoc'h bara.		
+125536	5871659	Bara a vo debret ganeoc'h.		
+125536	5871662	Debret e vo bara ganeoc'h.		
+125537	5871595	Debriñ a rae-hi bara.		
+125537	5871596	Bara a zebre-hi.		
+125537	5871597	Hi a zebre bara.		
+125538	5871633	Debriñ a raimp bara.		
+125538	5871635	Debriñ a rimp bara.		
+125538	5871636	Bara a zebrimp.		
+125538	5871637	Debriñ bara a raimp.		
+125538	5871638	Debriñ bara a rimp.		
+125538	5871648	Bara a vo debret ganeomp.		
+125539	5871639	Debriñ a raimp hor bara.		
+125539	5871640	Hor bara a zebrimp.		
+125539	5871647	Hor bara a vo debret ganeomp.		
+125539	5871668	Debret e vo ganeomp hor bara.		
+125540	5871786	Debriñ a raint hor bara.		
+125540	5871788	Hor bara a zebrint int-hi.		
+125540	5871791	Hor bara a vo debret ganto.		
+125540	5871792	Debret e vo ganto hor bara.		
+125540	5871797	Debriñ a raint int-hi hor bara.		
+125540	5871802	Int-hi a zebro hor bara.		
+125540	5871865	Debriñ a rint int-hi hor bara.		
+125541	5871829	Debriñ a raint da vara.		
+125541	5871831	Debriñ a rint da vara.		
+125541	5871833	Da vara a zebrint.		
+125541	5871834	Da vara a vo debret ganto.		
+125541	5871836	Debret e vo da vara ganto.		
+125541	5871840	Debriñ a raint ho para.		
+125541	5871841	Ho para a zebrint.		
+125541	5871845	Debret e vo ganto ho para.		
+125541	5872258	Debriñ a raint inti-hi da vara.		
+125541	5872263	Debriñ a rint int-hi da vara.		
+125541	5872268	Int-hi a zebro da vara.		
+125541	5872277	Debriñ a raint int-hi ho para.		
+125541	5872283	Debriñ a rint int-hi ho para.		
+125541	5872289	Int-hi a zebro ho para.		
+125542	5871850	Debriñ a raint e vara.		
+125542	5871852	Debriñ a rint e vara.		
+125542	5871855	E vara a zebrint.		
+125542	5871858	Debret e vo ganto e vara.		
+125542	5871859	E vara a vo debret ganto.		
+125542	5872318	Debriñ a raint int-hi e vara.		
+125542	5872320	Debriñ a raint int-hi he bara.		
+125542	5872321	Debriñ a rint int-hi e vara.		
+125542	5872324	Debriñ a rint int-hi he bara.		
+125542	5872326	Int-hi a zebro e vara.		
+125542	5872328	Int-hi a zebro he bara.		
+125542	5872330	He bara a zebrint int-hi.		
+125543	5871860	Debriñ a raint o bara.		
+125543	5871861	O bara a zebrint.		
+125543	5871862	Debriñ a rint o bara.		
+125543	5871863	Debret e vo ganto o bara.		
+125543	5871864	O bara a vo debret ganto.		
+125544	5871870	Peseurt bara a zebrez?		
+125544	5871872	Debriñ a rez peseurt bara?		
+125544	5872355	Peseurt bara a zebrit?		
+125544	5872356	Debriñ a rit peseurt bara?		
+125545	5872333	Debriñ a reomp bara.		
+125545	5872334	Ni a zebr bara.		
+125545	5872336	Bara a zebromp.		
+125546	5872358	Debriñ a rin ma bara.		
+125546	5872359	Ma bara a zebrin.		
+125546	5872360	Ma bara a vo debret ganin.		
+125546	5872361	Debret e vo ganin ma bara.		
+125547	5872362	Troc'hañ a ra-hi bara.		
+125547	5872363	Emañ o troc'hañ ar bara.		
+125547	5872364	Bara a droc'h-hi.		
+125547	5872365	Eñ a droc'h ar bara.		
+125547	5872473	Hi a droc'h bara.		
+125547	5872479	Troc'hañ bara a ra-hi.		
+125547	5872489	Bez emañ-hi o troc'hañ bara.		
+125547	5872493	O troc'hañ bara emañ-hi.		
+125548	5872383	Troc'hañ a ra ma bara.		
+125548	5872385	Ma bara a droc'h.		
+125548	5872387	Emañ o troc'hañ ma bara.		
+125548	5872388	Eñ a droc'h ma bara.		
+125549	5872396	O troc'hañ bara e oac'h.		
+125549	5872401	Bez e oac'h o troc'hañ bara.		
+125549	5872406	Bara a oac'h o troc'hañ.		
+125549	5872548	Troc'hañ a rae bara.		
+125549	5872551	Bara a droc'he.		
+125549	5872556	Bez e oa o troc'hañ bara.		
+125549	5872568	Bara a droc'hes.		
+125549	5872623	Bara a droc'hjout.		
+125549	5872629	Troc'hañ a rejout bara.		
+125549	5872694	Bez e oas o troc'hañ bara.		
+125549	5876270	Bara a droc'has.		
+125549	5876271	Troc'hañ a reas bara.		
+125549	5876409	Troc'het az teus bara.		
+125549	5876412	Bara az peus troc'het.		
+125549	5876417	Bara 'peus troc'het.		
+125549	5876419	Bara 'teus troc'het.		
+125549	5876421	Troc'het 'peus bara.		
+125549	5876424	Troc'het 'teus bara.		
+125549	5876426	Troc'het az peus bara.		
+125549	5876434	Bara en deus troc'het.		
+125549	5876436	Troc'het en deus bara.		
+125549	5876438	Troc'het 'n'eus bara.		
+125549	5876442	Bara 'n'eus troc'het.		
+125549	5876558	Troc'het ho peus bara.		
+125549	5876561	Bara ho peus troc'het.		
+125549	5876565	Bez ho peus troc'het bara.		
+125549	5876590	Bez en deus troc'het bara.		
+125549	5876597	Bez az teus troc'het bara.		
+125549	5876601	Bez 'teus troc'het bara.		
+125549	5876604	Bez 'peus troc'het bara.		
+125550	5872421	Troc'hañ a reont ar bara.		
+125550	5872422	Ar bara a droc'hont.		
+125550	5872436	O troc'hañ ar bara emaint.		
+125550	5872438	Bez emaint o troc'hañ ar bara.		
+125550	5872440	Troc'hañ a reont int-hi ar bara.		
+125551	5872483	Troc'hañ a ra da vara.		
+125551	5872484	Da vara a droc'h.		
+125551	5872499	O troc'hañ bara emañ.		
+125551	5872503	Emañ o troc'hañ bara.		
+125551	5872511	Troc'hañ a ra ho para.		
+125551	5872513	Ho para a droc'h.		
+125551	5872517	Emañ o troc'hañ ho para.		
+125551	5872523	O troc'hañ ho para emañ.		
+125551	5872532	Troc'het e vez gantañ ho para.		
+125551	5872534	Ho para a vez troc'het gantañ.		
+125551	5872535	Eñ a droc'h ho para.		
+125551	5872543	Troc'het e vez da vara gantañ.		
+125551	5872545	Troc'het e vez gantañ da vara.		
+125552	5872608	Troc'hañ a raen bara.		
+125552	5872609	Bara a droc'hen.		
+125552	5872615	Troc'hañ a ris bara.		
+125552	5872617	Bara a droc'his.		
+125552	5876443	Bara em eus troc'het.		
+125552	5876444	Troc'het em eus bara.		
+125552	5876445	Bara 'm'eus troc'het.		
+125552	5876447	Troc'het 'm'eus bara.		
+125552	5876588	Bez em eus troc'het bara.		
+125553	5872634	Chom a ra bara?		
+125553	5872636	Bara a chom?		
+125553	5875951	Ha bara a chom?		
+125553	5875955	Daoust hag e chom bara?		
+125555	5872812	Debriñ a ran bara krazet.		
+125555	5872813	Bara krazet a zebran.		
+125556	5872817	Forniet eo dija ar bara.		
+125556	5872818	Ar bara 'zo forniet dija.		
+125557	5872898	Ar baraer-mañ a ra bara mat.		
+125557	5872901	Ober a ra ar baraer-mañ bara mat.		
+125557	5872914	Bara mat a vez graet gant ar baraer-mañ.		
+125557	5872918	Bara mat a ve graet gant ar pober-mañ.		
+125558	5872923	War an daol emañ ar bara.		
+125558	5872926	Ar bara 'zo war an daol.		
+125558	5872929	Emañ ar bara war an daol.		
+125560	5875807	Troc'hañ a raent bara.		
+125560	5875808	Bara a droc'hent.		
+125560	5875812	Troc'hañ a raent int-hi bara.		
+125560	5875813	Bara a droc'hent int-hi.		
+125560	5875814	Int-hi a droc'he bara.		
+125560	5876581	Troc'het o deus bara.		
+125560	5876582	Bara o deus troc'het.		
+125560	5876584	Bez o deus troc'het bara.		
+125561	5875838	Bara a droc'hin.		
+125561	5875841	Troc'hañ a rin bara.		
+125561	5875844	Troc'hañ bara a rin.		
+125561	5875870	Me a droc'ho bara.		
+125562	5875848	Troc'hañ a ri bara.		
+125562	5875850	Bara a droc'hi.		
+125562	5875854	Bara a droc'hot.		
+125562	5875855	Bara a droc'hoc'h.		
+125562	5875858	Troc'hañ a reot bara.		
+125562	5875859	Troc'hañ bara a reot.		
+125562	5875860	Troc'hañ a reoc'h bara.		
+125562	5875861	Troc'hañ bara a reoc'h.		
+125562	5875871	Te a droc'ho bara.		
+125563	5875862	Troc'hañ a ray bara.		
+125563	5875865	Troc'hañ a raio bara.		
+125563	5875866	Bara a droc'ho.		
+125563	5875867	Bara a droc'hay.		
+125563	5875877	Eñ a droc'ho bara.		
+125564	5875903	Troc'hañ a ray-hi bara.		
+125564	5875904	Troc'hañ a raio-hi bara.		
+125564	5875905	Bara a droc'ho-hi.		
+125564	5875906	Bara a droc'hay-hi.		
+125564	5875907	Hi a droc'ho bara.		
+125565	5875908	Bara a droc'himp.		
+125565	5875909	Troc'hañ a raimp bara.		
+125565	5875910	Troc'hañ a rimp bara.		
+125565	5875911	Ni a droc'ho bara.		
+125566	5875912	Bara a droc'hint.		
+125566	5875913	Troc'hañ a raint bara.		
+125566	5875914	Troc'hañ a rint bara.		
+125566	5875915	Int a droc'ho bara.		
+125566	5875916	Bara a droc'hint int-hi.		
+125566	5875917	Troc'hañ a raint int-hi bara.		
+125566	5875918	Troc'hañ a rint int-hi bara.		
+125567	5875925	Troc'hañ a ray ho para.		
+125567	5875927	Troc'hañ a raio da vara.		
+125567	5875928	Ho para a droc'ho.		
+125567	5875929	Ho para a vo troc'het gantañ.		
+125567	5875932	Ho para a droc'hay.		
+125567	5875934	Eñ a droc'ho ho para.		
+125567	5875936	Troc'hañ a ray da vara.		
+125567	5875938	Da vara a droc'ho.		
+125567	5875940	Da vara a droc'hay.		
+125567	5875941	Eñ a droc'ho da vara.		
+125568	5876121	Ar bara-mañ n'eus ket a c'hluten ennañ.		
+125568	5876123	N'eus ket a c'hluten er bara-mañ.		
+125568	5876124	Ar bara-mañ a zo dic'hluten.		
+125568	5876125	Ar bara-mañ 'zo dic'hluten.		
+125568	5876127	Dic'hluten eo ar bara-mañ.		
+125568	5876128	Ar bara-mañ 'zo hep gluten.		
+125568	5876129	Ar bara-mañ a zo hep gluten.		
+125569	5876236	Du eo ar bara.		
+125569	5876237	Ar bara 'zo du.		
+125569	5876238	Ar bara a zo du.		
+125570	5876242	Bras eo ar bara-mañ.		
+125570	5876243	Ar bara-mañ 'zo bras.		
+125570	5876244	Ar bara-mañ a zo bras.		
+125571	5876629	Ar bara gall a zo saourus.		
+125571	5876637	Saourus eo ar bara gall.		
+125572	5876719	Kavout a rez gwelloc'h ur bara-chokolad?		
+125572	5876720	Ur bara chokolad a gavez gwelloc'h?		
+125574	5876916	Troc'hañ a ran ar bara gant ur gontell.		
+125574	5876917	Gant ur gontell e troc'han ar bara.		
+125575	5876921	Torret he deus c'hoazh ar c'hrazer-bara.		
+125575	5876922	Ar c'hrazer-bara he deus torret c'hoazh.		
+125576	5876924	Me blij' din c'hwezh ar bara tomm.		
+125576	5876926	C'hwezh ar bara tomm a blij din.		
+125576	5897732	Me 'blij din c'hwezh ar bara o paouez mont-maez eus ar forn.		
+125579	5877074	Prenet en deus Tom baraigoù ront.		
+125579	5877075	Baraigoù ront en deus prenet Tom.		
+125582	5889430	Ar baraer a zo baraigoù eus an dibab gantañ.		
+125582	5889432	Baraigoù ag ar choaz a zo gant ar pober.		
+125582	5889433	Baraigoù eus an dibab a zo gant ar baraer.		
+125582	5889436	Ar pober a zo baraigoù ag ar choaz gantañ.		
+125582	5889441	Ar baraer 'zo baraigoù beuz gantañ.		
+125582	5889445	Ar baraer a zo baraigoù dispar gantañ.		
+125582	5889480	Ar baraer a zo baraigoù gantañ un teuzar anezho.		
+125583	5890015	Amanennet eo e vara eus an daou du.		
+125583	5890019	Lardet eo e vara war an daou du.		
+125583	5890021	E vara 'zo amanennet war an daou du.		
+125583	5890024	War an daou du eo amanennet e vara.		
+125584	5890036	C'hoant 'peus da zebriñ bara da greisteiz?		
+125584	5890038	C'hoant az peus da zebriñ bara evit kreisteiz?		
+125585	5890423	Troc'h ur felpennig bara din!		
+125585	5890425	Troc'h din ur felpennig bara 'ta!		
+125586	5891675	Labour en deus Tom war ar stern.		
+125586	5891677	Tom en deus labour war ar stern.		
+125587	5891679	Gwerzhañ a reer bara an devezh a-bezh.		
+125587	5891683	Bara a werzher an devezh a-bezh.		
+125587	5891684	An devezh a-bezh e werzher bara.		
+125588	5891699	Debriñ a ra ur frouezh ha bara.		
+125588	5891700	Ur frouezh ha bara a zebr-hi.		
+125589	5891703	Lardet he deus ur felpenn vara.		
+125589	5891715	Ur felpenn vara he deus lardet .		
+125589	5891721	Bez he deus lardet ur felpenn vara.		
+125590	5891744	Tom en deus disoñjet prenañ bara.		
+125590	5891747	Disoñjet en deus Tom prenañ bara.		
+125591	5891760	Ar bara er sandwich-mañ a zo sec'h.		
+125591	5891763	Ar bara er sandwich-mañ 'zo sec'h.		
+125592	5891987	Bez o deus bara c'hoazh. Be po?		
+125592	5891991	Bara o deus c'hoazh. Be 'po?		
+125593	5891995	Prenet hon eus bara ha laezh.		
+125593	5891997	Bara ha laezh hon eus prenet.		
+125593	5891999	Bara ha laezh a zo bet prenet ganeomp.		
+125594	5892013	N'eus ket trawalc'h a vara.		
+125594	5892014	N'eus ket a-walc'h a vara.		
+125595	5892091	Prenet em eus ur plankenn vara nevez.		
+125595	5892095	Ur plankenn vara nevez am eus prenet.		
+125596	5892104	Ar bara a zo ken kalet ha maen.		
+125596	5892105	Ken kalet ha maen eo ar bara.		
+125596	5895240	Ar bara 'zo kalet evel maen.		
+125597	5892765	Gellout a rez reiñ din ur felpenn vara?		
+125597	5892768	Ur felpenn vara a c'hellez reiñ din?		
+125597	5892779	Hag e c'hallez kas din un tamm bara?		
+125597	5892787	Daoust hag-eñ e c'hallez kas un tamm bara din?		
+125599	5892809	Aozet o deus ur foar bara hengounel.		
+125599	5895425	Ur foar bara hengounel o deus aozet.		
+125601	5892863	Bez he deus un doare ispisial evit ober bara.		
+125601	5895253	Un doare ispisial he deus d'ober bara.		
+125602	5892882	Lakaat a ra ar fourmaj war felpennoù bara.		
+125602	5892889	Ar fourmaj a lak-hi war felpennoù bara.		
+125602	5892891	War ar felpennoù bara e lak-hi ar fourmaj.		
+125603	5892897	Debriñ a ra bep mintin ur c'horn bara.		
+125603	5892902	Bep mintin e tebr ur c'horn bara.		
+125603	5892911	Ur c'horn bara a zebr bep mintin.		
+125603	5892918	Debret e vez gantañ ur c'horn bara bep mintin.		
+125604	5892927	Debriñ a ran un aval hag e tebr-hi bara.		
+125604	5892934	Un aval a zebran hag e tebr-hi bara.		
+125604	5892937	Debriñ a ran un aval ha debriñ a ra hi bara.		
+125607	5893011	Gouzout a oar ober muioc'h evit kant seurt bara.		
+125607	5893019	Muioc'h eget kant seurt bara a oar hi ober.		
+125610	5895230	Tom a zebras ur felpenn vara hepken.		
+125610	5895233	Debriñ a reas Tom ur felpenn vara hepken.		
+125610	5895234	Ur felpenn vara a zebras Tom hepken.		
+125611	5895237	Ar c'hoariadell-mañ a vez gwerzhet evel krampouezh.		
+125611	5895238	Gwerzhet e vez ar c'hoariadell-mañ evel krampouezh.		
+125611	5895239	Evel krampouezh e vez gwerzhet ar c'hoariadell-mañ.		
+125612	5895266	Gellout a ran tapout un tamm bara da c'hortoz.		
+125612	5895267	Ha gellout a ran kaout un tamm bara bihan da c'hortoz?		
+125614	5895623	Pelec'h e kaver ar gwellañ bara-fresk?		
+125614	5895785	Emen e kaver ar gwellañ bara fresk?		
+125616	5895678	Tomaz en deus adlakaet en ur stad vat ar forn vara kozh.		
+125616	5895708	Adlakaet en deus Tomaz e stad-vat ar forn vara kozh.		
+125618	5895762	Poazhañ a ra Tomaz e vara dezhañ e-unan gant ur mekanik d'ober bara.		
+125618	5895765	Gant ur mekanik d'ober bara e poazh Tomaz e vara dezhañ e-unan.		
+125619	5895777	Troc'het em eus ma biz en ur droc'hañ ma bara.		
+125619	5895778	Ma biz am eus troc'het en ur droc'hañ ma bara.		
+125619	5895780	En ur droc'hañ ma bara em eus troc'het ma biz.		
+125620	5895921	Prenet em eus kornegennoù ha baraoù-chokolad.		
+125620	5895923	Kornegennoù ha baraoù-chokolad am eus prenet.		
+125621	5895947	Debret em eus ur felpenn vara krazet d'al lein vintin.		
+125621	5895948	Ur felpenn vara krazet am eus debret d'al lein vintin.		
+125621	5895950	D'al lein vintin am eus debret ur felpenn vara krazet.		
+125629	5896072	Ma ne skuizho ket an dorn, ar bara na vo ket graet.		
+125629	5896073	Ma ne skuizho ket an dorn ne vo ket graet ar bara.		
+125630	5896082	Gant dour ha bara e kerz, ne varver ket.		
+125630	5896084	Ne varver ket gant dour ha bara e-kerz.		
+125631	5896110	Debriñ a reer bara gwenn betek ma c'houlennfed bara du.		
+125631	5896113	Bara gwenn a zebrer betek ma c'houlennfed bara du.		
+125633	5896290	C'hwezh vat a zo gant ar c'hafe-mañ.		
+125633	5896293	Ar c'hafe-mañ a zo c'hwezh-vat gantañ.		
+125636	5897722	Ar bara-mel a zo ur gwastell Nedeleg hengounel alaman.		
+125636	5897729	Ur gwastell Nedeleg hengounel alaman eo ar bara-mel.		
+125637	5898082	Tom ha Mari o deus graet ur gwiñver e bara-mel.		
+125637	5898083	Ur gwiñver e bara-mel o deus graet Tom ha Mari.		
+125649	5898385	Kavout a reont mat ar c'hafe.		
+125649	5898386	Ar c'hafe a gavont mat.		
+125649	5898455	Sot int gant ar c'hafe.		
+125649	5898457	Ar c'hafe int sot gantañ.		
+125649	5898458	Int a zo sot gant ar c'hafe.		
+125650	5898397	C'hwerv eo ar c'hafe.		
+125650	5898398	Ar c'hafe 'zo c'hwerv.		
+125650	5898399	Ar c'hafe a zo c'hwerv.		
+125651	5898438	Ha kavout a rit mat ar c'hafe?		
+125651	5898440	Ar c'hafe a gavit mat?		
+125651	5898447	Ar c'hafe a gavoc'h mat?		
+125672	5911886	Met fall eo ar c'hafe.		
+125672	5911888	Ar c'hafe a zo fall avat.		
+125672	5911891	Fall eo a c'hafe avat.		
+125673	5922685	Evañ a ra re a gafe.		
+125673	5922686	Re a gafe a ev.		
+125673	5922688	Re a gafe a vez evet gantañ.		
+125674	5922689	Me a gav mat kafe mat.		
+125674	5922692	Me 'gav mat kafe mat.		
+125674	5922693	Kavout a ran mat kafe mat.		
+125675	5922720	Ne evan ket gwall alies kafe.		
+125675	5922722	Kafe na evan ket gwall alies.		
+125676	5922727	Goulenn a reas Tom muioc'h a gafe.		
+125676	5922728	Tom a c'houlennas muioc'h a gafe.		
+125676	5922732	Muioc'h a gafe a c'houlennas Tom.		
+125676	5922735	Tom a oa bet goulennet muioc'h a gafe gantañ.		
+125677	5922755	Blaz mat 'zo gant ar c'hafe-mañ.		
+125677	5922757	Gant ar c'hafe-mañ ez eus blaz-mat.		
+125679	5922859	Ar c'hafe a zeu goude ar pred.		
+125679	5922863	Goude ar pred e teu ar c'hafe.		
+125679	5922867	Dont a ra ar c'hafe war-lerc'h ar pred.		
+125680	5922951	Aet eo war zigresk priz ar c'hafe.		
+125680	5922952	Priz ar c'hafe a zo digresket.		
+125680	5922953	Digresket eo priz ar c'hafe.		
+125680	5922956	Ar c'hafe a zo aet e briz war zigresk.		
+125681	5922960	Ar c'hafe-mañ 'zo c'hwerv e vlaz gantañ.		
+125681	5922961	Blaz ar c'hafe-mañ a zo c'hwerv.		
+125683	5922980	Hag ur c'hafe a zo?		
+125683	5922982	Hag un ostaleri az eus?		
+125683	5922989	Hag un ostaleri a zo?		
+125683	5922990	Hag ur c'hafe az eus?		
+125684	5923014	Emporzhiañ a reomp kafe eus Bro-vBrezil.		
+125684	5923016	Eus Bro-vBrazil ec'h emporzhiomp kafe.		
+125685	5923031	Bez 'zo kafe ha kafe.		
+125685	5923032	Kafe ha kafe a zo.		
+125685	5923033	Kafe ha kafe 'zo.		
+125685	5923035	Bezañ a zo kafe ha kafe.		
+125686	5925308	Laosk ac'hanon paeañ da gafe!		
+125686	5925312	Laoskit ac'hanon paeañ ho kafe!		
+125687	5925336	Ur c'hafe, ez tije c'hoant?		
+125687	5925337	Ur c'hafe, 'tije c'hoant?		
+125688	5931786	Evañ a ran ma c'hafe hep sukr.		
+125688	5931787	Ma c'hafe a evan hep sukr.		
+125689	5931790	Ar c'hafe-mañ a zo blaz-mat gantañ.		
+125689	5931791	Blaz-mat a zo gant ar c'hafe-mañ.		
+125689	5931795	Blaz-mat 'zo gant ar c'hafe-mañ.		
+125689	5931797	Ar c'hafe-mañ 'zo blaz-mat gantañ.		
+125691	5931804	Lenn a ran ar gazetenn er c'hafe.		
+125691	5931806	Ar gazetenn a lennan er c'hafe.		
+125691	5931807	Er c'hafe e lennan ar gazetenn.		
+125694	5931910	A chaous... Diagarez!		
+125694	5931912	A kaoc'h... Digarez!		
+125695	5931939	Kaoc'h, dale 'zo warnon!		
+125695	5931940	Kaoc'h dale, 'zo ganin!		
+125696	5931949	Kaoc'h, dispignet em eus re a arc'hant.		
+125696	5931953	Kaoc'h, re a arc'hant a zo bet dispignet ganin.		
+125697	5931963	Kaoc'h, disoñjet em eus ma ger-kuzh!		
+125697	5931964	Kaoc'h, lonket ma ger-kuzh ganin!		
+125697	5931965	Kaoc'h, disoñjet ma ger-kuzh ganin!		
+125701	5932019	Puten, gwir a oa ganit!		
+125701	5932023	Puten, gwir 'oa ganit!		
+125701	5932026	Puten, rezon poa!		
+125707	5934382	Mat eo ar gwin-mañ.		
+125707	5934384	Ar gwin-mañ 'zo mat.		
+125708	5934396	Degas a rin gwin.		
+125708	5934402	Gwin a vo degaset ganin.		
+125709	5934457	Ma gwin eo.		
+125709	5934460	Ma gwin din eo.		
+125709	5934462	Ma gwin din-me eo.		
+125710	5934464	Ho kwin eo.		
+125710	5934466	Ho kwin deoc'h eo.		
+125710	5934467	Ho kwin deoc'h-c'hwi eo.		
+125711	5934489	Thomas a gav mat ar gwin.		
+125711	5934493	Ar gwin a vez kavet mat gant Thomas.		
+125711	5934494	Mat e vez kavet ar gwin gant Thomas.		
+125716	5945723	Hey, n'on eus ket echuet.		
+125716	5945724	Hey, n'eo ket echut ganeomp.		
+125718	5945742	Kenavo, ma merc'h!		
+125718	5945744	Kenavo, ma flac'h!		
+125722	5945954	Sinaadez eo ma gwreg.		
+125722	5945955	Ma gwreg a zo Sinaadez.		
+125722	5945957	Sinaadez eo ma maouez.		
+125724	5945978	Brudet eo ma c'hoar.		
+125724	5945979	Ma c'hoar a zo brudet.		
+125725	5946071	Setu ma maouez, Minna.		
+125725	5946073	Setu ma gwreg, Minna.		
+125726	5954674	Yann a ra kafe mat.		
+125726	5954675	Kafe mat a ra Yann.		
+125726	5954682	Yann a vez graet kafe mat gantañ.		
+125726	5954685	Kafe mat a vez graet gant Yann.		
+125727	5954677	Sklaer eo ar c'hafe-mañ.		
+125727	5954678	Ar c'hafe-mañ 'zo sklaer.		
+125727	5954679	Ar c'hafe-mañ a zo sklaer.		
+125728	5956297	Uzet eo da votoù.		
+125728	5956298	Da votoù 'zo uzet.		
+125728	5956299	Da votoù a zo uzet.		
+125734	6020441	Kasit din kafe.		
+125734	6020442	Degasit din kafe.		
+125734	6020444	Kas din kafe.		
+125734	6020445	Degas din kafe.		
+125735	6020537	Ober a raen evel ma ne gleven ket anezhañ.		
+125735	6020538	Ober a raen van da chom hep klevout.		
+125738	6020543	Klevout a ran Tom oc'h huchal.		
+125738	6020544	Klevout a ran Tom o vlejal.		
+125743	6020579	O c'hlevout a ran.		
+125743	6020580	Klevout a ran anezho.		
+125745	6020590	Klevout a ran Mari-Vorganed.		
+125745	6020591	Mari-Vorganed a glevan.		
+125746	6020592	Dont a rin en-dro warc'hoazh ma 'z eo posupl.		
+125746	6020593	Warc'hoazh e teuin en-dro ma 'z eo posupl.		
+125746	6020595	Ma 'z eo posupl e teuin en-dro warc'hoazh.		
+125750	6020959	Dont a ran eus Saitama.		
+125750	6020960	Eus Saitama e teuan.		
+125752	6020978	Stolier eo.		
+125752	6020980	Stolier eo eñ.		
+125752	6020982	Eñ 'zo stolier.		
+125752	6020983	Ur stolier eo.		
+125752	6020984	Ur stolier eo eñ.		
+125752	6020985	Ur stolier 'zo anezhañ.		
+125752	6020986	Stolier 'zo anezhañ.		
+125754	6021031	Deus evel m'emaout!		
+125754	6021089	Deus giz m'emaout.		
+125759	6021077	O paouez kompren emaon.		
+125759	6021078	Emaon o paouez kompren.		
+125759	6021079	Emaon o paouez plomañ.		
+125759	6021081	O paouez plomañ emaon.		
+125764	6021125	Deus da drinkañ ganin.		
+125764	6021127	Deus da stekiñ gwerennoù ganin.		
+125766	6021141	Deus d'am burev.		
+125766	6021142	Deus da va burev.		
+125768	6021146	Deus! Erc'h a ra amañ.		
+125768	6021152	Deus! Kac'hat an aelez amañ.		
+125772	6021164	Dont a ran fenoz.		
+125772	6021167	Dont a ran emberr.		
+125777	6021240	Lavar dezhañ dont.		
+125777	6021241	Lavarit dezhañ dont.		
+125779	6023166	Graet en deus kakac'h pep-lec'h.		
+125779	6023167	Kac'het en deus pep-lec'h.		
+125780	6023170	Mammig, kac'het em eus en va bragoù.		
+125780	6023171	Mammig, graet em eus en ma bragoù.		
+125782	6023191	Pebezh drol a zen!		
+125782	6023192	Pebezh den drol!		
+125782	6023193	Pebezh den farsus!		
+125782	6023194	Pebezh den fentus!		
+125783	6023344	Pelec'h an diaoul emaout?		
+125783	6023347	Pelec'h an diaoul emaoc'h?		
+125788	6023553	Ar c'hazh a zo kozh.		
+125788	6023554	Kozh eo ar c'hazh.		
+125788	6023555	Ar c'hazh 'zo kozh.		
+125789	6023582	Petra 'ra ar c'hazh?		
+125789	6023583	Petra a vez graet gant ar c'hazh?		
+125792	6028154	'Toare en deus ur pezh pich.		
+125792	6028155	'Toare en deus ur pikol pich.		
+125793	6035898	Amerdourez vihan!		
+125793	6035899	Amerdour bihan!		
+125796	6035914	Pebezh ael bihan!		
+125796	6035916	Pebezh aelig!		
+125796	6035917	Pebezh kerubin!		
+125796	6035918	Pebezh kaezhig doue!		
+125797	6035922	Ur banne bihan?		
+125797	6035923	Ur banneig?		
+125800	6036088	Meunam al labous bihan.		
+125800	6036090	Meunam an evn bihan.		
+125801	6071578	An Italianed a ev alies kafe.		
+125801	6071579	Kafe a vez evet alies gant an Italianed.		
+125801	6071580	Evet e vez kafe alies gant an Italianed.		
+125851	827674	Kozh eo an douar, sot n'eo ket.		
+125851	6072753	An douar n'eo ket kozh ha sot.		
+125920	6073007	Pa vez an avel a du e vez gwentat.		
+125920	6073010	Pa'z eus avel eo gwentañ zo d'ober.		
+126014	6334043	N'am eus ket kemeret strinkadenn ebet.		
+126014	6334044	N'am eus ket kemeret douchenn ebet.		
+126015	6334048	Pelec'h e komzez Galleg?		
+126015	6334050	'Ba' pelec'h komzez Galleg?		
+126015	6334051	Pelec'h e pregez Galleg?		
+126016	6334134	Butuniñ a rae dalc'hmat.		
+126016	6334137	Dalc'hmat e vutune.		
+126018	6334156	Butunet az peus?		
+126018	6334157	Butunet 'z peus?		
+126018	6334158	Butunet peus?		
+126018	6334159	Butunet ho peus?		
+126018	6334166	Te az peus butunet?		
+126018	6334170	C'hwi eo ho peus butunet?		
+126019	6334250	Butuniñ a ra kalz.		
+126019	6334251	Butuniñ a ra-hi kalz.		
+126019	6334252	Kalz he butun.		
+126020	6334324	Pêr out.		
+126020	6334327	Mein out.		
+126020	6334329	Te 'zo Pêr.		
+126020	6334330	Te 'zo mein.		
+126029	902979	Klask a rae ul labour mat.		
+126029	902985	Ul labour mat a glaske.		
+126033	928456	Me a zesk un tamm saozneg.		
+126033	928457	Un tamm saozneg a zeskiñ.		
+126035	944502	Kompren a ran. Trugarez vras.		
+126035	944508	Kompren a ran. Mersi bras.		

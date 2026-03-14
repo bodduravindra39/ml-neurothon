@@ -1,0 +1,1641 @@
+0	473497	Ég er svangur.		
+0	476782	Ég er glorsoltinn!		
+0	476783	Ég er sársvangur!		
+0	476784	Ég er að deyja úr hungri!		
+0	478618	Ég er þyrst.		
+0	482647	Ég er virkilega svangur.		
+0	658126	Ég er svöng.		
+0	1318386	Ég er mjög svöng.		
+0	1318388	Ég er mjög svangur.		
+0	1321870	Ég er svolítið svangur.		
+10	860029	Talarðu ensku?		
+10	860030	Kanntu að tala ensku?		
+10	1356550	Talar hann ensku?		
+13	846397	Ég er svolítið þreyttur.		
+13	846398	Ég er svolítið þreytt.		
+13	846399	Ég hugsa að ég sé bara þreyttur.		
+40	483529	Vorið er komið.		
+40	488588	Vorið kom.		
+50	743250	Hvers vegna ertu svona döpur?	353	
+50	744820	Hví ertu svo döpur?		
+50	744821	Hví ertu svo dapur?		
+56	384158	Ég hef verið mjög upptekinn undanfarið.		
+56	473519	Ég geng í skóla.		
+56	486949	Ég læri.		
+56	788046	Ég er að lesa bók.		
+75	399287	Ég tala ekki japönsku.		
+75	1322938	Hann talar ensku.		
+138	472993	Reikninginn, takk.		
+138	624010	Gæti ég vinsamlegast fengið reikninginn?		
+167	495049	Hundurinn er minn.		
+167	495050	Hundurinn tilheyrir mér.		
+171	493019	Þú vinnur of mikið.		
+171	725482	Þú ert vinnusjúklingur.		
+171	725484	Þú ert vinnusjúkur.		
+183	828861	Opnaðu dyrnar.		
+183	831722	Vinsamlegast opnaðu dyrnar.		
+183	834517	Taktu dyrnar úr lás.		
+183	1315610	Opnaðu.		
+256	706943	Við náum þangað líklega fyrir myrkur.		
+256	706944	Það er líklegt að við náum þangað fyrir myrkur.		
+293	624013	Reikningurinn verður að greiðast í dag.		
+293	624014	Það verður að borga reikninginn í dag.		
+336	1322931	Hann er enn ungur.		
+336	1322932	Hann er ungur enn.		
+336	1322933	Hann er ennþá ungur.		
+444	543851	Hver er uppáhalds setningin þín?		
+444	543852	Hver er þín uppáhalds setning?		
+447	675558	Hann elskar þá.		masculine object;lnk to alternative gender;masculine subject
+447	675559	Hann elskar þær.		feminine object;lnk to alternative gender;masculine subject
+447	675560	Hann elskar þau.		neuter object;lnk to alternative gender;masculine subject
+447	888062	Hún dáði hann.		
+447	888064	Hún dáir hann.		
+447	1316207	Hann elskar hana.		
+519	473534	Það var smá mjólk eftir í flöskunni.		
+519	788778	Það er lítið af mjólk eftir í flöskunni.		
+537	428521	Það rignir.		
+537	868030	Það tók að rigna.		
+599	907650	Barnið er sofnað.		
+599	4020767	Barnið er sofandi.		
+688	493897	Ég kom þangað í gær.		
+688	494498	Ég kom hingað í gær.		
+691	831803	Hvers er þessi stílabók?		
+691	831804	Hver á þessa stílabók?		
+813	384688	Reykingar eru vondar fyrir heilsuna.		
+813	854261	Reykingar eru ekki góðar fyrir heilsuna.		
+824	846405	Ég er með snert af flensu.		
+824	1323341	Ég er með slæmt kvef.		
+824	1323342	Ég er illa kvefuð.		
+824	1323343	Ég er illa kvefaður.		
+824	1324672	Ég er með nefrennsli.		
+824	1337035	Ég er með háan hita.		
+857	504867	Geturðu leyst vandamálið?		
+857	504868	Geturðu leyst dæmið?		
+953	861118	Ég fékk góða hugmynd.		
+953	1353684	Ég er með góða hugmynd.		
+1127	733945	Aldrei hefi ég séð slíkan hlut.		
+1127	733946	Aldrei hefi ég séð slíkt.		
+1127	733947	Aldrei hefi ég séð slíkt og annað eins.		
+1308	4009996	Má bjóða þér te eða kaffi?		
+1308	4010000	Má bjóða ykkur te eða kaffi?		
+1308	4171415	Vilt þú te eða kaffi?		
+1479	478959	Ég vil ekki fara í skólann.		
+1479	478961	Ég vil ekki ganga í skóla.		
+1515	1321833	Hún vann áfram.		
+1515	1321834	Hún hélt áfram að vinna.		
+1525	837450	Velkominn á Tatoeba.		
+1525	837451	Velkomin á Tatoeba.		
+1525	837454	Velkominn á heimasíðu Tatoeba verkefnisins.		
+1529	504910	Þú verður að grípa gæsina meðan hún gefst.		
+1529	5003439	Hamraðu járnið meðan það er heitt.		
+1577	545052	Hvað mundirðu gera ef þú værir í mínum sporum?		
+1577	545648	Hvað mundirðu gera í mínum sporum?		
+1621	1315535	Ég er vakandi.		
+1621	1317145	Ég er ekki syfjuð.		
+1621	1317146	Ég er ekki syfjaður.		
+1707	827603	Hví gréstu?		
+1707	827606	Sökum hvers gréstu?		
+1767	477821	Mér finnst leiðinlegt að læra.		
+1767	537222	Ég hata að læra.		
+1767	874205	Ég hata vinnuna mína.		
+1856	482938	Hvenær ferðu heim?		
+1856	494503	Hvenær ferðu aftur til baka?		
+1856	658120	Hvenær kemurðu?		
+1856	1329173	Hvenær byrjar það?		
+1912	427752	Ekki opna hurðina.		
+1912	831725	Þú mátt ekki opna dyrnar.		
+1916	385718	Ég mun reyna.		
+1916	870036	Ég skal gera mitt besta.		
+1916	870039	Ég geri mitt besta.		
+1921	852794	Enginn getur aðskilið þau.		
+1921	852796	Enginn getur skilið þau að.		
+1921	852797	Enginn getur skilið þau í sundur.		
+1963	785728	Sá sem krefst mikils, fær mikið. Sá sem krefst of mikils, fær ekki neitt.		
+1963	5003404	Betra en ekkert.		
+1963	5003455	Neyðin kennir naktri konu að spinna.		
+1964	482336	Það er aldrei of seint að læra.		
+1964	698413	Enginn er of gamall til að læra.		
+1964	5003451	Betra er seint en aldrei.		
+2143	4000838	Er hann að drekka kaffi?		
+2143	4009979	Má bjóða þér kaffi?		
+2143	4009991	Má bjóða ykkur kaffi?		
+2211	502960	Þú verður að leggja harðar að þér við námið.		
+2211	502963	Þú verður að æfa þig meira.		
+2211	862102	Þú verður að læra meira.		
+2215	460453	Ég þvæ mér.		
+2215	460454	Ég þvæ sjálfan mig.		
+2225	652992	Hann skrifar bækur.		
+2225	1316655	Hann er rithöfundur.		
+2286	1316190	Það er skýjað.		
+2286	1339293	Það var að dimma.		
+2296	853845	Hver á þessa bók?		
+2296	853847	Hvers er þessi bók?		
+2303	863092	Láttu mig hafa eina pappírsörk.		
+2303	863093	Láttu mig fá eina blaðsíðu.		
+2466	450812	Mig vantar kort.		
+2466	450814	Ég þarf kort.		
+2467	479464	Takið þið greiðslukort?		cmt alternative vocabulary
+2467	511452	Tekurðu greiðslukort?		cmt alternative vocabulary
+2512	1315565	Taktu strætó.		
+2512	1315566	Takiði strætó.		
+2626	385541	Smá safa, takk.		
+2626	385542	Safa, takk.		
+2654	827619	Hvar er salernið?		
+2654	827620	Hvar er snyrtingin?		
+2654	827650	Hvar er klósettið?		
+2655	827613	Klósettið er uppi.		
+2655	827615	Salernið er uppi.		
+2717	469342	Hún er systir mín.		
+2717	469343	Hún er eldri systir mín.		
+2717	1320754	Hann er bróðir minn.		
+2949	625272	Ég er einmanna.		
+2949	736721	Ég er frjáls núna.		
+2949	793800	Nú er ég frjáls.		
+2949	1316218	Ég er laus.		
+2951	1329118	Þetta er hjólið mitt.		
+2951	4010178	Þetta er bíllinn minn.		
+2962	390420	Hann er kennari.		
+2962	1323718	Þú ert kennari.		
+2992	683929	Hversu gömul ertu?		
+2992	7344916	Hversu gamall ert þú?		
+2992	7344917	Hversu gömul ert þú?		
+3004	389228	Trúirðu á tilvist Guðs?		
+3004	496233	Trúirðu á Guð?		cmt link to related
+3018	1322917	Áttu bíl?		
+3018	1322918	Ertu með bíl?		
+3087	675139	Fuglar syngja.		
+3087	675153	Fuglarnir syngja.		
+3174	740801	Ég keypti nýjan bíl handa henni.		
+3174	740802	Ég keypti henni nýjan bíl.		
+3192	495598	Þú ert frjáls til að fara heim.		
+3192	495599	Þér er frjálst að fara heim.		
+3206	543856	Þið verðið að laga ykkur að reglunum.		
+3206	1137829	Maður verður að fylgja reglunum.		
+3214	515546	Það er bók hérna.		
+3214	515547	Þetta er bók.		
+3283	1337009	Hann elskaði hana einu sinni.		
+3283	1337011	Hann elskaði hana áður fyrr.		
+3326	472990	Ég er með höfuðverk.		
+3326	1316601	Mér er illt í höfðinu.		
+3326	7319713	Höfuðið á mér er að springa.		
+3372	477822	Ég er Ameríkani.		
+3372	477823	Ég er Bandaríkjamaður.		
+3409	3799232	Ég er liðsforingi.		
+3409	3799233	Ég er lögreglumaður.		
+3410	465337	Ég er strákur.		
+3410	675251	Ég er karlmaður.		
+3461	388897	Gætirðu vinsamlegast talað aðeins hægar?		
+3461	427991	Vinsamlegast ekki tala svona hratt.		
+3461	473102	Vinsamlegast talaðu hægar!		
+3461	5314498	Talaðu hægar.		
+3540	512944	Ekki er allt gull sem glóir.		
+3540	645726	Ekki dæma fólk af útliti þess.		
+3540	646073	Útlit er blekkjandi.		
+3590	1337017	Hann vinnur fyrir banka.		
+3590	1339312	Hún vinnur í banka.		
+3651	495020	Þetta er ástæðan fyrir því að ég kom aftur.		
+3651	495021	Þetta er ástæða þess að ég kom aftur.		
+3744	908519	Hún fór með vinum sínum.		
+3744	908521	Hún fór með vinkonum sínum.		
+3779	388450	Ég var í bíói.		
+3779	511490	Ég var í bíó.		
+3781	653275	Við förum í bíóið.		
+3781	653277	Við förum í kvikmyndaleikhúsið.		
+3788	910322	Gætirðu vinsamlegast sagt mér farsímanúmerið þitt?		
+3788	910323	Gætirðu vinsamlegast gefið mér farsímanúmerið þitt?		
+3788	910324	Gætirðu vinsamlegast látið mig fá farsímanúmerið þitt?		
+3842	451220	Fyrstur kemur, fyrstur fær.		
+3842	5003446	Morgunstund gefur gull í mund.		
+3845	5003459	Fjarlægðin gerir fjöllin blá.		
+3845	5003460	Fjarlægðin gerir fjöllin blá og mennina mikla.		
+3960	488544	Ég er gift.		cmt link to related
+3960	488545	Ég er kvæntur.		cmt link to related
+4144	1316653	Hann er unglegur.		
+4144	1316654	Hann lítur út fyrir að vera ungur.		
+4204	1353674	Ég er ekki vitund þreytt.		
+4204	1353675	Ég er alls ekki þreytt.		
+4204	1353676	Ég er ekki neitt þreytt.		
+4447	1324673	Engan sakaði.		
+4447	1324675	Enginn slasaðist.		
+4447	1324676	Enginn meiddist.		
+4475	1322946	Ég er jafn gömul.		
+4475	1322947	Ég er jafn gamall.		
+4475	1322948	Ég er jafnaldra.		
+4538	493095	Þér lítur út fyrir að leiðast.		
+4538	1364268	Hann leit ansi þreyttur út.		
+4538	1364269	Hann leit út fyrir að vera ansi þreyttur.		
+4630	854202	Væri þér sama þótt ég reykti?		
+4630	854206	Er þér sama þótt ég reyki?		
+4713	1351278	Af hverju hljópst hann á brott?		
+4713	1351279	Af hverju hljóp hann í burtu?		
+4782	481667	Við fórum til Lundúna í fyrra.		
+4782	481670	Í fyrra fórum við til Lundúna.		cmt alternative vocabulary
+5061	511469	Hún bakaði mér köku.		
+5061	690341	Hún bakaði köku handa mér.		
+5061	1324703	Hún bakaði handa mér köku.		
+5137	1351282	Þú ert góður kokkur.		
+5137	1351283	Þú ert góður að elda.		
+5147	466046	Gerðu það sem hann segir þér.		
+5147	466047	Gerðu það eins og hann segir þér.		
+5147	1323731	Gerðu eins og hann segir.		
+5357	586653	Þú munt missa af lestinni ef þú flýtir þér ekki.		lnk to alternative wording;lnk to alternative number
+5357	586656	Þið munuð missa af lestinni ef þið flýtið ykkur ekki.		lnk to alternative wording;lnk to alternative number
+5357	586719	Flýttu þér eða þú missir af lestinni.		
+5377	795477	Viltu ekki annan bjór?		
+5377	795479	Viltu meiri bjór?		
+5439	385568	Ekki traðka á grasinu.		
+5439	1324667	Gangið ekki á grasinu.		
+5563	470207	Áttu morgunmat heima?		
+5563	470208	Borðarðu morgunmat heima hjá þér?		
+5565	504213	Þú verður að líta eftir barninu.		
+5565	504214	Þú verður að hugsa um barnið.		
+5603	587094	Flýttu þér og þú munt geta náð lestinni.		lnk to alternative number
+5603	587095	Flýtið ykkur og þið munuð geta náð lestinni.		lnk to alternative number
+5735	831746	Bankaðu á dyrnar.		
+5735	831747	Bankaðu á hurðina.		
+5735	831748	Dreptu á dyrnar.		
+5737	511475	Ertu þreytt?		feminine;lnk to alternative gender
+5737	511476	Ertu þreyttur?		masculine;lnk to alternative gender
+5737	3998662	Ertu þreyttur núna?		
+5737	3998663	Ertu þreytt núna?		
+5780	385208	Senn líður að jólum.		
+5780	385209	Jólin eru á næsta leiti.		
+5780	1329192	Jólin eru að koma.		
+5867	1324696	Hún hélt áfram að gráta.		
+5867	1324698	Hún grét áfram.		
+5878	1323740	Hann er ekki kominn ennþá.		
+5878	1323741	Hann er ekki ennþá kominn.		
+5934	451967	Það er engin þörf á því að biðjast afsökunar.		
+5934	495575	Þú þarft ekki að biðjast afsökunar.		
+5997	763938	Talið þið þýsku?		
+5997	785401	Taliði þýsku?		
+6159	1356561	Eigðu góð jól.		
+6159	1356562	Eigiði góð jól.		
+6159	1356563	Gleðileg jól.		
+6159	5027815	Hafið það gott um jólin.		
+6172	701829	Ég hlakka til að hitta þig aftur áður en langt um líður.		
+6172	862117	Ég hlakka til að hitta þig bráðum aftur.		
+6380	763071	Mér líka kettir.		
+6380	910327	Mér líkar vel við ketti.		
+6665	511950	Ertu ný hérna?		lnk to alternative gender
+6665	511951	Ertu nýr hérna?		lnk to alternative gender
+6684	386303	Þessi hundur borðar næstum allt.		
+6684	386304	Þessi hundur borðar næstum hvað sem er.		
+6732	1318372	Ég hata stjórnmál.		
+6732	1318374	Ég hata pólitík.		
+6754	478616	Ég samþykki, en einungis með einu skilyrði.		cmt alternative vocabulary
+6754	478617	Ég samþykki það, en með einu skilyrði.		
+6854	513954	Hann lyfti höndum.		
+6854	513955	Hann lyfti hendi.		
+6876	387674	Ég er með orðabók.		
+6876	387675	Ég á orðabók.		
+6995	828895	Þessi myndavél er ódýr.		
+6995	828896	Þetta er ódýr myndavél.		
+7023	465359	Hann er vinur hennar.		
+7023	790343	Hann er hennar vinur.		
+7121	879039	Fjölskyldan mín er áskrifandi að dagblaði.		
+7121	879040	Við erum áskrifandi að dagblaði.		
+7150	4025631	Ekki rífast.		
+7150	4025632	Hættið að rífast.		
+7264	468938	Það eru nokkrar bækur á borðinu.		
+7264	794577	Á borðinu er bók.		
+7264	2345950	Bókin liggur á borðinu.		
+7268	451237	Dragið ekki dár að útlendingum.		
+7268	451238	Gerið ekki grín að útlendingum.		
+7319	489299	Þú hefðir átt að segja honum sannleikann.		
+7319	643249	Þú ættir að segja sannleikann.		
+7375	1316639	Gefðu henni það.		
+7375	1316641	Gefðu honum það.		
+7436	507287	Klukkan hvað ferðu yfirleitt á fætur?		
+7436	863024	Klukkan hvað fer hún á fætur?		
+7450	833335	Ég var hamingjusamur í gær.		
+7450	833336	Ég var glaður í gær.		
+7521	2994943	Er hann dauður?		
+7521	4413694	Er hann dáinn?		
+7602	852711	Ég er ekki í skapi til að þýða þessa setningu.		
+7602	906361	Ég get ekki þýtt þessa setningu.		
+7718	852688	Taro, farðu og burstaðu tennurnar.		
+7718	852691	Taro, farðu að bursta tennurnar.		
+7720	891653	Keyptirðu miða í báðar leiðir?		
+7720	891657	Keyptirðu miða til baka?		
+7759	1353624	Ég hef gaman af því að lesa bækur.		
+7759	1353625	Ég les gjarnan bækur.		
+7759	1353627	Mér finnst gaman að lesa bækur.		
+7759	1353631	Ég elska að lesa bækur.		
+7759	5698141	Lestur gerir mig glaðann.		
+7797	469045	Þetta er mynd af systur minni.		
+7797	469324	Þetta er ljósmynd yngri systur minnar.		
+7797	469325	Þetta er ljósmynd af yngri systur minni.		
+8045	1322912	Er ég handtekin?		
+8045	1322913	Er ég handtekinn?		
+8235	387931	Mig langar að ferðast um heiminn.		
+8235	869967	Mér þætti gaman að fara á bát umhverfis heiminn.		
+8258	813359	Þetta er húsið hans.		
+8258	1323389	Þetta þarna er húsið hennar.		
+8271	664730	Kíev er höfuðborg Úkraínu.		
+8271	664731	Höfuðborg Úkraínu er Kíev.		
+8415	473530	Allir elska hana.		
+8415	505716	Allir elska hann.		
+8444	723611	Hesturinn tilheyrir mér.		
+8444	723612	Hesturinn er minn.		
+8444	791902	Þetta er minn hestur.		
+8470	428525	Það kemur á óvart.		
+8470	545753	Hvílík óvænt uppákoma!		
+8493	866248	Viltu að ég kalli á leigubíl?		
+8493	866251	Viltu gjöra svo vel að kalla á leigubíl fyrir mig?		
+8494	1322927	Hann er enn á lífi.		
+8494	1322929	Hann lifir enn.		
+8578	1351354	Við erum frændur.		
+8578	1351356	Við erum frænkur.		
+8578	1351358	Við erum frændsystkini.		
+8579	1323349	Ég þarf pappír.		
+8579	1323356	Mig langar í pappír.		
+8593	482646	Hún er á skrifstofunni sinni.		
+8593	513956	Hann er að læra við skrifborðið sitt.		
+8593	1322926	Hann er við skrifborðið sitt.		
+8778	834451	Dyrnar opnuðust.		
+8778	836189	Dyrnar opnuðust sjálfkrafa.		
+8778	836190	Dyrnar köstuðust upp.		
+8976	863031	Karlmenn eru almennt hávaxnari en konur.		
+8976	863032	Almennt eru karlar hærri en konur.		
+9108	1321835	Hún kvaddi.		
+9108	1321837	Hún sagði bless.		
+9335	1323752	Hér kemur rútan.		
+9335	1323754	Hér kemur strætisvagninn.		
+9335	1323755	Hér kemur strætóinn.		
+9335	1323756	Hér kemur strætó.		
+9363	5002578	Ég á eldri bróður.		
+9363	5002579	Ég á einn eldri bróður.		
+9391	486953	Við vorum öll þreytt.		cmt alternative gender
+9391	1323652	Við vorum allar þreyttar.		
+9391	1323655	Við vorum allir þreyttir.		
+9421	1321856	Þeir gengu í hjónaband.		
+9421	1321860	Þau giftust.		
+9441	428529	Ekki gleyma miðanum.		
+9441	3998649	Ekki gleyma farmiðanum þínum.		
+9443	763486	Manst þú?		lnk to alternative wording
+9443	785360	Manstu?		
+9470	495615	Þú verður að sinna skyldu þinni.		
+9470	541999	Þú verður að gera skyldu þína.		
+9500	1355156	Þessi er fegurri.		
+9500	1355157	Þessi er fallegri.		
+9624	848543	Ég elska að ferðast.		
+9624	1321867	Mér finnst gaman að ferðast.		
+9633	578126	Hún elskaði mig sem og ég hana.		
+9633	578147	Hún elskaði mig líkt og ég elskaði hana.		
+9679	1356501	Þú ert ekki japönsk.		
+9679	1356502	Þú ert ekki japanskur.		
+9679	1356504	Þú ert ekki Japani.		
+9694	1323365	Ég er ekki tilbúin enn.		
+9694	1323366	Ég er ekki tilbúinn enn.		
+9694	1323367	Ég er ekki ennþá tilbúin.		
+9747	1318342	Hver braut þetta?		
+9747	1318343	Hver eyðilagði þetta?		
+9756	473101	Hvenær komumst við á leiðarenda?		
+9756	698381	Hvenær verðum við komin?		
+9768	385897	Hvenær hittirðu hana?		
+9768	468901	Hvenær hittirðu hann?		
+9786	665882	Hún keypti tólf egg.		
+9786	665883	Hún keypti tylft eggja.		
+9886	1316213	Ég nota hann.		
+9886	1316214	Ég nota hana.		
+9886	1316215	Ég nota það.		
+9910	451972	Af hverju skyldi hann hafa gert þetta?		
+9910	879043	Hví gerði hún svona lagað?		
+9910	879044	Af hverju gerði hún svona nokkuð?		
+9911	828351	Gefðu mér vinsamlegast annað tækifæri.		
+9911	828352	Gefðu mér annað tækifæri.		
+10081	673131	Hún brosti.		
+10081	1316626	Hún er að gráta.		
+10081	1316627	Hún grætur.		
+10085	451968	Klukkan stoppaði.		
+10085	451971	Klukkan hefur stoppað.		
+10168	386346	Mig verkjar enn í lappirnar.		
+10168	386347	Ég meiði mig enn í löppunum.		
+10222	1355166	Strákurinn tók að gráta.		
+10222	1355168	Strákurinn byrjaði að gráta.		
+10222	1355170	Strákurinn fór a gráta.		
+10248	833324	Ég hjálpaði honum í gær.		
+10248	1312226	Ég hjálpaði þeim í gær.		
+10287	460446	Teningunum hefur verið kastað.		
+10287	484927	Teningunum er kastað.		proverb;by Julius Caesar
+10313	1321847	Bíllinn er til.		
+10313	1321848	Bíllinn er tilbúinn.		
+10317	1319595	Hann á þennan bíl.		
+10317	1319596	Þessi bíll tilheyrir honum.		
+10317	1319598	Þetta er bíllinn hans.		
+10317	1321843	Þessi bíll tilheyrir henni.		
+10344	473520	Hún er með blá augu.		
+10344	473521	Augun hennar eru blá.		
+10359	387933	Gætirðu lánað mér pennann þinn?		
+10359	387934	Gætirðu lánað mér penna?		
+10399	828849	Hann málaði hurðina bláa.		
+10399	828850	Hann málaði dyrnar bláar.		
+10652	478592	Ef þið getið ekki átt ekki börn getið þið alltaf ættleitt.		
+10652	478593	Ef þú getur ekki átt börn geturðu alltaf ættleitt.		
+10921	908294	Hún sættist við vin sinn.		
+10921	908295	Hún sættist við vinkonu sína.		
+10986	491493	Þú ættir að fá þér klippingu.		
+10986	516253	Þú þarft að fara í klippingu.		
+10990	860013	Kanntu að synda?		
+10990	860014	Geturðu synt?		
+10993	502984	Langar þig í eitthvað?		lnk to related
+10993	502986	Viltu eitthvað?		lnk to related
+11015	514733	Skórnir þínir eru hérna.		
+11015	690308	Skórnir þínir eru hér.		
+11015	690309	Hérna eru skórnir þínir.		
+11016	503358	Í hvaða framhaldsskóla ertu?		
+11016	514922	Hvar er skólinn þinn?		
+11025	543488	Þið eruð ungir drengir.		
+11025	543490	Þið eruð ungir piltar.		
+11025	543492	Þið eruð ungir strákar.		
+11085	791508	„Komdu og sjáðu“, sagði Philip.		
+11085	791509	„Komið og sjáið“, sagði Philip.		
+11126	385315	„Kemur hann?“ „Nei, ég held ekki.“		
+11126	480128	„Mun hann koma?“ „Nei, það held ég ekki.“		
+11141	886387	Sýndu mér vinsamlegast myndirnar.		
+11141	886389	Sýndu mér vinsamlegast ljósmyndirnar.		
+11190	1324711	Þegiðu og hlustaðu!		
+11190	1324713	Haltu kjafti og hlustaðu!		
+11253	487134	Ég las bók meðan ég borðaði.		
+11253	487135	Ég les bók meðan ég borða.		
+11297	516214	Ég vildi óska að þú hefðir sagt mér sannleikann.		
+11297	1355184	Segðu mér sanna sögu.		
+11799	503347	Þú getur alltaf stólað á Tom.		lnk to alternative wording
+11799	503348	Þú getur alltaf reitt þig á Tom.		lnk to alternative wording
+11967	874143	Af hverju segirðu það?		
+11967	874144	Hvers vegna segirðu það?		
+11977	1351342	Farðu aftur í sætið þitt.		
+11977	1351345	Farið aftur í sætin ykkar.		
+12066	833305	Mig dreymdi skrítinn draum í gærnótt.		
+12066	865347	Mig dreymdi undarlegan draum í nótt.		
+12067	833300	Ég var upptekinn í gær.		
+12067	833301	Ég var upptekin í gær.		
+12089	586659	Flýttu þér eða þú verður seinn.		lnk to alternative gender;lnk to alternative number
+12089	586661	Flýtið ykkur eða þið verðið seinir.		lnk to alternative gender;lnk to alternative number
+12151	504864	Þú verður að skila bókinni til hans.		cmt on situation;lnk to related
+12151	504888	Þú verður að skila honum bókinni.		cmt on situation;lnk to related
+12223	480961	Hlutir sem þú sérð með augunum eru ekki endilega sannir.		
+12223	481221	Það sem þú sérð með augunum er ekki endilega satt.		
+12274	1315550	Ég get synt.		
+12274	1315551	Ég kann að synda.		
+12274	1321802	Ég er fær um að synda.		
+12432	387930	Ég hef gaman af skíðum.		
+12432	3795375	Mér finnst gaman að skíða.		
+12485	496512	Vannstu heimavinnuna þína sjálf?		cmt alternative gender
+12485	496513	Vannstu heimavinnuna þína sjálfur?		cmt alternative gender
+12631	1316204	Geturðu komið?		
+12631	1316206	Kemstu?		
+12631	7467647	Komist þið?		
+12631	7467651	Getið þið komið?		
+12936	583568	Við erum jafnir.		lnk to alternative wording
+12936	583570	Við erum jöfn.		lnk to alternative gender
+12936	583589	Við erum jafnar.		lnk to alternative gender
+13045	3801938	Eru þær systur?		
+13045	3801939	Eru þeir bræður?		
+13270	1318336	Þeir rifust.		
+13270	1318337	Þær rifust.		
+13270	1318338	Þau rifust.		
+13278	511970	Hann laug að mér.		
+13278	516211	Þú laugst að mér, er það ekki?		
+13363	473558	Hvað er þessi fiskur kallaður á ensku?		
+13363	473559	Hvað kallast þessi fiskur á ensku?		
+13434	477340	Ertu búinn að lesa þessa skáldsögu?		
+13434	504036	Ertu búinn að lesa skáldsöguna?		
+13578	475706	Ég skil ekki þýsku.		
+13578	482867	Ég tala ekki þýsku.		
+13578	827665	Ég get ekki talað þýsku.		
+13606	488126	Gólfið var þakið blóði.		
+13606	488127	Það var blóð út um allt gólf.		
+13749	1316583	Ég elska bíómyndir.		
+13749	1337050	Ég hef mjög gaman af bíómyndum.		
+13763	481869	Já, það gerist öðru hverju.		
+13763	481870	Já, það kemur öðru hverju fyrir.		
+13794	491478	Ég kann vel við Tom vegna þess að hann er heiðarlegur.		
+13794	491480	Mér líkar við Tom af því að hann er heiðarlegur.		
+13903	1318379	Ég get skíðað.		
+13903	1323347	Ég kann á skíði.		
+13942	384113	Segðu mér hvað þú vilt að ég geri.		
+13942	1329089	Segðu mér hvað ég á að gera.		
+14575	673829	Hann keyrir ákaflega hratt.		lnk to alternative vocabulary
+14575	673830	Hann keyrir mjög hratt.		lnk to alternative vocabulary
+14801	674598	Matarbirgðir okkar eru þrotnar.		
+14801	1329158	Við urðum uppiskroppa með mat.		
+14823	908802	Fer hún til Ameríku á næsta ári?		
+14823	908803	Fer hún til Ameríku næsta ár?		
+14898	387206	Það er auðvelt fyrir mig að lesa þessa bók.		
+14898	387207	Það er mér auðvelt að lesa þessa bók.		
+14898	387209	Ég á auðvelt með að lesa þessa bók.		
+14914	1315575	Hvernig gengur Mary?		
+14914	1315576	Hvernig líður Mary?		
+15032	795522	Peter líkist alls ekkert föður sínum.		
+15032	795523	Peter er alls ekkert líkur föður sínum.		
+15269	1316621	Hún hataði hann.		
+15269	1321824	Henni var illa við hann.		
+15269	1339302	Henni var ekki vel við hann.		
+15303	742989	Ég ætla að láta John gera við úrið mitt.		
+15303	742995	Ég ætla að fá John til að gera við úrið mitt.		
+15778	733935	Við verðum af láta af svo slæmum hefðum.		
+15778	733938	Við ættum að láta af svo vondri hefð.		
+15827	466876	Hann vinnur ekki. Hann er farinn á eftirlaun.		
+15827	466878	Hann er ekki með neina atvinnu. Hann er sestur í helgan stein.		
+16475	386377	Hann hafði mikinn áhuga á ferðalögum.		
+16475	1323747	Hann elskar að ferðast.		
+16948	496509	Þú ættir að hætta að drekka.		
+16948	496510	Þú ættir að gefa drykkju upp á bátinn.		
+17325	673239	Við ræddum um margt.		lnk to alternative wording
+17325	673240	Við töluðum um margt.		lnk to alternative wording
+17325	673241	Við ræddum margt.		lnk to alternative wording
+17961	482393	Það eru tíðir jarðskjálftar í Japan.		
+17961	482399	Japan hefur tíða jarðskjálfta.		
+17962	1315541	Reyndu aftur.		
+17962	1316573	Reyndu það aftur.		
+17962	1322899	Reyndu það einu sinni enn.		
+17962	3799251	Gerðu það aftur.		
+18007	385226	Hvernig ertu, Tom?		
+18007	385227	Hvað segirðu, Tom?		
+18033	515573	Ertu Japani?		lnk to alternative wording
+18033	515574	Ertu japönsk?		feminine object;lnk to alternative gender;lnk to alternative wording
+18033	515575	Ertu japanskur?		masculine object;lnk to alternative gender;lnk to alternative wording
+18033	1318063	Er hann japanskur?		
+18033	1318064	Er hann Japani?		
+18033	1318394	Er hún japönsk?		
+18033	1318395	Er hún Japani?		
+18051	698353	Hann strauk eldspýtu.		
+18051	698355	Hann kveikti í eldspýtu.		
+18071	515584	Þessi bók var einföld.		
+18071	1368316	Mér fannst bókin auðveld.		
+18088	1356566	Hann braust inn.		
+18088	1356567	Hann braust inn í hús.		
+18117	674602	Samstillum úrin.		
+18117	674603	Samstillum úrin okkar.		
+18119	1318383	Ég er örvhent.		
+18119	1318384	Ég er örvhentur.		
+18135	844977	Förum með strætó.		
+18135	1319425	Tökum strætó.		
+18143	468889	Hætti Mike að drekka áfenga drykki?		
+18143	468891	Er Mike hættur að drekka?		
+18248	496530	Þú ættir að hætta að reykja og drekka.		
+18248	496531	Þú ættir að gefa áfengi og tóbak upp á bátinn.		adapted translation
+18269	495612	Þú ert ábyrgur fyrir gerðum þínum.		
+18269	495613	Þú ert ábyrg fyrir gerðum þínum.		
+18301	1368338	Ég er vön hávaðanum.		
+18301	1368339	Ég er vanur hávaðanum.		
+18563	515581	Hversu lengi verðurðu í Japan?		
+18563	515582	Þar til hvenær verðurðu í Japan?		
+18629	388886	Þú ert eimanna, er það ekki?		
+18629	388887	Þú ert einmanna, ekki satt?		
+18663	478606	Þið gerðuð þetta viljandi!		
+18663	478607	Þú gerðir þetta viljandi.		
+18663	478609	Þú gerðir þetta af ásettu ráði!		cmt alternative grammatical number
+19112	385759	Ég leyni þig engu.		
+19112	385760	Ég held engu frá þér.		
+19112	885732	Ég hef ekki haldið neinum leyndarmálum frá þér.		
+19120	881760	Þeir geta veitt.		
+19120	881761	Þær geta veitt.		
+19120	881762	Þau geta veitt.		
+19120	881763	Þeir kunna að veiða.		
+19120	881772	Þeir sjóða niður fisk í dósir.		
+19120	881780	Þeir sjóða fisk niður í dósir.		
+19749	789067	Hann er ekki kærastinn minn, þetta er bara vinátta á sérkjörum.		
+19749	789068	Hann er ekki kærastinn minn. Bara vinur og bólfélagi.		
+19803	570343	Faðir minn keypti mér reiðhjól.		old-fashioned;lnk to alternative wording
+19803	570344	Pabbi minn keypti handa mér hjól.		lnk to alternative wording
+19944	1337037	Ég veit að þú ert ríkur.		
+19944	1337044	Ég veit að þið eruð ríkar.		
+25122	828858	Á ég að loka dyrunum?		
+25122	828859	Á ég að leggja hurðina aftur?		
+25438	538382	Ég ætla að bíða hérna þartil hann kemur.		
+25438	1979422	Ég bíð hérna þangað til hann kemur aftur.		
+26240	386008	Hann kemur stundum að hitta mig.		
+26240	853389	Komdu að hitta mig öðru hverju.		
+27798	1317135	Ég beygði til hægri.		
+27798	1317136	Ég snéri til hægri.		
+27972	466871	Hvað er símanúmerið hjá þér?		
+27972	466872	Hvað er símanúmerið þitt?		
+27978	666991	Nú eða aldrei.		
+27978	1323373	Það er núna eða aldrei.		
+28080	860077	Ef hún legði hart að sér gæti hún staðist prófið.		
+28080	860078	Ef hann legði hart að sér gæti hann staðist prófið.		
+28146	1364312	Ég er þreytt á vinnunni minni.		
+28146	1364313	Ég er þreyttur á vinnunni minni.		
+28146	1364314	Ég er komin með leið á vinnunni minni.		
+28204	813376	Ég er stoltur af skólanum mínum.		
+28204	813377	Ég er stolt af skólanum mínum.		
+28359	473404	Það mun taka heila eilífð að útskýra það allt saman.		
+28359	475192	Ég þyrfti heila eilífð til að útskýra alltsaman.		
+29166	1353593	Ég er ekki lengur þreytt.		
+29166	1353595	Ég er ekki þreytt lengur.		
+29166	1353598	Ég er ekki þreyttur lengur.		
+29327	570358	Gerðu heimavinnuna þína strax.		
+29327	570359	Gerðu heimavinnuna þína núna.		
+29365	1324564	Ég skal kaupa nýjan.		
+29365	1324565	Ég skal kaupa nýja.		
+29365	1324566	Ég skal kaupa nýtt.		
+29373	505471	Hvenær kláraðirðu það?		
+29373	505472	Hvenær laukstu því?		
+30159	3997213	Er ég ólétt?		
+30159	3997218	Er ég ófrísk?		
+30253	513180	Ég heiti Farshad.		
+30253	653229	Nafn mitt er Farshad.		
+30349	734002	Ekki hlaupa svona hratt.		
+30349	734003	Ekki hlaupa svona hart.		old-fashioned
+30349	734006	Ekki labba svona hratt.		
+30388	1337071	Ég kem aftur klukkan sex.		
+30388	1337073	Ég verð komin aftur klukkan sex.		
+30388	1337074	Ég verð kominn aftur klukkan sex.		
+30518	905151	Ég er ekki enn búinn að ákveða mig.		
+30518	905160	Ég er ekki búinn að ákveða mig ennþá.		
+30763	833344	Ég hitti pabba þinn í gær.		
+30763	833345	Ég hitti föður þinn í gær.		
+31035	1322944	Ég er hrædd við að fara.		
+31035	1322945	Ég er hræddur við að fara.		
+31176	493896	Kína er mun stærra en Japan.		
+31176	494499	Kína er stærra en Japan.		
+31266	3805673	Tallinn er höfuðborg Eistlands.		
+31266	3994381	Höfuðborg Eistlands er Tallinn.		
+31342	4000875	Viltu vinna í Þýskalandi?		
+31342	4000876	Viltu starfa í Þýskalandi?		
+31701	398803	Þúsundir útlendinga ferðast til Japans ár hvert.		
+31701	542964	Þúsundir útlendinga sækja Japan heim hvert ár.		
+31701	790348	Þúsundir útlendinga ferðast til Japans á hverju ári.		
+32091	734846	Þetta eru ekki lyklarnir mínir.		
+32091	791896	Ég á ekki þessa lykla.		
+32308	3994568	Þetta er sjúkrahús.		
+32308	3994569	Þetta er spítali.		
+32535	468923	Það er ekki til meira salt.		
+32535	468926	Saltið er búið.		
+32641	564498	Hann skildi ekki brandarann.		
+32641	564500	Hann náði ekki brandaranum.		lnk to alternative wording
+33088	1364257	Hann er hræddur við dauðann.		
+33088	1364260	Hann óttast dauðann.		
+33454	578135	Það er áhugavert að lesa bækur.		lnk to related
+33454	578137	Lestur bóka er áhugaverður.		lnk to related
+33532	790332	Úrið er búið til í Sviss.		
+33532	791819	Úrið er framleitt í Sviss.		
+33551	1323765	Ég þurfti að labba heim.		
+33551	1323766	Ég þurfti að ganga heim.		
+33638	833303	Ég hjálpaði föður mínum í gær.		
+33638	833304	Ég hjálpaði pabba mínum í gær.		
+33771	865986	Trúirðu að örlögum okkar sé stjórnað af stjörnunum?		
+33771	865987	Trúirðu að örlög okkar séu ráðin af stjörnunum?		
+34000	827696	Vinsamlegast gleymið ekki að loka dyrunum.		
+34000	836467	Mundu eftir að læsa dyrunum.		
+34107	2594217	Er þetta stóðhestur eða meri?		
+34107	2625966	Er þetta hestur eða meri?		
+34195	833338	Ég fór í garðinn í gær.		
+34195	833339	Ég fór í almenningsgarðinn í gær.		
+34195	833340	Ég fór í lystigarðinn í gær.		
+34287	387237	Hann þekkir ekki muninn á réttu og röngu.		
+34287	910169	Hún getur ekki greint rétt frá röngu.		
+34497	545784	Spegill endurvarpar ljósi.		
+34497	545785	Spegill endurkastar ljósi.		
+34861	494476	Strákurinn sem er að lesa bókina heitir John.		
+34861	494477	John er strákurinn sem er að lesa bókina.		
+35073	384101	Við hittumst á sunnudaginn.		
+35073	1355102	Hittumst á sunnudaginn.		
+35181	845877	Páll var að hringja.		localised translation
+35181	845879	Páll var að hringja rétt í þessu.		localised translation
+35295	451918	Hvern langar í heitt súkkulaði?		
+35295	472995	Hvern langar í smá heitt súkkulaði?		
+35676	863067	Ég kann ákaflega vel við hljóm hörpunnar.		
+35676	863068	Mér finnst hljómur hörpunnar afar fallegur.		
+35891	1355155	Þetta myndband er leiðinlegt.		
+35891	4007860	Þessi mynd er leiðinleg.		
+36368	3799293	Það var nóg.		
+36368	3799294	Þetta var nóg.		
+36540	385436	Get ég freistað þín með að fá þér annan bita af kökunni?		
+36540	385440	Má ég bjóða þér annan bita af kökunni?		
+36622	860001	Honum finnst gaman að taka ljósmyndir.		
+36622	860002	Hann hefur gaman af ljósmyndun.		
+36630	832907	Ég lék tennis í gær í fyrsta skipti.		
+36630	832909	Ég lék tennis í fyrsta skipti í gær.		
+36732	908257	Hann er mikill vísindaskáldsöguaðdáandi.		
+36732	908258	Hann er mikill aðdáandi vísindaskáldsagna.		
+36732	908259	Hann er mjög hrifinn af vísindaskáldsögum.		
+36751	468932	Þetta er húsið þar sem ég fæddist.		
+36751	468935	Þetta er húsið sem ég fæddist í.		
+36829	479386	Tælenska er opinbera tungumálið í Tælandi.		
+36829	479392	Tælenska er opinbert tungumál Tælands.		
+37040	515175	Kettir eru ekki mennskir.		
+37040	515180	Kötturinn er ekki mennskur.		
+37040	515348	Kettir eru ekki einstaklingar!		
+37069	5005313	Eingin rós er án þyrna.		
+37069	5006066	Engin er rós á þyrna.		
+37576	1355138	Við viljum nýtt teppi.		
+37576	1355139	Okkur langar í nýtt teppi.		
+38552	5005286	Get ég fengið þrjá?		
+38552	5005287	Get ég fengið þrjú?		
+38552	5005291	Get ég fengið þrjár?		
+38862	1312421	Ég er of gömul fyrir það.		
+38862	1312424	Ég er of gamall fyrir það.		
+39152	828366	Vinsamlegast kynntu mig fyrir henni.		
+39152	828368	Gerðu það að kynna mig fyrir henni.		
+39401	3994577	Ertu á Facebook?		
+39401	3994578	Eruði á Facebook?		
+39444	1323381	Má ég setja það hérna?		
+39444	1323382	Má ég leggja það hérna?		
+39547	863106	Ég kem aftur eftir um það bil klukkutíma.		
+39547	863108	Ég kem aftur eftir klukkutíma eða svo.		
+39547	863109	Ég kem aftur eftir svona klukkutíma.		
+39591	504859	Þú mátt eiga bókina.		cmt on situation;lnk to related
+39591	504860	Þú mátt halda bókinni.		cmt on situation;lnk to related
+39656	1364300	Hversu lengi er opið hjá þér?		
+39656	1364302	Hvað er opið lengi?		
+39656	1364303	Hvað er opið lengi hjá þér?		
+39800	790130	Bill kom með glas af vatni handa mér.		
+39800	790131	Bill kom með vatnsglas handa mér.		
+39803	742174	Jón fylgdi Maríu á tónleikana.		
+39803	742175	Jón fór með Maríu á tónleikana.		
+40066	860009	Henni líkar að ganga einsömul.		
+40066	860010	Henni líkar að fara ein í göngutúr.		
+40121	1364298	Hvernig býrðu til box?		
+40121	1364299	Hvernig býr maður til box?		
+40233	385928	Hann á skilið refsingu.		
+40233	385929	Hann á refsingu skilið.		
+40327	790144	Bill grét áfram í marga tíma.		
+40327	790145	Bill hélt áfram að gráta í marga tíma.		
+40550	470229	Hvað hefurðu gert í dag?		
+40550	865354	Hvað gerðirðu í dag?		
+40550	5722451	Hvað ætlar þú að gera í dag?		
+40699	386167	Setningin er án málfræðivilla.		
+40699	386168	Setningin er laus við málfræðivillur.		
+40704	743304	Í gærnótt las ég bók.		
+40704	744899	Ég las bók í gærnótt.		
+40853	860067	Það var auðvelt að finna skrifstofuna hans.		
+40853	860068	Að finna skrifstofuna hans var auðvelt.		
+40939	545040	Það er synd að þú getur ekki komið.		
+40939	545041	Það er synd að þú kemst ekki.		
+40951	792053	Værirðu svo vænn að opna hurðina fyrir mig?		
+40951	792055	Gætirðu nokkuð opnað hurðina fyrir mig?		
+40967	388427	Komið mér héðan.		
+40967	388428	Komið mér í burtu.		
+42019	1337003	Hann tók ofan.		
+42019	1337005	Hann tók hattinn ofan.		
+42019	1337006	Hann tók af sér hattinn.		
+42326	862064	Hún verður ekki ánægð.		
+42326	862065	Hann verður ekki ánægður.		
+42677	813380	Hver ætli hafa byrjað þá sögusögn?		
+42677	813381	Hver skyldi hafa byrjað þá Gróusögu?		
+43007	3799296	Tom svitnaði.		
+43007	3799297	Tom var að svitna.		
+43662	1356527	Mætti ég skilja eftir skilaboð?		
+43662	1356528	Get ég skilið eftir skilaboð?		
+43765	1321338	Hann snéri við.		
+43765	1321339	Hann snéri sér við.		
+43822	827666	Ég er veikur í þýsku.		
+43822	827667	Ég er veik í þýsku.		
+43832	828837	Hvenær komstu aftur frá Þýskalandi?		
+43832	828838	Hvenær komstu til baka frá Þýskalandi?		
+43987	908350	Enska stafrófið hefur 26 bókstafi.		cmt on reading
+43987	908352	Það eru 26 bókstafir í enska stafrófinu.		cmt on reading
+44490	546783	Ég er að leita að ákveðinni gamalli konu.		
+44490	546784	Ég er að leita að ákveðnum gömlum manni.		
+44502	653270	Ertu búinn undir það versta?		
+44502	653272	Ertu undirbúinn undir það það versta?		
+44808	392164	Ertu búinn að lesa blaðið?		
+44808	392165	Ertu búinn með blaðið?		
+44863	502979	Af hverju reyndirðu að hlaupa í burtu?		
+44863	502980	Af hverju reyndirðu að strjúka?		
+44909	503352	Hversu lengi hefurðu verið í Japan?		lnk to alternative wording
+44909	503353	Hvað hefurðu verið lengi í Japan?		lnk to alternative wording
+45730	451955	Megi Guð vera með okkur.		
+45730	516266	Guð veri með okkur.		cmt on alternative wording;lnk to alternative wording
+46395	671503	Við náðum þjófinum.		
+46395	671505	Við gripum þjófinn.		
+46413	1323728	Ert þú líka að fara?		
+46413	1323729	Ert þú að fara líka?		
+46415	1316657	Mér finnst egg vond.		
+46415	1364323	Ég er ekki hrifin af eggjum.		
+46415	1364324	Ég er ekki hrifinn af eggjum.		
+46758	832827	Það var ekki hægt að opna dyrnar.		
+46758	834449	Dyrnar opnuðust ekki.		
+46758	836187	Dyrnar opnast ekki.		
+46840	482342	Hvernig berðu „bera fram“ fram?		
+46840	482343	Hvernig berðu „pronounce“ fram?		
+46879	544552	Þau fönguðu refinn.		lnk to alternative gender;neuter subject
+46879	544553	Þeir fönguðu refinn.		lnk to alternative gender;masculine subject
+46879	544554	Þær fönguðu refinn.		lnk to alternative gender;feminine subject
+46959	504210	Skarstu blaðið?		
+46959	504211	Klipptirðu blaðið?		
+47299	690350	Þú talar mjög vel spænsku.		
+47299	690351	Þú talar spænsku mjög vel.		
+47371	478594	Hefurðu nokkurn tíma borðað bananaböku?		
+47371	478595	Hefurðu borðað bananaböku?		
+47633	828860	Værirðu til í að opna dyrnar?		
+47633	831719	Mundirðu vinsamlegast opna dyrnar?		
+47633	831723	Ætlarðu að opna dyrnar?		
+48020	1353641	Ég klæddi mig í buxurnar.		
+48020	1353642	Ég fór í buxurnar.		
+48562	1337057	Ég hlýt að hafa tapað því.		
+48562	1337059	Ég hlýt að hafa týnt því.		
+48576	736598	Skíðatímabilið er búið.		
+48576	736600	Skíðatímabilinu er lokið.		
+48747	733963	Ég hef aldrei verið ávörpuð þannig.		lnk to alternative gender;feminine subject
+48747	733964	Ég hef aldrei verið ávarpaður þannig.		lnk to alternative gender;masculine subject
+48796	905343	Hringdu vinsamlegast í hann.		
+48796	1319433	Vinsamlegast hringdu í hann.		
+48796	1321821	Gerðu svo vel að hringja í hann.		
+48918	1364295	Hann hlýtur að vera yfir fimmtugt.		
+48918	1364296	Hann hlýtur að vera eldri en fimmtíu ára.		
+49219	545672	Annar hvor okkar verður valinn.		lnk to alternative gender;dual
+49219	545673	Önnur hvor okkar verður valin.		lnk to alternative gender;dual
+49219	545674	Annað hvort okkar verður valið.		lnk to alternative gender;dual
+49255	834459	Hengdu jakkann þinn á krókinn við dyrnar.		
+49255	834461	Hengdu jakkann á snagann við dyrnar.		
+49598	733585	Hún hlýtur að vera flón að segja það.		
+49598	736047	Hún hlýtur að vera heimsk að segja svona lagað.		
+49657	473560	Ég kom, ég sá, ég sigraði.		
+49657	473561	Ég kom, sá og sigraði.		
+49743	833316	Ég eldaði kvöldmat í gærkveldi.		
+49743	833317	Ég eldaði mat í gærkveldi.		
+49834	861925	Kærastinn hans er hálfviti.		
+49834	861926	Kærastinn hennar er hálfviti.		
+50364	1353536	Hversu djúpt er vatnið?		
+50364	1353537	Hversu djúpt er stöðuvatnið?		
+50387	895257	Þetta er eignin mín.		
+50387	895258	Þetta er mín eign.		
+50551	905225	Akídsjí er hermaður sem gerðist kennari.		
+50551	905243	Akídsjí var hermaður en gerðist svo kennari.		
+50609	833306	Ég var veikur í gær.		
+50609	833307	Ég var veik í gær.		
+50646	578192	Ekki snerta þessa flösku nokkurntíma aftur!		lnk to alternative wording
+50646	578195	Snertu þessa flösku aldrei aftur!		lnk to alternative wording
+50660	793155	Varist vasaþjófa.		
+50660	1356524	Varastu vasaþjófa.		
+50734	1137781	Jörðin er eins og bolti sem inniheldur stórt segulstál.		
+50734	1221266	Jörðin er eins og bolti með stórt segulstál að innan.		
+51491	398920	Hann leit út fyrir að sofa, en í raun var hann dáinn.		
+51491	398921	Hann virtist sofa, en í rauninni var hann dauður.		
+51677	832900	Ég hitti hann í gær í fyrsta skipti.		
+51677	832912	Ég hitti hann í fyrsta skipti í gær.		
+51866	738496	Hann bjó lengi á Íslandi.		
+51866	746624	Hann hefur búið lengi á Íslandi.		
+52227	785194	Herra Brown var þá veikur.		
+52227	785195	Herra Brown var veikur á þeim tíma.		
+53260	502942	Líkar þér tónlist Mozarts?		
+53260	502944	Finnst þér tónlist Mozarts góð?		
+54877	886449	Þessum blómum ætti að skýla fyrir regninu.		
+54877	1228998	Það ætti að skýla þessum blómum fyrir regninu.		
+55334	1351401	Hann er á þínum aldri.		
+55334	1351402	Hann er á ykkar aldri.		
+55921	1316644	Hann kom með rútu.		
+55921	1316646	Hann kom með strætisvagni.		
+55921	1316648	Hann kom með strætó.		
+55987	675073	Skilaðu foreldrum þínum kveðju frá mér.		
+55987	868264	Vinsamlegast skilaðu foreldrum þínum bestu kveðjum frá mér.		
+55987	868266	Vinsamlegast skilaðu bestu kveðjum til foreldra þinna.		
+56053	490498	Þú ættir að gæta betur að því hvað þú segir.		
+56053	514676	Þú ættir að huga betur að því sem þú segir.		
+58896	879050	Sjáðu hvernig þeir hlaupa!		
+58896	879051	Sjáðu hvernig þær hlaupa!		
+58896	879052	Sjáðu hvernig þau hlaupa!		
+59536	833320	Ég fékk kvef í gær.		
+59536	833321	Ég kvefaðist í gær.		
+59568	1324567	Ég er reið út í hana.		
+59568	1324568	Ég er reiður út í hana.		
+61194	499437	Þú þarft ekki að taka af þér skóna.		cmt on alternative wording
+61194	499438	Þú þarft ekki að fara úr skónum.		cmt on alternative wording
+61592	823414	Ertu enn að safna frímerkjum?		
+61592	823415	Safnarðu ennþá frímerkjum?		
+61595	823416	Áttu enn í erfiðleikum með eðlisfræðina?		
+61595	823417	Áttu enn í vandræðum með eðlisfræðina?		
+62457	863059	Hversu gamall er ég?		
+62457	863060	Hversu gömul er ég?		
+63309	385450	Mér líkar að hafa nóg fyrir stafni.		
+63309	387975	Mér finnst gaman að hafa nóg að gera.		
+64174	505485	Þú ert holdvot.		feminine
+64174	505486	Þú ert holdvotur.		masculine
+64283	491494	Veistu ekki að hann hefur verið dauður í þessi tvö ár?		
+64283	491498	Veistu ekki að hann lést fyrir tveimur árum?		
+64288	882886	Hún greiðir sér um hárið á morgnanna.		
+64288	882887	Hún greiðir sér á morgnanna.		
+64421	488562	Fyrst þú lítur út fyrir að vera þreyttur ættirðu að hvíla þig.		
+64421	488563	Fyrst þú lítur lúinn út ættirðu að hvíla þig.		
+64553	460448	Ég klæðist jakkafötum en án bindis.		
+64553	460449	Ég er í jakkafötum en er ekki með bindi.		
+64693	861122	Útskýring Toms er mjög ítarleg.		
+64693	861125	Útskýring Toms er afar margslungin.		
+65847	1322897	Tom sá lækni.		
+65847	1322898	Tom fór til læknis.		
+66055	828866	Við það að opna dyrnar braut ég lásinn.		
+66055	828867	Ég braut lásinn við það að opna dyrnar.		
+66096	488507	Brátt mun himinninn verða bjartur.		
+66096	488508	Brátt mun himininn birta.		
+66100	828854	Hafðu dyrnar lokaðar.		
+66100	836466	Haltu dyrunum læstum.		
+66115	651845	Flugvöllurinn var lokaður sökum þokunnar.		lnk to alternative wording
+66115	651846	Flugvöllurinn var lokaður vegna þokunnar.		lnk to alternative wording
+66115	651848	Flugvellinum var lokað sökum þokunnar.		lnk to alternative wording
+66115	651849	Flugvellinum var lokað vegna þokunnar.		lnk to alternative wording
+67180	816398	Mér tókst að klára bókina.		
+67180	816399	Ég náði að ljúka bókinni.		
+67180	816400	Mér tókst að ljúka við bókina.		
+67254	384081	Við ættum að lesa eina bók á mánuði hið minnsta.		lnk to related
+67254	729843	Við ættum að lesa að minnsta kosti eina bók á mánuði.		lnk to related
+67631	460450	Ég klæðist jakkafötum með bindi.		
+67631	460451	Ég er í jakkafötum og með bindi.		
+67771	849732	Hún kom aftur í því að ég var að fara.		
+67771	849733	Hún kom aftur rétt þegar ég var að fara.		
+68003	512681	Hún horfði undan.		
+68003	823425	Hún leit undan.		
+68007	908298	Hún er meiri kunningi en vinur.		
+68007	908299	Hún er frekar kunningi en vinur.		
+68076	879041	Hann er tvisvar sinnum eldri en hún.		
+68076	879042	Hann er tvöfalt eldri en hún.		
+68969	544566	Hvor ykkar kom hingað fyrst?		dual
+68969	544648	Hver ykkar komu hingað fyrst?		
+69271	466909	Ég ætla að skrifa bréf til Judy.		
+69271	664748	Mig langar að skrifa Judy bréf.		
+69369	908927	Konunni minni finnst eplabökur ákaflega góðar.		
+69369	908928	Konan mín elskar eplabökur.		
+69972	837235	Terry var mjög ánægður með fréttirnar.		cmt on context
+69972	837236	Terry var mjög ánægð með fréttirnar.		cmt on context
+70489	873693	Er þetta rétta leiðin að járnbrautastöðinni?		
+70489	873695	Er þetta rétt leið á lestarstöðina?		
+70532	4020831	Ég elska stjörnufræði.		
+70532	4020835	Ég dýrka stjörnufræði.		
+70693	384084	Hann fór til Evrópu um Ameríku.		
+70693	384085	Hann fór til Evrópu í gegnum Ameríku.		
+70976	3799380	Tom var ekki blíður.		
+70976	3799381	Tom var ekki góður.		
+71648	652987	Ekkjan var svartklædd.		
+71648	733202	Ekkjan klæddist svörtu.		
+71914	1321343	Ég sé ekki vel.		
+71914	1321344	Ég sé illa.		
+72054	389234	Mundirðu hjálpa mér við að leita að lyklunum mínum?		
+72054	1981189	Geturðu hjálpað mér að finna lyklana mína?		
+72416	870006	Hringdu í mig seinna, ókei?		
+72416	870007	Hringdu í mig seinna, allt í lagi?		
+72416	870008	Hringdu í mig á eftir, okei?		
+72557	1368324	Ég er með líftryggingu.		
+72557	1368325	Ég er líftryggð.		
+72557	1368326	Ég er líftryggður.		
+72562	497844	Ég hitti ameríska stelpu.		
+72562	497846	Ég hitti bandaríska stelpu.		
+72680	3799238	Tom var ekki sofandi.		
+72680	3799239	Tom svaf ekki.		
+73454	908944	Hana langaði að fá skilnað.		
+73454	908945	Hana langaði til að skilja.		ambiguous
+75088	470230	Hvað þarf ég að gera svo þú veitir mér athygli?		
+75088	863026	Hvað get ég gert til að láta þig taka eftir mér?		
+75222	754504	Ég kvæntist þegar ég var 19 ára gamall.		
+75222	754505	Ég giftist þegar ég var 19 ára gömul.		
+76084	742261	John er öruggur um að vinna leikinn.		
+76084	742262	John er vís til að vinna leikinn.		
+76085	742260	John kann ekki á gítar.		
+76085	742765	John getur ekki spilað gítar.		
+76116	742970	Samkvæmt Jóni lokar bankinn klukkan þrjú.		
+76116	742971	Samkvæmt Jóni lokar bankinn klukkan 3 e.h.		cmt on reading
+76347	468963	Joe er yfir sig ástfanginn af þessari stelpu.		
+76347	748928	Joe er brjálaður í stelpuna.		
+80451	836464	Hefurðu gengið úr skugga um að dyrnar séu læstar?		
+80451	836465	Hefurðu tryggt að dyrnar eru læstar?		
+80825	866262	Það er mér munaður að taka leigubíl.		
+80825	866264	Það er lúxus fyrir mig að taka leigubíl.		
+82396	1355133	Hún kann að skauta.		
+82396	1355134	Hún getur skautað.		
+82640	1364272	Hann kann að liggja veikur fyrir.		
+82640	1364274	Kannski liggur hann veikur í rúminu.		
+83442	690290	Hann er hræddur við föður sinn.		
+83442	690291	Hann er hræddur við pabba.		
+83958	763080	Hver er gítarinn þinn?		lnk to alternative wording
+83958	790052	Hvaða gítar átt þú?		
+84085	1356570	Hann er læs og skrifandi.		
+84085	1356571	Hann kann að lesa og skrifa.		
+84085	1356572	Hann getur lesið og skrifað.		
+84180	489273	Þú verður að taka aldur hans inn í myndina.		
+84180	489274	Þú verður að taka tillit til aldurs hans.		
+87197	736905	Ég er að læra á bókasafninu.		
+87197	881355	Ég læri á bókasafninu.		
+89065	482277	Mig dreymdi þig.		
+89065	482278	Mig dreymdi um þig.		
+89717	384637	Þau hræddust þig.		
+89717	451942	Þau voru hrædd við þig.		
+91948	741781	John á bíl sem er framleiddur í Japan.		
+91948	742276	John á bíl frá Japan.		
+91963	788909	Bill talar smá japönsku.		
+91963	788910	Bill kann aðeins í japönsku.		
+94396	478604	Brostu núna, gráttu seinna!		
+94396	478605	Brostu núna, grenjaðu seinna!		
+94593	874176	Hefur þetta nokkurtíma verið gert áður?		
+94593	874179	Hefur þetta verið gert nokkurtíma áður?		
+94624	698331	Ég fer með þér til Hannover.		
+94624	792048	Ég ætla með þér til Hanover.		
+94696	382234	Vinsamlegast skrifaðu mér einstaka sinnum.		
+94696	385479	Viltu leyfa mér að heyra í þér af og til.		
+95206	385691	Þú ert með vitlaust númer.		
+95206	385707	Hún hringdi í vitlaust númer.		
+95206	385709	Ég er hræddur um að þú sért með vitlaust númer.		
+95961	543834	Hann þarf að gera við klukkuna.		
+95961	543835	Hann þarf að laga klukkuna.		
+99132	473125	Tölvur gera fólk heimskt.		
+99132	473126	Tölvur forheimska fólk.		
+99423	866404	Margar stjörnur glitra á himni.		
+99423	866405	Margar stjörnur blika á himni.		
+99893	1320715	Þeir eru leikarar.		
+99893	1320717	Þær eru leikkonur.		
+99893	1320718	Þau eru leikarar.		
+99905	1329113	Þeir gengu um.		
+99905	1329114	Þær gengu um.		
+99905	1329117	Þau gengu um.		
+100759	476738	Hví er lífið svo fullt þjáningar?		
+100759	476739	Af hverju er lífið svona fullt af þjáningu?		
+104262	1353588	Ég er hrædd við birni.		
+104262	1353590	Ég er hræddur við birni.		
+104715	515549	Þau segja stóra stíflu verða byggða.		
+104715	515550	Þau segja að það verði byggð stór stífla.		
+107667	469359	Hann er mjög góður að leika á gítar.		
+107667	469363	Hann er mjög góður á gítar.		
+107969	465351	Ekki ganga svona hratt. Ég næ ekki að halda í við þig.		
+107969	734005	Ekki ganga svona hratt! Ég held ekki í við þig.		
+108649	671383	Við leituðum þess hér og þar.		lnk to alternative wording
+108649	671384	Við leituðum að því hér og þar.		lnk to alternative wording
+108649	673911	Við leituðum þess hátt og lágt.		
+110313	1368357	Horfðu á fjallið þarna.		
+110313	1368358	Horfðu á þetta fjall.		
+110383	669476	Ekki hata mig!		
+110383	844979	Hataðu mig ekki!		
+110711	3799405	Tom hætti að vinna.		
+110711	3799407	Tom lét af störfum.		
+110711	3799408	Tom dró sig í hlé.		
+110838	385001	Bróðir minn varð verkfræðingur.		
+110838	772363	Bróðir minn gerðist verkfræðingur.		
+110876	1329130	Tom var næstum drukknaður.		
+110876	1329132	Tom var nærri drukknaður.		
+115343	384675	Það er smá vatn í fötunni.		
+115343	583544	Það er næstum því ekkert vatn í fötunni.		lnk to alternative vocabulary
+117063	385870	Það lítur út eins og snjór, ekki satt?		
+117063	385871	Það líkist snjó, ekki satt?		
+117866	3799286	Þau töluðu ekki.		
+117866	3799287	Þeir töluðu ekki.		
+117866	3799288	Þær töluðu ekki.		
+118926	384107	Allur þessi skaði er afleiðing óveðursins.		
+118926	5005651	Allt tjónið er afleiðing óveðursins.		
+118965	734460	Ef þú heldur áfram að drekka svona mikið, kann vel að verða að þú verðir áfengissjúklingur.		
+118965	734461	Ef þú heldur áfram að drekka svona mikið geturðu vel orðið alkóhólisti.		
+119502	3799256	Þau þekktu öll Tom.		
+119502	3799258	Þær þekktu allar Tom.		
+119504	3799265	Við gætum hitt Tom.		
+119504	3799266	Við gætum séð tom.		
+119513	3799331	Það var of mikið.		
+119513	3799332	Þessu var ofgert.		
+119516	3799357	Grýnið er á minn kostnað.		
+119516	3799358	Brandarinn er á mér.		
+119518	3799371	Ég hruflaði hnéið á mér.		
+119518	3799372	Ég rak hnéið í.		
+119520	3799388	Þau eru ekki góð.		
+119520	3799389	Þeir eru ekki góðir.		
+119520	3799390	Þær eru ekki góðar.		
+119887	1321839	Gjörðu svo vel að standa á fætur.		
+119887	1321840	Vinsamlegast stattu á fætur.		
+119887	1321842	Standið vinsamlegast á fætur.		
+120509	742204	John þekkir til fyrirtækisins.		
+120509	742205	John er kunnugur fyrirtækinu.		
+120509	742206	John er fyrirtækinu kunnugur.		
+120512	742213	John drakk margar vínflöskur.		
+120512	742214	John drakk margar flöskur af víni.		
+120913	3799334	Við ættum að fara.		
+120913	3799336	Það væri best ef að við færum.		
+121824	392166	Hvor er þyngri?		dual
+121824	392167	Hvor þessara tveggja er þyngri?		dual
+121959	497796	Hann myndast vel.		
+121959	658137	Þú ert myndarlegur.		
+121959	658139	Þú ert myndarleg.		
+122659	627442	Hundar geta ekki greint liti í sundur.		
+122659	627443	Hundar geta ekki greint á milli lita.		
+123098	466052	Tónleikarnir hans voru frábærir.		
+123098	466053	Tónleikarnir hans voru mjög góðir.		
+123113	503341	Hversu hátt geturðu hoppað?		lnk to alternative wording
+123113	503342	Hvað geturðu hoppað hátt?		lnk to alternative wording
+123117	706955	Ekki ganga einn eftir myrkur.		
+123117	706956	Ekki ganga ein eftir myrkur.		
+123266	833939	Ég er íbúi í Sapporó.		
+123266	833941	Ég er Sapporóbúi.		
+123288	468895	Brandarinn hans var frábær.		
+123288	468897	Ég hló að brandaranum hans.		
+123770	386248	Það er að birta úti.		
+123770	386249	Það birtir úti.		
+123835	466033	Taro, gætirðu hjálpað mér?		
+123835	466036	Taro, gætirðu rétt mér hjálparhönd?		
+123856	541993	Fótboltaleikurinn er á morgun.		
+123856	541994	Það er fótboltaleikur á morgun.		
+123859	673264	Við hlupum niður hæðina.		
+123859	673265	Við hlupum niður hólinn.		
+124625	1356556	Fjörtíu manns mættu.		
+124625	1356557	Fjörtíu manns voru viðstaddir.		
+126339	1355177	Þetta er strætóstoppustöðin.		
+126339	1355180	Þetta er strætisvagnsstöðin.		
+126698	543813	Sama hvað þú segir, ég mun aldrei trúa þér.		
+126698	543814	Sama hvað þú segir mun ég aldrei trúa þér.		
+126869	511472	Þú hefðir ekki átt að koma svona fljótt.		
+126869	734439	Þú hefðir ekki þurft að koma svo snemma.		
+126901	939942	Það gerist ekkert nema þú látir það gerast.		
+126901	939943	Það gerist ekkert nema maður láti það gerast.		
+127239	387968	Hann kom aftur heim fyrir nokkru síðan.		
+127239	451920	Hann var að koma.		
+127541	854241	Hann segist ekki ætla að hætta að reykja.		
+127541	854243	Hann segist ekki munu hætta að reykja.		
+129610	1355099	Tökum til í herberginu okkar.		
+129610	1355101	Þrífum herbergið okkar.		
+129621	537219	Apinn minn hljóp í burtu!		lnk to alternative wording
+129621	537220	Apinn minn stakk af!		lnk to alternative wording
+130810	885715	Hvað ertu kominn langt?		
+130810	885716	Hvað ertu komin langt?		
+130810	885717	Hvað ertu kominn langt á veg?		
+130810	885718	Hvað ertu komin langt á veg?		
+132271	874183	Afsakið, ertu með eld?		
+132271	874184	Afsakið, áttu eld?		
+132283	906672	Hún labbaði stöðugt um herbergið.		
+132283	906675	Hún hélt áfram að labba um herbergið.		
+132573	386797	Hann fann leigubíl fyrir mig.		
+132573	386804	Hann fann mér leigubíl.		
+132618	384597	Þolir þú gjörðir hans?		
+132618	466896	Þolirðu það hvernig hann hagar sér?		
+132676	891385	Hávaðinn vakti hana.		
+132676	891386	Hávaðinn vakti þau.		
+132676	891388	Hljóðið vakti hana.		
+132849	881909	Það er undarlegt af Ken að vera ekki sammála okkur.		
+132849	881910	Það er skrítið að Ken sé okkur ekki sammála.		
+133296	387676	Þau voru mjög spennt.		
+133296	387677	Þau voru mjög æst.		
+133496	831740	Ég bankaði á dyrnar en enginn svaraði.		
+133496	831742	Ég bankaði á hurðina en enginn kom til dyra.		
+134348	388970	Eigum við nægan mat?		
+134348	388971	Eigum við nóg af mat?		
+134627	833944	Ég málaði girðinguna græna.		
+134627	833945	Ég málaði grindverkið grænt.		
+134987	1369048	Hún á fallega dúkku.		
+134987	1369049	Hún á fallega brúðu.		
+135131	384135	Hann fór á bak orða sinna sem reiddi eiginkonuna hans.		
+135131	384136	Hann sveik loforð sitt sem reiddi eiginkonuna hans.		
+135404	466020	Við verðum að framkvæma nákvæma greiningu á slysinu.		
+135404	466026	Við þurfum að kanna orsakir og afleiðingar slyssins vel.		
+135908	888079	Hún ráðlagði honum gegn því.		
+135908	888091	Hún ráðlagði honum að gera það ekki.		
+135908	888096	Hún ráðlagði honum ekki að gera það.		ambiguous
+136231	742246	Jón hefur gaman af skák.		
+136231	742247	Jóni þykir skák skemmtileg.		
+136231	742248	Jóni líkar skák.		
+137288	836130	Dyrnar voru skyndilega opnaðar af Mike.		
+137288	836132	Mike opnaði skyndilega dyrnar.		
+137502	1321336	Hann svaf vært.		
+137502	1323749	Hann var í fastasvefni.		
+137502	1323751	Hann var steinsofandi.		
+137773	860011	Ég hlustaði en heyrði ekki neitt.		
+137773	860012	Ég lagði við hlustir en heyrði ekki neitt.		
+138140	836469	Hvar get ég fengið símkort?		
+138140	836470	Hvar fæ ég símkort?		
+138441	727465	Dekkið lekur.		
+138441	727466	Hjólbarðinn lekur.		
+138853	482319	Hann mun ekki sigra mig.		
+138853	482321	Hann mun ekki berja mig.		
+139089	1363315	Hann gaf mér 10 000 jen.		
+139089	1363317	Hann gaf mér 10 þúsund jen.		
+139089	1364148	Hann gaf mér tíu þúsund jen.		
+139089	1364151	Hann lét mig fá 10 000 jen		
+139141	858289	Jafnvel þótt sólin mundi rísa í vestri mundi ég ekki skipta um skoðun.		
+139141	858291	Þótt sólin risi í vestri mundi ég ekki breyta skoðun minni.		
+139534	733980	Ég mun þurfa að reka þig ef þú kemur svona oft of seint.		
+139534	735733	Ég mun neyðast til að reka þig ef þú kemur of seint svona oft.		
+139644	469212	Ég á eldri bróður og yngri systur.		
+139644	469214	Ég á einn eldri bróður og eina yngri systur.		
+139809	488566	Ég hef það á tilfinningunni að þú komir til með að verða afar góður lögmaður.		
+139809	488570	Ég hef það á tilfinningunni að þú verðir mjög góður lögmaður.		
+139979	833584	Ég rakst fyrir tilviljun á kennarann minn á veitingastað í gærkveldi.		
+139979	833592	Ég hitti kennarann minn fyrir tilvlijun á veitingastað í gærkveldi.		
+140010	516221	Þér tókst loksins að finna vinnu.		
+140010	601456	Þér tókst á endanum að finna fá vinnu.		
+140569	1351386	Hann hefur undarlegar hugmyndir.		
+140569	1351389	Hann hefur sérkennilegar hugmyndir.		
+140569	1351390	Hann hefur skrítnar hugmyndir.		
+141027	883858	Ekki fara yfir götuna!		
+141027	883859	Ekki ganga yfir götuna!		
+141653	586699	Við þurftum ekki að flýta okkur.		
+141653	586703	Við hefðum ekki þurft að flýta okkur.		
+143427	564537	Þessi tónlist svæfir mann.		lnk to related
+143427	564538	Þetta er svæfandi tónlist.		lnk to related
+143502	475234	Mér þykir eðlisfræði alls ekkert áhugaverð.		
+143502	477846	Ég hef yfirhöfuð engan áhuga á eðlisfræði.		
+143858	451905	Ekki reiða þig um of á aðra.		
+143858	451906	Ekki reiða þig of mikið á aðra.		
+143900	858378	Sama hvað gerist, þá er ég reiðubúinn.		
+143900	858380	Sama hvað gerist þá er ég reiðubúin.		
+144007	1336819	Hann á sitt eigið herbergi.		
+144007	1336820	Hann er með sitt eigið herbergi.		
+144008	645728	Ekki láta blekkjast af útlitinu.		
+144008	645729	Ekki láta útlitið blekkja þig.		
+144347	1320757	Hann er ennþá hérna.		
+144347	1320758	Hann er hérna ennþá.		
+144744	1321850	Maturinn er kaldur.		
+144744	3772749	Maturinn verður kaldur.		
+144770	3772759	Við fundum það.		
+144770	3772760	Við höfum fundið það.		
+145615	488247	Þessi dagur var bara tíma- og peningaeyðsla.		
+145615	488250	Þessi dagur var bara sóun á tíma og peningum.		
+146305	908784	Hvaða heimspeking heldurðu mest upp á?		
+146305	908785	Hver er uppáhalds heimspekingurinn þinn?		
+146787	1368318	Ég fer að hátta klukkan ellefu.		
+146787	1368319	Ég fer í háttinn klukkan ellefu.		
+146787	1368320	Ég hátta mig klukkan ellefu.		
+146787	1368321	Ég fer að sofa klukkan ellefu.		
+148380	833322	Ég heimsótti hann í gær.		
+148380	833323	Ég fór í heimsókn til hans í gær.		
+148758	856042	Það skiptir mig engu hver sigrar.		
+148758	856043	Mér er sama hver vinnur.		
+151870	564530	Son minn langar til að verða atvinnumaður í golfi.		lnk to alternative wording
+151870	564531	Sonur minn vill verða atvinnumaður í golfi.		lnk to alternative wording
+152659	503933	Hverjum gafstu hann?		masculine object;lnk to alternative gender
+152659	503934	Hverjum gafstu hana?		feminine object;lnk to alternative gender
+152659	503936	Hverjum gafstu það?		neuter object;lnk to alternative gender
+154069	657290	Heimurinn okkar er bara lítill hluti alheimsins.		
+154069	674570	Heimurinn okkar er bara einn smár hluti alheimsins.		
+154581	860033	Mig virkilega langar í mótorhjól.		
+154581	860035	Mig langar ákaflega í bifhjól.		
+154756	466042	Eigandi þessa húss er herra Yamada.		
+154756	466201	Þetta hús tilheyrir herra Yamada.		
+155297	489170	Ertu meðvitaður um það hversu mikið hún elskar þig?		
+155297	489171	Gerir þú þér grein fyrir því hversu mikið hún elskar þig?		
+155954	823807	Sameiginlegt tungumál margra Asíubúa er enska.		controversial
+155954	823808	Enska er sameiginlegt tungumál margra Asíubúa.		controversial
+155954	823809	Margir Asíubúar hafa ensku að sameiginlegu tungumáli.		
+156144	482955	Í dag er afmælisdagur systur minnar.		
+156144	489672	Í dag á systir mín afmæli.		
+156224	388884	Þú hefðir átt að leggja harðar að þér við námið.		
+156224	388885	Þú hefðir átt að læra betur.		
+156278	869959	Hún er ekki góður kokkur.		
+156278	909485	Hún er ekki góð að elda.		
+156278	909486	Hún eldar ekki vel.		
+156299	908566	Hún var svo hrædd að hún gat ekki talað.		
+156299	908567	Hún var mállaus af hræðslu.		
+156343	736657	Sue er amerískur nemandi.		
+156343	736658	Sue er bandarískur nemandi.		
+156467	1355129	Hún er þögul kona.		
+156467	1355130	Hún er þögull kvenmaður.		
+156826	742962	Vertu svo vænn að búa mér til mjólkurhristing.		
+156826	742963	Vertu svo vænn að búa til mjólkurhristing fyrir mig.		
+156937	860051	Þetta er ekki mín skoðun, bara mín þýðing.		
+156937	860060	Þetta er ekki mín skoðun. Þetta er bara það sem ég hef þýtt.		
+157185	795474	Gæti ég vinsamlegast fengið annan bjór?		
+157185	795478	Gæti ég fengið annan bjór?		
+157570	833596	Ég hlutsaði á nokkrar plötur í gærkveldi.		
+157570	833598	Ég hlustaði á nokkrar plötur í gærnótt.		
+157636	496229	Ég fékk það fyrir næstum ekkert.		
+157636	496230	Ég fékk það fyrir skít á priki.		
+157730	870191	Þetta er þurrasti júnímánuður síðan á fjórða áratugnum.		
+157730	885722	Þetta hafa verið þurrustu sex mánuðirnir í þrjátíu ár.		
+157764	886454	Þessir stólar eru fyrir.		
+157764	886456	Þessir stólar eru í veginum.		
+157829	513949	Ég held að hann muni gera sitt besta.		
+157829	513950	Hann mun gera sitt besta.		
+158397	905197	Hann er frá Genf.		
+158397	905198	Hann kemur frá Genf.		
+158433	906377	Á landbúnaðar- og iðnaðarsvæðum Kína er sumt fólk enn mjög fátækt.		
+158433	906378	Á landbúnaðar- og iðnaðarsvæðum Kína eru sumir enn mjög fátækir.		
+158479	388927	Hún var hissa á útlitinu á honum.		
+158479	388929	Hún var hissa að hann skyldi mæta.		
+158582	834477	Ég gat heyrt hurðir skellast.		
+158582	834479	Ég heyrði hurðir skellast.		
+158641	865993	Fred fylgdi móður minni hvert sem hún fór.		
+158641	865994	Fred elti móður mína hvert sem hún fór.		
+160315	488547	John bjó til bókahillu.		
+160315	738953	John smíðaði bókahillu.		
+160867	7467832	Þú getur sagt Tom það sjálfur.		
+160867	7467833	Þú getur sjálfur sagt Tom það.		
+164573	706948	Ég beið eftir henni þar til það varð dimmt.		
+164573	706949	Ég beið eftir henni til myrkurs.		
+164622	1329134	Tom er timbraður.		
+164622	1329136	Tom er með timburmenn.		
+165783	868286	Vinsamlegast komið inn einn af öðrum.		
+165783	868287	Vinsamlegast komið inn ein af annari.		
+165783	868288	Vinsamlegast komið inn eitt af öðru.		
+165939	1356516	Ertu einkabarn?		
+165939	1356517	Ertu einbirni?		
+166944	871336	Ég hafði enga hugmynd hvers ég ætti til bragðs að taka.		
+166944	871337	Ég hafði enga hugmynd um hvað ég ætti að gera.		
+170636	734455	Ef þú heldur áfram að drekka eins og þú ert að gera verðurðu veikur.		
+170636	734456	Ef þú heldur áfram að drekka svona mikið verðurðu veikur.		
+171430	511399	Ég drekk ekki mikinn bjór.		
+171430	511483	Ég drekk ekki svo mikinn bjór.		lnk to alternative wording
+171430	622607	Ég drekk ekki svo mikið af bjór.		lnk to alternative wording
+172216	873703	Ég er líklegast týndur.		
+172216	873704	Ég er líklegast týnd.		
+172216	1323351	Ég virðist vera týnd.		
+172216	1323352	Ég virðist vera týndur.		
+172296	384126	Hversu mikið ætti ég að borga í dag?		
+172296	384127	Hversu mikið er það í dag?		
+173076	1312397	Það snjóaði í fjóra daga.		
+173076	1312398	Það er búið að snjóa í fjóra daga.		
+173686	497800	Ekki koma nálægt ljósinu!		cmt alternative vocabulary
+173686	497801	Ekki koma nærri ljósinu!		cmt alternative vocabulary
+174345	389025	Ég fékk mér pulsu í hádegismat.		
+174345	1979794	Ég borðaði pylsu í hádegismat.		
+174383	888258	Hún ráðlagði honum að taka peningana.		
+174383	888259	Hún ráðlagði honum að þiggja peningana.		
+179499	4171543	Vélarnar eru mjög ódýrar.		
+179499	4171544	Mótorhjólin eru mjög ódýr.		
+179858	470249	Hann málar oft landslög.		
+179858	470691	Hann málar oft landslagsmálverk.		
+179859	470245	Hann gerði móður sína oft áhyggjufulla.		
+179859	470246	Hann olli móður sinni oft áhyggjum.		
+180090	483035	Við heyrðum hann kalla á hjálp.		cmt alternative vocabulary
+180090	483047	Við heyrðum hana kalla á hjálp.		
+182032	385308	Sýndu mér leiðina til strætóstoppustöðvarinnar.		
+182032	385309	Vísaðu mér vinsamlegast leiðina á strætóstoppustöðina.		
+182907	490418	Það eru tíu dagar síðan kærastan mín var sett í fangelsi.		
+182907	490420	Það eru tíu dagar síðan kærustunni minni var stungið í fangelsi.		cmt alternative vocabulary
+183132	1318368	Hvað með 12:45?		cmt on reading
+183132	1318369	Hvað með korter í eitt?		
+183246	511972	Við giftumst fyrir sjö árum.		lnk to alternative wording
+183246	511973	Við giftum okkur fyrir sjö árum.		lnk to alternative wording
+183827	673828	Nýja starfið hans gaf honum góð laun.		
+183827	677868	Nýja vinnan hans gaf honum fínar tekjur.		
+184460	731837	Ég hef ekkert að segja um það mál.		
+184460	731838	Ég hef ekkert um það mál að segja.		
+186077	735005	Vélin hans fer til Hong Kong klukkan 2:00 e.h.		
+186077	735006	Vélin hans fer til Hong Kong klukkan tvö eftir hádegi.		
+186078	624012	Reikningurinn nemur fimmtíu dollurum.		
+186078	734480	Reikningurinn er upp á fimmtíu dollara.		
+186298	739062	Jón kom hlaupandi inn í herbergið.		
+186298	741566	John hljóp inn í herbergið.		
+186300	742269	Áhrif hans í nefndinni urðu minni og minni.		
+186300	742270	Áhrif hans í nefndinni minnkuðu og minnkuðu.		
+188431	384063	Það er sjö fimmtíu að morgni.		
+188431	384064	Klukkuna vantar tíu mínútur í átta að morgni.		
+188431	384065	It's ten to eight in the morning.		
+190487	1351326	Farðu og gáðu hver þetta er.		
+190487	1351333	Farðu og athugaðu hver þetta er.		
+190487	1351337	Farið og gáið hver þetta er.		
+190487	1351339	Farið og athugið hver þetta er.		
+190768	906311	Stúlkan undir trénu virðist vera leið.		
+190768	906312	Stúlkan undir trénu lítur út fyrir að vera leið.		
+190784	860069	Hún var átakanlega mjó.		
+190784	860070	Hann var átakanlega mjór.		
+191045	7467758	Hvenær fer Sita til Eluru?		
+191045	7467762	Hvenær mun Sita fara til Eluru?		
+191045	7467763	Hvenær kemur Sita til með að fara til Eluru?		
+195989	391481	Til að vera á réttum tíma hljóp ég.		
+195989	391482	Ég hljóp til að vera á réttum tíma.		
+197613	1316649	Hann hataði að ljúga.		
+197613	1316650	Hann hataði lygar.		
+197629	1322920	Spældu egg fyrir mig.		
+197629	1322921	Spældu mér egg.		
+197649	1324574	Ég er sein, er það ekki?		
+197649	1324576	Ég er sein, ekki satt?		
+197649	1324577	Ég er seinn, ekki satt?		
+197652	1329186	Hvers vinur er hann?		
+197652	1329188	Vinur hvers er hann?		
+197664	1353646	Ég ferðaðist ein.		
+197664	1353651	Ég ferðaðist ein míns liðs.		
+197664	1353652	Ég ferðaðist einn.		
+197664	1353653	Ég ferðaðist einn míns liðs.		
+197667	1353695	Það er hávaðasamt hjá nágrannanum.		
+197667	1353696	Það er hávaðasamt í íbúðinni við hliðina.		
+198375	1323357	Ég var úti í allan dag.		
+198375	1323358	Ég var í burtu í allan dag.		
+198375	1323359	Ég var ekki við í allan dag.		
+198438	883856	Finndu rétta svarið!		
+198438	883857	Finnið rétta svarið!		
+201541	888328	Hún spurði hann hvernig ætti að kveikja á vélinni.		
+201541	888329	Hún spurði hann hvernig maður kveikti á vélinni.		
+202399	905305	Ég hugsa að það sé tími á að ég haldi litla veislu.		
+202399	905308	Ég held að það sé kominn tími á að ég haldi smá boð.		
+207266	389344	Snöggar aðgerðir eru nauðsynlegar.		
+207266	1038229	Snaggra aðgerða er þörf.		
+207266	1038230	Það er þörf á snörum aðgerðum.		
+214006	817536	Vinsamlegast greiðið honum leið.		
+214006	817538	Vinsamlegast greiddu honum leið.		
+214006	817544	Vinsamlegast víkið fyrir honum.		
+217503	564491	Hraðbankinn gleypti debetkortið mitt.		lnk to alternative vocabulary
+217503	564492	Hraðbankinn át debetkortið mitt.		lnk to alternative vocabulary
+218195	907067	Ein blaðsíða af sögu er á við heilt bindi af rökfræði.		
+218195	907070	Ein blaðsíða af sögu er virði heils bindis af rökfræði.		
+219349	908511	Hún bauð vinum sínum í mat.		
+219349	908512	Hún bauð vinkonum sínum í mat.		
+220262	389902	Hvaða hluta Boston ertu að fara til?		
+220262	389903	Hvert í Boston ertu að fara?		
+220369	828626	Enginn getur neitað því að enginn er reykur á elds.		
+220369	828627	Enginn getur neitað því að það er enginn reykur án elds.		
+223813	893646	Það sem hún sagði var fullkomlega merkingarlaust.		
+223813	893647	Orð hennar voru fullkomlega merkingarlaus.		
+224209	834463	Hver er þessi strákur sem stendur við dyrnar?		
+224209	834464	Hvaða strákur er þetta sem stendur við dyrnar?		
+230356	736662	Það kemur með súpu eða salati.		
+230356	736663	Því fylgir súpa eða salat.		
+230433	886409	Þessi börn hafa engan til að sinna þeim.		
+230433	886410	Þessi börn eiga engan að.		
+230433	886411	Þessi börn eiga engan til að hugsa um þau.		
+232336	671581	Við verðum að byrja strax.		lnk to alternative wording
+232336	671582	Við verðum að hefjast handa undir eins.		lnk to alternative wording
+237018	866001	Hann var velkominn hvert sem hann fór.		
+237018	866004	Hann var boðinn velkominn hvar sem hann kom.		
+237018	866005	Honum var fagnað hvar sem hann kom.		
+239513	910213	Þú verður að sjá heimilið hennar.		
+239513	910214	Þú verður að fylgja henni heim.		
+252861	385466	Sama hvað þú gerir, gerðu þitt besta.		
+252861	385467	Sama hvað þú tekur þér fyrir hendur, gerðu þitt besta.		
+255565	388440	Það er kirkja hinum megin við götuna.		
+255565	388441	Það er kirkja handan við götuna.		
+268557	5017312	Ég mun segja þér mína skoðun.		
+268557	5017327	Ég kem til með að segja þér mína skoðun.		
+283520	488559	Þessi íþrótt er að verða stöðugt vinsælli.		
+283520	488561	Þessi íþrótt verður sífellt vinsælli.		
+283538	1322903	Við njótum þess að tala.		
+283538	1322905	Við njótum þess að ræða saman.		
+286031	1353608	Ég er alvarlega sólbrunnin.		
+286031	1353609	Ég er alvarlega sólbrunninn.		
+290229	795526	Peter er kátur kappi.		
+290229	795527	Peter er kátur karl.		
+292061	741554	Jill er klár sem falleg.		
+292061	741555	Jill er klár jafnt sem falleg.		
+293779	645724	Dæmið hann út frá því sem hann gerir, ekki því hvernig hann lítur út.		
+293779	645725	Dæmið hann af verkum sínum en ekki útlitinu.		
+296122	831820	Ég er ekki Bandaríkjamaður.		
+296122	831821	Ég er ekki Ameríkani.		
+297057	3801936	Hver planaði þetta?		
+297057	3801937	Hver skipulagði þetta?		
+297752	451234	Hluti eyjunnar eyðilagist af völdum þungra aldanna.		
+297752	451235	Hluti eyjunnar eyðilagðist af völdum feiknastórra aldanna.		
+297819	3799373	Við biðum fyrir utan.		
+297819	3799374	Við biðum úti.		
+299934	860000	Bankinn lánaði honum 500 dollara.		
+299934	860005	Bankinn lánaði henni 500 dollara.		
+299945	586650	Flýttu þér eða þú munt ekki ná honum.		lnk to alternative number
+299945	586651	Flýtið ykkur eða þið munuð ekki ná honum.		lnk to alternative number
+305155	4171420	Tom er ekki að fara á markaðinn.		
+305155	4171421	Tom hafði ekki farið á markaðinn.		
+305155	4171422	Tom fór ekki á markaðinn.		
+305173	4171412	Þú ferð á markaðinn.		
+305173	4171515	Farðu á markaðinn!		
+308205	1317132	Ég hnerra mikið.		
+308205	1317133	Ég hnerra oft.		
+308880	673889	Við erum alltaf í einhvers konar hættu.		lnk to alternative wording
+308880	673890	Við erum ætíð í einhvers kyns hættu.		lnk to alternative wording
+309974	1364171	Hann hunsaði ráðin hennar.		
+309974	1364174	Hann hunsaði ráðleggingu hennar.		
+309974	1364175	Hann hunsaði ráðleggingar hennar.		
+310450	673382	Við hvíldum okkur einn á eftir öðrum.		lnk to alternative gender
+310450	673384	Við hvíldum okkur ein á eftir annarri.		lnk to alternative gender
+310450	673385	Við hvíldum okkur eitt á eftir öðru.		lnk to alternative gender
+311485	3772552	Allir þurfa að vinna saman.		
+311485	4413693	Það þurfa allir að vinna saman.		
+312230	390403	Það er mikið af sauðfé úti í haga.		
+312230	390405	Það eru margar ær úti í haga.		
+312666	741958	John er frændi minn.		
+312666	741959	John er litli frændi minn.		
+312666	741961	John er systursonur minn.		
+312666	741962	John er bróðursonur minn.		
+332376	4022320	Viltu vinna með honum?		
+332376	4022322	Viltu vinna með henni?		
+332745	4007912	Varstu að kaupa þér nýjan síma?		
+332745	4008620	Keyptirðu nýjan síma?		
+332915	888160	Hún ráðlagði honum að stunda meiri líkamsrækt.		
+332915	888172	Hún ráðlagði honum að æfa sig meira.		
+332922	870826	Ókei, ekkert mál.		
+332922	870827	Allt í lagi, ekkert mál.		
+332972	494336	Vinsamlegast reyktu ekki.		
+332972	828436	Vinsamlegast reykið ekki.		
+333133	3799277	Þú er mjög hávaxin.		
+333133	3799278	Þú ert mjög hávaxinn.		
+333295	583607	Viltu sígarettu?		cmt on usage;lnk to alternative vocabulary
+333295	583609	Viltu sígó?		cmt on usage;lnk to alternative vocabulary
+334019	4032159	Ég kom honum á óvart.		
+334019	4032160	Ég kom henni á óvart.		
+344584	387025	Liturinn næst ekki af.		
+344584	387026	Liturinn næst ekki úr.		
+356533	3795732	Er kvefið Tom's að skána?		
+356533	5030346	Er kvefið í Tom að skána?		
+377928	3799409	Ég hef dregið mig í hlé.		
+377928	3799410	Ég er hættur störfum.		
+377928	3799411	Ég er hættur að vinna.		
+388341	1320713	Herbergið er heitt.		
+388341	1320714	Það er heitt í herberginu.		
+391845	391709	Hún er klædd í sitt fínasta púss.		
+391845	391710	Hún er klædd upp á sitt besta.		
+393215	727690	Flestir leggjast í helgan stein við sextíu ára aldur.		
+393215	727691	Flestir fara á eftirlaun við sextíu ára aldur.		
+397330	845909	Geturðu keypt einn fyrir mig líka?		
+397330	845910	Geturðu líka keypt einn fyrir mig?		
+397330	845911	Geturðu keypt eina fyrir mig líka?		
+397330	845912	Geturðu líka keypt eina fyrir mig?		
+397330	845913	Geturðu keypt eitt fyrir mig líka?		
+397330	845914	Geturðu líka keypt eitt fyrir mig?		
+401830	482288	Þrátt fyrir að hafa tekið út sína refsingu í fangelsi var morðingjanum aldrei fyllilega fyrirgefið glæpinn af almenningi.		
+401830	482293	Þrátt fyrir að hann hefði tekið út sína refsingu í fangelsi fyrirgaf almenningur morðingjanum aldrei fyllilega.		
+402431	787141	Framherjinn skoraði mark.		
+402431	787142	Framherjinn skoraði.		
+402960	727436	Ekkert er svo hart sem demantur.		
+402960	727437	Ekkert er eins hart og demantur.		
+402960	727438	Ekkert er jafn hart og demantur.		
+403090	673881	Við töluðum saman með látbragði.		
+403090	673882	Við áttum samskipti hvort við annað með látbragði.		
+403095	671540	Við staðfestum hótelbókunirnar símleiðis.		
+403095	671541	Við staðfestum hótelbókanirnar í gegnum síma.		
+403096	671547	Við töluðum við hvorn annan sí og æ.		lnk to alternative gender;lnk to alternative wording
+403096	671549	Við töluðum við hvor aðra sí og æ.		lnk to alternative gender;lnk to alternative wording
+403096	671550	Við töluðum við hvort annað sí og æ.		lnk to alternative gender;lnk to alternative wording
+403733	841019	Það er mikilvægt að sameina eins marga verkamenn og hægt er.		
+403733	841020	Það er mikilvægt að ná samstöðu eins margra verkamanna og mögulegt er.		
+404344	888071	Hún sagði honum hve gömul hún var.		
+404344	888073	Hún sagði honum hversu gömul hún er.		
+404344	888074	Hún sagði honum aldur sinn.		
+406165	852680	Mundirðu kenna mér að búa til ost?		
+406165	852681	Mundirðu kenna mér hvernig maður býr til ost?		
+406476	7467834	Sonur þessarar konu er veikur.		
+406476	7467836	Þetta er konan sem á veika soninn.		
+425146	515626	Þú verður of seinn í skólann.		
+425146	515627	Þú munt ekki ná í skólann á réttum tíma.		
+429249	567498	Þessi regla gildir ekki um neyðartilvik.		
+429249	567500	Þessi regla á ekki við í neyðartilvikum.		
+439827	391131	Það er smám saman að dimma úti.		
+439827	391132	Það dimmir smám saman úti.		
+446074	951779	Ganga er frábær æfing.		
+446074	951780	Það er frábær æfing að ganga.		
+468381	1141469	Ég hef lagt til hliðar einn fjórða af mínum tekjum síðustu þrjú árin.		
+468381	1220357	Ég hef lagt fjórðung tekna minna til hliðar síðastliðin þrjú ár.		
+479963	385713	Sund er góð æfing.		
+479963	385714	Sund er góð líkamsrækt.		
+481663	570363	Gætirðu vinsamlegast baðað barnið?		
+481663	570364	Vinsamlegast baðaðu barnið.		
+483492	387294	Við getum borgaði tvö hundruð dollara hið mesta.		
+483492	387295	Við getum borgað allt að tvö hundruð dollurum.		
+485729	385888	Það er að flæða út.		
+485729	390391	Það er að fjara.		
+487405	389003	Það sama er að segja um atvinnumannakörfubolta.		
+487405	389004	Sömu sögu er að segja af atvinnumannakörfubolta.		
+492352	392181	Að foreldrum hans undanskildum var enginn reiðubúinn til að verja hinn ákærða.		
+492352	392182	Að foreldrum hans undanskildum mundi enginn verja hinn ákærða.		
+515043	386150	Hún brýndi fyrir barninu að gæta sín betur.		
+515043	386151	Hún brýndi fyrir barninu að vera varkárari.		
+521860	908284	Hún spurði eftir vinkonu sinni.		
+521860	908286	Hún spurði eftir vini sínum.		
+521860	908287	Hún spurði um vin sinn.		
+521860	908288	Hún spurði um vinkonu sína.		
+529996	385552	Það skiptir mig engu að Max sé kominn.		
+529996	385553	Það breytir engu fyrir mig að Max sé kominn.		
+533919	828624	Þrátt fyrir „Reykingar bannaðar“ skilti reykti bátsmaðurinn blygðunarlaust allan tímann.		
+533919	828625	Þrátt fyrir skilti sem bönnuðu reykingar reykti bátsmaðurinn blygðunarlaust allan tímann.		
+551716	908659	Hver er uppáhalds áhorfsíþróttagreinin þín?		
+551716	908661	Hvaða íþróttagrein þykir þér skemmtilegast að horfa á?		
+555203	384652	Undir engum kringumstæðum máttu yfirgefa stöðuna þína.		
+555203	384653	Þú mátt ekki yfirgefa stöðuna þína undir nokkrum kringumstæðum.		
+564308	3799366	Þeir stríddu mér.		
+564308	3799367	Þeir lögðu mig í einelti.		
+564559	3799325	Það er enn þá þarna.		
+564559	3799326	Það er enn þar.		
+564613	3799315	Við þurfum að fara æfa.		
+564613	3799316	Við þurfum að komast í þjálfun.		
+564613	3799317	Við þurfum æfingu.		
+574269	814430	Stundum hrekktu strákarnir kennarann.		
+574269	814431	Drengirnir áttu það til að hrekkja kennarann.		
+576057	831816	Dyrnar voru brotnar upp.		
+576057	831817	Hurðin var brotin upp.		
+587758	844951	Eitt af öðru stóðu þau upp og gengu út.		
+587758	844952	Einn af öðrum stóðu þeir upp og gengu út.		
+587758	844953	Ein af annari stóðu þær upp og gengu út.		
+594460	866228	Takeó er niðursokkinn í það að leysa stærðfræðileg vandamál.		
+594460	866229	Takeó er niðursokkinn í lausnir stærðfræðilegra verkefna.		
+595663	4171628	Sex þeirra snúa aftur.		
+595663	4171632	Sex þeirra eru að brenna.		
+628068	740807	Viltu einfaldan eða tvöfaldan?		
+628068	740808	Viltu einfalda eða tvöfalda?		
+628068	740809	Viltu einfalt eða tvöfalt?		
+628068	740810	Viltu eins eða tveggja manna herbergi?		
+628705	746611	John gengur í áttina að stöðinni.		
+628705	746612	John er að ganga í áttina að stöðinni.		
+633635	543848	Hann eyddi annari svefnlausri nótt við sjónvarpsgláp.		
+633635	543849	Hann eyddi annari andvökunótt horfandi á sjónvarpið.		
+637351	427765	Þar sem þetta er mikilvægt, vil ég að þú sjáir til þess persónulega.		
+637351	450833	Fyrst þetta er mikilvægt vil ég að þú sjáir um það sjálfur.		
+744336	860490	Farðu aftur þangað sem þú byrjaðir.		
+744336	860491	Snúðu aftur á byrjunarreit.		
+757803	828632	Hvenær munu þau slökkva á reykingarbannsskiltinu?		
+757803	828633	Hvenær verður slökkt á reykingarbannsskiltinu?		
+767424	669440	Aðgerðin brýtur alþjóðalög.		
+767424	669443	Aðgerðin er í trássi við alþjóðleg lög.		
+773925	823419	Það eru enn nokkur fylki í Bandaríkjunum þar sem áfengi er bannað.		
+773925	823420	Áfengi er enn bannað í nokkrum fylkjum Bandaríkjanna.		
+778754	6812868	Ef öll skordýr hyrfu af jörðinni, myndi allt líf á jörðinni enda innan fimmtíu ára. Ef mannverur hyrfu af jörðinni, myndu öll lífform á jörðinni blómstra innan fimmtíu ára.		
+778754	6854569	Ef öll skordýr hyrfu af Jörðinni myndi allt líf á Jörðinni deyja út innan fimmtíu ára. Ef allar mannverur hyrfu af Jörðinni myndu allar gerðir lífs dafna innan fimmtíu ára.		
+790509	386309	Athugasemdin þín eru röksemdafærslunni okkar óviðkomandi.		
+790509	386310	Athugasemdin þín hefur ekkert með röksemdafærsluna okkar að gera.		
+834310	744127	Ég elska hana vegna þess hve þolinmóð hún er.		
+834310	786256	Ég elska hana vegna þess hvað hún er þolinmóð.		
+841609	864229	Eyddu peningum og njóttu lífsins!		
+841609	864230	Eyðið peningum og njótið lífsins!		
+841648	868020	Spurðu mig hvers sem þú vilt.		
+841648	868021	Spurðu mig að hverju sem þú vilt.		
+841721	870033	Ég er svolítið upptekinn akkúrat núna.		
+841721	870034	Ég er svolítið upptekin akkúrat núna.		
+841871	874130	Ég velti því fyrir mér hvort við gætum lent í vandamálum með fyrirtækið.		
+841871	874131	Ætli við getum lent í vandamálum gagnvart fyrirtækinu?		
+842095	879047	Hunda þarf að bera.		
+842095	879048	Það þarf að bera hunda.		
+842138	881357	Ef svo er, hvað lásu þau?		
+842138	881358	Hvað lásu þau ef svo er?		
+842359	888119	Hún sagði honum frá dagsetningu næsta fundar.		
+842359	888120	Hún upplýsti hann um dagsetningu næsta fundar.		
+842367	888148	Hún ráðlagði honum að koma fyrir klukkan 2:30.		cmt on reading
+842367	888151	Hún ráðlagði honum að koma fyrir hálf-þrjú.		
+842917	908358	Eldgosið virðist vera að réna.		
+842917	908359	Eldgosið virðist vera í rénun.		

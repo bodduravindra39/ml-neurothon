@@ -1,0 +1,648 @@
+0	7456650	Sinywa.	7980	at the table
+0	7456652	Ntaco nywa.	7980	
+0	7720431	Sinkunda inzoga.	8687	
+0	7861327	Ntariye nopfa.	8687	
+0	7872319	Ndashonje.	8687	
+11	7948325	Urafise musazawe?	8687	said to female
+11	7948326	Urafise mwenewawe?	8687	said to male
+11	7948329	Urafise uwo muvukana?	8687	
+50	7410556	Kubera iki ufise agahinda?	7980	
+50	7410559	Kubera iki wijiriwe?	7980	
+56	7452359	Ndi umunyeshuri muri kaminuza.	7980	school;location;architecture
+56	7698662	Narasomye iki gitabo.	7980	
+56	7827739	Ndiko ndasoma igitabo.	8687	
+88	7029556	Uri umugenzi wanje.	7980	
+88	7879944	Wewe uri umugenzi wanje.		
+118	7555876	Uzomara igihe kingana iki?	7980	time
+118	7555877	Uzomara umwanya ungana iki?	7980	time
+138	7082975	Turashaka kuriha.	7980	
+138	7861318	Ndabasavye, mumpe ifagitiri.	8687	
+396	7286684	So wawe arihe?	7980	location;relatives
+396	7291150	So arihe?	7980	location;relatives
+447	7459169	Aramukunda.	7980	
+447	7902086	Yamugomwe.	8687	
+447	7902087	Yamukunze.	8687	
+691	7925676	Iki kinyamakuru ni icande?	8687	
+691	7948227	Izi mpapuro ni izande?	8687	
+702	7773051	Bivana n'igihe.	8687	
+702	7773053	Biva ku gihe.	8687	
+755	7041868	Nyoko niho ari?	7980	location;relatives
+755	7832608	Nyoko ari imuhira?	8687	
+759	7902070	Urazi ico yavuze?	8687	
+759	7980935	Urategera ivyanditse ngaha?	8687	
+1458	7798334	Ndanezerewe ko uhari.		
+1458	7798335	Ndanezerewe ko ariho uri.	8687	
+1464	7291360	Subira gusoma.	7980	
+1464	7720541	Subira kubiraba.	8687	
+1464	7720542	Birabe kandi.	8687	
+1539	7286655	Mama wanje arihe?	7980	location;relatives
+1539	7286690	Nyoko arihe?	7980	location;relatives
+1539	7291145	Mama arihe?	7980	location;relatives
+1680	7286491	Uramuzi.	7980	
+1680	7720543	Barabizi.	8687	
+1854	7059820	Kubera iki ubaza?	7980	
+1854	7832634	Kubera iki mumbaza?	8687	
+1854	7832635	Kubera iki umbaza?	8687	
+1854	7832636	Kubera iki ubibaza?	8687	
+1856	7611029	Ugenda ryari?	7980	time
+1856	7827746	Utaha ryari?	8687	
+1856	7832630	Uza imuhira ryari?	8687	
+1856	7832631	Uzoza iwawe ryari?	8687	
+1859	7125476	Hari umuntu inyuma y'uruhome.	7980	house
+1859	7125479	Hari umuntu ahagaze inyuma y'uruhome.	7980	house
+1893	7059818	Kubera iki tutaja imuhira?	7980	location
+1893	7059819	Kubera iki tudataha imuhira?	7980	location
+1916	7798278	Nzogerageza.	8687	
+1916	7798279	Nzobigerageza.	8687	
+1942	7591803	Araza nawe?	7980	
+1942	7591805	Azoza nawe?	7980	
+2180	6599315	Ikinyamasyo ntikigira amenyo.	8401	
+2180	7872432	Igifurwe ntigifise amenyo.	8687	
+2232	7085971	Afise inda.	7980	health;body parts
+2232	7087584	Aribungenze.	7980	health
+2269	7818511	Simfise aho mba.	8687	
+2269	7818512	Simfise imuhira.	8687	
+2517	7082932	Uyu munsi ni ku wa kangahe?	7980	time
+2517	7082939	Dufise umunsi uyuhe?	7980	time
+2951	7286639	Uyu muduga ni rwanje.		
+2951	7456630	Ndafise umuduga.	7980	transportation
+2992	7029493	Ufise imyaka ingana iki?	7980	time
+2992	7032794	Ufise imyaka ingahe?	7980	time
+2992	7032795	Afise imyaka ingahe?	7980	time
+3084	7037047	Turi imuhira.	7980	location
+3084	7286504	Ndi imuhira.	7980	location
+3084	7286509	Ndi iwanje.	7980	location
+3084	7749660	Nzogaruka.		
+3423	7698697	Sindi umunyeshuri.	7980	school
+3423	7698700	Sindi umunyeshuri muri kaminuza.	7980	school
+3814	7459182	Njana i muhira.	7980	location
+3814	7459184	Ntwara i muhira.	7980	location
+3959	7716830	Kubera iki wibaza ivyo?	7980	
+3959	7716831	Kubera iki wibaza uko?	7980	
+4150	7587833	Singifise umushikiwanje n'umwe.	7980	male speaker;relatives
+4150	7902081	Simfise mushikanje.	8687	
+4150	7902082	Simfise mwenewacu.	8687	
+4150	7902083	Simfise musazanje.	8687	
+4816	7349613	Uri imuhira?	7980	location
+4816	7349614	Uri iwawe?	7980	location
+4816	7349616	Uri iwacu?	7980	location
+5077	7456603	Ingo kunsura.	7980	
+5077	7456604	Za kunsura.	7980	
+5891	7456643	Nturabe munsi.	7980	location
+5891	7456644	Nturabe hasi.	7980	location
+5929	7036993	Uyu ni data wanje.	7980	relatives
+5929	7036996	Uyu ni dawe wanje.	7980	relatives
+5957	7716764	Umuvyeyi wanje arankunda.	7980	relatives
+5957	7716765	Mama wanje arankunda.	7980	relatives
+5980	7133170	Ugurura idirisha.	7980	house
+5980	7133202	Murashobora kwugurura idirisha?	7980	house
+6210	7133187	Nshaka kwicara hafi y'idirisha.	7980	house
+6210	7133189	Nshaka kwicara kw'idirisha.	7980	house
+6270	7611103	Yagarutse ino.	7980	location
+6270	7611108	Yagarutse ngaha.	7980	location
+6385	7798362	Naje kubera wewe.	8687	
+6385	7818499	Nzoza kugutora.	8687	
+6385	8001823	Ndaje kugutora.	8687	
+6385	8001824	Ndaje kuguhitana.	8687	
+6387	7350154	Abantu bose baciye hehe?	7980	location
+6387	7350157	Abantu bose bagiye hehe?	7980	location
+6395	7798341	Siko biri nkuko uvyiyumvira.	8687	
+6395	7798342	Ntibiri nkuko uvyiyumvira.		
+6395	7798382	Ntibimeze uko uvyiyumvira.	8687	
+6496	7037058	Kore igikenewe.	7980	
+6496	7037061	Nimukore igikenewe.	7980	
+6569	7416456	Ni bitoya birenze.	7980	comparison
+6569	7416458	Ni bitoya birenze urugero.	7980	comparison
+7083	7695096	Ntanumwe azi izina ryiwe.	7980	
+7083	7695097	Ntanumwe azi amazina yabo.	7980	
+7375	7644452	Bimuha.	7980	
+7375	7644453	Bimuhe.	7980	
+7436	7698677	Uhaguruka ryari?	7980	time
+7436	7698680	Uvyuka ryari?	7980	time
+7444	7980884	Kubera iki utari iwanje?	8687;8689	
+7444	8001701	Kubera iki utari kumwe na jewe?	8687	
+7483	7410530	Ndarorerera hanze.	7980	location
+7483	7410531	Ndarindirira hanze.	7980	location
+7868	7832619	Naje kwiga.	8687	
+7868	7832627	Nazanwe no kwiga.	8687	
+9025	7695116	Umukobwa wanje azorongorwa mu kwezi kwa gatandatu.	7980	time;relatives
+9025	7695117	Umukobwa wanje azorongorwa muri ruheshi.	7980	time;relatives
+9046	7698728	Nzokunezereza.	7980	
+9046	7698731	Nzogushimisha.	7980	
+9046	7698734	Nzokunyara.	7980	
+9129	7350051	Mushiki wanje yoga ningoga.	7980	male speaker;relatives
+9129	7350053	Mushikanje arabangutse mu kwoga!	7980	
+9201	7041870	Mpa ikintu co kunywa.	7980	
+9201	7041872	Mpa ico kunywa.	7980	
+9201	7041873	Ntabaza ico kunywa.	7980	
+9363	7291305	Ndafise bashikanje.	7980	male speaker;relatives
+9363	7291313	Mfise benewacu.	7980	female speaker;relatives
+9363	7836103	Mfise mukuruwanje.	8687	
+9506	7693981	Fata kimwe.	7980	
+9506	7693983	Akira kimwe.	7980	
+9527	7698745	Ivyirabura ni vyanje.	7980	color
+9527	7698759	Ivyirabura ni rwanje.	7980	
+9685	7100079	Ngirango ntaza.	7980	
+9685	7832664	Sinibaza ko aza.	8687	
+9694	7980879	Sinzoheba.	8687	
+9694	7980880	Sinzobireka	8687	
+9694	8001678	Sinzotenyenya.	8687	
+9694	8001680	Sinzoreka.	8687	
+9858	7037000	Nta gishasha.	7980	
+9858	7037001	Nta bishasha.	7980	
+9871	7024699	Nimukure ibirato vyanyu.	7980	clothes
+9871	7024702	Nimwambure ibirato vyanyu.	7980	clothes
+9871	7024703	Ambure ibirato vyawe.	7980	
+9871	7024707	Kure ibirato vyawe.	7980	
+9938	7291394	Kubera iki aha?		
+9938	7335825	Kuki ari ngaha?		
+10094	7350112	Ibiti vyinshi vyaraguye.	7980	nature
+10094	7350113	Ibiti vyinshi vyararandutse.	7980	nature
+10144	7029366	Ikibazo ciza.	7980	
+10144	7032079	Iki kibazo ni ciza.	7980	
+10578	7456631	Ndazi uyo mwigeme.	7980	
+10578	7456633	Ndazi uyo mukobwa.	7980	
+10700	7694029	Iri jambo ryamuka mu kigereki.	7980	language
+10700	7694032	Iri jambo riva mu kigereki.	7980	language
+10950	7861293	Muzinaniye hehe?	8687	
+10950	7980908	Mumuzi hehe?	8687	
+11016	7291387	Ishure ryawe ririhe?		
+11016	7902103	Ugenda kw ishure hehe?	8687	
+11016	7902104	Wiga kw ishure irihe?	8687	
+11115	7187834	Harashushe cane, sivyo?	7980	weather
+11115	7187835	Harashushe cane, canke?	7980	weather
+11249	7611008	Ntunzi.	7980	
+11249	7698654	Ntanzi.	7980	
+11261	7902092	Uripfuza kuraba iki?		
+11261	7902093	Urashaka kuraba iki?	8687	
+11291	7456624	Ndakunda umuduga wanyu.	7980	transportation
+11291	7456625	Umuduga wanyu uranshimisha.	7980	transportation
+11291	7456627	Ndakunda umuduga wawe.	7980	transportation
+11967	7187828	Kubera iki ubivuga?	7980	
+11967	7187830	Kubera iki uvuga ivyo?	7980	
+11967	7720496	Ubibwiwe n'iki?	8687	
+11967	7720498	N'iki kibikubwiye?	8687	
+11967	7720560	N'igiki kigutuma uvuga uko?	8687	
+12039	7827741	Asa na Se wiwe.	8687	
+12039	7836016	Asa na data.	8687	
+12957	7082875	Ngico ico mwasavye.	7980	job
+12957	7082877	Ngico ico mwatumyeko.	7980	job
+13045	7749677	Watinye?	8687	
+13045	7749681	Wagize ubwoba?	8687	
+13119	7082916	Ntunezerewe?	7980	
+13119	7082918	Nturoraniwe?	7980	
+13792	7125456	Ndakunda iyo ndi jenyene.	7980	
+13792	7125458	Ndakunda kuba jenyene.	7980	
+13865	7724440	Usa na data wawe.	8687	
+13865	7724441	Usa na so.	8687	
+14623	7591774	Ndazi neza ko namubonye ahantu ikindi gihe.	7980	location;time
+14623	7591775	Ndazi neza ko hari aho maze kumubona.	7980	location
+15072	7452303	Ndashaka bimwe nanje.	7980	
+15072	7452304	Ndipfuza bimwe nanje.	7980	
+16948	7832613	Ubwirizwa kureka kunywa.	8687	
+16948	7832614	Ubwirizwa guheba inzoga.	8687	
+16953	7720138	Waciye ku kimenyetso gitukura.	7980	transportation;color
+16953	7720149	Waciye ku kimenyetso c'itara ritukura.	8687	transportation;color
+17198	7861257	Ntiwibagire gutwara ikete.	8687	
+17198	7861258	Ntiwibagire gutwara ibaruwa.	8687	
+17469	7635062	Ngenda n'umuduga.	7980	transportation
+17469	7958265	Nzogenda n'umuduga.	8687	
+18033	7635069	Abo nabo mu bujapani?	7980	geography
+18033	7635070	Abo ni abajapani?	7980	geography
+18097	7698603	Ndibaza ko bitunganye.	7980	
+18097	7698605	Ndibaza ko ari vyiza.	7980	
+18418	7827740	Asa na nyina.	8687	
+18418	7832649	Asa na nyina wiwe.	8687	
+19163	7029458	Mwebwe muri abana.	7980	
+19163	7032785	Muri abana.	7980	
+19871	7349710	Nzomubaza.	7980	
+19871	7349712	Ndamubaza.	7980	
+19879	7587882	Ndi mu muduga.	7980	transportation
+19879	7818482	Nzoba ndi mu muduga wanje.	8687	
+19887	7349684	Ntumuhagarike.	7980	
+19887	7349686	Ntumugumye!	7980	
+19887	7349689	Ntumutangire!	7980	
+19892	7482882	Usa n'uwuhiriwe.		
+19892	7482883	Usa n'uwunezerewe.		
+19894	7037011	So wawe arakomeye?	7980	relatives
+19894	7037014	So wawe amerewe gute?	7980	relatives
+19910	7037006	Uyu ni nyoko?	7980	relatives
+19910	7037008	Uyu ni mama wawe?	7980	relatives
+19911	7720494	Ni igitabo c'agatangaza.	8687	
+19911	7815828	Ni igitabo ciza cane.	8687	
+19913	7041844	Ngaruke?	7980	
+19913	7041846	Nsubire kugaruka?	7980	
+19914	7286531	Iki gitabo ni gisha.		
+19914	7291132	Iki gitabo ni gishasha.	7980	
+19917	7456613	Yatezuye!	7980	
+19917	7456614	Yahemutse kw'ijambo!	7980	
+19954	7611034	Umuryango wawe uri hehe?	7980	relatives
+19954	7827727	Umuryango wiwe urihe?	8687	
+19966	7832632	Uragenda canke ntugenda?	8687	
+19966	7832633	Uragenda canke?	8687	
+19966	7832637	Uraza? Ego canke oya?		
+19966	7832638	Uraza canke?	8687	
+19975	7082903	Tega ugutwi nyoko!	7980	relatives
+19975	7082905	Umviriza nyoko!	7980	relatives
+19985	7902077	Urashaka kuba umutunzi?		
+19985	7902078	Urashaka gutunga?	8687	
+20290	7037018	Bizogushimisha.	7980	
+20290	7037019	Bizokugwa neza.	7980	
+20290	7037020	Uzobikunda.	7980	
+20290	7286719	Uzomukunda.	7980	
+20290	7286728	Bizogushimisha cane.	7980	
+27171	7024666	Wibuke ubuntu bwawe wiyobagize ibindi.	7980	
+27171	7024667	Wibuke ubuntu bwawe kandi wibagire ibisigaye.	7980	
+27369	7410456	Duteka umuceri uku.	7980	food
+27369	8009614	Umuceri utekwa uku.	8687	
+28199	7695112	Namye nipfuza umukobwa.	7980	
+28199	7695113	Namwe nipfuza umwigeme.	7980	
+28240	7133180	Aya madirisha aherereye mu bumanuko.	7980	geography;house
+28240	7133182	Ayo madirisha yerekeye mu bumanuko.	7980	geography;house
+28240	7133184	Aya madirisha araba mu bumanuko.	7980	geography;house
+28453	7217013	Bose ni bamwe?	7980	comparison
+28453	7217014	Bose bameze kumwe?	7980	comparison
+28453	7217015	Bose bateye kumwe?	7980	comparison
+28453	7217017	Vyose ni bimwe?	7980	comparison
+28958	7861325	Iyo aguma imuhira, ntiyogize ingorane.		
+28958	7925596	Iyo aguma imuhira uyo munsi, ntiyogize isanganya.	8687	
+29103	7029282	Iyo udategereye, baza.	7980	school
+29103	7872344	Utumvise, baza.	8687	
+29298	7635037	Kera hari isengero ngaha.	7980	location;time;architecture
+29298	7635038	Kera hari urusengero ngaha.	7980	location;time;architecture
+29496	7456635	Turavukana.	7980	relatives
+29496	7456636	Ni mwenewacu.	7980	male speaker;relatives
+29519	7872541	Hagupfa wozanzama.	8687	
+29519	7872543	Ikimuga gisumba imva.	8687	
+30507	8001817	Sindi umuntu mwiza.	8687	
+30507	8001818	Sindi intore.	8687	
+30738	7349604	Turahurirayo.	7980	location
+30738	7349606	Turabonanirayo.	7980	location
+30822	7350096	Nkeneye guhoberwa.	7980	
+30822	7350100	Ndipfuza impobero.	7980	
+30844	7827733	Bitwarire nyoko.	8687	
+30844	7827734	Bishire nyoko.	8687	
+32135	7041853	Mbe nakunze?	7980	
+32135	7041854	Mbe nagomwe?	7980	
+33062	7286453	Ndakubonye.	7980	
+33062	7286458	Ndababonye.	7980	
+33062	7350033	Nababonye.		
+36293	7980890	Urazi aho biri?	8687	
+36293	7980891	Urazi aho bari?	8687	
+36929	7902089	Ntabana nawe.		
+36929	7902090	Ntibabana.	8687	
+37116	7037073	Sintunze.	7980	
+37116	7037076	Sindi umutunzi.	7980	
+37904	7980858	Urondera ibi aha?	8687	
+37904	7980859	Ubironderera ngaha?	8687	
+37904	7980861	Ico nico uriko urondera?	8687	
+37904	8001644	Nivyo urondera?	8687	
+37904	8001687	Ubironderera aha?	8687	
+38633	7724456	Simfise umuduga.	8687	
+38633	7724458	Nta muduga mfise.	8687	
+39374	7836042	Ntimubitegera?	8687	
+39374	7836044	Ntimubitegeye?	8687	
+42850	7133168	Ndoza amadirisha.	7980	house
+42850	7133169	Ndatunganya amadirisha.	7980	house
+44423	8001769	Naguhevye.	8687	
+44423	8001771	Nagutaye.	8687	
+44457	7798266	Mbwira umugambi wawe.	8687	
+44457	7798267	Nganirira umugambi wawe.	8687	
+44660	7416577	Sinshobora kwoza amasahani. Harabuze amazi.		
+44660	7416820	Sinshobora kwoza amasahani. Harakenye amazi.		
+44760	7452355	Data ntari i muhira.	7980	location;relatives
+44760	7827745	Data wanje ntari imuhira.	8687	
+45225	7059798	Ushaka kukigumya igihe kingana iki?	7980	time
+45225	7059799	Ushaka kukigumya umwanya ungana iki?	7980	time
+47946	7416638	Ndahatswe kumena amasahani.	7980	at the table
+47946	7416644	Ndahatswe gutura amasahani hasi.	7980	at the table
+48858	7858923	Muragaba k'umutwe wanyu.	8687	
+48858	7858925	Muritwararikire umutwe wanyu.	8687	
+51851	7872323	Nryama ubusa.	8687	
+51851	7872325	Nryama uko zandemye.	8687	
+52065	7775041	Si ikintu co kwirata.	8687	
+52065	7775043	Si ikintu co kwishima.	8687	
+52344	7786148	Bitware hirya.	8687	
+52344	7798325	Jana hiyo.	8687	
+52400	7031668	Vyose bifise urubibe.	7980	
+52400	7031670	Ikintu cose gifise amaherezo.	7980	
+52400	7031671	Ikintu cose gifise impera.	7980	
+58352	7716820	Urashaka guheba?	7980	
+58352	7716821	Urashaka kureka?	7980	
+62248	7902057	Sibiraba amahera.	8687	
+62248	7902058	Sibijanye n'amahera.	8687	
+63344	7858935	Nikomerekeje n'igisu ku rutoki.	8687	
+63344	7858938	Nikomerekeje n'imbugita ku rutoki.	8687	
+64136	7836099	Ni abavukanyi.	8687	
+64136	7836100	Baravukana.	8687	
+64869	7720319	Yafashe umunsi umwe w'uburuhuko.	8687	
+64869	7720353	Yafashe umunsi umwe w'ikiruhuko.	8687	
+66170	7611128	Mbwirizwa kureka.	7980	
+66170	7611129	Mbwirzwa guhagarika.	7980	
+66170	7611131	Mbwirizwa guheraheza.	7980	
+67297	7818516	Sinzi iryo jambo.	8687	
+67297	7818518	Iryo jambo ntaryonzi.	8687	
+67501	7349662	Uranzi.	7980	
+67501	7482854	Baranzi.		
+67596	7901959	Turajana.	8687	
+67596	7901963	Tuzojana.	8687	
+67669	7901974	Iyi kanzu nijewe nayikoreye.	8687	
+67669	7901977	Iyi kanzu nijewe nayigiriye.	8687	
+68180	7902100	Sinumva igifaransa.	8687	
+68180	7902101	Sintegera igifaransa.	8687	
+68971	7350106	Reka ndaguhobere.	7980	
+68971	7350108	Reka ndakugwe mu nda.	7980	body parts
+70144	7027265	Ndagusavye usome ivyanditse munsi.	7980	school
+70144	7027267	Ndagusavye soma ivyanditse munsi.	7980	
+70679	7082897	Ingo wirabiye.	7980	
+70679	7082900	Ingo wirorere.	7980	
+71018	7958222	Ndazi ingene bigirwa.	8687	
+71018	7958223	Ndazi ingene bikorwa.	8687	
+71018	8001761	Ndazi kubikora.	8687	
+71018	8001766	Ndazi ingene bigenda.		
+72580	7724371	Kubera iki udataha?	8687	
+72580	7724372	Kuki utaja imuhira?	8687	
+72742	7798271	Kubera iki ataco uronka?		
+72742	7798272	Kubera iki uburiramwo?	8687	
+72742	7798273	Kubera iki utaha zirayoye?	8687	
+73117	7818239	Ntubwirizwa kuza.	8687	
+73117	7818241	Ntutegerejwe kuza.		
+73618	7948349	Bashaka ko tubikora.	8687	
+73618	7948351	Bashaka ko tubigira.	8687	
+75317	7217041	Ntashobora kugumya ibanga.	7980	
+75317	7217045	Ntashobora kubika ibanga.	7980	
+76158	7133200	John yishe idirisha.	7980	house
+76158	7133201	John yononye idirisha.	7980	house
+76295	7452297	Turazi igituma.	7980	
+76295	7452298	Turazi imvo.	7980	
+83020	7698639	Urashobora gukoresha uwu muduga.	7980	
+83020	7716791	Ushobora gukoresha umuduga wanje.	7980	transportation
+83031	7635032	Kubika ahapfutse kandi humutse.	7980	food
+83031	7635033	Kubika ahakanye kandi humutse.	7980	
+83529	7125438	Ndibaza, icamushikiye.	7980	
+83529	7125444	Ndibaza, icamubayeko.	7980	
+84776	7041863	Tom arazi igituma?	7980	
+84776	7041864	Tom arazi imvo?	7980	
+85229	7041884	Baza iwacu.	7980	location
+85229	7041886	Baza imuhira.	7980	location
+86581	7133177	Yabanze izuru kw'idirisha.	7980	body parts;house
+86581	7133178	Yabanze izuru ryiwe kw'idirisha.	7980	body parts;house
+87520	7082870	Tuzobonana mu kwezi kw'icumi.	7980	time
+87520	7082874	Tuzobonana muri gitugutu.	7980	time
+89022	7634353	Ndashobora kwugururura irido?	7980	house
+89022	7634355	Ndashobora gukimvura irido?	7980	house
+94032	7720394	Mfise umukoshi uyu munsi.	8687	
+94032	7815881	Si umunsi wanje.	8687	
+94620	7217077	Ndashaka gutambana nawe.	7980	
+94620	7217078	Ndipfuza gutambana nawe.	7980	
+94750	7782423	Uri mu ruhande uruhe?	8687	
+94750	7782424	Uherereye hehe?	8687	
+96656	7782420	Twaje kukuraba.	8687	
+96656	7782421	Twaje kugusura.	8687	
+96656	7783020	Twaje kukubona.	8687	
+97318	7698573	Nagiro ngo niwe ncuti itarutwa.	7980	
+97318	7698577	Nagira ngo niwe ncuti idasumbwa.	7980	
+106798	7948335	Ndashobora kubibona kandi?	8687	
+106798	7948341	Nshobore gusubira kubibona?	8687	
+110324	7694023	Ndazi aho ari.	7980	location
+110324	7724420	Ndazi aho bari.	8687	
+110324	7724422	Ndazi aho biri.	8687	
+111342	7836109	Ndakunda kukuraba uteka.	8687	
+111342	7836111	Ndakunda kuraba ingene uteka.	8687	
+111716	7798386	Ntumpate kubikora.	8687	
+111716	7798387	Ntumbwirize kubikora.	8687	
+113360	7634357	Izuba rirasira mu buseruko.	7980	geography;nature
+113360	7634359	Izuba riserukira mu buseruko.	7980	geography;nature
+117699	7818492	Reka kunsomboroza kubivuga.	8687	
+117699	7818493	Ntuntere kubivuga!	8687	
+118167	7782426	Ntimusubire kubigira.	8687	
+118167	7782427	Ntimusubire!	8687	
+118167	7782428	Ntusubire kubikora.	8687	
+118167	7782429	Ntusubire!	8687	
+118484	8001805	Urazi kubigira neza cane.	8687	
+118484	8001807	Uri umuhinga.	8687	
+121443	7611152	Sinzi ingene.	7980	
+121443	7611153	Sinzi gute.	7980	
+122555	7818474	Sinzi kugumya amazina.	8687	
+122555	7818475	Sinzi gufata amazina.	8687	
+123296	7925681	Ikosa ni iryande?	8687	
+123296	7925699	Iri kosa ni iryande?	8687	
+123957	7798347	Ntibintera iteka.	8687	
+123957	7798348	Ntibimpa agateka.	8687	
+125066	7452310	Duga hejuru!	7980	
+125066	7452314	Urira hejuru!	7980	
+125066	7452317	Ingo hejuru!	7980	
+125143	7798284	Nturi musazanje.	8687	female speaker
+125143	7798285	Nturi mwenewacu.	8687	male speaker
+126269	7022408	Iyi mbugita irapfushe.	7980	at the table
+126269	7022410	Iki gisu kirapfushe.	7980	at the table
+127139	7217051	Mukeneye imfashanyo nki?	7980	
+127139	7217054	Mukeneye imfashanyo nyabaki?	7980	
+129812	8010988	Sinshaka gutunga.	8687	
+129812	8010989	Sinshaka kuba umutunzi.	8687	
+130163	7980877	Urazi ico ubwirizwa kugira?	8687	
+130163	7980878	Urazi ico ubwirizwa gukora?	8687	
+132692	7187836	Sinzi iyo ngana.	7980	location
+132692	7187837	Sinzi iyo ndibuje.	7980	location
+133709	7783027	Mvuga ico niyumvira.	8687	
+133709	7783028	Mvuga ico mfise ku mutima.	8687	
+137424	7125448	Nico gitabo mfise nanje.	7980	
+137424	7125451	Ico gitabo ndagifise nanje.	7980	
+139440	7452301	Ntanumwe arazi igituma.	7980	
+139440	7452302	Ntanumwe arazi imvo.	7980	
+141834	7693924	Yarezwe na nyirakuru.	7980	relatives
+141834	7693925	Yarerewe kwa nyirakuru.	7980	relatives
+141834	7693926	Yakuriye kwa nyirakuru.	7980	relatives
+141834	7693927	Yarukiye kwa nyirakuru.	7980	relatives
+143842	7872371	Nayumvise ko warongowe.	8687	said to female
+143842	7872411	Narumvise ko warongoye.	8687	said to male
+144727	7087608	Ntiyibungenze.	7980	health
+144727	7087609	Nta nda afise.	7980	health;body parts
+153096	7861249	Ni akazi kiwe.	8687	
+153096	7861251	Biramuraba.	8687	
+153875	7482875	Urakunze.		
+153875	7482876	Wagomwe.		
+157226	8001815	Ntuzoza, sivyo?	8687	
+157226	8001816	Ntuza, sivyo?	8687	
+159601	7832657	Muraturondera?	8687	
+159601	7832659	Ni twebwe murondera?	8687	
+159601	7948230	Urandondera?	8687	
+160720	7836079	Nabonye hariya mushikanje.	8687	male speaker
+160720	7836080	Nahabonye mwenewacu.	8687	female speaker
+161623	7719946	Urashobora gutandukanya intama n'impene.	7980	animals
+161623	7815624	Urazi gutandukanya intama n'impene?	8687	
+163136	7724443	Dufise umwanya ungana iki?	8687	
+163136	7724444	Dufise igihe kingana iki?	8687	
+168056	7818483	Ushaka kuzobibona.	8687	
+168056	7818484	Ushaka kuzobiraba.	8687	
+168626	7635081	Musazanje ntari i muhira.	7980	location;female speaker;relatives
+168626	7635082	Musazanje siho ari.	7980	female speaker;relatives
+171394	7555891	Urafise ikintu co gusoma?	7980	
+171394	7555892	Urafise ico gusoma?	7980	
+171774	7216997	Vyose birashoboka.	7980	
+171774	7216998	Vyose birakunda.	7980	
+173481	8001788	Mpore ko ndabivuze.	8687	
+173481	8001789	Uranhunga ko ndabivuze.	8687	
+173481	8001791	Urambabarira ko ndabivuze.	8687	
+173692	7587793	Mbabarira kugutuka.	7980	
+173692	7587794	Mbabarira kugukankamira.	7980	
+175112	7858912	Urugendo rwacu ruva ku gihe.	8687	
+175112	7858914	Urugendo rwacu ruvana n'igihe.	8687	
+175678	7350081	Turi magara make.	7980	health
+175678	7350085	Turashobora gukomeretswa cane.	7980	health
+177832	7217173	Shira imeza yo gukora ku ruhome.	7980	location;house
+177832	7217174	Egeka imeza ku ruhome.	7980	location;house
+181433	7980888	Kubera iki utari kw ishure?	8687	
+181433	8001698	Kubera iki utari mw'isomero?		
+182723	7783010	Kubera iki ufise ivyo?	8687	
+182723	7783011	Kubera iki ufise ico?	8687	
+188206	7217119	Yigira nk'uwurwaye.	7980	health
+188206	7217121	Arirwaza.	7980	health
+189867	7948295	Iki gitabo ntigifise akamo.	8687	
+189867	7948296	Iki gitabo ntaco kimaze.	8687;8689	
+193329	7798269	Ntushaka kubimenya!	8687	
+193329	7798270	Ntushaka kumenya ivyo!	8687	
+197591	7852187	Murabona iyi mitumba?	8687	
+197591	7852189	Urabona iyi mitumba?		
+204131	7634404	Ku muntu agerageza gutegera, iryo kete ni akamo k'amahera mu maguru masha.	7980	business
+204131	7634405	Umuntu asomye neza agategera, iryo kete ritaka imfashanyo y'amahera mu maguru masha.	7980	business
+204426	7925727	Reka gutegeka ngaha!	8687	
+204426	7925728	Reka gutanga amategeko ngaha!	8687	
+211537	7452340	Ni birebire birenze?	7980	comparison
+211537	7452342	Ni binini birenze?	7980	comparison
+211683	7832651	Kubera iki tubikora?		
+211683	7832652	Kubera iki tugira ivyo?	8687	
+219703	7695104	Ntimutore inomero.	7980	
+219703	7695105	Hitamwo inomero.	7980	
+219841	7786136	Ururuka mu muduga.	8687	
+219841	7786137	Nimusohoke mu muduga.	8687	
+221344	7858950	Twojana.		
+221344	7858954	Twoshobora kujana.	8687	
+235208	7693955	Twakuriye hamwe.	7980	
+235208	7693956	Twarukiye hamwe.	7980	
+235208	7693957	Twarezwe hamwe.	7980	
+238735	7133185	Amadirisha aranduye.	7980	house
+238735	7133186	Amadirisha ari umwanda.	7980	house
+240155	7798277	Sinzi ingene witwa.		
+240155	7798414	Sinzi izina ryawe.	8687	
+242471	7858940	Birakwiye vyose ivy'urugendo?	8687	
+242471	7858943	Birakwiye vyose ivyerekeye vy'urugendo?	8687	
+246420	7693990	Nibajije ko vyogutwenza.	7980	
+246420	7693993	Niyumviye ko vyogutwenza.	7980	
+248681	7852126	Ntugende zirayoye.	8687	
+248681	7852127	Ntugende n'iminwe misa.	8687	
+249110	7125427	Ntimushaka kumenya ivyashitse?	7980	
+249110	7125433	Ntimushaka kumenya ivyabaye?	7980	
+249785	7827735	Asa na musazawe.	8687	said to female
+249785	7827736	Asa na mwenewanyu.	8687	said to male
+250646	7410582	Nasomye itama ryiwe.	7980	body parts
+250646	7410586	Narasomye itama ryiwe.	7980	body parts
+251508	7958292	Murashaka kubitwara?	8687	
+251508	7958293	Murashaka kubitora?	8687	
+254001	7980902	Turi ngaha kubera wewe.	8687	
+254001	8001618	Turi ngaha kubwawe.	8687	
+255819	7566946	Iki gitanda kiranonotse cane.	7980	house
+255819	7566951	Iki gitanda kirasusurutse cane.	7980	house
+264503	7980910	Wibaza ko ivyo ari ibiki?	8687	
+264503	7980912	Wibaza ko ico ariki?	8687	
+266363	7016450	Utagavye uzovuna amagufa.	7980	health;body parts
+266363	7016455	Usamaye uzovunika.	7980	health
+273852	7860667	Bitebe bitebuke bizoshika.	8687	
+273852	7860668	Bitebe bitebuke bizoba.	8687	
+275656	8009605	Nico gituma cakuzanye ngaha?	8687	
+275656	8009607	Nico cakuzanye ngaha?	8687	
+276274	7921895	Ntibikenewe ko mwihisha.	8687	
+276274	7921896	Ntibikenewe ko mwinyegeza.	8687	
+282662	7566929	Babarire ivyashitse.	7980	
+282662	7566937	Babwire ivyashitse.	7980	
+283543	7980872	Narinzi ko bikunezereza.		
+283543	7980873	Narinzi ko biguhimbara.	8687	
+283543	7980874	Narinzi ko bigushimisha.	8687	
+284166	7925678	Emwe ga, uyu mushatsi ni uwande?	8687	
+284166	7925679	Ewe ga, urya mushatsi ni uwande?	8687	
+290415	7037064	Ntanumwe yumviriza.	7980	
+290415	7037066	Ntanumwe atega ugutwi.	7980	
+292142	7925684	Urya mugambi wari uwande?		
+292142	7925686	Wari umugambi wande?	8687	
+300602	7925720	Ngaha ntibaba abatunzi.	8687	
+300602	7925722	Nta batunzi baba ngaha.	8687	
+302362	7724387	Nzihanura.	8687	
+302362	7724388	Nzikosora.	8687	
+305602	7921934	Tujane twese hamwe gufungura ku mutaga.	8687	
+305602	7921936	Tujane twese hamwe kwivuna umusase.	8687	
+310003	7125416	Muzi iki ku vyabaye?	7980	
+310003	7125417	Muzi iki ku vyashitse?	7980	
+311542	7591768	Iki gikorwa kiramurengeye.		
+311542	7591771	Iki gikorwa kimugora birenze.		
+311542	7591773	Iki gikorwa kiramuvuna.		
+311836	7716813	Nosubira kubikora.	7980	
+311836	7724354	Nokwongera.	8687	
+312236	7100098	Sinshaka gusubira kurwara.	7980	health
+312236	7100099	Sinshaka kugumya rwaye.	7980	health
+313550	7350120	Inzu yanje iri hafi y'isengero.	7980	location;architecture
+313550	7350127	Inzu yanje iri hafi y'inyubakwa yo gusengeramwo.	7980	location;architecture
+332494	7921906	Ijipo iranduta.	8687	
+332494	7921907	Ijipo irandenze.	8687	
+334203	7482869	Bishoboka ko bipfa.		
+334203	7482871	Birashobora gupfa.		
+340062	7041875	Twabirahiye.	7980	
+340062	7041876	Ntiturivirira.	7980	
+340062	7041877	Tuzoripfira.	7980	
+357619	7720535	Ndakunda kubigira.	8687	
+357619	7720537	Ndakunda kubikora.	8687	
+358452	7082865	Turakunda pariki yacu.	7980	
+358452	7082866	Turakunda ikibanza cacu co kwidagadura.	7980	
+358562	7782382	Imuhira bite?	8687	
+358562	7782384	Imuhira vyifashe gute?	8687	
+358778	7720545	Kubera iki uretse?	8687	
+358778	7720547	Kubera iki uhagaritse.	8687	
+358841	7082929	Nza ryari?	7980	time
+358841	7082930	Nza hiyo ryari?	7980	time
+358851	7782392	Ngirango ntubikunda.	8687	
+358851	7782394	Ngirango ntibigushimisha.	8687	
+358851	7782396	Ngirango ntibikunyura.	8687	
+359424	7980923	Raba ico neza.	8687	
+359424	7980925	Birabe neza.	8687	
+359431	7980943	Ntaco babiziko.	8687;8689	
+359431	8001702	Ntavyo bazi.	8687	
+359479	7836001	Bavuga twebwe?	8687	
+359479	7836003	Bariko baturaba?	8687	
+359579	7349749	Capfuye?	7980	
+359579	7349750	Carapfuye?	7980	
+359709	8001707	Nzota nomoke.	8687	
+359709	8001709	Nzomoka.	8687	
+359722	7818460	Ndazi ingene bameze.	8687	
+359722	7818464	Ndazi ingene bateye.	8687	
+359778	7948269	Ndazi ko wumviriza.	8687	
+359778	7948272	Ndazi ko utega ugutwi.	8687	
+359778	7948274	Ndazi ko ubanga ugutwi.	8687	
+359826	7818513	Sinzi igihe bifata.	8687	
+359826	7818515	Sinzi igihe uko kingana.	8687	
+359836	7635065	Sintegera gute.	7980	
+359836	7635066	Sintegera ingene.	7980	
+360045	7948260	Ndafise amahera yawe.	8687	
+360045	7948265	Ndagufitiye amahera.	8687	
+360315	7948307	Urafise amahera yanje?	8687	
+360315	7948309	Uramfitiye amahera?	8687	
+360414	7082883	Antera kwiyumvira.	7980	
+360414	7082889	Antera kuzirikana.	7980	
+360511	7786147	Ur'uwacu.	8687	
+360511	7798393	Ur'uwiwacu.	8687	
+360518	7948280	Uyu mukobwa yiyambika nk'umuhungu.	8687	
+360518	7948288	Uyu mwigeme yiyambika nk'umuhungu.	8687	
+360632	7482885	Ico sico gituma.		
+360632	7634346	Sico gituma.	7980	
+360632	7634351	Siyo mvo.	7980	
+360664	7041841	Biratunezereje cane.	7980	
+360664	7041843	Biraduhimbaye cane.	7980	
+381346	7948235	Nashaka kubaza, mbe mugenzwa n'amaki?		
+381346	7948236	Nashaka kubaza, mbe muhakura inyungu nki?	8687	
+385029	7693961	Turakwiye gufungura ku mutaga hamwe.	7980	time
+385029	7693965	Turakwiye kwivuna umusase hamwe.	7980	time
+396126	7798331	Umubaji arapima ikirere.	8687	
+396126	7798332	Umubaji arapima ikibanza.	8687	
+396126	7798333	Umubaji arapima isi.	8687	profession
+404143	7291295	Aramutegera.		
+404143	7291299	Aramwumva.	7980	
+404952	7634392	Umudandaza yaduhaye inshumbushanyo nini.	7980	business;job
+404952	7634395	Umudandaza yaratugabanirije cane igiciro.	7980	business;job

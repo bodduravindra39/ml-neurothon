@@ -1,0 +1,505 @@
+0	655531	Umirem od gladi!		
+0	658926	Hoću piti.		
+0	1100856	Volim jesti.		
+0	3957368	Žedan sam.		
+0	3957369	Žedna sam.		
+56	466221	Ja sam student.		
+56	933871	Idem pješke u školu.		
+56	1473514	Čitam ovu knjigu.		
+56	3461717	Idem učiti.		
+56	3957754	Pročitati ću ovu knjigu.		
+88	490780	On je moj prijatelj.		
+88	1416891	Evo mog prijatelja.		
+203	935177	Čekao sam ju jako dugo.		
+203	5728429	Čekao sam ju cijeli život.		
+462	933921	Vašu ulaznicu, molim.		
+462	4543281	Kartu, molim.		
+468	960513	Vrijeme prebrzo prolazi.		
+468	4543225	Vrijeme leti.		
+537	5720910	Pada kiša noćas.		
+537	6564049	Pada kiša.		
+537	6564050	Kiši.		
+593	1101960	Ja nemam drugih pitanja.		
+593	1101961	Nemam drugih pitanja.		
+756	2346869	Ovo je moj kompjuter.		
+756	2346895	Ovo je moje računalo.		
+813	655343	Pušenje je štetno za zdravlje.		
+813	3211304	Pušenje ubija.		
+813	3900526	Pušenje nije dobro za zdravlje.		
+906	2634870	Ja nisam liječnik.		
+906	2743263	Nisam doktor.		
+953	1109308	Iznenada je dobila dobru ideju.		
+953	1396107	Imao sam ideju.		
+1434	2156913	Ovdje nije dopušteno pušiti.		
+1434	2156915	Pušenje je ovdje zabranjeno.		
+1480	3718867	Postoje otoci na moru.		
+1480	3756377	Na moru su otoci.		
+1525	3957190	Dobrodošli na Tatoeba.		
+1525	3957191	Dobrodošla na Tatoeba.		
+1525	3957192	Dobrodošao na Tatoeba.		
+1615	960304	Uvijek razmisli prije nego što nešto rekneš.		
+1615	960305	Dva puta ispeci pa reci.		
+1635	1100089	Ne želim te povrijediti.		
+1635	1100154	Ja te ne želim povrijediti.		
+1856	655524	Kada odlaziš?		
+1856	1568814	Kada dolaziš?		
+1856	3459311	Kada ćeš se vratiti kući?		
+1856	5728422	U koje vrijeme ideš?		
+1916	3457814	Ja činim sve što je u mojoj moći.		
+1916	4543171	Trudim se.		
+1916	4543172	Pokušavam.		
+1944	1106409	Mary ne upotrebljava sol.		
+1944	1106411	Mary ne koristi sol pri kuhanju.		
+1964	658936	Bolje ikad nego nikad.		
+1964	937043	Nikada nije kasno za učenje.		
+1993	6064098	Zvučiš začuđeno.		
+1993	6064099	Zvučite začuđeno.		
+2036	655493	Otac mi je kupio tu knjigu.		
+2036	658964	Tata je za mene kupio knjige.		
+2143	1168717	Pijete li kavu?		
+2143	3255818	Želiš li kavu?		
+2176	957857	Sjednimo tu na travu.		
+2176	960299	Sjednimo na travu.		
+2712	3461702	Nešto ne valja s kočnicama.		
+2712	3461703	Nešto kočnice ne valjaju.		
+2717	960491	On je moj stariji brat.		
+2717	1102023	On je moj brat.		
+2962	1053824	Po zanimanju je liječnik.	3164	
+2962	2209010	Ti si učitelj.		
+3085	5874363	Gdje je plaža?		
+3085	5874364	Gdje se nalazi plaža?		
+3140	1115958	On pije previše alkohola.		
+3140	1115959	Previše pije.		
+3318	1100990	Kuća je hladna.		
+3318	1100991	Dom je hladan.		
+3408	1101939	Ti si izvjestitelj.		
+3408	1101941	Ti si reporter.		
+3410	834700	Ja sam mlad.		
+3410	834711	Ja sam mlada.		
+3461	937049	Molim te, govori sporije.		
+3461	937050	Molim Vas, govorite sporije.		
+3959	5740859	Kako si došao do tog zaključka?		
+3959	5740860	Kako si došla do tog zaključka?		
+4111	6158850	Rekla mi je sve.		
+4111	6158851	Ona mi je sve rekla.		
+4111	6158852	Sve mi je rekao.		
+4111	6158853	On mi je sve rekao.		
+4288	933866	Mogu li se poslužiti tvojim telefonom?		
+4288	933867	Mogu li uzeti tvoj telefon?		
+4288	933868	Mogu li dobiti tvoj telefon?		
+4415	1051175	Bus je došao deset minuta kasnije.		
+4415	5579830	Autobus je stigao s deset minuta zakašnjenja.		
+4649	670304	Jesi li već napravio domaću zadaću?		
+4649	997648	Jesi li već završio domaću zadaću?		
+4649	1112822	Jesi li napisao domaću zadaću?		
+4649	5580549	Jeste li završili zadaću?		
+4864	1402556	Hoćete li uključiti TV?		
+4864	1402557	Hoćeš li uključiti tv?		
+4956	1102031	On je mrtav već tri godine.		
+4956	1102033	Umro je prije tri godine.		
+5182	4542134	Kad čujem ovu pjesmu, sjetim se rodnog grada.		
+5182	4542138	Ova pjesma me podsjeća na rodni grad.		
+5293	1100663	Razgovarali smo o tebi.		
+5293	1100664	Mi smo razgovarali o tebi.		
+5743	2284730	Zbilja to nisam očekivala.		
+5743	2284732	Zbilja to nisam očekivao.		
+6365	469007	Je li tvoje?		neuter object
+6365	469009	Je li tvoja?		feminine object
+6365	469011	Je li tvoj?		masculine object
+6695	2197432	Ima puno otoka u Grčkoj.		
+6695	2197445	Grčka ima mnogo otoka.		
+7543	1396175	Hrvatska je zemlja koja se nalazi na jugoistoku Europe.		
+7543	2197374	Hrvatska se nalazi u jugoistočnom dijelu Europe.		
+8258	670302	To je njihova kuća.		
+8258	936602	Ta kuća pripada njemu.		
+8414	1109294	Nojevi ne mogu letjeti.		
+8414	1109296	Nojevi ne lete.		
+8523	2156813	Ne znam što znači ta riječ.		
+8523	3061352	Ne razumijem ovu riječ.		
+8958	2763045	Volim ovu pjesmu.		
+8958	5114065	Sviđa mi se ova glazba.		
+9046	936932	Učiniti ću te sretnim.		
+9046	936933	Učiniti ću te sretnom.		
+9412	3965612	Ne viči na mene.		
+9412	3965613	Ne deri se na mene.		
+9643	2441664	Je li ovo ljubav?		
+9643	4542129	Je li moguće da je ovo ljubav?		
+9852	2156777	Ti si jedini.		
+9852	2156779	Ti si jedina.		
+10317	486980	To je njegov auto.		
+10317	1131696	To je njegov automobil.		
+10402	995981	Pristaje ti zeleno.		
+10402	995982	Stoji ti zeleno.		
+10636	2157026	Ne znam hoću li imati vremena da napravim to.		
+10636	3957102	Ne znam imam li vremena.		
+10856	3957053	Ako ne radiš, ne možeš jesti.		
+10856	3957054	Ljudi koji ne rade neće biti nahranjeni.		
+10952	1100702	Muiriel ima 20 godina.		
+10952	1100704	Muiriel je dvadesetgodišnjakinja.		
+10954	658904	Nikada mi se nije sviđala biologija.		
+10954	3960333	Nikad nisam volio biologiju.		
+10954	3960334	Nikad nisam voljela biologiju.		
+11094	1418222	Dali se želiš oženiti za mene??		
+11094	1418226	Dali se želiš udati za mene?		
+11094	1418228	Želiš li postati moj muž?		
+11094	1418231	Želiš li postati moja žena?		
+11802	655417	Mogu li uzeti tvoj rječnik?		
+11802	934336	Smijem li posuditi tvoj rječnik?		
+11905	936603	Koliko si dugo čekao/čekala?		
+11905	936607	Koliko Ste dugo čekali?		
+12338	3179144	Sjećam se kako sam sreo kraljicu.		
+12338	3179147	Sjećam se kako sam pogodio kraljicu.		
+12521	1101190	On spava ko beba.		
+12521	1101191	Spava ko beba.		
+12595	3458018	Nemam ženu.		
+12595	3458019	Nemam suprugu.		
+12631	2441670	Možeš li doći?		
+12631	2441673	Možete li doći?		
+13045	3255918	Bojite li se?		
+13045	3255920	Bojiš li se?		
+13354	957694	Imaš li novac?		
+13354	4543319	Imaš li novaca?		
+13856	4267022	Želi vas vidjeti neki gospodin Itoh.		
+13856	4267024	Neki gospodin Itoh želi te vidjeti.		
+13856	4267025	Neki gospodin Itoh želi vas vidjeti.		
+13903	6064044	Ja znam skijati.		
+13903	6064046	Znam skijati.		
+13945	1100809	Pokopan je u rodnom gradu.		
+13945	1100810	Njega su pokopali u njegovom rodnom gradu.		
+14564	1053863	Dopustite mi da Vam izmjerim krvni tlak.		
+14564	1053864	Dopusti mi da ti izmjerim krvni tlak.		
+14735	1051512	Paula mora pomoći svome ocu u kuhinji.		
+14735	1101953	Paula mora pomoći svom tati u kuhinji.		
+14765	1122709	To uopće ne utječe na njega.		
+14765	1122711	To nema nikakvog utjecaja na njega.		
+15288	933913	Više volim gladovati, nego krasti.		
+15288	933914	Prije bih bio gladan, nego nešto ukrao.		
+15298	1402230	Čiča miča gotova priča.		
+15298	1477561	Živjeli su sretno do kraja života.		
+15401	3457808	Što radiš, Tome?		
+15401	6158901	Tom, što radiš?		
+16996	481617	Je li on nastavnik?		
+16996	5011136	Je li on učitelj?		
+17962	4543193	Pokušaj opet.		
+17962	6191067	Pokušaj ponovo.		
+17962	6564387	Ponovi.		
+18164	1100249	Naočale od Tracy su se izgubile.		
+18164	1100251	Tracyne naočale su izgubljene.		
+18410	655471	Svatko umire.		
+18410	5013738	Svi ljudi moraju umrijeti.		
+18410	5013745	Svatko mora umrijeti.		
+18539	5018458	Mogu to i sama!		
+18539	5018471	Mogu sama.		
+18563	934330	Dokad ćeš ostati u Japanu?		
+18563	934331	Dokad ćeš biti u Japanu.		
+19712	1101192	On je nestao bez traga.		
+19712	1101193	Nestao je bez traga.		
+19861	6564095	Jako je vruće.		
+19861	6564096	Vruće je!		
+19861	6564352	Toplo je.		
+21897	5250461	''Razumiješ li?'' ''Nimalo''		
+21897	6158866	"Razumiješ li?" "Uopće ne razumijem."		
+22117	4700943	On je Kinez.		
+22117	4700944	Ona je Kineskinja.		
+27866	2156618	Nisam mogao razumjeti što je govorio.		
+27866	2157025	Nisam mogao razumjeti što on govori.		
+28469	6158862	Oh, oprosti.		
+28469	6158863	Oh, oprostite.		
+29104	955728	Odustajem. Što god da radim, nikad ne izgledaš zadovoljno.		
+29104	1040916	Predajem se. Što god da učinim, nikada ne izgledaš zadovoljno.		
+29305	3458031	Ideš li doma?		
+29305	3458032	Ideš li kući?		
+29820	3457782	Ja ću ih sve ubiti.		
+29820	3457786	Sve ću ih ubiti.		
+29820	3457788	Ja ću ih svih ubiti.		
+30300	5579235	Da, udana sam.		
+30300	5579236	Da, oženjen sam.		
+30763	5731206	Sreo sam tvog oca jučer.		
+30763	5731208	Sreo sam tvog tatu jučer.		
+31889	2441667	Kad možeš doći?		
+31889	2441668	U koje vrijeme možeš doći?		
+32262	3965685	On je pobunjenik.		
+32262	6158849	On je izdajica.		
+32428	2441632	Ima slomljeno srce.		
+32428	2441633	Srce mu je slomljeno.		
+34000	3458407	Nemoj zaboraviti zaključati vrata.		
+34000	3458409	Ne zaboravi zaključati vrata!		
+36770	955699	Da, dolazim.		
+36770	1122661	Da, odmah dolazim.		
+36770	1122667	Da, ja ću odmah doći.		
+38864	1051034	Ne budi tako djetinjast.		
+38864	2157046	Nema potrebe plakati kao dijete.		
+39407	2281650	Zar nisi gladan?		
+39407	2281651	Zar nisi gladna?		
+39407	2281652	Zar niste gladni?		
+39407	2281653	Zar nisu gladni?		
+41693	3458419	Mary. Tako se zovem.		
+41693	3458420	Mary. To je moje ime.		
+41923	1102037	Ne buči u razredu.		
+41923	1102038	Ne deri se u razredu.		
+42441	1100792	Je li znaš kako rješiti ovu zagonetku?		
+42441	1100794	Znaš li riješiti ovu zagonetku?		
+43600	5874386	Žive blizu plaže.		
+43600	5874391	On živi blizu plaže.		
+44532	2156938	Ne vrijedi čitati tu knjigu.		
+44532	2156939	Ta knjiga nije vrijedna čitanja.		
+44856	2156566	Što si radio preko vikenda?	3164	
+44856	2156569	Što si radila preko vikenda?		
+46399	933875	Moramo marljivo raditi.		
+46399	2208940	Trebamo se truditi.		
+46760	935025	Ovaj cvijet prekrasno miriši.		
+46760	3458396	Ovaj cvijet lijepo miriše.		
+46776	936547	Popio je previše jučer.		
+46776	1418214	Puno se pilo jučer.		
+48351	655367	Otišao je na more da bi plivao.		
+48351	1051485	Otišao je na more plivati.		
+49583	1122607	Prijavila se na španjolski.		
+49583	1122608	Ona se prijavila na tečaj španjolskog jezika.		
+51195	960314	Ovog ljeta putovat ću biciklom kroz Europu.	3164	
+51195	1051036	Ovog ljeta proputovat ću Europu biciklom.		
+55455	945141	Možete li doći sutra na sastanak?		
+55455	1040899	Možete li sutra doći na sastanak?		
+56610	4542070	Ne zavidim mu.		
+56610	4542075	Ne zavidim joj.		
+59960	3457794	Ja neću gubiti vrijeme.		
+59960	3457797	Neću gubiti vrijeme.		
+59960	3458053	Neću tratiti vrijeme.		
+66293	6064091	Ukrao si mi ideju.		
+66293	6064093	Ukrali ste mi ideju.		
+66919	5727449	Oni su sjeli.		
+66919	5727451	Sjeli su.		
+68597	2208996	U siječnju snježi.		
+68597	2208997	U siječnju pada snijeg.		
+68624	3957489	Znate li vas dvoje Toma?		
+68624	3957491	Znate li vas dvije Toma?		
+68624	3957492	Znate li vas dvojica Toma?		
+70482	2281591	On ima mnogo neprijatelja u svijetu politike.		
+70482	2281593	On ima mnogo neprijatelja iz svijeta politike.		
+71542	935028	Crna mačka je zadovoljno predila.		
+71542	935029	Crna mačka je predila, kada je bila zadovoljna.		
+76610	6064094	Prepao si nas.		
+76610	6064095	Prepala si nas.		
+76610	6064096	Prepali ste nas.		
+76865	4701010	Ja imam pištolj.		
+76865	4701011	Imam pištolj.		
+77243	6158846	Oni nemaju ništa.		
+77243	6158847	Nemaju ništa.		
+80554	3458873	Kada će se to dogoditi?		
+80554	3458874	Kada će to biti?		
+81099	3458015	Je li ovo tvoj telefon?		
+81099	3458017	Je li ovo vaš telefon?		
+82894	5738913	Imaš pravo biti sretan.		
+82894	5738914	Imaš pravo biti sretna.		
+83557	469084	Moja je, nije njegova.		feminine object
+83557	469087	Moj je, nije njegov.		masculine object
+83557	469089	Moje je, nije njegovo.		neuter object
+84321	2156734	Istini za volju, stvarno sam ju volio.		
+84321	2156736	Istina, ludo sam ju volio.		
+90257	5049564	Ovaj vikend imamo besplatne pozive.		
+90257	5049565	Ovaj vikend možemo telefonirati bez naknade.		
+90885	481577	On nije znanstvenik, ali on jest naš prijatelj.		
+90885	655476	On nije znanstvenik, ali nam je prijatelj.		
+91132	1102016	On je najviši od svih dječaka.		
+91132	1102018	Od svih, on je najviši.		
+95206	1434476	Nazvali se krivi broj.		
+95206	1434480	Krivo je nazvala.		
+95388	6158543	Što ti je ona napravila?		
+95388	6158544	Što ti je napravila?		
+95948	3458870	On nas je prodao.		
+95948	3458871	Prodao nas je.		
+96538	6050759	Jesi li donio kavu?		
+96538	6050760	Jesi li donijela kavu?		
+98354	5036601	Jesi li ikad čuo da nešto slično.		
+98354	5036602	Jesi li ikad čula za nešto slično.		
+105597	6075465	Pročitat ću ovu knjigu do kraja.		
+105597	6075467	Završit ću s čitanjem ove knjige.		
+118234	2156922	Kutija je bila puna knjiga.		
+118234	2156923	Kutija je bila krcata knjigama.		
+118234	2156924	U kutiji je bilo puno knjiga.		
+118878	5751298	Jesi li planirao nešto specijalno?		
+118878	5751299	Jesi li planirala nešto specijalno?		
+120372	3957056	Zašto si tako pametan?		
+120372	3957057	Zašto si tako pametna?		
+120380	3957059	Već sam pokušao.		
+120380	3957060	Već sam pokušala.		
+120388	3957094	Koja je cijena ovoga kišobrana?		
+120388	3957095	Koliko je ovaj kišobran?		
+120717	4543073	Ja sam Edgar Degas.		
+120717	4543075	Zovem se Edgar Degas.		
+124641	1100167	Još se nisu mogli vidjeti predznaci da je proljeće.		
+124641	1100169	Još nije bilo moguće vidjeti predznake proljeća.		
+126139	486722	Kako se zoveš na bosanskom?		
+126139	486790	Koje je tvoje bosansko ime?		
+128202	1100120	Oni inzistiraju na tome, da on ode.		
+128202	1100122	Ustraju na tome, da on otiđe.		
+132982	1101209	Ja bih želio očistiti dom prije nego dođu moji roditelji.		
+132982	1101210	Želio bih pospremiti kuću prije nego što dođu moji roditelji.		
+133110	2156803	Je li se ona ikada zaljubila?		
+133110	2156805	Je li se on ikada zaljubio?		
+134594	1100147	On je glasno viknuo: "Pomozite mi!"		
+134594	1100149	Glasno je viknuo: "Pomozite!"		
+136831	3457777	Hvala na vašoj čokoladi.		
+136831	3457779	Hvala na tvojoj čokoladi.		
+138446	1051523	Uzmi dva-tri dana slobodno.		
+138446	1051530	Uzmi nekoliko dana slobodnog.		
+138659	3458417	I ja sam isto tu.		
+138659	3458418	I ja sam ovdje.		
+151709	1102042	Jučer sam išao spavati u deset sati.		
+151709	1102044	Jučer sam išao u deset, u krevet.		
+153870	2281673	Taj je novac bio raspoređen između troje ljudi.		
+153870	2281674	Taj se novac raspodijelio između troje ljudi.		
+154040	1100780	Neki vjeruju da britanska kraljevska obitelj potječe direktno od obitelji kralja Davida.		
+154040	1100784	Neki vjeruju da britanska kraljevska obitelj vuče direktne korijene od obitelja kralja Davida.		
+157316	6085288	Jesi li primio paket koji sam ti poslao?		
+157316	6085292	Jeste li primili paket koji sam vam poslao?		
+157391	6085282	On je za 3 pedlja viši od mene.		
+157391	6085283	On je 7.5 centimetara viši od mene.		
+158315	6085299	Da nisi otišao tamo opet.		
+158315	6085300	Da nisi otišla tamo opet.		
+158345	1040931	Sigurno je ta lisica ubila kokoš.		
+158345	3967587	Ta lisica je zasigurno ubila kokoš.		
+161254	5735526	Gdje si bio cijelo popodne?		
+161254	5735527	Gdje si bila cijelo popodne?		
+162786	1100723	Istinitost obavijesti je sumnjiva.		
+162786	1100725	Ispravnost informacije je sumnjiva.		
+166389	1106355	Tomova profesija je vozač teretnih kamiona.		
+166389	1106362	Tom profesionalno voti teretne kamione.		
+166389	5582934	Tom vozi kamion.		
+177423	1041609	Čovjek se sastoji od 70% vode.		
+177423	1041611	Čovjeka čini 70% vode.		
+177423	1041612	Čovjek je 70% voda.		
+182301	4700923	Zašto se smijemo?		
+182301	4700924	Zašto se mi smijemo?		
+182784	5874355	Volim plažu.		
+182784	5874358	Plaža mi se sviđa.		
+184257	6050757	Tom radi u lokalnom kafiću.		
+184257	6050758	Tom radi u obližnjem kafiću.		
+185037	4542103	Taj američki film okrunjen je velikim uspjehom.		
+185037	4542109	Taj američki film ostvario je veliki uspjeh.		
+205883	1100955	Struja je nestala zbog lošeg vremena.		
+205883	1100956	Struja je nestala zbog oluje.		
+208256	1051170	Ona je kraljevske krvi.		
+208256	1051171	Rođena je u kraljevskoj obitelji.		
+222397	6064087	Ti si nas to naučio.		
+222397	6064089	Vi ste nas to naučili.		
+232336	1101975	Mi moramo odmah početi.		
+232336	1101976	Moramo odmah sada početi.		
+234758	3458415	Jesi li ikada bio stvarno zaljubljen?		
+234758	3458416	Jesi li ikada stvarno volio?		
+249148	3458401	Stvarno nemam vremena.		
+249148	3458403	Zbilja nemam vremena.		
+249148	3458404	Zaista nemam vremena.		
+259779	6158559	Ljeto još nije završilo.		
+259779	6158560	Ljeto još nije gotovo.		
+265694	2156940	Mala djeca nemaju širok rječnik.		
+265694	2156941	Mala djeca ne znaju mnogo riječi.		
+285392	3457742	Zašto si odjednom znatiželjan?		
+285392	3922530	Zašto si odjednom znatiželjna?		
+288158	2285759	U svakom slučaju, doći će on.		
+288158	6064028	Svejedno, on će zasigurno doći.		
+289969	949202	Dugujem svome ocu ono što sam.		
+289969	4543077	Zahvaljujući svom ocu sam ovo što jesam.		
+298529	3957629	Stvarno? Nisam znao.		
+298529	3957631	Stvarno? Nisam znala.		
+302674	1100959	Skupili su se oko vatre.		
+302674	1100960	Oni su se skupili okolo vatre.		
+311338	1102034	Zahvaljujemo Bogu na njegovoj pomoći.		
+311338	1102035	Zahvaljujemo Bogu što nam pomaže.		
+312835	4700938	On je Ukrajinac.		
+312835	4700939	Ona je Ukrajinka.		
+312836	4700940	On je Argentinac.		
+312836	4700942	Ona je Argentinka.		
+312909	4700946	On je Tajlanđanin.		
+312909	4700947	Ona je Tajlanđanka.		
+316302	995977	Na tvome mjestu bih čekao.		
+316302	995978	Da sam ja ti, čekao bih.		
+316730	6048219	On je iskren.		
+316730	6048220	Ona je iskrena.		
+320327	5036598	Želim da pogađaš.		
+320327	5036599	Želim da pogodiš.		
+341110	960439	Koliko jezika možeš govoriti dobro?		
+341110	1051629	Koliko jezika govoriš dobro?		
+347162	1100203	Ja moram promjeniti bateriju mog portabl radio aparata.		
+347162	1100208	Moram promjeniti bateriju mog prenosivog radija.		
+352837	1100130	Stol je bio pokriven s papirom.		
+352837	1100133	Stol je bio prekriven papirom.		
+352851	933878	Vrlo je vješt ručni izrađivač.		
+352851	933879	Vrlo je vješt u ručnim poslovima.		
+355148	944997	Njegovo objašnjenje me je uvjerilo.		
+355148	1115944	Bio sam uvjeren s objašnjenjem.		
+355625	1101932	Hm, imam nešto za predložiti.		
+355625	1101933	Hm, imam prijedlog.		
+358528	3458068	Koliko imaš vremena?		
+358528	3458069	Koliko vremena imate?		
+376908	1100803	Sigurno je jesen najbolje doba za učiti.		
+376908	1100806	Sigurno da je najbolje doba za studiranje - jesen.		
+387691	6050787	Bio sam bolestan i morao sam ostati u kući		
+387691	6050788	Bila sam bolesna i morala sam ostati u kući.		
+397396	6050765	Profesor je podijelio studente u grupe.		
+397396	6050767	Učitelj je podijelio učenike u grupe.		
+398063	1122635	Moram se vratiti doma do sedam.		
+398063	1122636	Ja se moram vratiti doma do sedam sati.		
+403132	1100729	Imamo sreću da smo dobili bitku.		
+403132	1100734	Sretni smo što smo dobili bitku.		
+403132	1100743	Imali smo sreću da pobjedimo.		
+405696	960322	Što je nešto više zabranjeno, to je poželjnije.		
+405696	960323	Zabranjeno voće.		
+408410	1101944	Ništa ga ne može pokolebati.		
+408410	1101946	Nikakav govor ga ne može uvjeriti.		
+409677	5577623	Nismo bili dovoljno oprezni.		
+409677	5577625	Nismo bile dovoljno oprezne.		
+409677	5577827	Nismo bili dovoljno pažljivi.		
+422204	1100078	Možeš li to poslati elektroničkom poštom?		
+422204	1100083	Možeš li to poslati e-mejlom?		
+430247	6064104	Zvučiš kao da se ne zabavljaš.		
+430247	6064106	Zvučite kao da se ne zabavljate.		
+438667	3459313	Sve je jako jeftino.		
+438667	3459314	Sve je vrlo jeftino.		
+449668	3179099	Nikada nisam imala pritužbi.		
+449668	3179101	Nikada nisam imao pritužbi.		
+462983	5705126	Gdje si ostavio svoj kišobran?		
+462983	5705127	Gdje si ostavila svoj kišobran?		
+490487	2156951	On nije sposoban biti učiteljem.		
+490487	2156952	On nema kapaciteta za biti učiteljem.		
+494011	5734384	Sad je jednostavnije.		
+494011	5734385	To ga čini jednostanijim.		
+494083	1101211	On uvijek nađe greške svoje tajnice.		
+494083	1101212	Uvijek nađe pogreške svoje sekretarice.		
+494083	1101213	Uvijek prigovara svojoj sekretarici.		
+507584	5730191	Tom je zaspao čitajući.		
+507584	5730192	Tom je zaspao dok je čitao.		
+533509	3458011	Nešto sam te htio pitati.		
+533509	3458012	Nešto sam te htjela pitati.		
+547458	5580540	Zašto se zanimaš za mene?		
+547458	5580541	Zašto te zanimam?		
+554194	3957514	Koje je godište tvoj auto?		
+554194	3957519	Koliko je star tvoj auto?		
+556616	5585379	Tom hoda kao zombi.		
+556616	5585380	Tom hoda poput zombija.		
+580461	5733496	Ne mogu ga učiniti sretnim.		
+580461	5733497	Ne mogu ga razveseliti.		
+587600	3965667	Izvukao sam keca.		
+587600	3965669	Izvukao sam asa.		
+599754	5577680	Već imaju jedno.		
+599754	5577681	Već imaju jednog.		
+599754	5577682	Već imaju jednu.		
+599754	5577683	Već imaju jedan.		
+604220	4701013	Nekoliko ljudi je ubijeno.		
+604220	4701015	Ubijeno je nekoliko ljudi.		
+616080	6075931	Mi imamo neke mogućnosti.		
+616080	6075932	Mi imamo neke opcije.		
+628068	1139196	Želiš li jednostavan ili dvostruki?		
+628068	1139197	Jednostavan ili dvostruki?		
+628068	1139199	Običan ili dupli?		
+673932	6004727	Tko je taj luđak?		
+673932	6004728	Tko je taj manijak?		
+677072	6048236	Hoću njegovu glavu.		
+677072	6048237	Hoću njenu glavu.		
+678761	6064137	Nije uključeno.		
+678761	6064138	Nije uštekano.		
+845150	1100875	Uskoro ću ići doma.		
+845150	1100878	Uskoro ću ići kući.		
+896108	1101942	Vrijedna butelja se radi od stakla.		
+896108	1101943	Skupa butelja se izrađuje od stakla.		
+900656	1100180	Gudron je finalni produkt destilacije organskih meterijala.		
+900656	1100195	Gudron je završni proizvod destilacije organskih materijala.		

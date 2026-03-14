@@ -1,0 +1,307 @@
+0	5494428	Ek drink.		
+0	5875986	Ek is dors.		
+0	7986816	Ek drink water.		
+40	5458722	Dis binnekort lente.		
+40	5458724	Dit is lente.		
+40	5458725	Die lente het teruggekom.		
+40	5458726	Die lente kom nader.		
+56	846136	Ek soek werk.		
+56	1597519	Ek werk.		
+56	5443512	Ek studeer.		
+56	5997523	Ek is tans besig.		
+88	675962	Dit is my vriend.		
+88	753260	Dis my vriend.		
+88	1357207	Dis my dogter.		
+88	7986875	Sy is my meisie.		
+92	1359766	My broer leef in Tokio.		
+92	1598611	My broer woon in Tokio.		
+94	1386997	Die Titanic het gesink op haar eerste vaart. Sy was 'n groot skip.		
+94	1598593	Die Titanic het op sy eerste vaart gesink. Dit was 'n groot skip.		
+98	1422322	Die landskap is awemrowend.		
+98	1598552	Die landskap is asemrowend.		
+106	1422336	Ons sal jou roep wanneer jou tafel gereed is.		
+106	1422339	Ons sal u skakel wanneer u tafel gereed is.		
+118	1424410	Hoe lank het jy daar gebly?		
+118	1424411	Hoe lank het u daar gebly?		
+155	1597561	Wag totdat die verkeerslig groen word.		
+155	5757201	Wag totdat die lig groen is.		
+167	983996	Hierdie hond is van my.		
+167	1598592	Hierdie hond is myne.		
+169	385198	Kan jy jou kar beweeg asseblief?		
+169	1598640	Kan jy asseblief jou kar skuif.		
+169	2779458	Sal jy asseblief jou motor skuif?		
+170	384993	Hul het hul seun John benoem.		
+170	1598642	Hulle het hulle seun John genoem.		
+190	1611267	Van watter sportsoort hou jy die meeste?		
+190	2788467	Van watse sport hou jy die meeste van?		
+199	1706352	Ons het met die hysbak op en af gery.		
+199	1857693	Ons het op en af met die hysbak gery.		
+214	1735096	Jy moet my gewis more oggend bel.		
+214	1735097	Maak seker dat jy my more oggend bel.		
+295	1759574	Tom het gedink dit was onregverdig.		
+295	1759576	Tom dog dat dit onregverdig was.		
+310	1764509	Hulle het wyn.		
+310	1764513	Sy het wyn.		
+312	1764511	Jy het wyn.		
+312	1764512	Julle het wyn.		
+336	1766555	Sy is jonk.		
+336	1766557	Hy is jonk.		
+336	4874643	Sy was jonk.		
+340	1766992	Hy kan 'n bietjie Engels praat.		
+340	1766993	Hy kan nie veel Engels praat nie.		
+353	1769347	Het u 'n selfoon?		
+353	1769348	Het julle 'n selfoon?		
+353	1769355	Het jy 'n selfoon?		
+379	1775789	Wat dink jy moet gedoen word daaroor?		
+379	1775790	Volgens jou wat moet daaroor gedoen word?		
+391	1783258	Water is belangrik.		
+391	5945834	Die meer is groot.		
+396	1784091	Waar is my pa?		
+396	5489351	Waar is pa?		
+397	1784122	Ons sal jou begrawe.		
+397	1784124	Ons sal julle begrawe.		
+423	1802672	Hou jou vriend van tee?		
+423	1802674	Hou jou vriendin van tee?		
+488	1823593	Watter soort boek wil jy he?		
+488	2788468	Watse boek wil jy hê?		
+525	1838401	Die oomblik wat ek haar gesien het, het ek haar herken.		
+525	3437716	Ek het haar herken toe ek haar skaars gesien het.		
+563	1854974	Ek werk by hierdie maatskappy.		
+563	5491767	Ek werk vir hierdie onderneming.		
+576	1857695	Het jy 'n vuurhoutjie?		
+576	1857696	Het u vuurhoutjies?		
+582	384916	Ek kan nie nou aan sy naam dink nie.		
+582	1860077	Vir 'n oomblik het ek vergeet wat haar naam was.		
+610	1915379	Sy is bly oor haar nuwe rok.		
+610	6607409	Sy was bly met haar nuwe rok.		@needs native check
+616	1918407	Hy het gepraat.		
+616	1918408	Hy was besig om te praat.		
+659	1974528	Waar bly jou oupa?		
+659	5897622	Waar woon jou oupa?		
+688	387068	Ek het laas nag hier aangekom.		
+688	2019902	Ek het gister gekom.		
+694	2045062	My vriend het my 'n brief geskryf waarin hy my gevra het of dit goed gaan met my.		
+694	4263597	My vriend het vir my 'n brief geskryf om uit te vind hoe ek was.		
+714	2060247	Skakel af die lig.		
+714	2364248	Kan jy die ligte afskakel?		
+755	2345891	Is jou ma tuis?		
+755	5540661	Is jou ma hier?		
+946	2779400	Ek het vir Ann 'n pop gemaak.		
+946	2779403	Ek het 'n pop vir Ann gemaak.		
+948	2779407	Daar was 'n bus skedule op die muur.		
+948	2779409	Op die muur was daar 'n bus skedule.		
+1093	2783911	Ek sal dit terug gee.		
+1093	2783919	Ek gee dit terug.		
+1107	2783932	Ek is al gewoond daaraan teen nou.		
+1107	2970746	Ek is nou al gewoond daaraan.		
+1110	2783937	Ek sou nie so seker wees nie.		
+1110	2784157	Ek sou nie te seker wees daaroor nie.		
+1113	2783942	Ek sal die volgende bus vang.		
+1113	2784140	Ek gaan op die volgende bus wees.		
+1119	2783955	Ek sou nie weddingskap neem nie.		
+1119	2784081	Ek sou nie daarop wed nie.		
+1130	2784079	Tom is 'n helder seuntjie.		
+1130	5082231	Tom is 'n slim kind.		
+1131	2784080	Ek gaan nie uittree nie.		
+1131	3514882	Ek gaan nie opgee nie.		
+1209	2786703	Jy gaan nie dit weer nodig hê nie.		
+1209	2795253	Jy gaan dit nie meer nodig hê nie.		
+1326	3328062	Ons gaan bivouac naby die dam.		
+1326	3328066	Ons gaan kamp maak naby die dam.		
+1327	3328069	Jy't die situasie vererger.		
+1327	3328073	Jy het die situasie vereger.		
+1396	3437717	Ek haat die voorskrifte.		
+1396	7988421	Ek haat reëls.		
+1434	753097	Hy rook nie.		
+1434	3451716	Rook is verbode in hierdie area.		
+1434	5456000	Rook verbode!		
+1451	3514800	Dit is haar foto.		
+1451	3514802	Dit is sy foto.		
+1531	4248593	Wees stil gedurende die kursus.		
+1531	5478629	Wees rustig tydens die les.		
+1573	4869465	Verstaan jy wat hy sê?		
+1573	4869466	Verstaan jy wat sê hy?		
+1576	4869503	Hoekom moet ek lieg?		
+1576	4869504	Hoekom sal ek lieg?		
+1576	5801379	Waarom sou hy lieg?		
+1603	4870656	Jy's 'n verraier.		
+1603	4870657	Jy is 'n verraier.		
+1612	4870710	Ek het jou seun lief.		
+1612	4870711	Ek is lief vir jou seun.		
+1616	4871043	Kletsrym is kak.		
+1616	4871044	Rap is kak.		
+1617	4871175	Hy kom van die VSA af.		
+1617	4871176	Hy is van die VSA.		
+1635	4871258	Ek wil jou nie seermaak nie.		
+1635	4871260	Ek wil haar nie seermaak nie.		
+1644	4871271	Ek wil haar nie ontmoet nie.		
+1644	4871279	Ek wil dit nie sien nie.		
+1644	4871300	Ek wil jou nie sien nie.		
+1644	4871301	Ek wil julle nie sien nie.		
+1653	4871288	Ek wil nie teruggaan nie.		
+1653	4871289	Ek wil nie huis toe gaan nie.		
+1661	4872240	Hy het lang hare.		
+1661	5897640	Haar hare is lank.		
+1674	4874595	Waar het jy so geleer dans?		
+1674	4874596	Waar het U so geleer dans?		
+1674	4874598	Waar het julle so geleer dans?		
+1686	4875221	Ek wil jou baas sien.		
+1686	4875226	Ek wil julle baas sien.		
+1694	4875630	Praat jy Frans?		
+1694	4875631	Praat U Frans?		
+1694	5549085	Praat die dames Frans?		
+1739	5082304	Is jy seker dat sy dit kan doen?		
+1739	5082305	Is jy seker sy kan dit doen?		
+1786	5455998	Rook u?		
+1786	5455999	Rook jy?		
+1805	5456055	Ek hou van tee.		
+1805	5456058	Hy is lief vir tee.		
+1835	5472292	Hulle het 'n vakansie nodig.		
+1835	5489362	Hulle benodig 'n vakansie.		
+1852	5478635	Katte haat water.		
+1852	5783225	Die katte is bang vir water.		
+1906	5494379	Daar was blomme orals.		
+1906	5865665	Daar was oral blomme.		
+1919	5494430	Drink iets.		
+1919	7986607	Drink!		
+1982	5529907	Waarop is u trots?		
+1982	5529908	Waarop is jy trots?		
+1993	5529947	Hulle klink teleurgesteld.		
+1993	5529948	Jy klink verras.		
+2023	5532460	Eet baie groente.		
+2023	5532464	Eet meer groente.		
+2029	5532502	Eet jy vleis?		
+2029	5532503	Eet u vleis?		
+2040	5535607	Kan ek u 'n voorstel maak?		
+2040	5535608	Kan ek jou 'n voorstel maak?		
+2040	5535616	Kan ek julle 'n voorstel maak?		
+2060	5540440	Tom vertrou haar.		
+2060	5540446	Tom vertrou hom.		
+2060	5540453	Tom vertrou jou.		
+2066	5540505	Was jy gister besig?		
+2066	5540506	Was jy besig gister?		
+2134	5541707	Ek sal enigiets vir julle doen.		
+2134	5541722	Ek sal enigiets vir jou doen.		
+2134	5541738	Ek sal enigiets vir u doen.		
+2134	5541744	Ek sal enigiets doen vir julle.		
+2145	5541930	Ek wil haar vriend wees.		
+2145	5541931	Ek wil haar vriendin wees.		
+2256	5665483	Dinge pak op.		
+2256	5665484	Goed breek.		
+2262	5668619	Waarom swyg jy?		
+2262	5668620	Hoekom is jy so stil?		
+2356	5772836	Het jy komberse?		
+2356	5772837	Het julle komberse?		
+2380	5777447	Ek benodig hierdie doos.		
+2380	5777448	Ek benodig hierdie boks.		
+2387	5781023	My bagasie makeer.		
+2387	5781031	My bagasie is weg.		
+2390	5781029	Waar is jul bagasie?		
+2390	5781030	Waar is jou bagasie?		
+2452	5801073	Ek is 'n vreemdeling hier.		
+2452	5843269	Ek is 'n buitelander hier.		
+2461	5801376	Almal lieg.		
+2461	6456480	Ons almal lieg.		
+2481	5843261	Hy studeer in die buiteland.		
+2481	5843271	Hy het in die buiteland studeer.		
+2498	5862106	Piesangs is lekker.		
+2498	5862110	Die piesangs smaak lekker.		
+2504	5862161	Dit is beset.		
+2504	5862163	Die lyn is beset.		
+2504	5862165	Die nommer is beset.		
+2514	5868901	Jy het botter.		
+2514	5868902	Ek het botter.		
+2519	5875977	Druk my!		
+2519	5875978	Gee my 'n drukkie!		
+2552	5895200	Tom bestel 'n drankie.		
+2552	5895201	Tom bestel 'n dop.		
+2633	5930718	Ek hou nie van slaai nie.		
+2633	5930719	Ek hou van geen slaai nie.		
+2674	5982798	Teken hier.		
+2674	5982801	Teken net hier.		
+2680	5987246	Wat verkoop u?		
+2680	5987247	Wat verkoop jy?		
+2681	5987250	Kamer te huur.		
+2681	5987251	Hierdie kamer is te huur.		
+2682	5987252	Wil jy jou huis verhuur?		
+2682	5987253	Wil u u huis verhuur?		
+2778	6456246	Hy sal my nooit weer glo nie.		
+2778	6456247	Hy sal my immer nie weer glo nie.		
+2779	6456251	Sy is nogal 'n handvol.		
+2779	6456252	Sy kan nogal 'n handvol wees.		
+2779	6456253	Sy is 'n bietjie 'n handvol.		
+2788	6456265	Ek het skoon van haar vergeet.		
+2788	6456267	Ek het heeltemal van haar vergeet.		
+2788	6456268	Ek het heeltemal van hom vergeet.		
+2788	6456269	Ek het skoon van hom vergeet.		
+2789	6456272	Ek het heeltemal van hulle vergeet.		
+2789	6456273	Ek het skoon van hulle vergeet.		
+2790	6456275	Tom het heeltemal van my vergeet.		
+2790	6456276	Tom het skoon van my vergeet.		
+2791	6456277	Tom het heeltemal van hulle vergeet.		
+2791	6456278	Tom het skoon van hulle vergeet.		
+2792	6456279	Tom het skoon van ons vergeet.		
+2792	6456281	Tom het heeltemal van ons vergeet.		
+2793	6456282	Ons het skoon van haar vergeet.		
+2793	6456283	Ons het heeltemal van haar vergeet.		
+2793	6456284	Ons het heeltemal van hom vergeet.		
+2793	6456286	Ons het skoon van hom vergeet.		
+2794	6456288	Ons het heeltemal van hulle vergeet.		
+2794	6456290	Ons het skoon van hulle vergeet.		
+2803	6456311	Ek het oor haar rond gevra.		
+2803	6456312	Ek het oor hom rond gevra.		
+2810	6456330	Ek gee slegs vir haar om.		
+2810	6456331	Ek gee slegs vir hom om.		
+2811	6456339	Waarom gee jy vir haar om?		
+2811	6456342	Waarom gee jy vir hom om?		
+2813	6456345	Ek het vir haar om gegee.		
+2813	6456346	Ek het vir hom om gegee.		
+2816	6456355	Ek het gedink jy gee vir haar om.		
+2816	6456361	Ek het gedog jy gee om vir hulle.		
+2821	6456379	Wat moet ek omtrent haar doen?		
+2821	6456380	Wat moet ek omtrent hom doen?		
+2823	6456387	Wat doen ons omternt haar?		
+2823	6456388	Wat moet ons omternt hom doen?		
+2823	6456394	Wat moet ons omternt haar doen?		
+2829	6456404	Ek het oor haar gedroom.		
+2829	6456405	Ek het oor hom gedroom.		
+2839	6456416	Ek weet hoe jy oor haar voel.		
+2839	6456417	Hoe voel jy oor hom?		
+2850	6456439	Ek het van haar vergeet.		
+2850	6456440	Ek het van hom vergeet.		
+2857	6456448	Het jy van haar gehoor?		
+2857	6456449	Het jy van hom gehoor?		
+2859	6456451	Ek het van haar gehoor.		
+2859	6456452	Ek het van hom gehoor.		
+2866	6456482	Tom kan dalk dood gaan.		
+2866	6458260	Tom kon dalk dood gegaan het.		
+2866	6458262	Tom kon dood gegaan het.		
+2888	6456514	Ek sal nie Tom soen nie.		
+2888	6456516	Ek weier om vir Tom te soen.		
+2893	6456521	Daardie boek behoort aan my.		
+2893	6456522	Daardie boek is myne.		
+2894	6456523	Tom het nie verlaat nie.		
+2894	6456524	Tom het nie gegaan nie.		
+2899	6456530	Tom was gevangenis geneem.		
+2899	6456531	Tom was gevang.		
+2925	6458257	Tom laat Mary toe om te praat.		
+2925	6458258	Tom gee Mary 'n spreekbeurt.		
+2982	7331419	Sy het haarself vermoor.		
+2982	7331421	Sy het selfmoord gepleeg.		
+3006	753110	Glenn het twee vriendinne.		
+3006	7986883	Glenn het twee meisies.		
+3018	759037	Het jy 'n kar?		
+3018	759040	Het julle 'n kar?		
+3087	7986621	Voëls sing.		
+3087	7986624	Die voëls het gesing.		
+3087	7986635	Voëls tjirp.		
+3088	7986622	Voëls vlieg.		
+3088	7986632	Die voëls vlieg.		
+3096	7986637	Voëls maak my bang.		
+3096	7986638	Voëls skrik my.		
+3105	7986649	Ek was by die hospitaal.		
+3105	7986654	Hy was gehospitaliseer.		
+3160	7986860	'n Kêrel het jy nie nodig nie.		
+3160	7986867	Jy het nie 'n kêrel nodig nie.		
+3162	7986864	Ek het nie 'n kêrel nodig nie.		
+3162	7986866	'n Kêrel het ek nie nodig nie.		

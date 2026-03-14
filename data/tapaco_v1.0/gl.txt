@@ -1,0 +1,351 @@
+0	639124	Teño sede.		
+0	1332501	Eu teño fame.		
+0	1342416	Estou famento.		
+0	1439344	Agora teño 30 anos.		
+56	1433180	Estou de garda agora.		
+56	1726476	Estou a estudar.		
+198	1342273	A el dálle medo ese can.		
+198	1449264	Ela tenlle medo aos cans.		
+419	650898	Nunca esquecerei habervos visto.		@needs native check
+419	861006	Nunca te esquecerei.		
+444	1437891	¿Cal é a túa frase favorita?		
+444	1437892	¿Cal é a túa oración favorita?		
+537	639178	Xusto acaba de empezar a nevar agora.		
+537	1471214	Está a chover a cachón.		
+537	7158636	Chove.		
+582	625339	Non podía lembrarme do seu nome.		
+582	1449442	Non me podo lembrar do seu nome.		
+878	1727488	Benvido ao noso lar.		
+878	1727489	Benvido ao noso fogar.		
+1321	1318767	Non teño nada mellor pra facer.		
+1321	1431286	Rematei o traballo.		
+1523	1449438	Axiña habédelo de entender.		
+1523	1449440	Entenderédelo deseguido.		
+1523	1578871	Non o podes perder.		
+1555	4635770	Vestiuse coma unha muller.		
+1555	4635771	Visteu-se coma umha mulher.		Galician - IIF-1b
+1557	4639662	Sei que vas dizer nom.		
+1557	4639663	Sei que vas dicir non.		Galician - IIF-1b
+1635	1726451	Non te quero magoar.		
+1635	1726452	Non te quero mancar.		
+2142	859284	Vai caír un ballón.		
+2142	1431437	Vai chover deica pouco.		
+2253	1318676	Isto non rematará nunca.		
+2253	1318678	Isto nunca vai rematar.		
+2267	666231	Virei se é necesario.		
+2267	666232	Virei se cómpre.		
+2433	1506372	Teño que me barbear.		
+2433	1509533	Téñome que barbear.		
+2517	1733260	Que día e hoxe?		
+2517	1733262	Cal é a data de hoxe?		
+2786	1431004	É unha moza loira.		
+2786	1431005	É unha moza loura.		
+2949	857490	Agora eu son libre.		
+2949	1340246	Sonche un home senlleiro.		
+2949	1342660	Síntome só.		
+2956	962947	Xa non o quero.		
+2956	962948	Xa non lle quero.	777	
+2956	1430758	Xa non te quero.		
+3084	1449330	Hoxe quedo na casa.		
+3084	3227558	Estou na casa.		
+3326	960512	El tiña dor de cabeza.		
+3326	962907	Doíalle a cabeza.	777	
+3326	1422979	Teño unha dor de cabeza moi forte.		
+3465	1423031	Espero que te poñas ben pronto.		
+3465	1423033	Espero que te recuperes pronto.		
+3513	956142	O primeiro mes do ano é xaneiro.		
+3513	1733252	Xaneiro é o primeiro mes do ano.		
+3791	956334	Esta é a miña casa.		
+3791	962614	Aquela casa é miña.		
+5366	1455948	Vira á esquerda.		
+5366	1456088	Vira á dereita.		
+5406	962664	Mancouse cando caíu.		
+5406	962665	Fíxose dano cando caíu.	777	
+5616	1423223	Nadar écheme divertido.		
+5616	1428156	Nadar éme divertido.		
+5631	666222	Penso que non choverá mañá.		
+5631	666223	Non creo que vaia chover mañá.		
+5809	1227507	Xa comestes?		
+5809	1446184	Xa comeches?		
+5980	1455964	Ela abre a xanela.		
+5980	1455965	Ela abre a fiestra.		
+5991	1449311	Estás a falar comigo?		
+5991	1449313	Falas comigo?		
+6151	625420	Fai un pouco de frío hoxe.		
+6151	650884	¡Hoxe vai frío!		
+7421	962914	Iso é un pouco raro, non si?	777	
+7421	962915	Iso é un pouco estraño, non é?	777	
+7471	855952	É difícil deixar de fumar.		
+7471	964623	É difícil deixa-lo hábito de fumar.	777	
+8605	962934	O teu reloxo de pulseira está enriba da mesa.	777	
+8605	1318647	O teu reloxo está encol do escritorio.		
+9111	1302996	A bo entendedor, poucas palabras.		
+9111	1525546	Para o listo, un rastro é abondo.		
+9487	1431484	Por que tes tanto apuro?		
+9487	1431485	Por que tes tanta présa?		
+9578	957252	Choveu durante tres días seguidos.		
+9578	958695	Choveu tres días sen parar.		
+9846	639138	Nun ano hai doce meses.		
+9846	958878	Un ano ten doce meses.		
+9884	1431427	Deica mañá.		
+9884	1431434	Ata mañá.		
+9884	1431986	Fareiche unha visita á túa casa mañá.		
+10081	1338680	El rompeu a chorar.		
+10081	1506327	Ela sorriu.		
+10318	1423056	Siga ó coche.		
+10318	1423057	Segue ó coche.		
+10341	962726	Fai demasiada calor.	777	
+10341	962727	Vai calor de máis.		
+10385	1430981	Ela púxose vermella.		
+10385	1430982	Ela púxose rubia.		
+10889	1455129	¿Cres nas pantasmas?		
+10889	1455131	¿Cres nos fantasmas?		
+11049	625400	Gústache o inglés, non?		
+11049	625403	Gústache o inglés, non é certo?.		
+12039	966266	É a viva imaxe de seu pai.	777	
+12039	1342664	Parécese ao seu pai.		
+12039	1449104	El é cuspido a seu pai.		
+13466	1437431	Non te quero volver ver!		
+13466	6968775	Non quero volver a verte xamáis.		
+14606	1318761	El non teme a morte.		
+14606	1430925	El non ten medo á morte.		
+14844	1427689	¿Que fixéches con ese libro?		
+14844	1506349	Que fixeches cos libros?		
+15183	1425080	¿Estás ocupado hoxe?		
+15183	1425081	¿Está ocupado hoxe?		
+15284	1429647	El sempre di a verdade.		
+15284	1727691	El nunca mente.		
+17532	651012	Non sei se el fíxoo por min.		
+17532	1342272	Non sei se o faría por min.		
+18313	666213	Non precisas chamarme por teléfono.		
+18313	853377	Non tes que chamarme.		
+18464	1302959	Á terceira vai a boa.		
+18464	1445744	É un dobre revés.		
+25134	857450	El morreu na guerra.		
+25134	5987481	El morreu no campo de batalla.		
+26863	625454	Comprei un coche.		
+26863	625455	Merqueime un coche.		
+28216	1428216	Mirei pola ventá.		
+28216	1428218	Mirei pola fiestra.		
+28412	1432796	Sonche tan parvo... estouche intentando explicar cousas que nin eu entendo.		
+28412	1628386	Sonche tan parvo... estou tentándoche explicar cousas que eu mesmo non entendo.		
+28630	1506342	Ó que chegue ela, comezaremos.		
+28630	2038329	Axiña que ela chegue, habemos comezar.		
+28831	7891897	Colles ou largas.		
+28831	7891908	É coller ou largar		
+29053	1431207	Xulio Cesar, o gran heroe romano, foi asasinado.		
+29053	1456029	O gran heroe romano Xulio César foi asasinado.		
+33511	625411	Eu desexaría ser máis novo.		
+33511	625417	Oxalá eu fose máis novo.		
+33901	962770	Son máis bonito ca ti.		
+33901	962771	Son máis feito ca ti.	777	
+34287	1437864	Ela non distingue entre o ben e o mal.		
+34287	1437865	Ela non distingue entre o correcto e o incorrecto.		
+35912	1515099	Habémoste topar en falta cando marches.		
+35912	1515100	Habémoste sentir cando marches.		
+35912	1515106	Habémoste estrañar cando marches.		
+35912	1515108	Heite sentir ben se marchas.		
+35912	1515110	Heite topar ben en falta se marchas.		
+36001	650983	Sempre estás vendo a televisión.		
+36001	650984	Sempre estás a ver a televisión.		
+36161	1449560	Sen duda ha vir.		
+36161	1449561	Sen duda virá.		
+36352	1445678	A rata estache aquí! Vai chamar o gato!		
+36352	1445679	Velaquí está a rata! Vai chama-lo gato!		
+36692	1424938	¿Fará calor mañá?		
+36692	1424954	¿Irá calor mañá?		
+37128	956136	A ela non lle gustaba vivir na cidade.		
+37128	1628267	Ela non gustaba de vivir na cidade.		
+37237	1437421	O té está quente.		
+37237	1437422	Este té está a ferver.		
+38525	650950	Non creo nin unha palabra do que a xente dixo sobre ela.		
+38525	4750380	Non lle dou creto a ningunha palabra do que a xente me di sobre ela.		
+39435	913648	Penso, logo existo.	3519	
+39435	2577867	Penso, polo tanto existo.		
+39593	1525543	Remataches o libro?		
+39593	4737060	Terminaches de ler o libro?		
+40660	1422861	Os traballadores pediron un incremento de soldo.		
+40660	1422862	Os traballadores pediron unha suba de soldo.		
+40755	860945	Cando me viu, saiu correndo.		
+40755	958734	Cando me viu, botou a correr.		
+42411	1431277	A comadrexa recoñécese polo seu mal cheiro.		
+42411	1431278	A doniña recoñécese polo seu fedor.		
+43455	1431594	Vou botar unha soneca.		
+43455	1506305	Vou botar unha sonada.		
+43455	1506309	Vou botar unha durmida.		
+45395	3655732	¿Estás listo para comer?		
+45395	3655733	¿Estades listos para comer?		
+48349	1427318	Os meus beizos están selados.		
+48349	1427319	Os meus labios están selados.		
+49770	1425475	Non tiña nada que dicir, polo tanto marchou.		
+49770	1425478	Non tiña nada que dicir, así que se foi.		
+50237	1337967	Amarra os cordóns.		
+50237	1337968	Anoa os cordóns.		
+50979	860948	Jim non voltou aínda?		
+50979	1455987	Aínda non chegou Tim?		
+51272	1339926	Ten un talle máis pequena?		
+51272	3654915	¿Tes talles máis pequenos?		
+51580	956298	Estarei aquí varios días.		
+51580	1319714	Quedarei aquí uns días.		
+51612	964603	É unha mágoa que teñas que marchar.	777	
+51612	1451421	Sinto que nos deixes.		
+52491	650988	Ela sempre traballa moito.		
+52491	1340139	El sempre estuda duro.		
+55657	1449370	Iso hate pór en perigo.		
+55657	1449371	Iso ha poñerte en perigo.		
+55657	1449375	Iso porate en perigo.		
+55668	1437394	Algún día has saber a verdade.		
+55668	1437396	Algún día saberás a verdade.		
+55959	1547941	Cando non puideres facer o que quixeres, fai o que puideres.		
+55959	1547942	Cando non poidas facer o que queiras, fai o que poidas.		
+64832	1425351	Tom non sabe nada sobre Bostón.		
+64832	1425354	Tom non sabe nada de Boston.		
+69563	1430693	El agachou os xoguetes debaixo da cama.		
+69563	1430694	El agochou os xoguetes so da mesa.		
+69977	585320	Non vou tolerar ningunha desas mentiras.		
+69977	1459225	Non vou aturar ningunha desas mentiras.		
+71886	859187	Os cartos abren todas as portas.		
+71886	1338618	Poderoso cabaleiro é Don Diñeiro.		
+73175	650954	O médico ordenoume estar en cama.		
+73175	862521	O médico mandoume quedar na cama.		
+81769	3654927	Vou ao hotel.		
+81769	3654928	Vou ó hotel.		
+83378	962896	Tamén é unha beleza.		
+83378	962897	Tamén é unha fermosura.	777	
+83524	1338203	Por fin reparou no seu erro.		
+83524	1338300	Por fin se decatou do seu desatino.		
+83886	651005	Ensíname como facelo, por favor.		
+83886	6207024	Cóntame como solucionaches o problema.		
+83964	650958	Podes ensinarme a roubar?		
+83964	650959	Podes aprenderme a roubar?		
+91603	956565	Cantas irmás ten?		
+91603	1338641	Cantos irmáns tendes?		
+98526	1445704	Estaba adoito á calor.		
+98526	1445705	Estaba afeito á calor.		
+114708	964620	Pra facer cartos, un primeiro ten que desexa-los cartos.	777	
+114708	4737081	Para facer cartos, un ten primeiro que desexalos.		
+116688	650918	Ao principio, todos estaban convencidos da súa inocencia.		
+116688	965980	Ó primeiro, todos estaban convencidos de que el era inocente.		
+119055	3658110	Tom lanzou una pedra á árbore		
+119055	3658112	Tom guindou una pedra á árbore.		
+119290	5405785	Góstame a túa maneira de falar.		
+119290	5405789	Gústame como falas.		
+119895	1338800	Case o atropelou un coche.		
+119895	1455133	Estivo preto de ser atropelado por un coche.		
+122692	1439365	O grupo de xente veu tamén connosco.		
+122692	1439381	O grupo de xente progresou connosco.		
+126016	1425007	Fumou durante todo o tempo.		
+126016	1425008	Estivo a fumar todo o tempo.		
+126069	1426197	Vexo o neno.		
+126069	1426198	Vexo o rapaz.		
+127149	1444888	Perder saúde é máis serio que perder diñeiro.		
+127149	1444890	A perda de saúde é máis seria que a perda de diñeiro.		
+129020	1431013	Son rubia.		
+129020	1431015	Son roiba.		
+129020	1431024	Son roxa.		
+129204	962666	Caíu e magoouse na perna.		
+129204	962668	Caíu e fíxose dano na perna.	777	
+129204	962678	El caíu e mancouse nunha perna.	777	
+129567	1430934	Podes ir canda nós?		
+129567	1430935	Podes ir connosco?		
+132482	1448839	Non quero pór sucias as mans.		
+132482	1448841	Non quero luxar as mans.		
+134445	1227517	Agocheime so a cama.		
+134445	1227520	Agacheime debaixo da cama.		
+138106	650890	Necesítoo para mañá.		
+138106	962984	Necesítoo pra mañá.		
+144006	1338339	Ano de nevento, ano farturento.		
+144006	1338342	Ano de nevadas, ano de fornadas.		
+152511	1423168	A ferida supurou.		
+152511	1423169	A ferida soltou pus.		
+152511	4748547	A ferida botou pus.		
+153490	956642	Deberías volver antes de que escureza.		
+153490	1515050	Volve prá casa antes de que sexa noite pecha.		
+156809	1425180	Por suposto que aprobou o exame.		
+156809	1425181	Por suposto que pasou a proba.		
+157248	625266	É preciso sempre facer todo o posíbel.		
+157248	1459278	Cómpre facer sempre todo o posíbel.		
+157658	1444908	Fixo progresos extraordinarios en inglés.		
+157658	1444910	Fixo progresos sorprendentes en inglés.		
+159597	1431055	O meu xefe rexeitou o orzamento para o novo proxecto.		
+159597	1431056	O meu xefe desbotou o presuposto para o novo proxecto.		
+160997	1337858	Unha cadea é tan forte como o é o seu elo máis débil.		
+160997	1727275	Unha cadea rompe no seu elo máis feble.		
+161346	650933	Podes engadir oracións que non saibas como traducir. Quizá outra persoa saiba.		
+161346	1578847	Podes engadir oracións que ti mesmo non sabes traducir. ¡Quizáis poida outra persoa!		
+164675	1424718	Non me telefones despois das dez.		
+164675	1424719	Non me chames despois das dez.		
+173019	1425371	Chegará aí sobre as cinco.		
+173019	1425375	Chegará aí arredor das cinco.		
+173087	1431538	Trabuqueime de casa.		
+173087	1431540	Enganeime de casa.		
+175165	1437332	O meu malpocado corazón está a sufrir.		
+175165	1437333	O meu coitado corazón está sufrindo.		
+176129	1338149	Alugamos o piso.		
+176129	1338150	Arrendamos o piso.		
+182809	1319775	El non é intelixente abondo como para contar de cabeza.		
+182809	1444893	Non é suficientemente intelixente para facer contas de cabeza.		
+191595	625337	Se vén dille que me espere.		
+191595	1459298	Se vén, dille que agarde por min.		
+200144	1422964	Testificou contra el.		
+200144	1422966	Testemuñou contra el.		
+216578	1422895	Non ten figura.		
+216578	1422896	Non ten tipo.		
+224530	1423048	Tom leva un diario.		
+224530	1423049	Tom escribe un diario.		
+230148	962146	De non te-la túa axuda, eu non podería facelo.	777	
+230148	962156	Non podería facelo sen a túa axuda.	777	
+236140	855417	A súa nai tiña razón.		
+236140	1227441	A súa mai tiña razón.		
+241334	1430683	As súa bromas facíannos escachar coa risa.		
+241334	1515058	As súas bromas facían escarallarnos de risa.		
+270651	1422815	Estabamos cociñando tempura naquel intre.		
+270651	1422818	Estabamos a cociñar tempura naquel intre.		
+286828	1423041	Era a calma antes de tormenta.		
+286828	1423042	Era a quietude antes da tormenta.		
+311484	1431280	Os teixugos cavan buratos fondos.		
+311484	1431284	O porco teixo cava buracos fondos.		
+318070	956148	Arrepíntome de me ter desleixado da miña saúde.		
+318070	1628279	Arrepíntome de ter descoidado a miña saúde.		
+338610	1435401	Levou os manteis á lavandaría.		
+338610	1435402	Levou os manteis ao lavadoiro.		
+354475	1430988	Son xusto as cinco en punto.		
+354475	1430989	Son xusto as cinco.		
+367062	1451398	Case acertas.		
+367062	1451399	Case estás no certo.		
+378438	1424527	¿Pensas que chegará o cume da montaña?		
+378438	1424528	¿Cres que chegará ao cume da montaña?		
+408493	3227524	Fai unha semana tiven unha extracción do dente.		
+408493	4737075	Hai unha semana que me sacaron un dente.		
+413638	1430984	Tom e Mary faltaron á clase e foron ao zoo.		
+413638	1431346	Tom e Mary fanaron e foron ao zoo.		
+420741	1339706	Esta roupa está toda morriñenta é cómpre lavala.		
+420741	1339716	Esta roupa estache toda morriñosa e é preciso lavala.		
+422373	1429021	¿Xa te recuperaches do teu arrefriado?		
+422373	1429022	¿Xa te recuperaches da túa catarreira?		
+422659	1424873	¿Mudácheste xa á túa nova casa?		
+422659	1424876	¿Establecícheste xa na túa nova casa?		
+477458	1422944	O recargado escritorio renxeu de novo.		
+477458	1422945	O escritorio cheo de cousas renxeu de novo.		
+492644	1726466	A el impórtalle un carallo o que digan os demais.		
+492644	1726470	A el impórtalle un farrapo de gaita o que os outros digan.		
+497356	1428225	Aproximouse á estación.		
+497356	1428226	Achegouse á estación.		
+519837	1423084	Criou a ese neno a un prezo moi alto.		
+519837	1423085	Criou a ese rapaz a un precio moi alto.		
+526050	1425041	Hai moitas pinturas na parede.		
+526050	1565131	Hai moitos cadros na parede.		
+593303	1424843	¿Onde podo conseguir as entradas?		
+593303	1424846	¿Onde podo obter os boletos?		
+598596	1506323	Bos días, durmiñones!		
+598596	1506324	Bos días, durmichones!		
+778804	1430748	O lóstrego alumeou o ceo.		
+778804	1430751	O alustro alumou o ceo.		
+842143	1449499	Gustaríame mercar algunhas postais.		
+842143	1449501	Gustaríame comprar algunhas postais.		
+855436	964287	Teño que axuda-lo meu pai a amañar o coche.	777	
+855436	964288	Teño que axudar o meu pai a arranxar o coche.	777	
+902759	1437404	Non quero faragullas sobre a mesa.		
+902759	1437406	Non quero migallas sobre a mesa.		
+903130	1431255	O rapaz atopou dúas xoaniñas na col.		
+903130	1431258	O rapaz atopou dous reirreis na col.		

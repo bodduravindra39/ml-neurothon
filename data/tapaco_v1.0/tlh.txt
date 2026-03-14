@@ -1,0 +1,2804 @@
+0	719610	jIghungmo' jIHegh!		
+0	725544	jIghungpu'.		
+0	741318	jISop vIneH.		
+0	772354	bIQ vItlhutlh vIneH.		
+0	1131076	jIghungqu'.		
+0	1189716	jISoptaH.		
+0	1200079	jI'ojqu'.		
+0	1749109	jIghuntaH; mIl'oD vIrurtaH.		
+0	2174769	bor burghwIj.		
+0	2182689	vay' vISop vIneH.		
+0	2242065	DaH SoptaH.		
+0	2340072	vay' vItlhutlh vIneH.		
+0	2364966	vISop.		
+0	2365385	jI'oj.		
+0	2930737	wejmaH ben jIboghpu'.		
+0	6886330	jISop.		
+0	6937322	jIghung.		
+10	718249	DIvI' Hol lujatlhtaH'a'?		
+10	744850	DIvI' Hol DajatlhlaH'a'?		
+10	762323	DIvI' Hol Dajatlh'a'?		
+10	1123316	DIvI' Hol jatlhlaH'a'?		
+10	1757479	DIvI' Hol jatlh'a'?		
+10	6957291	DIvI' Hol bojatlhtaH'a'?		
+26	3881126	jIlaDmeH poH vIghajbe.		
+26	4448473	jIlaDmeH poH vIHutlh.		
+50	659317	qatlh QeH?	291	Klingon
+50	738636	Qay'moHpu' nuq?		
+50	744895	qatlh bI'IQqu'?		
+50	744896	qatlh Su'IQqu'?		
+50	1115581	qatlh bIQeHqu'?		
+50	1123298	ghaH Qay'moH nuq?		
+50	1671879	qatlh bIberghtaH?		
+50	2890664	qatlh bIQeH?		
+56	750339	jIHaD.		
+56	1164910	'ampaSDaq HaDwI' jIH.		
+56	1177472	DaH poH vIghajbe'.		
+56	1328083	jIlaDpu'.		
+56	2269818	ghojwI' jIH.		
+56	2278324	paq DalaDtaH.		
+56	4448609	paq vIlegh.		
+63	1189831	ram qIj 'ej wov Hoch vIghro'mey.		
+63	1733340	Hurghchugh Daq, qIj 'ej chIS Hoch vIghro'.		
+68	2432256	jIropbe'.		
+68	4444808	jIQIpbe'.		
+74	762285	wa'Hu' ghaH vIlegh.		
+74	1734685	wa'Hu' qaleghpu'.		
+74	2919849	wa'Hu' vIleghpu'.		
+75	1169096	DIvI' Hol jatlhtaH.		
+75	1676344	nIpon Hol vIjatlhbe'.		
+75	3881730	DIvI' Hol jatlh.		
+76	747362	HeghlI' Ha'DIbaH.		
+76	1135345	Heghpu' Ha'DIbaH.		
+88	1129897	parmaqqaywI' ghaH.		
+88	1169516	jupwI' ghaH nuvvam'e'.		
+88	2197668	qochwI' ghaH.		
+88	2357897	jupwI' ghaH ghotvam'e'.		
+88	2366807	jupwI' ghaH.		
+88	6859488	puqbe'wI' ghaH.		
+138	1170553	vIDIlneS vIneH.		
+138	6017038	ghogh'ot HIqem!		
+159	1462631	jaj tuj 'oH jajvam'e'.		
+159	2890619	tuj jajvam.		
+159	3978337	ghunqu' jajvam.		
+159	3990257	tujqu' jajvam.		
+194	2154067	nenDaj rav DaloylaH'a'?		
+194	2277219	ben 'ar boghpu' ghaH 'e' DaQub?		
+198	747499	Ha'DIbaHmey Haj be'Hom.		
+198	758765	Ha'DIbaH Haj.		
+336	2141019	Qup 'oH.		
+336	6894834	bIQup.		
+336	6894837	Qup.		
+336	6894838	Qup ghaH.		
+336	6894850	Qup chaH.		
+336	6937594	wej qan.		
+340	695298	loQ DIvI' Hol jatlhlaH.		
+340	757311	loQ DIvI' Hol jatlh.		
+340	6957312	tlhoS DIvI' Hol jatlhbe'.		
+353	2166675	ghogh HablI' Daghaj'a'?		
+353	2166678	ghogh HablI' boghaj'a'?		
+371	2162422	vavlI' jIH.		
+371	5235464	vavlI' jIH'e'.		
+383	1261495	bIlughbe' 'e' vIQub.		
+383	1261497	bImuj 'e' vIQub.		
+383	1261499	bIQ ngaS HIvje'lIj 'e' vIQub.		
+397	6835677	remol.		
+397	6835678	tlhIH remol maH.		
+414	758751	bIrqu' wa'Hu' jay'!		
+414	2346402	bIr wa'Hu'.		
+419	1098943	not SoH DalIj.		
+419	2369606	reH qaqaw.		
+419	2369607	reH Saqaw.		
+432	2270675	not chegh ghaH 'e' vIQub.		
+432	2334356	not chegh 'e' vIQub.		
+447	1173412	Ho'qu'.		
+447	1441852	muSHa'.		
+447	3674905	'oH parHa'.		
+447	3975532	Ho'.		
+464	2228276	SaHoH.		
+464	2228449	qaHoH.		
+497	718235	ghItlhwI' Daghaj'a'?		
+497	1770112	ghojmeH ghItlhwI'mey Daghaj'a'?		
+537	744281	SISqu'.		
+537	748236	SIS.		
+537	762194	SISchoH.		
+537	776118	SISqu'choH.		
+537	1073195	DaHjaj ram SISqu'.		
+537	2230242	peDchoH.		
+537	3882369	DaHjaj SIS.		
+582	724259	pongDaj vIqawbe'choH.		
+582	746871	pongDaj vISovbe'.		
+582	1125137	pongDaj vIlIjchu'.		
+582	1131111	pongDaj vIqawlaHbe'.		
+582	1135756	pongDaj vIpawlaHbe'.		
+582	2150785	pongDaj vIlIjpu'.		
+582	2158103	pongDaj vIqawbe'chu'.		
+582	2343732	pongDaj vIlIj.		
+596	6957235	DIvI' Hol DajatlhlaH.		
+596	6957236	DIvI' Hol bojatlhlaH.		
+630	737025	wISovbe'.	9013	
+630	1129879	maSovchuqbe'.		
+630	2265531	ghaH wISovbe'.		
+691	1764988	'Iv nav 'oH?		
+691	5613353	'Iv paqmey bIH paqmeyvetlh'e'?		
+692	738811	nuj yIpoSmoH!		
+692	3982120	nujlIj yIpoSmoH!		
+706	3892919	jIyajchoHlI'.		
+706	4586048	DaH vIyaj.		
+714	1123438	wovmoHwI' Dachu'laHneS'a'?		
+714	1816763	wovmoHwI' yIchu'Ha'.		
+714	2593419	wovmoHwI' yIchu'.		
+714	3972555	wovmoHwI'mey Dachu'Ha'laH'a'?		
+739	1176722	DuH 'oH Dochvam neH.		
+739	2344792	'ebvam neH Daghaj.		
+771	1126997	cha' puqpu' DIghaj.		
+771	3040985	cha' puqloD DIghaj.		
+896	5615767	parmaqqay vIghaj.		
+896	5615768	bang vIghaj.		
+953	776116	qech Dun vIghaj.		
+953	2128044	qech QaQ ghajchoHpu'.		
+1030	2335836	bIHeghvIp'a'?		
+1030	2335837	DughIj'a' Hegh?		
+1030	3686557	Hegh Haj'a'?		
+1030	3686558	HeghvIp'a'?		
+1067	1384652	jIHvaD jatlh pagh.		
+1067	1672529	mujatlh pagh.		
+1112	2265533	merbe'!		
+1112	2383091	mumerbe'.		
+1114	4755437	pagh vIje'.		
+1114	4755438	vay' vIje'be'.		
+1156	3685595	jIcheghDI' qaja'.		
+1156	3685596	jIcheghDI' Saja'.		
+1306	2346408	SIStaH.		
+1306	3881128	SIS 'e' mevbe'.		
+1308	1088363	Dargh qa'vIn pagh DaneH?		
+1308	2363263	Dargh qa'vIn je DaqelDI' nuq DamaS?		
+1313	1113506	tey'loDwI' ghaHbe'.		
+1313	1113507	lorloDwI' ghaHbe'.		
+1379	1368282	tlhoy na' chatlhvam.		
+1379	1811809	tlhoy na' chatlh.		
+1379	2137767	tlhoy na'mo' chatlhvam vISoplaHbe'.		
+1379	2197757	na'qu' 'epvam.		
+1434	2158606	tlhIch purbe' ghaH.		
+1434	2265437	tlhIch jIpur 'e' vImevta'.		
+1434	4444576	tlhIch purbe'.		
+1464	1217009	yIlaDqa'neS!		
+1464	1815064	yIlaDqa'.		
+1464	3236837	yInuDqa'!		
+1498	1365787	qatlh nIpon DaghoSta'?		
+1498	4002505	qatlh nIponDaq jIpawpu'?		
+1539	2141039	nuqDaq ghaHtaH SoS'e'?		
+1539	3686547	nuqDaq ghaHtaH SoSoywI''e'?		
+1546	6894318	vIghro' yISam.		
+1546	6894319	vIghro' peSam.		
+1680	3878424	Sov.		
+1680	6933767	ghaytan luSov.		
+1694	1666577	vIraS Hol DajatlhlaH'a'?		
+1694	2365375	HollIj 'oH'a' vIraS Hol'e'?		
+1704	741956	raSDaq vIghro' tu'lu'pu'.		
+1704	2363469	raSDaq 'oHtaH vIghro''e'.		
+1704	5613293	raS DungDaq ba' vIghro'.		
+1707	719510	qatlh bISaQ?		
+1707	1328178	qatlh bISaQtaH?		
+1737	1193144	raSDaq 'epIl naH tu'lu'.		
+1737	2363461	'epIl naH 'oH 'ej raSDaq 'oHtaH.		
+1770	727255	quSvam vIparHa'.		
+1770	1195832	quS vImaSqu'bogh 'oH quSvam'e'.		
+1856	741827	ghorgh juH Dachegh?		
+1856	1320157	ghorgh tagh?		
+1856	2166237	bImejDI' 'arlogh Qoylu'pu'?		
+1881	3685611	malIjbe'bej.		
+1881	4444819	malIjbe'.		
+1883	6942563	HeS.		
+1883	6942564	HeS ghaH.		
+1893	744420	juH wIcheghlI'.		
+1893	3682747	juH wIcheghjaj!		
+1893	4689957	juH wIchegh.		
+1898	3377666	vIHtaH gho.		
+1898	6578489	Qoylu'taH.		
+1899	1392539	Qapbe' tlhaqvam.		
+1899	2293088	Qapbe' yeb tlhaq.		
+1920	6937663	nImlIj yItlhutlh.		
+1920	6937664	nImraj yItlhutlh.		
+1963	2146507	cha' lojmIt quq tInIDQo'.		
+1963	6002981	cha' ta'mey quq yInIDQo'!		
+1964	752085	reH yIntaHvIS Human ghoj.		
+1964	1113459	qanqu'mo' ghojlaHbe' pagh.		
+1964	1113462	not ghojlu' rIntaH.		
+1964	2346361	yIyIn 'ej yIghoj!		
+1993	695360	bIHoplaw'.	9013	
+1993	695361	SuHoplaw'.	9013	
+1993	737016	QuchHa'law'.		
+1993	2338240	Damerlu'law'.		
+2023	1733288	naH law' vISop.		
+2023	2265487	latlh naHmey tISop!		
+2134	726858	SoHvaD vay' vIta'qang.		
+2134	1733030	SoHvaD vay' vIta'qang jay'!		
+2142	1116272	ghaytan SIS.		
+2142	1322856	chaq SIS.		
+2142	1322878	tugh SIS.		
+2142	2349773	SIS lujatlh.		
+2143	1164863	qa'vIn HInobneS!		
+2143	1168721	qa'vIn Datlhutlh'a'?		
+2143	1671850	qa'vIn vIpoQ.		
+2143	2197401	qa'vIn DaneH'a'?		
+2143	3682602	Dargh Datlhutlh'a'?		
+2164	2392380	pebachQo'!		
+2164	2392382	yIbachQo'!		
+2194	1187556	Ho'Du'lIj tIteychu'!		
+2194	2167199	Ho'Du'raj botey!		
+2248	1119377	'atlhqam vISop.		
+2248	1174714	tera' peb'ot vISoplI'.		
+2248	2135081	per naH vISop.		
+2248	2135082	per naH vISoptaH.		
+2248	2135083	per naH vISoplI'.		
+2248	2252346	'epIl naH SoptaH.		
+2248	2269114	'epIl naHmey SoptaH chaH.		
+2248	2378862	'epIl naH vISop.		
+2248	3598887	banan naH vISop.		
+2248	3598893	banan naH vISoplI'.		
+2263	1125589	tlhupta'; «yItamchoH» jatlh.		
+2263	2256662	tlhup ghaH, jatlh, bIjatlh 'e' yImev.		
+2278	2205014	chechqu'taH ghaH.		
+2278	4425615	chechchu'.		
+2328	720678	'ar rep nIQ wISop?		
+2328	1807936	ghorgh 'uQ DaSop'a'?		
+2328	2166218	'uQ lablu'DI' 'arlogh Qoylu'pu'?		
+2465	3887975	'echletHommey luQujtaH.		
+2465	3887976	QujmeH 'echletHommey bIH.		
+2467	1320108	DIlmeH Huch chaw' vIlo'laH'a'?		
+2467	2220914	Huch chaw' Dalaj'a'?		
+2575	1191994	chab vIparHa'.		
+2575	1195943	chab vISop 'e' vIparHa'.		
+2575	2232871	pItSa' chab vIparHa'qu'.		
+2585	754961	loD maH.		
+2585	2358472	Human maH.		
+2585	5097103	ghot maH.		
+2585	5097107	nuv maH.		
+2612	1764992	chIS navvam.		
+2612	2228237	chIS nav.		
+2674	1284158	naDev yIqI'!		
+2674	5628719	pa' yIqI'!		
+2717	747396	loDnI''a'wI' ghaH.		
+2717	1081163	loDnI'wI' Qupqu' ghaH.		
+2717	1115510	loDnI'wI' ghaH.		
+2717	1320188	loDnI'wI' qan ghaH.		
+2717	2153248	be'nI'wI' ghaH.		
+2717	2270842	loDnI'pu'wI' chaH.		
+2819	3961774	bong vIghompu'.		
+2819	3961775	bong vIqIHpu'.		
+2893	760953	paqmeywIj bIH paqmeyvetlh'e'.		
+2893	764522	paqmeywIj bIH Hoch paqmeyvetlh'e'.		
+2893	1134927	paqwIj 'oH Dochvam'e'.		
+2893	1676375	paqmeywIj bIH paqmeyvam'e'.		
+2893	2150731	paqwIj 'oH paqvam'e'.		
+2899	6942528	tam lujon.		
+2899	6942555	tam qoplu'.		
+2900	2387170	mIm tam.		
+2900	7803511	tam mImmoHlu'.	9013	
+2928	6933070	ghaytan Hegh tam.		
+2928	6933071	ghaytan Heghpu' tam.		
+2948	759053	SoSoy vImuSHa'.		
+2948	1808101	SoSwI' vImuSHa'qu'.		
+2948	2222745	SoSoywI' vImuSHa'.		
+2949	2344563	jItlhab.		
+2949	3038489	loD tlhab jIH.		
+2949	3674926	tlhabwI' jIH.		
+2951	2346605	puH DujwIj 'oH.		
+2951	2392782	qam Do DujwIj 'oH Dujvam'e'.		
+2951	2932170	puH Duj vIghaj.		
+2956	739658	vImuSHa'choHpu'.		
+2956	744979	qaparHa'choHpu'.		
+2956	773564	vImuSHa'be'choH.		
+2956	1081169	qamuSHa'be'choH.		
+2956	2252486	qamuSHa'be'choHpu'.		
+2962	1208946	Qel ghaH.		
+2962	3693660	ghojmoHwI' SoH.		
+2962	6002806	Qel bIH.		
+2963	660612	ropDajmo' ghoSlaHbe'.	291	
+2963	1320231	ropmo' nughoSlaHbe'.		
+3013	1182273	DaHaj.		
+3013	2197481	luHaj.		
+3026	718257	SuD Sormey.		
+3026	4901979	SuDqu' Sor.		
+3084	762281	DaHjaj juHDaq jIratlh.		
+3084	788240	jIcheghta'.		
+3084	1169476	qachDaq jIHtaH.		
+3084	1672541	juHDaq jIratlhtaH.		
+3084	3881796	jIchegh.		
+3119	2278440	QIp loDHompu'.		
+3119	6893804	chaH vuv SuS luneH loDHom.		
+3119	6893818	QIp loDpu'.		
+3120	6893813	QIp ghotpu'.		
+3120	6893814	QIp nuvpu'.		
+3140	1129779	tlhoy tlhutlh.		
+3140	1158602	tlhoy HIq tlhutlh ghaH.		
+3165	767511	parmaqqay ghajbe'.		
+3165	2242861	wej nay.		
+3214	761387	paq 'oH Dochvam'e'.		
+3214	1807144	naDev 'oHtaH paq'e'.		
+3214	1807149	naDev paq tu'lu'.		
+3214	1807151	naDev paqmey lutu'lu'.		
+3214	1807159	naDev wa' paq tu'lu'.		
+3214	1816666	paqvam 'oH.	921	
+3214	4469773	paq 'oH.		
+3273	6959055	'eSpanya' Hol vIjatlh.		
+3273	6959062	'eSpanya' Hol lujatlh.		
+3273	6959091	'eSpanya' Hol lujatlhlaH.	9013	
+3273	6959092	'eSpanya' Hol vIjatlhlaH.	9013	
+3282	2482782	jIvum 'e' vIghet.		
+3282	2482786	jIvumtaH 'e' vIghet.		
+3326	748586	'oy' nachDaj.		
+3326	905726	jIwuQ.		
+3326	5603399	jIwuQqu'.		
+3370	739531	jIqetlaH.		
+3370	3040704	jIyItlaH.		
+3384	1174600	baghneQ HInob!		
+3384	2319884	jIHvaD baghneQ yInob!		
+3406	1157450	DIvI' Hol vIHaDlI'.		
+3406	4452965	DIvI' Hol vIHaD.		
+3406	6957319	DIvI' Hol vIghojlI'.		
+3410	769569	loD jIH.		
+3410	1808619	jIQup.		
+3410	2204415	loDHom jIH.		
+3410	2311534	Human jIH.		
+3411	1074871	be' jIH.		
+3411	2364099	be'Hom jIH.		
+3428	1124836	taH.		
+3428	1176139	qan.		
+3428	6894917	Qupbe'.		
+3428	6894920	bIQupbe'.		
+3428	6895566	SuQupbe'.		
+3428	6937481	qan ghaH.		
+3428	6937482	qanchoH.		
+3428	6937484	ngo'.		
+3428	6937485	qan chaH.		
+3428	6937486	ngo' bIH.		
+3428	6937488	bIqan.		
+3428	6937489	Suqan.		
+3428	6937493	ngo' 'oH.		
+3428	6937504	qanchoHtaH.		
+3447	741977	jI'IH.		
+3447	2123190	vIghro' jIH.		
+3461	727203	QIt yIjatlhneS!		
+3461	1807051	QIt yIjatlh!		
+3461	2432180	QIt pejatlh!		
+3488	1327372	vIghro' ghaj. chIS vIghro'.		
+3488	1733333	wa' vIghro' ghaj. chIS vIghro'vam.		
+3506	2393524	yInwIj jaj nIvqu' 'oH.		
+3506	2393526	yInwIj jaj'e' jajvetlh QaQ law' Hoch QaQ puS.		
+3517	754949	paqlIj 'oH paqvam'e'.		
+3517	1811861	paqlIj 'oH.		
+3601	760853	chay' mu'vam jatlhlu'?		
+3601	1441984	chay' mu'vam bIjatlh?		
+3630	746855	wa'Hu' nuqDaq DaghoS?		
+3630	1187544	wa'Hu' nuqDaq SoHtaH?		
+3664	1740894	vIraS Hol vIjatlhlaHbe'chu'.		
+3664	4701518	not vIraS Hol vIjatlh.		
+3708	748342	cha' loDnI' vIghaj.		
+3708	4025137	cha' loDnI'pu' vIghaj.		
+3708	4025142	cha' loDnI'pu' vIghaj jIH.		
+3708	4025146	cha' loDnI' vIghaj jIH.		
+3716	746128	HoS; 'Iw rur.		
+3716	1750065	HoS; Sargh rur.		
+3723	2158614	Doqqu' Hoch 'epIl naH.		
+3723	2158615	Doqqu' 'epIl naHmey.		
+3724	788311	qa'vIn vItlhutlhbe'.		
+3724	3694075	qa'vIn vIpar.		
+3757	718636	reH vay'mo' bep.		
+3757	2363222	Hochlogh bep.		
+3757	2363223	reH bep.		
+3764	738806	SoHmo' jIHem.		
+3764	2153503	tlhIHmo' jIHem.		
+3769	2107134	nuqDaq pu'jIn vISuqlaH?		
+3769	2366802	nuqDaq vengvam 'oSbogh pu'jIn'e' vIje'laH?		
+3788	1736365	ghogh HablI'lIj mI' yIper!		
+3788	2275747	ghogh HablI'lIj mI' HInob!		
+3788	2278453	ghogh HablI'lIj mI' vISuq 'e' Dachaw''a'?		
+3797	2293819	Ha'! malop!		
+3797	3220722	Ha'! mamI'!		
+3797	3888072	mamI'choHjaj!		
+3827	747575	ben law' qaS.		
+3827	1276510	qaStaHvIS DISmey vIleghbe'.		
+3827	5749477	nI'taHvIS poH maghombe'!		
+3869	753081	choSov'a'? — ghobe', qaSovbe'.		
+3869	1816138	choSov'a'? – ghobe'.		
+3960	762767	jInayta'.		
+3960	762769	jISawta'.		
+3960	2197367	jISawpu'.		male speaker
+3960	2197474	jInaypu'.		female speaker
+4063	2340292	yIpIch'eghQo'!		
+4063	6937520	chun.		
+4063	6937522	bIchun.		
+4063	6937523	Suchun.		
+4075	1288344	QaHlIjmo' jIQapta'.		
+4075	2372550	muQaHbe'chugh jIQaplaHbe'.		
+4138	2242405	tlhIch bIpur 'e' DamevnIS.		
+4138	2972654	tlhIch Dapurbe'nIS.		
+4138	3751539	tlhIch Dapur 'e' DamevnIS.		
+4288	1811847	ghogh HablI'lIj vIlo' 'e' Dachaw'neS'a'?		
+4288	1811849	ghogh HablI'raj vIlo' 'e' bochaw''a'?		
+4313	758441	paqvam vIlaDchu'ta'.		
+4313	1288437	paqvam jIlaDpu'.		
+4313	3936448	paqvam DalaDpu'.		
+4348	3751844	bang qatlho'.		
+4348	3975575	bangwI' qatlho'.		
+4421	1118024	DughojmoH 'Iv?		
+4421	1118025	lIghojmoH 'Iv?		
+4421	1118029	ghojmoHwI'lI' 'Iv?		
+4421	1118031	ghojmoHwI'ra' 'Iv?		
+4429	2346537	jIwuD jIH 'e' DaSovnIS.		
+4429	4051693	jIwuD 'e' vIchID.		
+4447	3934399	rIQ pagh.		
+4447	5626603	pagh 'oy'moHlu'pu'.		
+4475	2392722	jIwoch, nIb ghaH.		
+4475	2392723	jIwoch jIH, rap ghaH.		
+4475	3952857	SoH woch law' jIH woch rap.		
+4475	4442931	nIb nenDaj rav nenwIj rav je.		
+4531	1184752	majaHbe' 'e' vIwuq.		
+4531	2242052	matlheDbe' 'e' vIwuq.		
+4531	2242053	matlheD 'e' vIwuqHa'.		
+4538	739553	Doy'law'.		
+4538	1115879	bIDoy'law'.		
+4538	1325320	bIDoy'qu'law'.		
+4538	3941206	Doy' 'e' vIQob.		
+4562	746227	«ghaH 'Iv?» «SoSlI' ghaH.»		
+4562	3952862	"SoH 'Iv?" "SoSlI' jIH."		
+4605	697918	megh wISopjaj!		
+4605	1115901	'uQ wISopjaj!		
+4605	6886338	maSop.		
+4630	1195803	naDev tlhIch vIpur 'e' chaw'lu''a'?		
+4630	6571397	tlhIch vIpurchugh qachurmoH'a'?		
+4647	2370157	paghDaq vISamlaH.		
+4647	2370159	paghDaq vItu'.		
+4654	1169428	SIla'Daq legh'eghpu'.		
+4654	1169429	neSlo'Daq legh'eghpu'.		
+4671	727318	veng qa'agh.		
+4671	1131146	veng qa'ang.		
+4671	1131147	veng Sa'ang.		
+4744	2107034	wIb Hergh QaQ.		
+4744	3701399	'oy'moH vIt.		
+4770	6103144	Sor 'oH Dochvetlh'e'.		
+4770	6103145	Sor 'oH.		
+4770	6103153	Sor 'oH Dochvam'e'.		
+4816	752072	juHDaq SoHtaH'a'?		
+4816	3688485	juH Dacheghta''a'?		
+4818	762762	QoQ wIQoy.		
+4818	1098959	QoQ wIQoyjaj!		
+4830	762698	DIvI' Hol jatlhlaHchu'qu'.		
+4830	762745	DIvI' Hol jatlhchu'.		
+4830	1173475	DIvI' Hol jatlhwI' QaQqu' ghaH.		
+4830	2229720	DIvI' Hol jatlhwI' po' ghaH.		
+4840	1159923	DaH jIghungbe'.		
+4840	2204914	DaH jIghungbe'taH.		
+5140	2304733	De' jengva'wIj 'oH qar'a'?		
+5140	3881801	De' jengva'meyvetlhwIj bIH.		
+5203	1454148	DochmeylIj yIlIjQo'!		
+5203	2270874	Dochmeyraj tIlIjQo'!		
+5223	1733327	vIghro' wIghaj. vIghro'vam wIparHa' Hoch.		
+5223	1733331	vIghro' wIghaj. vIghro'mey DIparHa'qu' Hoch.		
+5245	2310152	Hutvatlh rep rIn qep.		
+5245	5634128	rep cha'maH wa' rInpu' 'uQ'a'.		
+5246	1179713	HIq bItlhutlh'a'?		
+5246	1192093	HIq Datlhutlh'a'?		
+5255	1193187	DeSDu' tIq 'uSDu' tIq je ghaj.		
+5255	1193188	ghIvDu' tIq ghaj.		
+5404	2230285	vutpa' Da'elnISbe'.		
+5404	2230287	vutpa' Da'elbe'nIS.		
+5438	1198900	Haw'pu' vIghro'.		
+5438	6894323	nargh vIghro'.		
+5495	1811842	nuqDaq 'oH pa'raj'e'?		
+5495	1811843	nuqDaq 'oH pa'lIj'e'?		
+5495	1811845	nuqDaq 'oHneS pa'lIj'e'?		
+5506	3972523	ghung.		
+5506	6937329	ghung chaH.		
+5511	1116245	lamHa''a' ghopDu'lIj?		
+5511	1289077	ghopDu' DaSay'moHta''a'?		
+5544	3965846	chutmey DapabnIS.		
+5544	3965847	chutmey bopabnIS.		
+5566	766427	QaQqu' Darghvam.		
+5566	1097911	'IHqu' Darghvam.		
+5566	2385224	vaQ Darghvam.		
+5616	2230151	jIQal 'e' vIparHa'qu'.		
+5616	2262369	jIQal 'e' vItIvqu'.		
+5619	1117209	wa'maH Holmey jatlh.		
+5619	1171660	wa'maH Holmey jatlhlaH be'vetlh.		
+5619	2351622	wa'maH Holmey jatlhlaH.		
+5691	1462636	Doch qanob vIneH.		
+5691	3940622	SoHvaD vay'Hom vIqeng.		
+5732	1816123	QIDlu'pu' ghaH qaStaHvIS noH.		
+5732	1816124	QIDlu'pu' ghaH qaStaHvIS may'.		
+5745	2220787	DaqwIj vISovbe'. choQaHlaH'a'?		
+5745	2222452	jIHtaHbogh naDev vISovbe'. HIQaH.		
+5756	1294924	jIyaj 'e' vIHar.		
+5756	1808566	jIyaj 'e' vIQub.		
+5809	746881	DaHjaj po nIQ DaSop'a'?		
+5809	761446	'uQ DaSoppu''a'?		
+5878	719507	wej nughoS.		
+5878	2280729	wej pawpu'.		
+5929	745673	vavwI' ghaH.		
+5929	748345	vavra' ghaH.		
+5929	6634286	vavlI' ghaH.		
+5933	722914	SoSDaj HoHta' be'tIy.		
+5933	3040929	SoSlI' HoH be'tIy'.		
+5933	3040930	SoSDaj HoH be'tIy'.		
+5954	720691	lanDen DabtaH 'IrneHnalwI'.		
+5954	720692	lanDen DabtaH tennuSwI'.		
+5954	720693	lanDen DabtaH 'IrneHwI'.		
+5954	720694	lanDen DabtaH tennuSnalwI'.		
+5980	746138	Qorwagh yIpoSmoHneS!		
+5980	2217390	Qorwagh yIpoSmoH!		
+5992	1261938	jIqawbe'.		
+5992	2410105	jIqawchu'be'.		
+5992	4448906	jIlIjpu'.		
+5997	2270916	DoyIchlan Hol bojatlh'a'?		
+5997	2271187	DoyIchlan Hol DajatlhlaH'a'?		
+6003	2151008	qatlh bIpaS?		
+6003	2310199	qatlh bIpaSpu'?		
+6027	6957364	ne'Derlan Hol Dajatlh'a'?		
+6027	6957367	ne'Derlan Hol bojatlh'a'?		
+6033	6957419	turIqya' Hol Dajatlh'a'?		
+6033	6957421	turIqya' Hol bojatlh'a'?		
+6088	2233070	bIQIjmo' qatlho'.		
+6088	3946882	DaQIjmo' qatlho'.		
+6091	2223718	wa'leS jIcheghpu'DI' vIrI'.		
+6091	2383090	wa'leS jIcheghDI' chaH vIrI'.		
+6093	2345589	wa'leS maghom'a'?		
+6093	4448526	wa'leS qalegh'a'?		
+6097	2277652	wa'leS javlogh Qoylu'pu'DI' HIvemmoH.		
+6097	2277660	wa'leS rep jav HIvemmoH.		
+6101	6790889	juboqbe'chugh jaghma' SoH.		
+6101	6837674	cheboqbe'chugh jaghma' tlhIH.		
+6129	1260552	Holmey vImuSHa'.		
+6129	2339987	Holmey vIparHa'!		
+6129	2378977	jIjatlhtaH 'e' vItIv.		
+6147	1421119	DIvI' Hol Dajatlhbe' qar'a'?		
+6147	2269761	DIvI' Hol bojatlhbe' qar'a'?		
+6313	2265467	not vay' vIHoH.		
+6313	2364134	paghDaq jIbach.		
+6313	4728481	vay' vIHoHpu'be'!		
+6334	2182468	jIboQ neH vIneH.		
+6334	2275742	jIQaH neH vIneH.		
+6365	764975	DochlIj 'oH'a'?		
+6365	3349381	tam SoH qar'a'?		
+6380	2293043	vIghro'mey vIparHa'.		
+6380	2410088	vIghro'mey vIparHa'qu'.		
+6460	3924560	tlhoS bIHegh.		
+6460	6937728	tlhoS vulchoH.		
+6460	6937740	tlhoS Hegh.		
+6569	1113529	tlhoy mach 'oH.		
+6569	2274090	Qupqu' tam.		
+6569	6894891	wej bIqan.		
+6569	6894897	tlhoy Qup tam.		
+6569	6894898	bIQupqu'.		
+6575	6954794	QeH tennuSwI'.		
+6575	6954796	QeH tennuSnalwI'.		
+6575	6954797	QeH 'IrneHwI'.		
+6575	6954798	QeH 'IrneHnalwI'.		
+6665	722861	bIchu''a'?		
+6665	6937468	chu''a'?		
+6665	6937469	chu''a' bIH?		
+6665	6937474	chu''a' 'oH?		
+6692	2275141	yIntaH ghew.		
+6692	2275501	wej Heghpu' ghew'.		
+6876	695410	mu'ghom vIghaj.		
+6876	1808039	SoHvaD jIjatlh vIneH.		
+6876	2230187	SoHvaD jIjatlhnIS.		
+6876	6362385	ghaHvaD jIjatlhnIS.		
+6884	2346331	vIraS Hol je jatlh.		
+6884	2346333	vIraS Hol je jatlhlaH.		
+6977	724226	yIpegh.	9013	
+6977	1173593	pegh 'oH.		
+6977	5613400	not vay'vaD 'oH vIja'qang.		
+6986	2197745	majaHlaH'a'?		
+6986	2197746	majaHneS'a'?		
+6986	2197750	mamejlaH'a'?		
+6986	2197751	mamejneS'a'?		
+7020	6572462	HInay.		
+7020	6572463	HISaw.		
+7020	6572464	HItlhogh.		
+7023	738752	jupDaj ghaH.		
+7023	2230174	juplI' ghaH.		
+7224	2293105	nuqDaq 'oHtaH Ha'DIbaHlIj?		
+7224	2293107	nuqDaq 'oHtaH Ha'DIbaHraj?		
+7229	1189638	pagh vISov.		
+7229	3686549	wej vay' vISov.		
+7232	1750081	QongtaH'a' ghaH?		
+7232	2382776	bIQongtaH'a'?		
+7234	2373765	woch; vavDaj rur.		
+7234	2373771	ghaH woch law' vavDaj woch rap.		
+7264	2235522	raSDaq wa' paq tu'lu'.		
+7264	2347162	raSDaq 'oHtaH paq'e'.		
+7272	778625	leghpu' je.		
+7272	3686545	lulegh je.		
+7274	2277657	rep Soch HIvemmoH.		
+7274	3939882	Soch vatlh rep HIvemmoHneS.		
+7344	2168448	'Ijbe' chaH.		
+7344	3038472	bIyepbe'taH.		
+7344	3038474	Suyepbe'taH.		
+7344	4728453	'Ijbe'.		
+7367	697649	mubechmoH chor 'oy'.		
+7367	746758	'oy'taH burghwIj.		
+7367	2128033	'oy' chorwIj.		
+7521	1119560	bIHeghpu''a'?		
+7521	1159853	nuqjatlh? Heghpu''a'?		
+7521	2135064	Heghpu''a'?		
+7521	2995689	Heghpu''a' ghaH?		
+7621	1158439	Hupqu' ngeng.		
+7621	3682800	jaQqu' ngeng,		
+7621	4442918	jaQqu' ngengHom.		
+7682	1666422	bIchIjtaHvIS He DabuSnIS.		
+7682	5583332	puH Duj DachIjtaHvIS taw DaqImnIS.		
+7741	2242495	QoQ vIHaD.		
+7741	2242496	QoQ vIghoj.		
+7816	2297353	mu'IjQo' Hoch.		
+7816	2297354	mu'Ijqang pagh.		
+7816	3881780	muQoy pagh.		
+7826	1819045	bomwI' SoH.		
+7826	1819048	bomwI'pu' tlhIH.		
+7826	3234037	bomwI' ghaH.		
+7826	3674868	bomwI'pu' chaH.		
+7974	2268853	juH vIghaj.		
+7974	2279563	juH qach vIghaj.		
+7978	2297917	jIcheghnIS.		
+7978	2432181	DaH juHwIj vIjaHnIS.		
+8131	2343093	nuqDaq ghogh HablI' wIlo'laH?		
+8131	4051644	nuqDaq ghogh HablI' vIlo'laH?		
+8132	3016483	Dunqu' QaQwI' 'Iq.		
+8132	3016485	QaQchugh vay' 'ej 'Iqchugh, Dunqu' ghu'.		
+8231	1808051	wa' paq vIghaj.		
+8231	1808052	paq vIghaj.		
+8246	2135076	tlhoy DaSopchugh bIpI'choH.		
+8246	2135077	tlhoy DaSopchugh bIrorchoH.		
+8258	741341	qachchaj 'oH qachvam'e'.		
+8258	762356	juH qachDaj 'oH.		
+8258	2346535	juH DabtaHbogh 'oH qachvam'e'.		
+8329	2135053	ghojmoHwI'pu' maH ghaH jIH je.		
+8329	2392772	ghojmoHwI' ghaH. jIH je.		
+8402	2394757	bIQallaHbe' qar'a'?		
+8402	2394758	SuQallaHbe' qar'a'?		
+8415	1198896	luparHa' Hoch.		
+8415	1368229	ghaH'e' lumuSHa' Hoch.		
+8415	1444170	lumuSHa' Hoch.		
+8417	2317804	ghoSlI' qoSwIj.		
+8417	5615736	tugh qaS qoSwIj.		
+8479	2136989	qanepba'pu'.		
+8479	2369489	nepba'.		
+8514	1071205	jIlIjchugh HIqawmoHneS!		
+8514	2926113	vIlIjDI' HIqawmoHneS.		
+8618	1811859	leng chaw'lIj HIcha'neS.		
+8618	6364599	leng chaw'lIj HI'ang!		
+8640	2278507	jIrunqu'.		
+8640	3601379	jIrun.		
+8676	6954799	mIp 'IrneHwI'.		
+8676	6954800	mIp 'IrneHnalwI'.		
+8676	6954801	mIp tennuSwI'.		
+8676	6954802	mIp tennuSnalwI'.		
+8780	2349516	val ghaH 'ej 'IH.		
+8780	6578399	'IH ghaH 'ej val.		
+8783	2310337	tIn juHwIj.		
+8783	2348877	tInqu' juH qachwIj.		
+8863	2363227	vIQIjlaHbe' je.		
+8863	3950135	vIQIjlaHbe'.		
+8958	2379041	muDuQ bomvam.		
+8958	2379044	bomvam vIparHa'.		
+8958	2379131	bomvetlh vIparHa'.		
+8958	2379133	muDuQ bomvetlh.		
+9168	762747	qatlh bInep?		
+9168	1117159	qatlh bInepta'?		
+9168	4442949	qatlh bIneptaH?		
+9168	4442950	qatlh SuneptaH?		
+9201	659655	bIQ HIvje' HIqemneS.	291	Klingon
+9201	764974	bIQ HIvje' HInobneS!		
+9201	1261464	wa' bIQ HIvje' vIneH.		
+9225	3684120	qIt qo' pIm.		
+9225	6823951	DuH qo' pIm.		
+9250	1123522	paSloghlIj yItuQmoHHa'neS.		
+9250	6956845	paSloghlIj yItuQHa'moH.		
+9250	6956846	paSloghraj yItuQHa'moH.		
+9386	2344551	'amerI'qa' SepjIjQa' ngan SoH'a'?		
+9386	2344552	'amerI'qa' SepjIjQa' ngan tlhIH'a'?		
+9396	719520	toDujDaj vIHo'.		
+9396	1113456	qajunpaQlIjmo' qaHo'.		
+9396	2317798	toDujlIj vIHo'.		
+9397	3701431	vavlI' SoSwI' je DalobnIS.		
+9397	3701432	vavlI' SoSwI' je bolobnIS.		
+9438	6993059	Doq.	9013	
+9438	6993060	Doqqu'.	9013	
+9443	2223715	choqaw'a'?		
+9443	2223716	tuqaw'a'?		
+9451	718279	'op mIllogh Sa'ang.		
+9451	4689952	'op mIlloghmey qa'ang.		
+9452	754607	DaH jIqaw.		
+9452	2392822	DaH vIqaw.		
+9510	2241968	pa' pagh tu'lu'.		
+9510	4443986	ngugh mob.		
+9510	5603216	naDev ghaHtaH pagh'e'.		
+9510	6951325	pagh vIghro' tu'lu'.		
+9567	720684	wa'leS SISvIp.		
+9567	2252334	wa'leS SIS.		
+9624	762771	jIleng vIparHa'.		
+9624	1117944	lengmey vImuSHa'.		
+9659	6568835	ghIjlu'mo' jel.		
+9659	6568848	ghIjlu'mo' jeltaH.		
+9671	4444494	qatlh 'oHbe'?		
+9671	4444521	'ej qatlh DuHbe'?		
+9686	1173525	jIvumbe'.		
+9686	4444659	jIHaDtaHbe'.		
+9686	4444660	jIvumtaHbe'.		
+9687	2152330	yapbe' DolIj!		
+9687	3686585	nom bIqet, 'a yapbe'.		
+9689	2346009	ta'mey DIpoQ; mu'mey DIpoQbe'.		
+9689	2346010	vang vay' 'e' wIpoQ. jatlh neH wIneHbe'.		
+9694	1440678	DaH jIvumlaHbe'.		
+9694	3750422	wej jIghuH.		
+9720	673958	mIlloghvam yIbej!	291	
+9720	2347028	mIlloghvetlh yIlegh.		
+9756	1128471	tugh mapaw'a'?		
+9756	4051633	ghorgh pa' wIpaw?		
+9785	754612	pongDaj vISov.		
+9785	1127652	ponglIj vISov.		
+9785	2270658	ponglIj vIghov.		
+9785	5606574	ponglIj vIghovlaw'.		
+9788	1123284	DaHjaj po nuq Data'?		
+9788	1123285	DaHjaj po chay' bIvang?		
+9794	1750114	noregh 'oH mungwIj'e'.		
+9794	6981203	noreghvo' jIghoS.	9013	
+9871	757297	waqlIj tItuQHa'moH!		
+9871	1116283	waq tItuQmoHHa'!		
+9928	6571399	mobHa' wa'maH cha'.		
+9928	6951579	mI' mobHa' 'oH wa'maH cha''e'.		
+9936	2352456	vISamnIS.		
+9936	3988077	vIghommeH jIjaHnIS.		
+9936	5628776	DISamnIS.		
+9968	2339906	nuv 'ar?		
+9968	2339907	ghot 'ar?		
+9969	2307925	vaj 'epIl naH 'ar?		
+9969	3893157	wa' 'epIl naH vIDIlmeH Huch 'ar DaneH?		
+10081	787772	Hagh.		
+10081	1157328	jISaQchoH.		
+10081	2238189	monpu'.		
+10081	2358501	SaQchoH.		
+10081	3936439	Haghqu'choH.		
+10081	6578386	SaQ ghaH.		
+10172	737049	tajlIj chongIp'a'		
+10172	746091	tajlIj chonoj'a'?		
+10172	752945	jIHvaD tajlIj yInojneS!		
+10176	1123318	ngo'qu'bej paqvam!		
+10176	2153328	ngo'qu' paqvetlh.		
+10176	3018927	ngo' paqvetlh.		
+10176	3018929	ngo' paqvam.		
+10176	3018933	ngo' paqmeyvam.		
+10176	3018934	paq ngo' 'oH Dochvam'e'.		
+10176	6937517	ngo' paq.		
+10180	1119531	ngajqu' yIn.		
+10180	3040952	tlhoy ngaj yIn.		
+10180	3601383	ngaj yIn.		
+10214	762314	tlhoy bIjatlh.		
+10214	2242071	jatlhqu'.		
+10237	4442548	vay' vIlIj'a'?		
+10237	4470374	vay' DalIjbe''a'?		
+10250	762316	wa'Hu' paq vIje'.		
+10250	4701551	wa'Hu' paqvetlh je'lu'.		
+10251	1671867	wa'Hu' Heghpu'.		
+10251	3041007	wa'Hu' Heghpu' ghaH.		
+10287	6828763	mI' nagh ronmoHlu'ta'.		
+10287	6828764	mI' nagh vIronmoHta'.		
+10287	6828765	mI' nagh wIronmoHta'.		
+10340	6103546	tujDI' mubelmoH qa'vIn.		
+10340	7803520	mubelmoH qa'vIn tuj.	9013	
+10351	695431	Ha'DIbaHmey yIje'Qo'!		
+10351	728886	Ha'DIbaH tIje'Qo'!		
+10351	762750	Ha'DIbaHmey tIje'Qo'!		
+10359	1770135	ghojmeH ghItlhwI'lIj vIlo' 'e' Dachaw''a'?		
+10359	2256427	ghItlhwI'lIj chonojqang'a'?		
+10385	660577	DoqchoHpu' qabDaj.	291	
+10385	747622	DoqchoH qabDaj.		
+10385	4455666	Doq qablIj.		
+10387	6956757	waqmey Doqqu' vIneH.		
+10387	6956758	waqmey Doq vIneH.		
+10397	2199510	SuD qam Do DujDaj.		
+10397	3006605	qam Do Duj SuD ghaj.		
+10613	789664	roD nuq DaSop nIQ DaSopDI'?		
+10613	3923340	nIQ DaSopDI', motlh nuq DaSop?		
+10739	762315	mIpchoHpu'.		
+10739	6941173	mIpchoH.		
+10826	1113559	yIn nI' yInpu'.		
+10826	2197731	nI'pu' yInDaj.		
+10860	2382936	qa'vIn DaparHa' 'e' vISov.		
+10860	2382938	qa'vIn boparHa' 'e' vISov.		
+10867	2366086	jIHvaD vIraS Hol jatlh loD qan.		
+10867	3754563	jIHvaD jatlhchoHmeH vIraS Hol lo' loD qan.		
+10942	2252330	yImon!		
+10942	2252331	pemon!		
+10956	790990	mu'tlheghwIj 'oHpu' Dochvam'e'!		
+10956	1072625	mu'tlheghvam vIghaj jIH.		
+10958	1134845	jIpI'qu'.		
+10958	1134846	jIrorqu'.		
+10989	6957230	DIvI' Hol DaHaDtaH'a'?		
+10989	6957231	DIvI' Hol DaHaDlI''a'?		
+10989	6957232	DIvI' Hol boHaDlI''a'?		
+10989	6957233	DIvI' Hol boHaDtaH'a'?		
+10990	2394752	bIQallaH qar'a'?		
+10990	2394753	SuQallaH qar'a'?		
+10990	2394755	bIQallaH'a'?		
+10990	2394756	SuQallaH'a'?		
+10992	3349244	bIDochqu'taH.		
+10992	3349245	SuDochqu'taH.		
+11016	757781	nuqDaq DuSaQ DaghoS?		
+11016	1190468	nuqDaq 'oH DuSaQraj'e'?		
+11017	1770143	ghojmeH ghItlhwI'meylIj jejmoH vay' net poQ.		
+11017	1770145	ghojmeH ghItlhwI'mey DajejnISmoH.		
+11021	757284	'ey chabraj.		
+11021	1126921	'ey chablIj.		
+11042	1808163	muQorgh pagh.		
+11042	6832746	muSaH pagh.		
+11078	1115838	jIvang tlhoS rIntaH.		
+11078	6937735	tlhoS vIvan.		
+11114	2338030	qutlhqu'.		
+11114	6949712	qutlhqu' 'oH.		
+11124	1673152	naDev jISop.		
+11124	6886352	naDev maSop.		
+11124	6886620	naDev vISop.		
+11124	6886621	naDev wISop.		
+11133	2335746	raSDaq HIch yIlan!		
+11133	2364100	raSDaq HIchlIj yIlan!		
+11143	2339972	yopwaHwIj 'oH.		
+11143	6956811	yopwaHwIj 'oH Dochvetlh'e'.		
+11143	6956813	yopwaHwIj 'oH Dochvam'e'.		
+11153	1110549	paqlIj 'oH'a' paqvam'e'?		
+11153	5615763	nav QInlIj 'oH'a' Dochvam'e'?		
+11190	761415	Suja'chuq pemev 'ej peQoy!		
+11190	1088361	yIjotchoH 'ej yI'Ij!		
+11190	2197519	yItamchoH 'ej yI'Ij!		
+11190	2197531	bIjatlh 'e' yImev 'ej yI'Ij neH.		
+11190	4727057	bIjatlh 'e' yImev, HI'Ij.		
+11242	1072078	jImaw' 'e' luQub qabDu' law'.		
+11242	2137722	jImaw' 'e' luHar HochHom.		
+11242	2383092	jImaw' 'e' Qub HochHom.		
+11253	695903	jISoptaHvIS paq vIlaD.		
+11253	2995692	paq vIlaDtaH jISoptaHvIS.		
+11265	2235525	muQaHqang 'e' vItul.		
+11265	2363498	choQaH 'e' vItul.		
+11265	2363499	tuQaH 'e' vItul.		
+11280	746885	jIH retlhDaq ba'choH.		
+11280	746887	jIH retlhDaq ba'.		
+11280	1738148	retlhwIjDaq ba'taH.		
+11292	754913	tugh qaghoS.		
+11292	1169433	ghIq Satlhej.		
+11297	746120	HIvIt!		
+11297	2295195	jIHvaD yIvIt!		
+11297	4469759	jIHvaD yIyuDHa'!		
+11319	2242938	DuSov neH Hoch; bInoy.		
+11319	3952744	Dughom neH Hoch. bInoy!		
+11379	1131106	bIQ luchenmoH bIQSIp yInSIp je.		
+11379	4883214	bIQSIp yInSIp je yugh bIQ.		
+11825	787783	yIHoj! HIch ghaj loDvam.		
+11825	2235369	yep! HIch ghaj loD.		
+11825	2876192	yIyep, HIch ghaj loDvetlh.		
+11918	745672	tlhInja DaQujlaH'a'?		
+11918	3695223	tlhInja DaQuj'a'?		
+11919	1187244	SoH'e' nIvuv Hoch.		
+11919	1187245	tlhIH'e' lIvuv Hoch.		
+11946	2150752	'oy' mInDu'wIj.		
+11946	2150753	mu'aw' mInDu'wIj.		
+11964	1158353	qatlh choHarbe'pu'?		
+11964	1158354	qatlh tuHarbe'pu'?		
+11979	758492	wa'Hu' QInlIj vIHev.		
+11979	2392363	wa'Hu' QInraj vIHev.		
+12001	2235563	vIvumqa'.		
+12001	2236625	vIvumtaH.		
+12038	725498	pagh vIQoypu'.		
+12038	2304429	pagh ghogh vIQoy.		
+12039	2295184	loQ vavDaj rur.		
+12039	7558790	vavDaj rur.	9013	
+12050	1127607	wa'Hu' ram ghorgh QongDaq Da'el?		
+12050	2166239	wa'Hu' bIQongchoHDI' 'arlogh Qoylu'pu'?		
+12112	769563	Huch 'ar ghaj?		
+12112	1135755	'ar Huch Daghaj?		
+12112	3881810	Huch 'ar Daghaj?		
+12197	697927	ghojwI' chu' SoH'a'?		
+12197	769598	HaDwI' chu' SoH'a'?		
+12199	6568809	Dalo'pa' yItav.		
+12199	6568911	bal yItav Dalo'pa'.		
+12241	5656220	yotlhDaq law' puqpu'.		
+12241	5656222	yotlhDaq puqpu' law' tu'lu'.		
+12256	3701425	DaHjaj po rep jav wejmaH jIHu'.		
+12256	3934366	DaHjaj po javvatlh wejmaH rep jIvem.		
+12285	1087434	qa'vIn vImaS, Dargh vImaSbe'.		
+12285	2108265	Dargh qa'vIn je vIqelDI', qa'vIn vImaS.		
+12302	2346506	ghorgh bInay?		
+12302	2346507	ghorgh bISaw?		
+12304	1808075	QI chenmoHlu'taH.		
+12304	2293044	QI mutlhlu'lI'.		
+12304	7204630	QI chenmoHlu'lI'.	9013	
+12328	757795	Ha'DIbaHmey muSHa' puqpu'wI'.		
+12328	1465959	Ha'DIbaH parHa'qu' puqpu'wI'.		
+12400	3976629	naDev bIQal net chaw'be'.		
+12400	3976631	naDev Qallu' net chaw'be'.		
+12433	6954790	tennuSwI' ghaH.		
+12433	6954791	'IrneHwI' ghaH.		
+12433	6954792	tennuSnalwI' ghaH.		
+12433	6954793	'IrneHnalwI' ghaH.		
+12536	741354	HuDDaq jIHpu'.		
+12536	2383089	HuDmeyDaq jIHtaH.		
+12571	1169524	'oy' Ho'wIj.		
+12571	4442532	'oy'taH wa' Ho'wIj.		
+12608	6959044	'eSpanya' Hol vIHaD.		
+12608	6959086	'eSpanya' Hol wIHaDlI'.	9013	
+12608	6959087	'eSpanya' Hol wIHaDtaH.	9013	
+12631	1808011	naDev bIghoSlaH'a'?		
+12631	1808013	naDev SughoSlaH'a'?		
+12789	2269816	jIjeghQo'; jIHegh 'e' vImaS.		
+12789	2278435	QamtaHvIS Hegh qaq law' tortaHvIS yIn qaq puS.		
+12929	2242934	maDyar Suchta' me'rIy'.		
+12929	6012839	maDyarDaq ghaHtaH me'rIy''e'.		
+12937	2293822	Sum Daq Dabbogh.		
+12937	2382741	Sum juHDaj.		
+12975	2295218	Hop'a' beylI'?		
+12975	2340296	Sumbogh beylI''e' tu'lu''a'?		
+12991	1361884	Qorwagh ghorpu'.		
+12991	1361885	Qorwagh ghorta'.		
+13017	3022032	chay' pongDaj jatlhlu'?		
+13017	3185341	chay' ponglIj wa'DIch jatlhlu'?		
+13135	1284058	puH DujlIj vngIp 'e' Dachaw''a'?		
+13135	2889302	puH DujlIj vIlo' vIneH.		
+13142	762256	pu'jIn Daghaj'a'?		
+13142	1260622	'echletHom boghaj'a'?		
+13142	1260624	chaw' boghaj'a'?		
+13142	1260627	pu'jIn boghaj'a'?		
+13142	1324310	nab Daghaj'a'?		
+13142	2238196	chaw' Daghaj'a'?		
+13152	6607024	'InSongmey Doq law' ngaStaH poch pa'.		
+13152	6607030	poch pa'Daq bIHtaH 'InSongmey Doq law''e'.		
+13157	1766664	mIn QanwI' nguv tuQtaH.		
+13157	1766714	mIn QanwI' nguv ghaj ghaH.		
+13244	1807952	raSya' Hol jatlhlaH 'ej ghItlhmeH raSya' Hol lo'laH.		
+13244	2405772	raSya' Hol jatlhlaH ghaH 'ej ghItlhlaH je.		
+13252	695393	vagh Holmey jatlhlaH.		
+13252	762786	vagh Holmey jatlh.		
+13278	1365702	jIHvaD nepta'.		
+13278	2169440	nepta' chaH.		
+13311	1182304	Hoch po HaH'egh.		
+13311	1454157	Hoch jaj po HaH'egh.		
+13341	1179588	chabvam vISop 'e' jIchaw'lu'a'?		
+13341	1179590	chab vISoplaH'a'?		
+13354	764984	'op Huch Daghaj'a'?		
+13354	2324746	Huch Daghajbe''a'?		
+13388	744796	mutIch 'ach meq Hutlh.		
+13388	2135078	meq Hutlh, 'a mutIchpu'.		
+13463	6894321	ghugh vIghro': 'Imyagh!		
+13463	6951276	'Imyagh ghughtaH vIghro'.		
+13463	6951278	'Imyagh ghughtaH vIghro'mey.		
+13463	6951279	'Imyaghmey ghughtaH vIghro'mey.		
+13463	6951312	"'Imyagh" ghugh vIghro'.		
+13466	727194	yInwIjvo' yIjaH!		
+13466	753053	not qaleghqa' vIneH.		
+13515	1742589	qay'be' 'e' vItu'.		
+13515	1742590	qay' 'e' vItu'be'.		
+13686	2193047	vIraS Hol jatlh.		
+13686	2304719	vIraS Hol jatlhlaH.		
+13694	745699	ghogh HablI'Daj mI' vIghItlhpu'.		
+13694	1736367	ghogh HablI'Daj mI' vIghItlhta'.		
+13699	1276514	Qe' ghaj vavwI'.		
+13699	1444144	Qe' che' vavwI'.		
+13736	1178648	javmaH lup ngaS wa' tup.		
+13736	2265481	rap wa' tup javmaH lup.		
+13736	6950431	javmaH lup ghaj tup.		
+13736	6950446	javmaH lup ghaj wa' tup.		
+13797	2369568	mI'QeD vIpar.		
+13797	4026578	mI'QeD vImuS.		
+13872	2230234	Huj qar'a'?		
+13872	2230236	cha'maH cha' joQDu' ghaj qar'a'?		
+13872	4454807	Hujbe''a'?		
+13889	6835710	pIHoH.		
+13889	6835712	reHoH.		
+14005	1123268	Daq ngo'Daq paq yIlan.		
+14005	5586243	Daq DeqDaq paq yIlanqa'!		
+14217	2307783	bIQap 'e' vISovbej.		
+14217	3220683	Qapbej.		
+14229	1125638	yIvoq'egh!		
+14229	3339926	yISov'egh!		
+14348	762300	3 puqbe'pu' ghaj.		
+14348	1115315	wej puqbe'pu' ghaj.		
+14357	2392358	QInlIj vIHev.		
+14357	2392360	QInraj vIHev.		
+14466	2270671	jIjatlhDI' reH muvoq.		
+14466	2270672	Hoch vIjatlhbogh Har.		
+14530	1157273	taH tlhaS!		
+14530	2242181	taH may'!		
+14557	6954920	jIHvaD 'InSongmey qem 'e'mamwI'.		
+14557	6954921	jIHvaD 'InSongmey qem 'e'mamnalwI'.		
+14557	6954922	jIHvaD 'InSongmey qem me'wI'.		
+14557	6954923	jIHvaD 'InSongmey qem me'nalwI'.		
+14570	1384622	puH Duj chIjlaH.		
+14570	2876493	puH Duj SeHlaH.		
+14606	1072622	HeghvIpbe'.		
+14606	2233034	Hegh luHajbe'.		
+14606	2233035	HeghvIpbe' chaH.		
+14836	2256701	tlheDDI' muD DujlIj 'arlogh Qoylu'pu'?		
+14836	4442517	ghorgh puvchoH muD Duj?		
+14836	5586309	ghorgh puvchoH muD DujDaj?		
+14850	1124770	SISqa'.		
+14850	4442919	SISqa'pu'.		
+14945	2199229	QoQ HaDmeH 'Italya' jaHta'.		
+14945	2382779	QoQ HaDmeH 'Italya' jaH.		
+14955	2220932	lut Daj muja'ta'.		
+14955	2285041	jIHvaD lut Daj ja'.		
+14982	6943165	yIQub, ghIq yIjatlh.		
+14982	6943166	peQub, ghIq pejatlh.		
+14982	6951596	cha'logh yIjuv, wa'logh yIpe'.		
+15039	6948875	chunqu'.		
+15039	6948876	chunqu' ghaH.		
+15284	1082115	not nep.		
+15284	2285037	nepwI' ghaHbe'.		
+15284	3684643	reH vIt.		
+15489	737097	Qel DaSuchnIS.		
+15489	2347025	Qel DaghomnIS.		
+15619	1077706	SaQtaH SoSwI'.		
+15619	5606560	SaQ SoSoy.		
+15650	1119385	tugh SIS rIntaH.		
+15650	2346468	tugh SIS 'e' mev.		
+15720	6934622	roD bISopnIS.		
+15720	6934624	roD SuSopnIS.		
+15750	2890066	bIrmo' Hur DajaHpa' wep yItuQmoH.		
+15750	2994172	weplIj yItuQmoH! HurDaq bIr.		
+15781	1087409	Qapbe' jonta'.		
+15781	1087410	Qapbe' QuQ.		
+15781	1087411	Qapbe' nguSDI'.		
+15869	2233038	jupna' 'ar Daghaj?		
+15869	3942976	maqoch 'ar Daghaj?		
+15869	3942981	chaj 'ar Daghaj?		
+15891	6937382	qutlhqu' patat 'oQqar.		
+15891	6937383	qutlhqu' patat 'oQqarmey.		
+16000	1115590	mob mobbogh Hoch ghot, latlh Hajmo'.		
+16000	3944546	latlh ghot tay'vIpmo' mobwI' mob.		
+16025	1187388	Qalbe' nagh.		
+16025	7023384	'aybe' nagh.	9013	
+16465	1126926	mu'tlhegh yajlaHbe'.		
+16465	1195595	mu'tlheghvetlh yajlaHbe'.		
+16826	2382769	choHtaH Hoch.		
+16826	4022652	choHpu' Hoch.		
+16920	3888067	ngerDajDaq Qagh vItu'laHbe'.		
+16920	4668753	ngerDajDaq wa' Duy' vItu'laHbe'.		
+17344	1123310	bIQ'a'Daq HaH'eghtaHvIS jupDaj qIHpu'.		
+17344	1802363	bIQ'a'Daq HaH'eghtaHvIS jupDaj ghompu'.		
+17367	3693670	juplI' SoHbe'.		
+17367	3693671	jupra' SoHbe'.		
+17472	767647	yuch lumaS vaghmaH cha' vatlhvI' wo' tay' be'mey 'ej vay' ngagh lumaSbe'.		
+17472	2107824	yuch nga'chuqghach je qelDI', yuch lumaS vaghmaH cha' vatlhvI' tuqjIjQa' be'pu'.		
+17569	2345593	wa'leS bIjeS net poQbe'.		
+17569	2345596	wa'leS SujeS net poQbe'.		
+17758	779993	Quch.		
+17758	2358465	Quch ghaH.		
+17962	739593	yIruchqa'!		
+17962	1173392	yInIDqa'!		
+17965	1165447	qet 'e' vIleghpu'.		
+17965	1165448	qetDI' ghaH vIleghpu'.		
+17995	1118069	chun 'e' Honlu'be'.		
+17995	1118070	chunbej.		
+17995	6948912	chunbej ghaH.		
+18001	2275623	bItlhIjnIS.		
+18001	2338009	jItlhIjnIS.		
+18001	6331414	vItlhIjneS.		
+18004	2242144	qabDaj qIppu'.		
+18004	2242173	qabDaj qIpmeH ghIt lo'.		
+18009	6905292	bIrIQ'a'?		
+18009	6905315	DarIQmoHlu''a'?		
+18009	6905316	borIQmoHlu''a'?		
+18021	773680	bo'Deghvam pong nuq?		
+18021	2338037	bo'DeghvetlhvaD nuq ponglu'?		
+18021	2399291	bo'DeghvamvaD nuq ponglu'?		
+18062	728603	tamtaH Hoch.		
+18062	2364111	pa' pagh Qoylu'.		
+18091	767673	yuch vImuSHa'.		
+18091	767700	yuch vIparHa'.		
+18097	741323	QaQ Dochvam 'e' vIQub.		
+18097	1674090	qay'be' 'e' vIQub.		
+18129	1322858	loDnalDaj muSpu'.		
+18129	2150803	loDnalDaj par.		
+18129	4489011	loDnalDaj muS.		
+18376	1189713	'Italya' vIjaH vIneH.		
+18376	2199164	'Italya' vIjaH vIneHbe'.		
+18410	6944639	jubbe' Human.		
+18410	6944642	jubbe' Hoch Humanpu'.		
+18418	718623	SoSDaj rur be'Hom.		
+18418	2252776	SoSDaj rur.		
+18442	4686560	jIHvaD bIjatlhtaHvIS DIvI' Hol yIlo'neS.		
+18442	6957212	DIvI' Hol yIjatlh!		
+18919	1807914	not bImob.		
+18919	1807915	not Sumob.		
+19039	7023362	neqratlhwIj vIchIl.	9013	
+19039	7023367	neqratlhwIj vIchIlpu'.	9013	
+19180	719591	qachDaq Qel tu'lu''a'?		
+19180	758742	DujDaq Qel tu'lu''a'?		
+19408	2197321	paqlIj yISoQmoH!		
+19408	3018257	paqmeyraj tISoQmoH!		
+19677	1180806	jungwoq bop paq.		
+19677	2228154	jungwoq bop paqvam.		
+19707	763818	mIv yItuQ!		
+19707	1666644	mIwlIj yItuQmoH.		
+19857	725520	ghopDu' tISay'moH bISoppa'.		
+19857	725581	Soj DaSoppa' ghopDu'lIj tISay'moH.		
+19857	746164	bISoppa' ghopDu'lIj tISay'moH!		
+19861	6937754	tuj.		
+19861	6937776	ghun.		
+19862	2177675	chu' Dochvam.		
+19862	6937467	chu'.		
+19862	6937471	chu' 'oH.		
+19862	6937473	chu' bIH.		
+19890	753103	Dochvam vIlo'laH'a'?		
+19890	2363215	vIlo' net chaw''a'?		
+19917	3991893	lay'Ha'pu'.		
+19917	4442981	'IplIj DapabHa'.		
+19941	695944	nuqDaq chaH be'Hompu''e'?		
+19941	1277388	nuqDaq chaHtaH be'Hompu''e'?		
+19980	1750034	Suverya' 'oH mungchaj'e'.		
+19980	1750035	Suverya' 'oH munglIj'e'.		
+20114	1808079	mI'chu' *Marie.		
+20114	1808080	mI'laHchu' *Mary.		
+21416	1303041	Dochvam vIchoH vIneH.		
+21416	3880442	'oH qa'meH vay' vIlo' vIneH.		
+23274	6993062	Doq'a'?	9013	
+23274	6993064	Doqqu''a'?	9013	
+24070	1127615	bomwI'vetlh vIparHa'qu'.		
+24070	2385164	muDuQ bomwI'vetlh.		
+24073	1123490	jup ghaH jagh jagh'e'.		
+24073	2169322	jupwI' ghaH jaghwI' jagh'e'.		
+24218	2334379	choptaH.		
+24218	2334380	loD choptaH be'.		
+24964	6896560	jup maHpu'.		
+24964	6896563	jup maH.		
+25126	2166189	portughal Hol jatlh ghaH.		
+25126	2349532	portughal Hol jatlh.		
+25127	2242212	jIghallu'.		
+25127	2369608	bIghalbe'.		
+25127	2369609	Sughalbe'.		
+25127	2369611	ghal chaH.		
+25127	2369612	bIghal.		
+25127	2369613	Sughal.		
+25127	2369616	ghal ghaH.		
+25127	2369617	ghalbe' ghaH.		
+25127	2994170	ghal.		
+25134	697924	may'Daq HoHlu'pu'.		
+25134	2252791	may'Daq ghaH HoHlu'pu'.		
+25166	1811865	DIvI' Hol DaHaDtaH.		
+25166	6957162	DIvI' Hol HaD.		
+25166	6957170	DIvI' Hol Daghoj.		
+25166	6957173	DIvI' Hol boghoj.		
+25166	6957174	DIvI' Hol ghojlu'.		
+25166	6957338	DIvI' Hol ghojlI'.		
+25325	5569667	bIQIplaw'.		
+25325	5569668	bIQIp 'e' vIQub.		
+25343	2345755	nom SorDaq bItoS.		
+25343	2345758	nom SorDaq SutoS.		
+26239	719542	bItuStaHvIS, bIchuytaHvIS pagh bIHobtaHvIS nujlIj yISo'!		
+26239	3236836	bItuSDI' pagh bIchuyDI' pagh bIHobDI', nujlIj DavelmeH ghoplIj yIlo'!		
+26349	4461530	Suverya' Hol vIghoj vIneH.		
+26349	6979955	Suverya' Hol vIghojchu' vIneH.	9013	
+26414	1384632	leng chaw' Daghaj'a'?		
+26414	5623220	leng chaw' ghaj'a'?		
+26853	2242523	jImejnIS'a'?		
+26853	4452967	pa' vIjaHnIS'a'?		
+26910	1368263	meq vISov vIneH.		
+26910	3754436	ngoQ vISov vIneH.		
+27172	744912	vIlIjbe'!		
+27172	4444681	vIlIjpu'be'.		
+27203	727266	ghogh HablI'lIj mI' vIlIj.		
+27203	1736350	ghogh HablI'lIj mI' vIqawbe'.		
+27894	1131186	'ej ghaqmeH laH ghaj Hoch.		
+27894	1131187	'ej ghaqlaH Hoch.		
+27943	2265542	jIvIt, ghaH vIpar.		
+27943	3682701	jIyuDHa' 'e' chaw'lu'chugh, jIjatlh vIpar.		
+27966	718169	'op DIvI' Hol paq vIghaj.		
+27966	720698	DIvI' Hol 'op paqmey vIghaj.		
+27966	1284751	DIvI' Hol 'op paq vIghaj.		
+27972	1444169	mI'lIj yIngu'!		
+27972	6951577	nuq mI'lIj?		
+28037	1816302	paqvam vIqonta'.		
+28037	1816306	paqvam vIqonta' jIH.		
+28037	1816309	paqvam'e' vIqonta' jIH.		
+28037	2167040	paqvetlh vIghItlhta' jIH.		
+28080	2363201	HaDchu'chugh Sov qaD QaplaH.		
+28080	4445584	HaDchu'chugh, vaj qaD QaplaH.		
+28150	741820	nughoSlaH 'e' vIQubpu'.		
+28150	759130	mughoS 'e' vIpIH.		
+28375	785487	tlhIjpu', 'ach jIQay'taH.		
+28375	3946637	mutlhIj ghaH 'ach vIqeHtaH.		
+28381	1082026	jIHvaD lI'nISba' De'wI'wIj.		
+28381	3946892	vay'vaD lI' De'wI'wIj.		
+28401	726930	chay' loghDaq Soj tu'lu'?		
+28401	3951018	loghDaq chay' Soj Datu'?		
+28470	2293829	vIHtaHchugh lupwI' mIr, yIpoSmoHQo'!		
+28470	3963722	mevpa' lupwI' mIr yIpoSmoHQo'.		
+28633	1808043	'IH mong Ha'quj DatuQbogh.		
+28633	1808044	mong Ha'quj 'IH DatuQneS.		
+28640	1666381	mInDu'wIj bejtaH.		
+28640	3041009	mubejtaH.		
+28998	761456	DaSovbe''a'?		
+28998	1309118	DaSovbe'pu''a'?		
+29071	1441869	SoH retlhDaq jIba' 'e' Dachaw''a'?		
+29071	2235442	tlhIH retlhDaq jIba'laH'a'?		
+29071	2242113	raSrajDaq jIba'choH 'e' bochaw''a'?		
+29241	727026	Ha'DIbaHvam yIghoSQo'!		
+29241	1202793	tlhoy Ha'DIbaHvetlh yIcholQo'!		
+29268	1129888	SoHvaD jIvum.		
+29268	2275631	tlhIHvaD jIvum.		
+29307	2138975	jIvutmeH jIpo'.		
+29307	2263313	vutwI' po' jIH.		
+29369	2928402	jIjatlhtaHvIS yIjatlhQo'.		
+29369	2928689	jIjatlhDI' yIjatlhQo'.		
+29385	773683	pegh mu' yIghItlh!		
+29385	3683295	chaw' ngoq yIjatlh.		
+29673	760783	reH mu'ghom vItlhap.		
+29673	3936486	reH SumDaq mu'ghomlIj yIpol!		
+29706	2389313	Qatlhbe' SammeH Qu'.		
+29706	2389314	Samlu'meH Qatlhbe'.		
+30185	1260499	bIQ vIneH.		
+30185	3878423	bIQ HInob!		
+30185	4474969	pa' bIQ tu'lu''a'?		
+30202	725557	Hurgh Hur.		
+30202	2280765	Hueghchu'taH Hur.		
+30202	6017097	HurDaq Hurgh.		
+30729	6937500	qanqu'.		
+30729	6937501	qanqu' ghaH.		
+30729	6937502	tlhoy qan.		
+30729	6937503	tlhoy qan ghaH.		
+30896	1184732	'epIl naHmey vISop 'e' vIparHa'.		
+30896	1465884	'epIl naHmey vIparHa'.		
+30992	2154066	lu'. jImej.		
+30992	2287915	toH, jImejnIS.		
+31004	1135828	SoQ lojmItmey.		
+31004	2340101	SoQtaH lojmIt.		
+31024	2244769	mangpu' chaH.		
+31024	2244770	negh chaH.		
+31031	741872	tugh pIvchoH.		
+31031	1296596	tugh pIvqa'.		
+31036	3880521	pongwIj DaSovtaH'a'?		
+31036	3880522	pongwIj Daqaw'a'?		
+31106	1163512	yIHeghQo'neS!		
+31106	4470194	yIHeghQo'!		
+31195	754950	Huch Hutlh.		
+31195	2335839	pagh Huch ghaj.		
+31512	2220915	pa' tIn 'epIl naHmey.		
+31512	2434578	tIn 'epIl naHvetlh.		
+31512	2434579	tIn 'epIl naHmeyvetlh.		
+31512	2434580	tIn 'epIl naHmeyvam.		
+31517	2223112	Doqqu' 'epIl naHvam.		
+31517	6120126	Doq 'epIl naH.		
+31526	2141404	raghpu' banan naHmeyvam.		
+31526	3598884	raghpu' banan naHvam.		
+31630	6951251	cha' vIghro' pol qennetlh.		
+31630	6951259	cha' vIghro' ghaj qennetlh.		
+31632	6951257	Hut yIn ghaj vIghro'mey.		
+31632	6951378	Hutlogh yIn vIghro'.		
+31888	695914	SoHvaD jIlIH'egh 'e' Dachaw''a'?		
+31888	6002814	jIlIH'eghqang.		
+31966	6835650	pIQoy.		
+31966	6835651	reQoy.		
+31976	2520091	jav wen boghpu' ghuvam.		
+31976	2520092	wa' DIS bID ret boghpu' ghuvam.		
+32111	2278408	qaghIj'a'?		
+32111	2278409	choHaj'a'?		
+32114	6950259	cha'maH puq ghaj.		
+32114	6950261	cha'maH puq ghaj ghaH.		
+32114	6950265	cha'maH puq ghaj 'oH.		
+32160	2389618	pIHubmeH naDev maHtaH.		
+32160	2389619	SaHubmeH naDev maHtaH.		
+32215	6835655	bangma' SoH.		
+32215	6835656	bangma' tlhIH.		
+32341	1384660	'IpDaj pab.		
+32341	3684607	lay'DI' 'Il.		
+32342	760804	wej puqpu' ghaj me'wI'.		
+32342	760806	wej puqpu' ghaj 'e'mamwI'.		
+32531	2134986	Dargh SuD Datlhutlh'a'?		
+32531	2134988	Dargh SuD DatlhutlhtaH'a'?		
+32613	2242949	tIQ chutvam.		
+32613	2242950	chut tIQ 'oH.		
+33087	1734694	Hergh ngevwI' Sum tu'lu''a'?		
+33087	2141436	Sum'a' pagh Hergh ngevwI'?		
+33191	6934311	QIt yIyIt.		
+33191	6934312	QIt peyIt.		
+33191	6934321	QIt yIt.		
+33191	6934322	QIt yIt ghaH.		
+33417	1117920	qach wI'elpa' waqmey DItuQHa'nISmoH.		
+33417	1135826	pa' Da'elpa' waq DatuQHa'moHnIS.		
+33417	1733192	juH 'elpa' vay', waqmeyDaj tuQmoHHa' net poQ.		
+33540	697801	«'uQ DaSoppu'DI' bIHaD 'e' DaHech'a'?» «HIja'.»		
+33540	697808	«'uQ DaSoppu'DI' bIHaD'a'?» «HISlaH.»		
+33632	1157396	Humanpu' tlhIH.		
+33632	2265221	Human tlhIH.		
+33632	2275678	Human SoH.		
+33840	1098952	Hatlh Dab.		
+33840	3686578	vengHom DabtaH.		
+33993	1195904	yISaHQo', yIQuch!		
+33993	1195905	peSaHQo', peQuch!		
+34122	2379116	paqvam vIparHa'.		
+34122	4454740	paqvetlh vIparHa'.		
+34386	2369574	mu'mey neH bIH.		
+34386	5603413	pagh 'oS mu'meyvetlh.		
+34519	1365801	tlhoy tuj chatlh.		
+34519	2137779	tujqu' chatlhvam jay'!		
+34809	722876	bIchegh qar'a'?		
+34809	1444134	bIcheghta''a'?		
+35023	2217425	QaH luneH.		
+35023	2217426	boQ luneH.		
+35127	1444163	pagh vIHaj.		
+35127	1444164	vay' vIHajbe'.		
+35127	2356948	mughIj pagh.		
+35193	6843264	jul bIngDaq chu' pagh.		
+35193	6843275	jul bIngDaq pagh chu' tu'lu'.		
+35232	1160131	nav Hutlh puchpa'.		
+35232	2242877	loj puchpa' nav!		
+35237	1440608	HolwIj ngaSbe' tetlh.		
+35237	3936459	HolwIj Hutlh tetlh.		
+35237	3936460	tetlhDaq HolwIj tu'lu'be'.		
+35307	1759463	'ul 'aplo' natlhlu'pu'.		
+35307	1759485	QopchoHpu' 'ul 'aplo'.		
+35307	1759489	tlhoS 'ul 'aplo' natlhlu'chu'pu'.		
+35307	5586242	chImpu' 'ul 'aplo'.		
+35447	7023585	HejwI' qopta' ghan'Iq yaS.	9013	
+35447	7023586	HejwI' luqopta' ghan'Iq yaSpu'.	9013	
+35474	1440636	pupqu' bach!		
+35474	1440637	QaQqu' matHa'!		
+35705	2242490	loDna' ghaH.		
+35705	4468224	nuvna' ghaH.		
+35869	1173498	Hoch lojmItmey vIngaQmoHta'DI' jIQongmeH jIjaH.		
+35869	1740903	Hoch lojmIt vIngaQmoHta' ghIq QongDaqwIj vIjaHta'.		
+35912	2153325	bImejDI' pIHutlhbej Hoch.		
+35912	2153327	SumejDI' reHutlhbej Hoch.		
+35941	1324219	QaQ mu'tlheghvam.		
+35941	4452274	qar mu'tlhegh.		
+36079	1808049	chatlh tuj vI'ep 'e' vIparHa'.		
+36079	2137812	chatlh tuj vISop 'e' vItIv.		
+36113	741838	nuvpu' 'oymoH nuvpu' lu'oy'moHlu'bogh.		
+36113	741839	nuv 'oy'moH nuv 'oy'moHlu'bogh.		
+36129	695386	qa'vIn jeD parHa' vavwI'.		
+36129	2169431	qa'vIn HoSghaj parHa' vavwI'.		
+36133	2146609	pa'vamvaD tlhIm chu' wIje'nIS.		
+36133	2146627	pa'vamvaD tlhIm chu' vIje'nIS.		
+36146	1309133	lughbe' 'e' yaj.		
+36146	1309134	bIQ ngaS HIvje'Daj 'e' yaj.		
+36219	6835698	pIboQlaH.		
+36219	6835699	reboQlaH.		
+36219	6835700	wIboQlaH.		
+36749	785506	Dochmeyvetlh vutta''a' SoSlIj?		
+36749	1189636	Dochvam chenmoHta''a'? SoSlI'?		
+36752	1276506	wIbchoHpu' nIm.		
+36752	2269917	wIbchoH nIm.		
+36752	6937658	'up nIm.		
+36752	6937660	'eyHa' nIm.		
+37040	1129803	Human 'oHbe' vIghro''e'.		
+37040	4444644	Human bIHbe' vIghro''e'.		
+37168	1074990	wa'leS qaS qoSwIj.		
+37168	1116144	wa'leS 'oH qoSwIj'e'.		
+37168	2287958	qoSwIj 'oH jajvam'e'.		
+37349	1135811	SoHvo' jImejQo'.		
+37349	3973183	qalonQo'.		
+37393	1293663	'eH, peQoy Hoch!		
+37393	4442965	loDHompu'! DaH pe'Ij!		
+37394	3888003	qaStaHvIS poH nI' ghaH vIleghbe'.		
+37394	3888005	qaStaHvIS wa'maH cha' pemmey wa'maH cha' rammey je ghaH vIleghbe'.		
+37439	2108433	QoQ jan Dachu''a'?		
+37439	2108434	QoQ jan Dachu'laH'a'?		
+37439	2108438	QoQ jan Dachu' qar'a'?		
+37711	2242928	parmaqqaylI' 'Iv?		
+37711	5613387	nuqDaq ghaHtaH parmaqqaylI''e'?		
+37856	6835726	pIQanlaH.		
+37856	6835727	reQanlaH.		
+38129	763787	qaQub neH.		
+38129	2256687	qabuSchu'.		
+38143	786250	Ha'DIbaH parHa' puqpu'ma', 'ach vIghro' vIparHa' jIH.		
+38143	1444122	Ha'DIbaH muSHa' puqpu'ma', 'a vIghro' vImaS jIH.		
+38143	2204422	targhmey parHa' puqpu'ma' 'ach vIghro'mey vImaS.		
+38494	3888081	pIloSlI'.		
+38494	3888082	reloSlI'.		
+38798	3973159	'engmey tu'lu'.		
+38798	4662645	Daghan man kadto to og panganod.		
+39374	3598878	boyajbe''a'?		
+39374	3598880	Dayajbe''a'?		
+39435	1405449	jIQubmo' jIHtaH.		
+39435	6886742	jIQub. vaj jIyIn.		
+39470	4488912	bIpI'be'.		
+39470	4488913	bIrorbe'.		
+39518	724172	tlhuQ luHutlh 'op vIghro'mey.		
+39518	6939075	tlhuQmey Hutlh 'op vIghro'mey.		
+39557	2256754	mIplaw'.		
+39557	4728381	mIplaw' ghaH.		
+39560	2340178	chaHvaD Soj wInob.		
+39560	2340179	bIHvaD Soj wInob.		
+39593	1734722	paqvetlh DalaDta''a'?		
+39593	1768221	paq DalaD rIntaH'a'?		
+39593	2233048	paqvam DalaDta''a'?		
+39765	697643	QuchtaHghach yItIv!		
+39765	2252536	yIQuch!		
+39765	2252538	bIQuchjaj!		
+39765	6017075	yIyon!		
+39765	6017076	peyon!		
+39876	6937587	Quplaw' me'nalDaj.		
+39876	6937588	Quplaw' me'Daj.		
+39915	2432276	pagh Sovbogh nuv'e' Da.		
+39915	2432277	pagh Sov 'e' ghet.		
+39954	1325323	puH Duj chu' vIje'rup.		
+39954	2378863	puH Duj chu' vIje' vIneH.		
+40028	2287955	nIpon Hol DajatlhlaH'a' je?		
+40028	2287956	nIpon Hol bojatlhlaH'a' je?		
+40078	2265352	ta' puqbe' Da 'Iv?		
+40078	2319871	ta' puqbe' ghet 'Iv?		
+40183	749668	pa'wIjDaq ghoS.		
+40183	3881173	pa'wIj 'elta'.		
+40218	746922	Qup 'ach val.		
+40218	2139187	Qup ghaH, 'a valqu'.		
+40295	2141044	Qapchu'be' jonta'.		
+40295	3943563	QuQDaq qay' vay'.		
+40295	4425807	QapHa' jonta' vay'.		
+40353	2402074	'aplo' vIpoSmoH 'ach chIm 'e' vItu'.		
+40353	7028718	ngaSwI' vIpoSmoH, 'ach chIm.	9013	
+40459	2268878	Do'Ha' qar De'vam.		
+40459	6934778	Do'Ha' DachtaH.		
+40492	1116042	ghaH yonmoH De'vam chu'.		
+40492	2358572	ghaH QuchmoH De' chu'.		
+40513	3010486	nuq boghajbe'?		
+40513	3010487	nuq Daghajbe'?		
+40546	694737	bom bom vIneH.		
+40546	1159669	bom Dabom vIneH.		
+40550	694779	DaHjaj nuq vIta' vIneH?		
+40550	764977	DaHjaj nuq Data' DaneH?		
+40550	1131143	DaHjaj nuq Data'pu' SoH?		
+40690	1261489	veng tIn vIpar.		
+40690	1261490	veng'a' vIpar.		
+40704	779961	wa'Hu' ram vIHaDta'.		
+40704	1169498	wa'Hu' ram paqvam vIlaDta'.		
+41006	1182186	jIyIntaHvIS not vIlIj.		
+41006	2909826	jItaHtaHvIS not ghaH neH vIlIj.		
+41006	2909829	jItaHtaHvIS not ghaH vIlIj.		
+41082	741328	ram lojmItmey DIngaQmoH.		
+41082	3754432	choS lojmIt wIngaQmoH.		
+41146	6939008	DIr Hurgh ghaj tam.		
+41146	6939009	Hurgh tam DIr.		
+41491	1127771	naDev tlhoS not SIS.		
+41491	1328141	tlhoS not naDev SIS.		
+41548	2408046	ropbe' me'rIy' 'ach ghet.		
+41548	2408047	ropbe' me'rIy'. rop 'e' ghet neH.		
+41709	1669967	batlh jIHegh 'e' vImaS.		
+41709	2187580	Hegh quv vImaS.		
+41952	748218	Qaghqu'.		
+41952	4728407	lughbe'chu'.		
+42916	2337631	tlhovtaH tam.		
+42916	2337633	jevtaH tam.		
+42916	7803506	DIjtaH tam.	9013	
+43414	2317803	leSpal DayachlaH'a'?		
+43414	2940236	leSpal chu'laH'a'?		
+43419	2217498	DaHjaj nIQ vISopbe'.		
+43419	2217618	DaHjaj nIQ vISopQo'.		
+44017	754616	DIvI' Hol vIparHa'qu'.		
+44017	6957206	DIvI' Hol vImaS.		
+44057	1072604	chaq jIQagh.		
+44057	1269351	chaq jIlughbe'.		
+44443	4450931	QaghDajmo' jo'rIj lupIch.		
+44443	4450932	Qaghmo' jo'rIj lupIch.		
+44459	1818991	SIbI' jImejnIS'a'?		
+44459	2287581	SIbI' pa' vIjaH net poQ'a'?		
+44459	2287582	SIbI' pa' vIjaHnIS'a'?		
+44459	4425641	DaH jIjaHnIS'a'?		
+44459	5749610	DaH jImejnIS'a'?		
+44494	757277	tlhuHqu'.		
+44494	757278	jev.		
+44760	748216	juHDaq ghaHbe' vavoy.		
+44760	1158591	juHDaq ghaHtaHbe' vavwI''e'.		
+44924	3348012	bIQtIqvam pong nuq?		
+44924	4728459	bIQtIqvetlh yIper!		
+44948	764990	wa'leS mamejDI' 'arlogh Qoylu'pu'?		
+44948	764991	wa'leS ghorgh mamej?		
+45032	1117344	wIb Hergh.		
+45032	2196208	wIb Herghvam.		
+45107	2310164	jIjatlhtaHvIS HIqaghQu'!		
+45107	2928687	jIjatlhDI' yIqaghQo'.		
+45112	1821193	SoSlI'vaD jIjatlh vIneH.		
+45112	1821194	SoSlI' vIlegh vIneH.		
+45194	738425	Qu'lIj chu'mo' bIyon'a'?		
+45194	1365775	Qo'lIj chu' DaparHa''a'?		
+45412	6886346	yISop 'ej yItlhutlh.		
+45412	6886348	peSop 'ej petlhutlh.		
+45440	1158301	chatlh DaSoptaHvIS yIchuSQo'!		
+45440	1187554	chatlh Da'eptaHvIS yIchuSQo'!		
+45737	2317847	bISoptaHvIS bIlaDbe'nIS.		
+45737	2317852	Soplu'taHvIS laDbe'nISlu'.		
+45748	1699988	QIt nay'mey tISop.		
+45748	3693684	QIt yISop!		
+45868	2202278	vay' DaSopnIS.		
+45868	6886335	vay' yISop.		
+45972	747364	DaSopnISbe'.		
+45972	1277386	bISopnISbe'.		
+46296	2135030	puq Daqengpu''a'?		
+46296	5582059	bIpI'pu''a'?		
+46296	5582063	bIrorpu''a'?		
+46361	747417	buqwIj 'oH.		
+46361	2142948	buqwIj 'oH buqvam'e'.		
+46408	1809095	chay' lulo'lu'?		
+46408	1809102	ngoQchaj yIngu'!		
+46730	1361887	qorDu'wIj mIllogh 'oH Dochvetlh'e'.		
+46730	3881156	qorDu'wIj mIllogh 'oH.		
+46750	757796	nom yIt ghaH.		
+46750	6932615	nom yIt.		
+46758	1309137	poSchoHlaHbe' lojmIt.		
+46758	2136080	poSlaHbe' lojmItvam.		
+46760	781876	na'ran rurbogh pIw ghaj chalvam.		
+46760	781877	na'ran rur chalvam pIw.		
+46784	6951838	nuv mIgh SoH.		
+46784	6951839	ghot mIgh SoH.		
+46861	1759481	HoSDaj natlhchu'pu' tlhaq. 'ul 'aplo'mey chu' vIpoQ.		
+46861	1759504	QapHa'choHpu' tlhaq. 'ul 'aplo' chu' poQtaH.		
+46992	2289162	nov nayta'.		
+46992	2289163	nov be'nal ghaH.		
+47247	6954559	buqvo' vay' tlhap.		
+47247	6954560	buqvo' vay' tlhap ghaH.		
+47376	2141408	banan naH vImaS; 'epIl naH vImaSbe'.		
+47376	2141424	banan naHmey vImaS; 'epIl naHmey vImaSbe'.		
+47443	1816791	Sorvo' pum 'epIl naH.		
+47443	2171110	Sorvo' pumpu' wa' 'epIl naH.		
+47475	1188216	cha' qoghDu' ghaj vIghro'.		
+47475	6951333	cha' teS ghaj vIghro'mey.		
+47990	3349393	yIloSQo'!		
+47990	3349394	peloSQo'!		
+48183	767464	Dach bID HaDwI'pu'.		
+48183	2198275	naDevDaq ghoSbe' bID ghojwI'pu'.		
+48183	2198276	SaHbe' bID ghojwI'pu'.		
+48183	2198280	Dach bID ghojwI'pu'.		
+48320	762696	DaH juH vIchegh vIneH.		
+48320	763769	qItchugh, vaj juH vIghoS vIneH.		
+48796	1698880	yInej!		
+48796	3959567	vItu'meH choQaHlaH'a'?		
+49148	762305	SoSDaj rurqu' puqbe'.		
+49148	2265337	SoSDaj rurqu'.		
+49646	6937652	nIm Daghaj'a'?		
+49646	6937653	nIm boghaj'a'?		
+50065	1288425	Dargh tlhutlhtaH be'Homvam.		
+50065	1811912	Dargh tlhutlhtaH be'Hom.		
+50634	2349877	«Daq DaDabbogh yIngu'!» «nIpon mon vIDab.»		
+50634	2890662	{Daq DaDabbogh yIngu'.}{toqyo' vIDab.}		
+50667	753093	Hoch jaj rep wa'maH cha' megh wISop.		
+50667	3880534	Hoch jaj pemjep megh wISop.		
+50751	726954	loQ vIyaj 'ach vIjatlhlaHbe'.		
+50751	2220857	loQ jIyajlaH, 'ach jIjatlhlaHbe'.		
+51261	1157234	bIleSchugh vaj tugh bIpIvqa'.		
+51261	2135071	bIleSnIS, 'ej tugh bIpIvqa'.		
+51555	804495	Dochvam yItI'neS!		
+51555	6942576	yIbIj.		
+52466	2344744	juHDaq jIpawpa' SISchoH.		
+52466	2897318	juHwIj vIcheghpa' SISchoH.		
+52565	758362	reH nIm je'.		
+52565	1770838	Hochlogh nIm je'.		
+52889	1128602	mupar.		
+52889	1128607	chopar.		
+52889	1128609	tupar.		
+53203	2278481	tlhoS vagh bIp mu'mey ngaS mu'ghomvetlh.		
+53203	3923753	bID 'uy' mu'mey ngaS mu'ghom.		
+53257	2912082	bo'Degh jIH 'e' vItul.		
+53257	2912086	bo'Degh vImoj 'e' vItul.		
+53685	2346521	pIm DuSaQmey pIm HIpmey.		
+53685	2346523	wa' DuSaQ HIp rurbe' DuSaQ latlh HIp.		
+53696	750446	cha' buqmey ghaj be'.		
+53696	4452926	cha' buqmey ghaj be'vetlh.		
+53937	2378901	SutlIj vIparHa'.		
+53937	2378906	paHlIj vIparHa'.		
+54392	6937772	yIghuntaH.		
+54392	6937774	peghuntaH.		
+54540	3978277	pIqeSjaj.		
+54540	3978278	reqeSjaj.		
+54572	1288433	choHar'a'?		
+54572	5240237	chovoq'a'?		
+55116	738453	pagh parHa' ghaH 'ej ghaH parHa' pagh.		
+55116	3349458	pagh parHa' 'ej parHa' pagh.		
+55171	1824479	SuptaH be'Hom.		
+55171	1824481	Sup be'Hom.		
+55722	1733335	latlh vIghro' ghob vIghro'wIj.		
+55722	1733336	latlh vIghro' ghobpu' vIghro'wIj.		
+55756	1180824	Ho'Du' Say'moHwI' tlhagh DamaSqu'bogh yIngu'!		
+55756	1180825	Ho'Du' Say'moHwI' tlhagh bomaSqu'bogh yIngu'!		
+55829	1289053	qatlho', 'ach jIghungHa'.		
+55829	1384601	jIghungHa', qatlho'qu'.		
+56082	2876241	bIghoS DaneHbe'chugh vaj bIghoSnISbe'.		
+56082	5656398	DaneHbe'chugh bIjaHnISbe'.		
+56510	2153522	nuqDaq chaH DaqaDta'?		
+56510	2153524	nuqDaq chaH boqaDta'?		
+56555	2270236	vIHoHpu'be'.		
+56555	2270238	vIHoHbe'.		
+57519	2372438	Ha'DIbaHmeylIj vI'oy'moHbe'.		
+57519	2372439	Ha'DIbaHmeylIj vI'oy'moHtaHbe'.		
+57537	2371977	pongchaj vIchoHQo'.		
+57537	2371978	pongchaj vIchoHtaHbe'.		
+57736	2287897	Heghpu'bogh vay' DaHoHlaHbe'.		
+57736	2287898	Heghpu'wI' HoHlaH pagh.		
+57999	6104938	qaQoybe'.		
+57999	6104939	qaQoylaHbe'.		
+58558	746230	vay' vIparHa'be'.		
+58558	3975541	vIparqu'.		
+58772	6573836	chut qeSwI' vIpoQ.		
+58772	6573838	chut qeSwI' vIneH.		
+58787	6573857	chut qeSwI' DapoQ.		
+58787	6573860	chut qeSwI' bopoQ.		
+59083	1087454	ghaH val law' jIH jIval puS.		
+59083	3923819	bIval law' jIval puS.		
+59606	6937325	ghunglaw'.		
+59606	6937326	ghunglaw' ghaH.		
+59633	6937390	bI'oj.		
+59633	6937391	Su'oj.		
+59978	3686590	vangrup.		
+59978	3686591	QapbeH.		
+60131	765019	loS ben Hegh vavwI'.		
+60131	1087427	loS ben Heghpu' vavwI'.		
+60179	2383031	ponglIj vIjatlhDI' ghoplIj yIpep!		
+60179	2926165	ponglIj vIpongDI' DeSlIj yIpep.		
+60358	762259	QIt ngajchoH pemmey.		
+60358	2171351	DaH ngajchoHlI' pemmey.		
+60506	2169430	Qong 'e' ghet, vaj wuDbe'.		
+60506	4051700	Qong 'e' ghetmo' ghaH, wuDbe'.		
+60761	779960	loDnI'pu' Daghaj'a'?		
+60761	3882353	loDnI' be'nI' joq Daghaj'a'?		
+61168	760977	bong waqwIj tuQmoHpu' vay'.		
+61168	1454152	bong waqmeywIj tlhappu' vay'.		
+61344	4442526	tlhIHvaD maSeng wIneHbe'.		
+61344	4442527	SoHvaD maSeng wIneHbe'.		
+62283	3975570	jInep.		
+62283	3975571	jIQot.		
+63504	1077938	bIbItchoH.		
+63504	1077940	bItchoH chaH.		
+66008	1288406	ngengHom chuHmeH wa' nagh lo'pu'.		
+66008	2287857	ngengHomDaq nagh vo'.		
+66250	2343519	not bIDoy'choH'a'?		
+66250	2343520	not SuDoy'choH'a'?		
+66720	3010479	vavlI' pong nuq?		
+66720	3010480	vavra' pong nuq?		
+66999	5656180	lujonta'.		
+66999	6905032	luje'.		
+66999	6942534	lujon.		
+67069	6905310	rIQ.		
+67069	6905311	rIQ chaH.		
+67069	6905313	chaH lurIQmoHlu'.		
+67069	6905314	lurIQmoHlu'.		
+67150	1082033	wej paqvetlh laD rIntaH.		
+67150	2139073	wej paqvetlh laD.		
+67150	2339978	wej paq laDta'.		
+67253	2295271	laDlaHbe' 'ej ghItlhlaHbe'.		
+67253	2943653	ghItlhlaHbe' 'ej laDlaHbe'.		
+67533	4442266	yIttaH chaH.		
+67533	4442267	yIttaH.		
+67597	6835707	pIboQ.		
+67597	6835708	reboQ.		
+67674	2334286	bIQallaH SoH, 'ach jIQallaHbe' jIH.		
+67674	2394738	bIQallaH 'ach jIQallaHbe' jIH'e'.		
+67732	746770	SoHvaD jIneplaHbe'.		
+67732	2318967	SoHvo' ngoD vISo'Qo'.		
+67901	747379	SoHvaD QaQ naHmey tlhol.		
+67901	773526	nIpIvmoH naHmey baQ.		
+68337	3888039	cha' vIghro' ghaj.		
+68337	6951253	cha' vIghro' pol.		
+68337	6951272	cha' vIghro' ghaj ghaH.		
+68377	2265022	roD wa' DoS wIqIp ghaH jIH je.		
+68377	2334381	motlh wa' DoS wIqIp jIH ghaH je.		
+68377	2334382	roD maQochbe' ghaH jIH je.		
+68476	2391337	maHvaD lI'be'.		
+68476	2391338	maHvaD lo'laHbe'.		
+69148	2382930	jIQIp 'e' DaQub 'e' vISov.		
+69148	2382931	jIQIp 'e' boQub 'e' vISov.		
+69202	2432280	vay' Daleghpu' qar'a'?		
+69202	2432281	vay' boleghpu' qar'a'?		
+69242	2311655	pagh vIqawlaH.		
+69242	4444364	pagh vIqaw.		
+69242	4444366	vay' vIqawbe'.		
+69716	2169186	tera' rep wa'maH vagh Saq muD Duj.		
+69716	2338008	pawDI' muD Duj wejlogh Qoylu'pu'.		
+70279	1182203	ghaH retlhDaq ba'taH.		
+70279	1182205	loDvetlh retlhDaq ba'taH be'vam.		
+70338	2305528	Dochvam DaHIjlaH'a'?		
+70338	2305529	Dochvam boHIjlaH'a'?		
+70500	767668	ghaHvaD yuch vInob 'e' luleghpu' 'op juppu'.		
+70500	3880506	ghaHvaD yuch vInob 'e' lulugh 'op DuSaQ juppu'.		
+70540	2169805	bIQ DujDaq jIQong.		
+70540	2169806	DujDaq jIQong.		
+70657	1320182	'atmey rur 'otmeylIj.		
+70657	2248522	'atmey rur 'otmeylIj'e'.		
+70818	7744305	tIl tam.	9013	
+70818	7744307	tIltaH tam.	9013	
+72580	762325	qatlh bIcheghbe'?		
+72580	3686589	qatlh cheghbe'?		
+72986	4052514	qatlh bIghelbe'?		
+72986	4052515	qatlh bItlhobbe'?		
+73049	718251	nuDevta'.	9013	
+73049	718254	DevwI'ma' Dapu'.		
+73116	2197658	nutlhej 'e' chaw'be'lu'.		
+73116	2197661	nutlhejlaHbe'.		
+73172	6573882	chut qeSwI' DaneH'a'?		
+73172	6573884	chut qeSwI' boneH'a'?		
+73514	4448917	SoHvaD majatlh wIneH.		
+73514	4448918	tlhIHvaD majatlh wIneH.		
+73536	6943191	turmIqlIj wIpoj wIneH.		
+73536	6943192	turmIqraj wIpoj wIneH.		
+73702	6790873	tam vIHo'.		
+73702	6790874	tam vIvuv.		
+74727	1322883	lam qamDu'Daj.		
+74727	1322884	lam qamDu'raj.		
+74727	1322885	lam qamDu'lIj.		
+74793	741954	ghaH vuv Sovbogh Hoch'e'.		
+74793	3016417	luHo' luSovbogh Hoch.		
+74994	724212	Hoch jaj QonoS qon vav.		
+74994	3695201	Hoch jaj QonoSDajDaq ghItlh vavwI'.		
+75333	6951254	vIghro' pol.		
+75333	6951274	wa' vIghro' ghaj.		
+75333	6951275	wa' vIghro' ghaj ghaH.		
+75333	6951337	vIghro' ghaj.		
+75406	1097885	wa'maH wej vIghro' vIghaj.		
+75406	2228272	wa'maH wej vIghro'mey vIghaj.		
+75473	6576201	me'rIy' tu' tam.		
+75473	6576204	me'rIy' Sam tam.		
+75473	6576226	me'rIy' Samta' tam.		
+75473	6576231	me'rIy' tu'pu' tam.		
+75888	2339468	muyay'moH jan Hegh.		
+75888	2339476	Heghpu' jan 'e' vIghojDI' jIyay'.		
+76238	741821	Hap peDpu'bogh vIparHa'.		
+76238	6100656	peDDI' jIbel.		
+76437	4450922	nughoSbej jo'rIj.		
+76437	4451282	mughoSbej jo'rIj.		
+76610	4454742	cheghIjpu'.		
+76610	4454743	jughIjpu'.		
+76852	6956691	waqmey ngev.		
+76852	6956696	waqmey ngev chaH.		
+76852	6956698	waq ngev chaH.		
+76852	6956700	waqmey Dangev.		
+76939	6835716	pIQan.		
+76939	6835717	reQan.		
+76940	3542088	lIQan.		
+76940	3542092	nIQan.		
+77019	6942498	Dochmey nIH.		
+77019	6942500	Dochmey nIH chaH.		
+77019	6942501	Dochmey nIH ghaH.		
+77025	6835664	pIvuv.		
+77025	6835665	revuv.		
+77059	5586277	retlha'.		
+77059	5586278	pItlha'.		
+77170	6942560	muqop.		
+77170	6942561	choqop.		
+77170	6942562	tuqop.		
+77393	3924581	wa' vIchaghpu'.		
+77393	3924582	wa' vIpummoHpu'.		
+77470	6905048	pagh Daje'.		
+77470	6905052	pagh boje'.		
+79387	7954967	qama'pu' vIjoy'.		
+79387	7954968	qama'pu' vIjoy'ta'.		
+79387	7954970	qama'pu' vIjoy'taH.		
+79387	7954971	qama'pu' vIjoy'lI'.		
+79859	2970986	Doy' chaH.		
+79859	3682637	Doy'choH.		
+79879	3881130	way'.		
+79879	3881131	Hub'egh.		
+80833	3040975	naDev qaloS.		
+80833	3040977	naDev SaloS.		
+80844	3880458	lupwI' veb DaloSnIS.		
+80844	3880459	lupwI' veb boloSnID.		
+81075	1117838	vIghro' muS be'nalwI'.		
+81075	6951269	vIghro'mey muS be'nalwI'.		
+81381	1770164	ghojmeH ghItlhwI' vIchIlpu'.		
+81381	1770165	ghojmeH ghItlhwI'lIj vIchIlpu'.		
+81381	2343566	ghItlhwI'wIj vIchIlpu'.		
+82149	4444453	qach vIlegh.		
+82149	4444454	juH vIlegh.		
+82245	3701214	puqloD, bIvalHa'Qo'!		
+82245	3701215	puqloD, bIDoghQo'!		
+82284	1444120	vIraS Soj qub vIparHa'.		
+82284	2852788	vIraS Soj vIparHa'qu'.		
+82366	2167103	wIjwI' jIH.		
+82366	2197524	jIwIj.		
+82559	6981201	mumer noregh.	9013	
+82559	6981202	mumerpu' noregh.	9013	
+82649	5696234	QongDaqDaq Hegh ghaH.		
+82649	5696235	QongDaqDaq Hegh.		
+82649	5696238	QongDaqDajDaq Hegh.		
+82783	5583334	bInajpu' neH.		
+82783	5583335	jInajpu' neH.		
+83253	719562	pongDaj Sovbe' malIya 'ej ghogh HablI'Daj mI' Sovbe' je.		
+83253	1736356	pongDaj, ghogh HablI'Daj mI' joq Sovbe' ma'rIya'.		
+83273	2343488	mumejmoH.		
+83273	2343489	mujeSmoH.		
+83410	4444006	jIHvaD Daq QaQ Samta'.		
+83410	4444007	Daq QaQ muSamta'.		
+83867	5586290	ngo'qu'.		
+83867	5586291	ngo'qu' Dochvetlh.		
+84262	1715864	bIr 'e' vItIv.		
+84262	2379151	bIrtaH 'e' vIparHa'.		
+84272	6896561	juppu' Daghom.		
+84272	6896562	juppu' boghom.		
+84530	3377684	meb ghaH tam'e'.		
+84530	3377685	mebma' ghaH tam'e'.		
+84727	3682821	De'wI' ghajbe'.		
+84727	3682822	De'wI' Hutlh.		
+84912	7028698	DalaHbe' chaH.	9013	
+84912	7028699	DalaHbe'.	9013	
+85451	1098926	ghobe', ghobe', jIqem jIH.		
+85451	2275640	ghobe', ghobe', vIDIl jIH.		
+85920	1127668	vavlI' SoSlI' je DaQuchmoHnIS.		
+85920	1127669	vavlI' SoSlI' je DaQuchmoHbej.		
+88083	2278412	Dumer'a'?		
+88083	2278414	lImer'a'?		
+88174	2169179	tugh jIHegh.		
+88174	2230137	jIHeghlI'.		
+88499	6905286	'InSongmey je'.		
+88499	6905288	'InSongmey je' ghaH.		
+88550	6555722	choghoSlI' qar'a'?		
+88550	6555723	tughoSlI' qar'a'?		
+88730	2340167	vIraS Hol Dayaj'a'?		
+88730	2340169	vIraS Hol boyaj'a'?		
+89122	720688	pa' 'el.		
+89122	2252787	pa' 'elta'.		
+89486	2344821	QIt vum.		
+89486	6934313	QIt yIvum.		
+89486	6934314	QIt pevum.		
+89576	759055	bIQ yIghunmoH!		
+89576	1117425	bIQ yIpubmoH!		
+89704	2278397	jIpI''a'?		
+89704	2278398	jIror'a'?		
+89717	750336	nIHajpu'.		
+89717	750337	lIHajpu'.		
+89965	3068837	nuqDaq Dochmeyvam botu'pu'?		
+89965	3068838	nuqDaq Dochmeyvam Datu'pu'?		
+90641	758728	chay' Dochvam DaQIj?		
+90641	1750121	chay' DaQIj?		
+90658	2187716	'Italya'Daq juH qach Daghaj'a'?		
+90658	2242001	'Italya'Daq 'oHbogh juH qach'e' Daghaj'a'?		
+91483	1260531	paqghomDaq paqmey law' lutu'lu'.		
+91483	5745642	paq nojwI' qachDaq law' paqmey.		
+91553	695304	jIlaDtaHvIS jIQongchoHpu'.		
+91553	3022023	paq vIlaDtaHvIS jIQongchoHpu'.		
+91828	7023601	be'nI'lI' DaDa.	9013	
+91828	7023605	be'nI'lI' DaDachu'.	9013	
+91844	6896568	yI'Ij, nov.		
+91844	6897312	HI'Ij, nov.		
+91868	6671840	Hochpu'vaD bIH Hoch'e'.		
+91868	6671841	Hochmey ghajjaj Hochpu'.		
+91874	6539873	mayeqbe'chuq.		
+91874	6597930	jagh maH.		
+91874	6597933	jaghpu' maH.		
+91886	5151078	ghot chaH be''e'.		
+91886	5151139	nuv chaH be''e'.		
+92048	3234034	qettaH Ha'DIbaHmey.		
+92048	3234035	qet Ha'DIbaHmey.		
+93715	1198959	pa'vo' yImej vIja'pu'.		
+93715	2265953	pa' mej ghaH 'e' vIra'.		
+93912	1198970	DaHjaj tuvbe' vavoy.		
+93912	3234059	DaHjaj boH vav.		
+93998	3068036	DaHjaj bIvumnISbe''a'?		
+93998	3068039	DaHjaj SuvumnISbe''a'?		
+94235	2287966	DaHjaj loQ jI'IQ.		
+94235	4001467	DaHjaj loQ jI'It.		
+94590	1759508	chImtaH 'ul 'aplo'wIj.		
+94590	2141363	chIm 'ul 'aplo'wIj.		
+94878	4455669	ghomvetlh DevmeH laH ghajbe'.		
+94878	4455670	ghomvetlh DevlaHbe'.		
+95315	7023581	Su'uqlaH'a'?	9013	
+95315	7023582	bI'uqlaH'a'?		
+95602	1333816	qe'rot 'oQqarmey muS.		
+95602	1700912	qe'rot 'oQqar muS ghaH.		
+96341	4686591	ghotI' luje'.		
+96341	4686592	ghotI' luje' chaH.		
+96341	4686593	ghotI' je'.		
+96341	4686595	ghotI'mey je'.		
+96341	4686596	ghotI' je' chaH.		
+96341	4686597	ghotI'mey je' chaH.		
+96457	2349504	bImIghqu'!		
+96457	2349505	SumIghqu'!		
+96948	2340107	maybe' tam.		
+96948	6937534	mIp tam.		
+97247	2220883	raSDaq DeSqIvDu'lIj Dalan 'e' yImev!		
+97247	4749619	raSDaq DeSqIvDu'lIj tIlanQo'!		
+98297	4442528	ghorgh 'Italya' Dachegh?		
+98297	4442529	ghorgh 'Italya' bochegh?		
+99428	2238192	vaghmaH Hovmey ngaS 'amerI'qa' SepjIjQa' joqwI'.		
+99428	4450508	'amerI'qa' SepjIjQa' joqwI'Daq vaghmaH DujtlhuQmey tu'lu'.		
+99428	6950426	'amerIqa' SepjIjQa' joqwI'Daq vaghmaH DujtlhuQ tu'lu'.		
+99777	1134604	jIyItlaHbe'choH, vavoy! HIqeng!		
+99777	1169438	vavoy, jIyItlaHbe'choH. HIqeng!		
+99914	6937631	wagh.		
+99914	6937632	wagh bIH.		
+100728	6950281	lop lujaH cha'maH ghot.		
+100728	6950283	lop lujaH cha'maH nuv.		
+100748	6950324	qulmo' Hegh cha'maH ghot.		
+100748	6950325	qulmo' Hegh cha'maH nuv.		
+100916	748315	SoSwI' ghaH.		
+100916	1441841	SoSoywI' ghaH.		
+102187	1748995	la'SIvmey vIparHa'.		
+102187	2387032	la'SIvmey vIparHa'qu'.		
+102188	1748976	Heghpa' la'SIvmey qanqu'choH.		
+102188	1748987	nI' bIQ la'SIv yInmey.		
+102390	718215	ghommajDaq 25 loDHom 20 be'Hom je tu'lu'.		
+102390	1117166	25 loDpu' 20 be'pu' je ghaj ghommaj.		
+103234	746124	tlhaq wagh ghaj.		
+103234	1327376	tlhaq waghqu' ghaj.		
+104502	1157209	150 ben SepvamDaq paw no'maj.		
+104502	2152434	wa'vatlh vaghmaH ben Sepvam pawpu' no'ma'.		
+106360	763788	SIS rInDI' maghoSrup.		
+106360	1666652	SISHa'choHDI' majaHchoH.		
+106973	5613371	qoqmey DaparHa''a'?		
+106973	5613373	qoqpu' DaparHa''a'?		
+107469	4444665	luveghbe'bej!		
+107469	7707764	luveghbe'.	9013	
+107663	695428	'ach vIyajqu'laHbe'.		
+107663	2345760	'ach vIyajlaHchu'be'.		
+107900	1811896	majaH maH'e' 'ach SujaHbe' tlhIH'e'.		
+107900	1811897	majaH maH'e' 'ach bIjaHbe' SoH'e'.		
+108890	762764	DaH vuDlIj nuq?		
+108890	1174666	toH, vuDlIj nuq?		
+109172	1808111	loSmaH ben bogh 'e' vInoH.		
+109172	2304660	loSmaH ben boghpu' 'e' vIHar.		
+110724	6576249	me'rIy' pup tam.		
+110724	6576250	me'rIy' qIp tam.		
+110726	2972813	marIy par tom.		
+110726	3026926	me'rIy' parHa'be' tam.		
+110726	6835589	me'rIy muS tam.		
+110743	6934727	nIteb Sop tam.		
+110743	6934728	nIteb yIt tam.		
+111826	2220928	vavDajmo' HemlaH.		
+111826	2334991	vavDajmo' HemlaH ghaH.		
+112221	2235513	qatlh maqettaH?		
+112221	2235517	qatlh mayIttaH?		
+115309	2364639	tam Davaq 'e' yImev!		
+115309	2364640	tam bovaq 'e' yImev!		
+117446	2197676	Daqvam vISovbe'chu'.		
+117446	2197707	maHtaHbogh naDev vISovbe'chu'.		
+118024	2901061	jIjaH 'ej vIleghDI' Qongqu' loDHomvetlh.		
+118024	3924599	Qongchu' loDHomvetlh 'e' vIlegh.		
+118066	2434567	Damerqu'be'lu'law'.		
+118066	2434568	bomerqu'be'lu'law'.		
+118819	769544	chaq not noychoH.		
+118819	5749522	chaq noychoHbe'.		
+118920	6942537	vIHejlu'.		
+118920	6942542	vIHejlu'pu'.		
+120369	3600737	Hev 'Iv?		
+120369	6905042	'oH je' 'Iv?		
+120505	6950411	vaghmaH ghot ngaSlaH lupwI'vam.		
+120505	6950412	vaghmaH nuv ngaSlaH lupwI'vam.		
+121521	3674922	DIvI' Hol wIghojnIS.		
+121521	6957337	DIvI' Hol wIghojjaj.		
+121926	2136092	QeHwIj vISeHlaHbe'.		
+121926	2222774	QeHwIj vISeHlaHbe'pu'.		
+122043	2374569	nuq wIta'pu'?		
+122043	2374570	nuq wIta'ta'?		
+122559	6894855	HeghDI' Qup.		
+122559	6894888	HeghDI' Qup ghaH.		
+122907	741824	peQ chem lInglaH 'ul.		
+122907	1127693	peQ chenmoHlaH 'ul.		
+123164	1737247	jIHvaD ra'wI' lupwI' rI'ta' ghaH.		
+123164	2242153	jIHvaD ra'wI' lupwI' rI'.		
+123288	722980	muHaghqu'moHpu' qIDDaj.		
+123288	2392790	Dun qIDDaj.		
+123514	2261692	Qun vIHoH.		
+123514	2346498	Qun vIHoHta'.		
+123692	718661	reH qIDtaH chaH.		
+123692	1303027	reH qID chaH.		
+124404	1287776	DIvI' Hol wIghoj.		
+124404	6957344	DIvI' Hol wIghojtaH.		
+124404	6957345	DIvI' Hol wIghojlI'.		
+124448	4474930	yIbomQo'!		
+124448	4474931	pebomQo'!		
+124527	4450515	be'vetlh yImevmoH!		
+124527	4450518	be'vetlh yIQapbe'moH!		
+124625	6950352	lujaH loSmaH ghot.		
+124625	6950353	lujaH loSmaH nuv.		
+124625	6950357	SaH loSmaH ghot.		
+124625	6950358	SaH loSmaH nuv.		
+124625	6950380	SaHtaH loSmaH ghot.		
+124625	6950381	SaHtaH loSmaH nuv.		
+124637	2335833	jaghra' jIHbe'.		
+124637	2335834	jaghlI' jIHbe'.		
+124679	4586023	bIH ngeHpu' 'Iv?		
+124679	4586024	chaH ngeHpu' 'Iv?		
+124694	2288072	naDev ghaHtaH Hoch'e'.		
+124694	2343416	pa' chaHtaH Hoch'e'.		
+125408	6937528	yImIp'eghmoH!		
+125408	6937530	pemIp'eghmoH!		
+126691	759054	Dargh parHa'qu' SoSoy.		
+126691	1288466	Dargh parHa'qu' SoSoywI'.		
+126707	1808094	'orwI' moj 'e' wuq.		
+126707	5625938	'orwI' moj 'e' wuqpu'.		
+127048	742006	HoS Hal qengwI'vam Hujlu'chu'.		
+127048	1759474	'ul 'aplo' Hujlu'ta'.		
+127850	2228225	ghotI' tu'lu'.		
+127850	4000597	ghotI' 'oH Dochvam'e'.		
+127850	4000599	bIQDep 'oH Dochvam'e'.		
+128896	6959080	'eSpanya' Hol 'oHbe' Holvam'e'.		
+128896	6959084	'eSpanya' Hol 'oHbe' Dochvam Hol'e'.	9013	
+128924	5603120	DaqvamDaq boghpu' vavwI'.		
+128924	5603121	naDev boghpu' vavwI'.		
+129055	785508	DIvI' Hol DamuSHa''a'?		
+129055	785509	DIvI' Hol bomuSHa''a'?		
+129055	2251943	DIvI' Hol DaparHa''a'?		
+129380	4448892	SIbI'Ha' jIvang.		
+129380	4469788	SIbI'Ha' ghaH vIbam.		
+129390	754576	mupwI' vIghajnIS.		
+129390	2289225	mupwI' vIpoQ.		
+129487	2278029	Dalo' vIneH.		
+129487	2278030	bolo' vIneH.		
+130046	2187486	tIn Sa'HutDaj.		
+130046	2187489	Sa'Hut pI' ghaj.		
+130089	1808059	naHmey tISop!		
+130089	6886332	naH yISop!		
+130225	6937312	naDev DajaHpa' yIghung'eghmoH.		
+130225	6937316	naDev bojaHpa' peghung'eghmoH.		
+130671	2370181	munuQ.		
+130671	2370184	muyIv.		
+131225	1123477	QupDI' 'IHqu'.		
+131225	6331415	be' Qup ghaHtaHvIS 'IH.		
+131556	1187230	chalvam luparHa' Hoch.		
+131556	1284769	chalvetlh luparHa' Hoch.		
+131728	2193093	bortaSmo' jIlchaj juH qach lumeQta'.		
+131728	2197294	noDmeH jIlchaj juH lumeQchoHmoH.		
+132028	1808149	Dargh tlhutlh 'ej QoQ Qoy.		
+132028	1808151	QoQ QoytaHvIS Dargh tlhutlh.		
+132428	6843227	quS bIngDaq 'oHtaH.		
+132428	6843241	raS bIngDaq 'oHtaH.		
+133504	750436	wa' juH luDab cha' qorDu'.		
+133504	2235352	juH qach rap luDab cha' qorDu'.		
+133891	2385171	vISamta'. pa' tu'lu'.		
+133891	2385172	vISamta'. pa' ghaHtaH.		
+134340	2408009	jImaw'choHlaw'taH.		
+134340	2408010	jImaw'choHtaH 'e' vIQub.		
+134588	2341419	SuqIHchuqpu''a'?		
+134588	3888034	SuSovchuq'a'?		
+135270	6942511	yImev! nIHwI'!		
+135270	6942513	nIHwI'vetlh yImev!		
+135333	2197740	Qorwaghmey lughorlu'bogh tI' vavwI'.		
+135333	3881767	quS Duy' tI'ta' vavwI'.		
+135491	1454149	valqu' loDHomvetlh.		
+135491	5656251	val puqloDvetlh.		
+135620	6956231	ghaHvaD 'epIl naH wInob.		
+135620	6956235	ghaHvaD 'epIl naH wInoblI'.		
+135950	2357990	Heghpu' Hochna'.		
+135950	4000736	taHbe' pagh.		
+136124	2394178	tugh chegh 'e' wIHar.		
+136124	2394179	tugh chegh 'e' wIpIH.		
+136539	1384643	yIQ bIQ'a'vo' ghoStaHbogh SuSmey'e'.		
+136539	1384644	bIQ'a'vo' ghoSchugh SuSmey, vaj yIQ.		
+136689	6954820	leSpal chu' tennuSwI'.		
+136689	6954821	leSpal chu' tennuSnalwI'.		
+136689	6954823	leSpal chu' 'IrneHwI'.		
+136689	6954824	leSpal chu' 'IrneHnalwI'.		
+136922	1384604	ghojmoq ghaH puqbe'Daj'e'.		
+136922	1384605	rachwI' ghaH puqbe'Daj'e'.		
+137127	6938815	DubwIj pup vay'.		
+137127	6938816	DubwIj puplu'.		
+137227	4018725	nuv potlh law' Huch potlh puS.		
+137227	4477538	nuv lo'laH law' Huch lo'laH puS.		
+137502	1714170	SIbI' QongchoHpu'.		
+137502	3750425	Qongchu'taH.		
+137649	790981	HIp chu' neHqu'.		
+137649	1666662	paH chu' neHqu'taH.		
+138081	786246	HaDwI' Data'.		
+138081	2137089	ghojwI' ghaH 'e' ghet.		
+138106	1322852	wa'leS vISovnIS.		
+138106	2174849	wa'leS vIHevta' 'e' vIpoQ.		
+138262	1322860	DaHjaj po jIvemDI' SISqu'taH.		
+138262	3934356	DaHjaj po jIvemDI' SISqu'.		
+138291	754923	ropDaj vorta' Qel.		
+138291	1737264	ropHa'moHta' Qel.		
+138547	739526	HIq cha' bal tlhutlhta'.		
+138547	804492	cha' HIq balmey tlhutlhta' chaH.		
+138743	785583	chaH'e' lonpu' SoSchaj.		
+138743	785584	bIH'e' lonpu' SoSchaj.		
+138818	785539	nabmaj wIlonnISpu'.		
+138818	1284755	nabvam wIpolHa'nIS.		
+139748	2263084	jIH QaQ law' tam QaQ puS.		
+139748	2263086	jIH po' law' tam po' puS.		
+140053	760939	SIS rIntaH'a'?		
+140053	3941249	SIS 'e' mevpu''a'?		
+140179	1809202	jIHvaD paqvam je' tennuSwI'.		
+140179	1809203	jIHvaD paqvam je' tennuSnalwI'.		
+140179	1809205	jIHvaD paqvam je' 'IrneHwI'.		
+140179	1809206	jIHvaD paqvam je' 'IrneHnalwI'.		
+140784	6958209	Hovmey Davan.		
+140784	6958210	qavoqchu'.		
+141024	2357963	Qatlhqu'law'!		
+141024	3888046	Qatlhqu' 'e' vIQub.		
+142167	1290176	pIj jatlh SoSoy: Huch 'oH poH'e'.		
+142167	2242898	pIj jatlh SoS; Huch 'oH poH'e'.		
+142180	660609	qaSchugh vay' SIbI' HIrI'!	291	
+142180	1671504	qaSpu'chugh vay', SIbI' HIrI'.		
+142224	1384616	vIt Sov pagh.		
+142224	1734709	ngoDvam SovtaH pagh.		
+143335	6938863	puvchoHbogh 'op bo'Deghmey vIlegh.		
+143335	6938864	puvchoH 'op boDeghmey 'e' vIlegh.		
+143812	1115664	bomtaH loDHompu' 'e' vIQoypu'.		
+143812	1172741	bomtaH puqpu' 'e' vIQoypu'.		
+144774	2265134	me'Daj rur.		
+144774	2265135	me'nalDaj rur.		
+144774	2265137	'e'mamDaj rur.		
+144774	2265140	'e'mamnalDaj rur.		
+145256	3936522	jIQoS, jIbachHa'.		
+145256	3936523	jIQoS, jIQagh.		
+145437	3943580	SIDbe'.		
+145437	6938841	bIboH.		
+145437	6938849	boH.		
+145437	6938850	boH chaH.		
+145437	6938851	boH ghaH.		
+146229	3279061	maHvaD potlhqu' De'vam.		
+146229	4689962	maHvaD potlhqu' Da'vam.		
+146749	6954910	wej vIghro' ghaj 'e'mamDaj.		
+146749	6954912	wej vIghro' ghaj 'e'mamnalDaj.		
+146749	6954913	wej vIghro' ghaj me'Daj.		
+146749	6954916	wej vIghro' ghaj me'nalDaj.		
+146898	2384435	jungwoq Hol HaDtaH je.		
+146898	2384436	jungwoq Hol HaD je.		
+147250	2351652	me'rIy retlhDaq ba' tam.		
+147250	2351653	me'rIy' retlhDaq ba'choH tam.		
+147931	1733152	SachtaH 'ej SachtaH 'e' mevbe'taH.		
+147931	1733161	ghurtaH tIntaHghachDaj 'ej ghurtaH 'e' mevbe'taH.		
+148239	3685599	qama' SoH.		
+148239	6896580	qama' SoH'e'.		
+148490	2408005	jIQaghpu' 'e' vIQub.		
+148490	2408008	jIQaghlaw'pu'.		
+150742	6942536	wIHejlu'.		
+150742	6942545	wIHejlu'pu'.		
+151065	6951246	tIr ngogh Sop vIghro'.		
+151065	6951248	tIr ngogh luSop vIghro'.		
+151335	2224976	Qaj wuS rur vIghro'.		
+151335	6951354	Doq vIghro'vam 'ej Hurgh.		
+152641	718154	be'nal'e' vIneHbe', 'ach jup vIneH ngaghmeH.		
+152641	1187303	be'nal vIneHbe', 'a nga'chuqmeH jup vIneH.		
+153098	759151	qamawvIp.		
+153098	763772	qaQeHmoHvIp.		
+153165	1072627	mu'tlhegh tlhaQ 'oH Dochvam'e'.		
+153165	1811774	mu'tlhegh Huj 'oH mu'tlheghvam'e'.		
+153772	6894868	HeghDI' Qup tlhIch purwI'.		
+153772	6894870	HeghDI' Qup tlhIch purwI'pu'.		
+154360	1749004	mIl'oD mojHa'pu'. DaH mIl'oD HuH 'oH.		
+154360	1749033	mIl'oD 'oHbe'. mIl'oD lom 'oH.		
+154584	2195850	tebmeH runpI'Daq bIQ qangta' bab.		
+154584	2196568	runpI' tebDI' bab, bIQ lo'.		
+154680	719053	wa'leS SISbej.		
+154680	2876188	wa'leS ghaytan SIS.		
+154863	1081145	DIvI' Hol jatlh qo' naQ.		
+154863	1195942	tera' Hoch DaqDaq DIvI' Hol jatlhlu'.		
+156472	747369	tlhegh yItlhap!		
+156472	1077783	tlhegh yI'uchchu'!		
+156883	1288471	DaHjaj choS 'amerI'qa' SepjIjQa' ghoSmeH mej.		
+156883	6582480	'amerI'qa' SepjIjQa' lengmeH DaHjaj ram tlheD.		
+157747	659302	tlhIngan Hol Dajatlh'a'?	291	
+157747	1802206	tlhIngan Hol DajatlhlaH'a'?		
+157747	4001374	tlhIngan Hol bojatlh'a'?		
+157770	718177	lojmItDaq Sumbogh Ha'DIbaH'e' leghpu'.		
+157770	1126924	lojmIt tlhopDaq 'oHtaHbogh Ha'DIbaH'e' leghta'.		
+158029	1215932	jutlhejlaH vIneH.		
+158029	1215933	chetlhejlaH vIneH.		
+158327	1808640	SopmeH *Lucy, Soj naQmey lo'laHbe' ghaH.		
+158327	2226299	Soj naQmey lo'laHbe' lu'SI'.		
+158681	1195972	pa' jIpawpa' Heghpu'.		
+158681	2230191	pa' vIpawpa' Heghpu'.		
+158840	1116105	ghur roghvaH.		
+158840	2242905	ghurtaH roghvaH.		
+159619	1365742	veng botlh 'elbogh lupwI' mIr'e' yIngu'!		
+159619	2292563	veng botlh ghoSbogh lupwI' mIr'e' yIngu'!		
+159994	2362491	qen jInayta'.		
+159994	2362492	qen jISawta'.		
+160188	2137787	chatlh'e' tlhoy tujtaHmo' vISoplaHbe'.		
+160188	2252773	tujqu' chatlh vIghajpu'bogh, vaj vI'eplaHbe'.		
+160418	746874	Soplu'pa' ghopDu' Say'moHnISlu'.		
+160418	1113444	Soj DaSoppa' ghopDu'lIj DalamHa'choHmoHnIS.		
+161365	2363189	juH qachDaj vIlegh.		
+161365	2363190	juH qachlIj vIlegh.		
+162398	2321943	roj DaneHchugh, noH yIghuH.		
+162398	2321944	roj DaneHchugh, yIghobrup.		
+163272	6942589	tam bIjlu'lI''a'?		
+163272	6942590	tam bIjlu'taH'a'?		
+163383	752937	jIHvaD SoSwI' DaqawmoH.		
+163383	2288031	vavlIj choqawmoH.		
+163565	4928529	ghorgh tlheD bIQ Duj?		
+163565	4928530	ghorgh mej bIQ Duj?		
+164132	3349260	choloS'a'?		
+164132	4686614	tuloS'a'?		
+164132	4686615	tuloSqang'a'?		
+164132	4686616	choloSqang'a'?		
+164207	2283861	nuqDaq ghaHtaH tam'e'? Sov'a' vay'?		
+164207	2283863	tam Daq Sov'a' vay'?		
+166093	2372618	woQraj bolo'Ha'.		
+166093	2372619	batlhHa' woQraj bolo'.		
+167670	6905087	Daje'.		
+167670	6905089	boje'.		
+168499	3040997	DItlhobpu'be'.		
+168499	3040999	Dochvam wIvunpu'be'.		
+169023	6942490	tam vonglu'pu'.		
+169023	6942491	tam vonglu'ta'.		
+169023	6951762	tam vonglu'.		
+169793	6832907	pISaH.		
+169793	6835723	reSaH.		
+170148	6835689	pIvoq Hoch maH.		
+170148	6835691	revoq Hoch maH.		
+170298	6893117	chaq ghung.		
+170298	6893118	chaq ghung chaH.		
+170298	6893119	chaq SopnIS.		
+170298	6893120	chaq SopnIS chaH.		
+170833	3682621	loD HIvta' be'.		
+170833	3682622	HIvta'.		
+171808	6576330	'eDjen ghaH tam'e'.		
+171808	7919565	petaQ nguq ghaH tam'e'.		
+172018	4755434	pagh DajallaH.		
+172018	4755436	jallaHghach DaHutlh.		
+172693	2334304	qabDaj Dalegh'a'?		
+172693	2392777	qabDaj Daleghpu''a'?		
+172885	767699	na'ran rurqu' yuchvam 'ej 'eyqu'.		
+172885	1733291	'eyqu' yuchvam 'ej na'ran rurqu'.		
+172952	2342879	Ha'DIbaH Sopbe' qar'a'?		
+172952	2520093	Ha'DIbaH SopQo' ghaH qar'a'?		
+172973	1187182	Suverya'nganpu' tlhIH.		
+172973	6979950	Suverya'ngan tlhIH.	9013	
+173550	1816322	Quch ghaH 'ej yon.		
+173550	3693673	Quch 'ej yon.		
+174045	2199603	paqwIj Dalegh'a'?		
+174045	2394255	paqwIj bolegh'a'?		
+174185	6950454	HeghDI' SochmaH ben boghpu'.		
+174185	6950463	Hegh SochmaH ben boghpu'DI'.		
+174268	6942493	chovonglaHbe'.		
+174268	6942494	tuvonglaHbe'.		
+174553	2128046	vangDI' ghaH jIngoy'.		
+174553	2932141	ta'wIjvaD jIngoy'.		
+177543	1190465	'ey 'epIl naHmeyvetlh.		
+177543	1306588	'ey' 'epIl naHmeyvam.		
+177831	2339400	veng ngo' Dechpu' yergho.		
+177831	2352713	veng 'ay' tIQ Dech yergho.		
+179034	2358485	DaH poSchoHtaH lojmIt.		
+179034	2358486	DaH poSchoHlI' lojmIt.		
+180656	2379651	naDev yIchuSQo'!		
+180656	2379654	naDev pechuSQo'!		
+181893	6934750	bIDo'qu'.		
+181893	6934753	SuDo'qu'.		
+182051	767460	puvbe' 'op bo'Deghmey.		
+182051	1671875	puvbe'pu' 'op bo'Deghmey.		
+184291	3684640	yIvIt neH!		
+184291	3684642	pevIt neH!		
+185649	6885043	vItqangbe' tam.		
+185649	6885052	vItrupbe' tam.		
+185649	7797830	vIt neHbe' tam.	9013	
+186781	6942505	mu'tlheghmey DanIHtaH 'e' yImev.		
+186781	6942506	mu'tlheghmey bonIHtaH 'e' yImev.		
+188400	3887961	wa'maH vaghvatlh rep maghom.		
+188400	3887962	1500 rep maghom.		
+188544	2138903	qo'Daq Sep'e' 'amerI'qa' Dun law' Hoch Dun puS.		
+188544	2138910	qo'Daq Sep nIvqu' 'oH 'amerI'qa''e'.		
+189706	6956801	yopwaH Doqqu' tuQ.		
+189706	6956805	yopwaH Doq tuQ.		
+190212	2228221	jInmol vIqel.		
+190212	3965857	muD Dujmey vIqeltaH.		
+191051	1169405	Duj 'oH.		
+191051	1169407	Duj 'oH Dochvam'e'.		
+196274	1442898	tennuSwI' puqloD ghaH tey'loD'e'.		
+196274	1442899	'IrneHwI' puqloD ghaH lorloD'e'.		
+198948	739643	vangqu'be' jatlhqu'bogh vay'.		
+198948	739646	jatlhqu'chugh vay' vangqu'be'.		
+200539	2220922	Hoch qaja'laHbe'.		
+200539	2220923	Hoch Saja'laHbe'.		
+205220	6027432	chalqach qIp pe'bIl.		
+205220	6027434	chalqachvetlh qIp pe'bIl.		
+206065	2213357	jIHu'DI', HurDaq peDtaH.		
+206065	2897325	jIvemDI' HurDaq peD.		
+206169	6894908	ghoghlIjmo' bIQupqu'law'.		
+206169	6937598	Qupqu'law'.		
+206262	2349829	Sormey DungDaq puvtaH 'op bo'Degh 'IH.		
+206262	6938865	Sormey DungDaq puv 'op boDeghmey 'IH.		
+206511	6942583	puqpu'Daj bIj.		
+206511	6942584	puqpu'Daj bIj ghaH.		
+209268	738737	qan SoSwI' vavwI' je.		
+209268	6017081	qan SoSpu'wI'.		
+212304	2265526	choHar 'e' vIpoQbe'.		
+212304	2265527	tuHarbe' 'e' vIpoQbe'.		
+212891	1733147	narghpu' wa' Doch vIje'ta'bogh 'e' vItlhoj juH vIcheghta'DI'.		
+212891	2930639	juHwIj vIcheghDI' ngab wa' leng buqwIj 'e' vItlhojpu'.		
+213844	747657	nagh bopbogh paq qonta'.		
+213844	2143694	jungwoq bopbogh paq mach'e' qonta'.		
+215973	767627	yuch tuj vItlhutlh vIneH.		
+215973	767675	yuch tuj vIneH.		
+217032	1807979	paqmeyvam Daghaj'a' SoH'e'? pagh paqmeyvam vIghaj'a' jIH'e'?		
+217032	1807980	paqmeyvam ghajwI' yIngu'!		
+217507	779976	tlhaqlIj tu'pu'bogh loDHom'e' ghaH.		
+217507	2201918	tlhaqlIj Sampu' loDHomvam.		
+217913	1819006	'oy'chugh vaj jIHvaD yIja'.		
+217913	7028735	'oy'chugh, HIja'!	9013	
+219050	2915845	ghaHvo' paqvam'e' vIngIp.		
+219050	4442542	ghaHvo' paq'e' vIngIpta'bogh 'oH paqvam.		
+219174	2926144	qavItbe' 'e' DaQub'a'?		@needs native check
+219174	5622931	jIvItbe' 'e' Dajatlh'a'?		
+221442	6835694	bISov 'e' wIQub.		
+221442	6835696	SuSov 'e' wIQub.		
+222661	2410094	yIQaghQo'!		
+222661	2410095	peQaghQo'!		
+226062	3695212	qatlh Duj DatIjpu'be'?		
+226062	3695213	qatlh DujDaq SoHtaHbe'?		
+229753	2287854	jIleS 'a' DanaDHa''a'?		
+229753	2287855	jIleS 'e' bonaDHa''a'?		
+231219	2248518	pa' maHtaHbej.		
+231219	3973181	tugh pa' mapaw.		
+232233	6954783	mIplaw' 'IrneHDaj.		
+232233	6954784	mIplaw' 'IrneHnalDaj.		
+232233	6954786	mIplaw' tennuSDaj.		
+232233	6954787	mIplaw' tennuSnalDaj.		
+233892	2167109	loD Dalegh'a'?		
+233892	5625918	loD Daghom'a'?		
+234897	2187771	narghlI'.		
+234897	2187772	Haw'lI'.		
+234897	3961833	Haw'taH.		
+236281	6951306	vIghro'lIj 'oH'a'?		
+236281	6951307	vIghro'raj 'oH'a'?		
+236281	6951308	vIghro'lIj 'oH'a' vIghro'vam'e'?		
+236281	6951309	vIghro'raj 'oH'a' vIghro'vam'e'?		
+237051	1182358	nuqDaQ bIH paq ghItlhwI' je?		
+237051	2269100	nuqDaq bIHtaH paq ghojmeH ghItlhwI' je?		
+237508	2244395	qet 'e' lumev.		
+237508	2244397	yIt 'e' lumev.		
+237574	3976549	DaqwIj nge'lu'.		
+237574	3976552	vIqa'lu'.		
+242836	2369598	Ho'Du' jej ghaj qoHvam.		
+242836	2369599	jej qoHvam Ho'Du'.		
+243065	2201895	waqmeyDaj chu' tuQmoH neH tam.		
+243065	2378825	waqmeyDaj chu' tuQ neH tam.		
+243782	6835703	pIQantaH.		
+243782	6835704	reQantaH.		
+246720	6949262	HaqwI' SoH 'e' vISovbe'.		
+246720	6949263	HaqwI' SoH 'e' vISovbe'chu'.		
+247089	2380070	rItlhmey DamaSbogh vIpar.		
+247089	2380071	rItlhmey bomaSbogh vIpar.		
+247602	2277665	yIngu''egh!		
+247602	2277667	pengu''egh!		
+247790	2268881	tam DaHoH.		
+247790	2268884	tam boHoH.		
+248574	6845838	DujlIj Davoqbe''a'?		
+248574	6845839	Dujraj bovoqbe''a'?		
+249866	6012732	chay' tlheHmey lureSlu'?		
+249866	6012733	chay' tlheHmey DareS?		
+249866	6012735	chay' tlheHmey boreS?		
+250582	3683622	naDev choDormeH meq vISov neH vIneH.		
+250582	3683625	qatlh naDev choDorta'? meq vISov neH vIneH.		
+256988	6944640	jubbe''a' Humanpu'?		
+256988	6944641	jubbe''a' Human?		
+259500	2356943	bommeyvam DaparHa''a'?		
+259500	2356944	bommeyvam boparHa''a'?		
+262456	3695220	qatu'pu'be'.		
+262456	3695221	Satu'pu'be'.		
+266357	6942449	jub ghot qa'.		
+266357	6942451	jub nuv qa'.		
+268296	6576066	Holmey law' vIghojtaH.		
+268296	6576068	Holmey law' vIHaD.		
+268641	5625900	bISaQ 'e' legh pagh.		
+268641	5625903	jI'IQ net leghbe'.		
+271485	6845831	DujlIj yIvoq.		
+271485	6845832	Dujraj pevoq.		
+273476	2414774	Ho' Qel nayta'.		
+273476	2432286	Ho' Qel be'nal ghaH.		
+273709	1759471	wab HevwI' 'ul 'aplo'mey vItamnIS.		
+273709	1759505	wab HevwI' 'ul 'aplo' vItamnIS.		
+274384	2349826	SenwI' rIlwI' je vIghelta'.		
+274384	2349827	Hoch vIghelta'.		
+275935	3684586	bI'Il'a'?		
+275935	3684587	Su'Il'a'?		
+279557	2414788	Ho' Qel Sawta'.		
+279557	2432287	Ho' Qel loDnal ghaH.		
+279560	3892867	Do'Ha' QuptaHvIS Hegh.		
+279560	6894893	va, HeghDI' Qup.		
+279839	3893142	ja'chuqtaHbe' chaH.		
+279839	3893144	jatlhtaHbe' chaH.		
+279949	2393144	not luj tam.		
+279949	2393145	not QapHa' tam.		
+281492	2363192	qen vISuchDI' HaDtaH.		
+281492	2897437	qen vISuchDI' HaD qen.		
+284139	2382928	bImIp DaneH 'e' vISov.		
+284139	2382929	SumIp boneH 'e' vISov.		
+284202	3597394	ghojta' neH SoS 'ach SoS neH vav.		
+284202	6101516	Sov pop neHpu' SoS 'ach SoS neHpu' vav.		
+285262	6937578	Quplaw' me'wI'.		
+285262	6937581	Quplaw' me'nalwI'.		
+286007	790958	loDHom jIHDI' SIStaHvIS jIyIt 'e' vIparHa'qu'.		
+286007	2242183	jIQupqu'DI' SIStaHvIS jIyIttaH 'e' vIparHa'.		
+290689	1746474	jIjatlhDI' jIpIQ.		
+290689	1746477	ghaH vIja'DI' jIpIQ.		
+290964	738690	HIvje'Daq bIQ puS tu'lu'.		
+290964	1098901	loQ HIvje'Daq bIQ tu'lu'.		
+291056	3978338	vutlI'.		
+291056	3978339	vuttaH.		
+291970	3068092	qalIjbe'.		
+291970	3068094	SalIjbe'.		
+292621	761390	puqloDDaj leghlaHbe'chugh HoH'eghrup.		
+292621	1169508	puqloDDaj leghlaHbe'chugh ghaH HoH'eghrup.		
+292645	3961801	majopmeH 'ej maway'meH poH vIghajbe'.		
+292645	3961803	maghoHmeH poH vIghajbe'.		
+295150	4448619	pagh vIje' vIneH.		
+295150	4448620	vay' vIje' vIneHbe'.		
+303280	6576326	nguqlaw' tam.		
+303280	6907964	'eDjen ghaHlaw' tam'e'.		
+305099	6934316	QIt yIHegh!		
+305099	6934317	QIt peHegh!		
+305484	6951359	tlhutlhtaH vIghro'.		
+305484	6951361	tlhutlhlI' vIghro'.		
+311642	760861	tugh taHlaHbe' meHvam.		
+311642	1802191	tugh taHlaHbe' QIvam.		
+311642	5615856	SIQtaHbe' QIvam.		
+312666	3936463	loDnI'wI' puqloD ghaH jan'e'.		
+312666	3936464	lorwI' ghaH jan'e'.		
+312666	3936465	lorloDwI' ghaH jan'e'.		
+312666	3936466	tey'loDwI' ghaH jan'e'.		
+312666	3936467	vInwI' ghaH jan'e'.		
+312666	3936468	tey'wI' ghaH jan'e'.		
+314845	767682	DaHjaj reH yuch largh.		
+314845	767686	DaHjaj reH He' 'ej yuch rur.		
+321446	2937533	nIponngan jIH.		
+321446	6012827	nIpongan jIH.		
+324295	6948884	loD chun chaH.		
+324295	6948886	nuv chun chaH.		
+324295	6948887	Human chun chaH.		
+325950	4448592	ghaH vIloSqangbe'.		
+325950	4448593	vIloSQo'.		
+328655	6954825	tennuSwI' ghaH tam'e'.		
+328655	6954826	tennuSnalwI' ghaH tam'e'.		
+328655	6954827	'IrneHwI' ghaH tam'e'.		
+328655	6954828	'IrneHnalwI' ghaH tam'e'.		
+328657	6954811	tennuSlI' ghaH tam'e'.		
+328657	6954812	tennuSnallI' ghaH tam'e'.		
+328657	6954813	'IrneHlI' ghaH tam'e'.		
+328657	6954814	'IrneHnallI' ghaH tam'e'.		
+328657	6954815	'IrneHra' ghaH tam'e'.		
+328657	6954816	'IrneHnalra' ghaH tam'e'.		
+328657	6954817	tennuSra' ghaH tam'e'.		
+328657	6954818	tennuSnalra' ghaH tam'e'.		
+330332	1759487	tlhoS 'ul 'aplo'mey lunatlhlu'chu'pu'mo' Qapchu'be'taH.		
+330332	1759502	tlhoS 'ul 'aplo'Daj natlhchu'pu'mo' Qapchu'be'taH.		
+330610	5582037	'oH lIjlaH 'Iv?		
+330610	5582050	ghaH lIjlaH 'Iv?		
+331326	5623044	ramvetlh maqIHchuq.		
+331326	5623045	ramvetlh maghom.		
+331326	5623046	ramvetlh maghomchuq.		
+331349	2235293	nIteb ba'taH loD qan.		
+331349	2268887	mobchu' ba'bogh loD qan.		
+331821	5656384	DaH nuq bota'pu'?		
+331821	5656390	DaH nuq Data'pu'?		
+334724	2370263	not DuSam vay'.		
+334724	2370265	not Dutu' vay'.		
+334724	2370271	not lItu' vay'.		
+335334	761453	'uQ Soppu'DI' vavwI' qet.		
+335334	1189664	'uQ Sopta'DI' qet vavwI'.		
+338645	6948802	ghaH Haqlu'.		
+338645	6948803	Haqlu'.		
+339112	2169452	pIqaD.		
+339112	6835636	reqaD.		
+339188	2382925	SuQong boneH 'e' vISov.		
+339188	2382926	bIQong DaneH 'e' vISov.		
+341110	741817	Hol 'ar DajatlhlaHchu' SoH?		
+341110	2242923	Hol 'ar DajatlhlaHchu'?		
+341706	6893121	chaq lughbe' 'oH.		
+341706	6893122	chaq lughbe'.		
+345627	6951832	mIgh 'ach 'ut.		
+345627	6951833	mIgh 'oH 'ach 'ut.		
+347213	1666626	tugh yInwIj lut qaja'choH.		
+347213	4446911	lutwIj qaja'rup.		
+349896	2146623	chISchu' tlhImlIj.		
+349896	2146624	chISchu' tlhImchaj.		
+349896	2146625	chISchu' tlhImDaj.		
+350294	2889322	tevvetlh vISuq 'e' vIQubbe'chu'.		
+350294	2889326	tevvetlh vISuqta' 'e' vIQubbe'chu'.		
+355455	6600178	loDnI'lI'vaD yIbon.		
+355455	6600179	loDnI'ra'vaD pebon.		
+356368	6576317	tam lumuS be'pu'.		
+356368	6835600	tam lumuS be'.		
+362577	2275614	wa' DoS wIqIp Hoch.		
+362577	2275615	maQochbe' Hoch.		
+367211	6943189	ngoDmey DIpojjaj.		
+367211	6943190	ngoD DIpojjaj.		
+370373	2317945	nganpu' yeqchuqchu'taHghach 'oS ta'.		
+370373	2317946	nganpu' yeqchuqchu'taHghach 'oS voDleH.		
+376693	1082146	HoS Hal qengwI'mey chu' HevnIS.		
+376693	1759458	'ul 'aplo'mey chu' poQtaH.		
+380521	6942587	vIbIjlu'lI'.		
+380521	6942588	vIbIjlu'taH.		
+380876	787773	HuchwIj 'oHbe' raSDaq 'oHbogh Huch'e'.		
+380876	1290168	HuchwIj 'oHbe' raSDaq 'oHtaHbogh Huch'e'.		
+382327	2151074	jaqpu' Hoch mangpu'.		
+382327	2151075	jaqpu' Hoch negh.		
+385303	6835670	pIHo'.		
+385303	6835671	reHo'.		
+385782	6948923	bIchun 'e' vISov.		
+385782	6948924	Suchun 'e' vISov.		
+387352	2226373	pIj bIpuv'a'?		
+387352	2226374	pIj Supuv'a'?		
+392288	750365	nuqDaq 'oH Dujvam ghoch'e'?		
+392288	750367	nuqDaq ghoS Dujvam?		
+393625	6948908	ghaytan chun.		
+393625	6948911	ghaytan chun ghaH.		
+393929	6942531	DIjon.		
+393929	6942533	wIjon.		
+393929	6944605	DIjonta'.		
+395762	4444647	mareHbe'jaj.		
+395762	4444649	maQujbe'jaj.		
+397535	3931795	SolmeH 'ut cha' ghotpu'.		
+397535	3931802	ghol tu'lu'be'chugh bISollaHbe'.		
+401753	4052643	QIH yIghuH!		
+401753	4052645	pepaw'rup!		
+401827	2304693	SIbI' Hu'nIS.		
+401827	2304694	SIbI' vemnIS.		
+401849	3630655	qatlho'qu'! jIyIn.		
+401849	3630656	Satlho'qu'! jIyIn.		
+403528	2382742	Heghpu' be'nalwI' 'e' vIlajlaHbe'.		
+403528	2382743	Heghpu' be'nalwI' 'e' vIlajQo'.		
+404051	1758791	'amerI'qa' SepjIjQa' rIvSo' pawmeH yItlI' gheta'.		
+404051	1758809	rIvSo' ghoSlI' gheta'.		
+404441	4444678	mu'mey bIHbe'.		
+404441	4444679	mu'mey bIHbe' Dochmeyvam'e'.		
+404857	1157145	Humanvam vIleghpu' jIQaghbe'chugh.		
+404857	2893544	jIQaghbe'chugh ghotvetlh vIleghpu'.		
+404957	3040972	qam Do Duj DamaSbogh yIngu'!		
+404957	3988973	qam Do Duj DamaSqu'bogh yIngu'!		
+405418	4882990	'IrneHnalwI' Deq ghaH'a' me'wI' loDnal Deq'e'?		
+405418	4882997	tennuSnalwI' Deq ghaH'a' 'e'mamwI' loDnal Deq'e'?		
+405613	764516	DIvI' HolvaD HIghojmoHneS!		
+405613	6957260	DIvI' Hol HIghojmoH!		
+406292	2345607	jIHvaD paqvam qub DaSuqlaH'a'?		
+406292	2345608	jIHvaD paqvam qub boSuqlaH'a'?		
+407554	1182280	cha'leS SISchugh juHDaq jIratlh.		
+407554	2345778	cha'leS SISchugh juHwIjDaq jIratlh.		
+408089	6942591	tam bIjlu'lI'.		
+408089	6942592	tam bIjlu'taH.		
+408491	4701589	Quj 'oH Dochvam'e' 'e' DaQub'a'?		
+408491	4701590	Quj 'oHlaw''a' Dochvam'e'?		
+410222	6017066	pav Dochvam yIja'!		
+410222	6017067	yIja' pav Dochvam!		
+411490	2357902	jIvangDI' jIngoy'be'.		
+411490	2357905	jIvangDI' jIngoy'Qo'.		
+418090	2370320	ghobe' watSen Qel. jupwI' ghaH.		
+418090	2370321	ghobe'. jupwI' ghaH watSen Qel'e'.		
+418607	6943198	wej De' ratlhbogh wIpojta'.		
+418607	6943200	DaH De' ratlhbogh wIpojlI'.		
+421865	2167115	tlhoy paSlaw' ghaH, lupwI' mIrDaq pawmeH.		
+421865	2167116	pel'aQDaj ghorpa' lupwI' mIrDaq pawlaHbe'law'.		
+422942	6616329	maHvaD qay' Doch Dop'e'.		
+422942	6616375	Dop Dochmaj qay'.		
+422973	2383025	bItlhIj 'e' DaHechchugh, SIbI' bItlhIjnIS.		
+422973	2383026	SutlhIj 'e' boHechchugh, SIbI' SutlhIjnIS.		
+426546	719559	no'ma' wIquvmoHnIS.		
+426546	2152437	no'ma' wIvuvnIS.		
+429065	6942459	bIjub DaneHbej'a'?		
+429065	6942461	Sujub boneHbej'a'?		
+430940	6954803	tennuSDaj qIH.		
+430940	6954804	tennuSnalDaj qIH.		
+430940	6954805	'IrneHDaj qIH.		
+430940	6954806	'IrneHnalDaj qIH.		
+430940	6954807	tennuSDaj ghom.		
+430940	6954808	tennuSnalDaj ghom.		
+430940	6954809	'IrneHDaj ghom.		
+430940	6954810	'IrneHnalDaj ghom.		
+433819	6943194	'oH Dapoj vIneH.		
+433819	6943195	'oH bopoj vIneH.		
+434571	5603193	maSuD wIneHbe'.		
+434571	5603194	maSuDrupbe'.		
+435917	2278019	jImaw' 'e' DaQub vIneHbe'.		
+435917	2278021	jImaw' 'e' boQub vIneHbe'.		
+438667	6949707	qutlhqu' Hoch jay'.		
+438667	6949708	qutlhqu' Hoch.		
+439843	2384850	bIvID.		
+439843	2384851	SuvID.		
+439948	6102886	mangoy'.		
+439948	6102888	mangoy' maH.		
+440544	3923366	tlhoS bIQap.		
+440544	3923367	bISumqu'.		
+440643	763785	bIQ'a' luDabbogh mut Seghmey law' tu'lu'.		
+440643	2279224	bIQDaq Ha'DIbaHmey Sar leghlaH vay'.		
+440942	2338244	Dachlaw' tam.		
+440942	2338245	qImHa'law' tam.		
+441736	6953461	be'nallI' yIrIt.		
+441736	6953464	be'nallI'vaD yIQum.		
+441784	5577677	'Ijbe''a' Hoch?		
+441784	5577679	'Ij'a' pagh?		
+441793	3127441	not yImev!		
+441793	3127442	not pemev!		
+441976	6819164	chotIch!		
+441976	6826243	chomaw.		
+442012	6951591	cha'logh jIjaH.		
+442012	6951592	cha'logh vIjaH.		
+442859	2252112	pI'oS'a'?		
+442859	2252114	re'oS'a'?		
+443225	6937388	bI'ojlaw'.		
+443225	6937389	Su'ojlaw'.		
+443243	6937560	bIQuplaw'.		
+443243	6937561	SuQuplaw'.		
+445501	6017055	nuHmey ghajbe'.		
+445501	6017056	pagh nuH ghaj.		
+445836	3978283	bISovbejchu'be'law'.		
+445836	3978284	SuSovbejchu'be'law'.		
+446188	6956688	He'So' waqlIj.		
+446188	6956689	He'So' waqmeylIj.		
+446188	6956690	He'So' waqmeyraj.		
+446450	785538	jInmol wIlonpu' Huch wIHutlh.		
+446450	1698859	Huch wIHutlhtaHmo' jInmol wIghangpu'.		
+450188	6958236	juvoqbe' 'e' vISov.		
+450188	6958237	chevoqbe' 'e' vISov.		
+450427	2372012	tamvaD wa' neH vInob.		
+450427	2372013	tamvaD wa' vInob neH.		
+451030	6002939	ghu'vetlh Hoch vISov.		
+451030	6002941	ghu'vetlh vISovchu'.		
+451380	2382932	vIraS Hol bojatlh 'e' vISov.		
+451380	2382933	vIraS Hol Dajatlh 'e' vISov.		
+451387	2382917	tam boQaH boneH 'e' vISov.		
+451387	2382918	tam DaQaH DaneH 'e' vISov.		
+451388	2382915	jIHvaD vay' Da'agh DaneH 'e' vISov.		
+451388	2382916	jIHvaD vay' bo'agh boneH 'e' vISov.		
+451553	2378875	juppu'lI' vIparHa'.		
+451553	2384849	juppu'ra' vIparHa'.		
+451609	2378843	Hochlogh chomer.		
+451609	2378844	Hochlogh tumer.		
+452474	4701591	not vInayqa' vIneH.		
+452474	4701592	not vISawqa' vIneH.		
+452759	2392808	jajmeyvetlh vIqaw.		
+452759	2392809	poHvetlh vIqaw.		
+453595	6943179	tlhoy bIpojtaH.		
+453595	6943180	tlhoy DapojtaH.		
+454535	2408013	mutlha'law'taH vay'.		
+454535	2408014	vItlha'lu'law'taH.		
+455760	2432278	DaHjaj pov qaghom 'e' vItul.		
+455760	2432279	DaHjaj pov Saghom 'e' vItul.		
+464456	3121489	qapoQDI' qarI'.		
+464456	3121490	SapoQDI' SarI'.		
+465472	3978299	SoHvaD pa'lIj vI'ang.		
+465472	3978300	pa'lIj qa'ang.		
+466452	3686567	Saja' SaQaHqang.		
+466452	3686568	qaja' qaQaHqang.		
+467294	6576433	qatlh tam DamuS?		
+467294	6576434	qatlh tam bomuS?		
+467564	4064260	megh qaje'.		
+467564	4064261	megh Saje'.		
+467564	4064263	SoHvaD megh vIje'.		
+467564	4064264	tlhIHvaD megh vIje'.		
+473007	6835720	pIyajchu'.		
+473007	6835721	reyajchu'.		
+474395	6942594	DabIjlu'taH'a'?		
+474395	6942595	DabIjlu'lI''a'?		
+477498	1123480	yIn Quch yInpu' 'e'mamnalwI'.		
+477498	1123481	yIn Quch yInpu' me'wI'.		
+477498	1123483	yIn Quch yInpu' me'nalwI'.		
+477498	1123484	yIn Quch yInpu' 'e'mamwI'.		
+483811	767704	yuch vISopQo'laHqu' jItISchoHmeH.		
+483811	3682630	jItISchoHmeH yuch vISop 'e' vImevlaH; jIHvaD ngeD.		
+484034	3978273	vuD tu'lu'be'chugh, Hol tu'lu'be' je.		
+484034	3978274	vuD Hutlhbogh Hol'e' tu'lu'be'.		
+493905	6893126	chaq bIQaHlaH.		
+493905	6893127	chaq SuQaHlaH.		
+495824	3981121	pong 'ar ngaS tetlhvam?		
+495824	3981122	tetlhvamDaq pong 'ar tu'lu?		
+496396	3684605	nuv 'Ilqu' ghaH.		
+496396	3684606	ghot 'Ilqu' ghaH.		
+499946	6845840	DujlIj DavoqnIS.		
+499946	6845841	Dujraj bovoqnIS.		
+503140	1134963	DaH DujDaq chaHtaH.		
+503140	1134968	DaH Duj lutIjpu'.		
+503995	2343492	mInwIjDaq muqIp.		
+503995	2343493	mInwIj qIp.		
+508417	2220155	vavDajmo' rabe'rItvaD ghaH ponglu'ta'.		
+508417	2220157	vavDajmo' rabe'rIt lupongta'.		
+509874	6981232	noreghDaq noregh Hol 'oH Hol motlh'e'.	9013	
+509874	6981233	noreghDaq motlh noregh Hol.	9013	
+512215	746895	qatlh DaH vIrI'be'?		
+512215	746896	qatlh DaH DarI'be'?		
+515824	3941209	qaSchugh, vaj jIpaj.		
+515824	3941210	qaSchugh jIpaj.		
+516644	1117720	ngeng retlh Dablaw'.		
+516644	2934042	ngengDaq Sumlaw' juHDaj.		
+521459	6835728	pIleghlaH.		
+521459	6835729	releghlaH.		
+523314	3684602	'Il tam 'e' vIQub.		
+523314	3684604	'Il tam 'e' vIHar.		
+528598	2363209	muvemmoH QoQ.		
+528598	2363210	jIvemDI' QoQ vIQoytaH.		
+532837	6939069	telDu'lIj DalaqmoHbe'chugh bIHegh.		
+532837	6939070	telDu'raj bolaqmoHbe'chugh SuHegh.		
+534426	6943185	De' lupoj tej.		
+534426	6943186	De' lupoj tejpu'.		
+535801	6835730	pIQoylaH.		
+535801	6835731	reQoylaH.		
+543697	3701217	Say' qach.		
+543697	3701218	lamHa' qach.		
+548872	6944653	DughIjlaw' pagh.		
+548872	6944655	lIghIjlaw' pagh.		
+550699	6937384	naDev DajaHpa' yI'oj'eghmoH.		
+550699	6937385	naDev bojaHpa' pe'oj'eghmoH.		
+550832	2337634	jItlhovtaH.		
+550832	2337635	jIjevtaH.		
+551468	3959598	chotlha' vIneH.		
+551468	3959599	tutlha' vIneH.		
+554075	6893476	chaq maSuvnIS.		
+554075	6893478	chaq maSuvchuqnIS.		
+554418	6957425	turIqya' Hol Dajatlhpu''a'?		
+554418	6957428	turIqya' Hol bojatlhpu''a'?		
+565033	3981118	yIyay'rup!		
+565033	3981119	peyay'rup!		
+571657	5615820	jIHvaD 'oH Daqem'a'?		
+571657	5615821	'oH choqem'a'?		
+576967	4022676	revoqlaHbe' 'e' vISov.		
+576967	4022678	pIvoqlaHbe' 'e' vISov.		
+578705	6932771	tugh chaH Daja'nIS.		
+578705	6932773	tugh Daja'nIS.		
+579312	5603220	not juleghqa'.		
+579312	5603221	not cheleghqa'.		
+579583	3924595	chay' Da'omta'?		
+579583	3924596	chay' bo'omta'?		
+579583	3924597	chay' DaqaDta'?		
+579583	3924598	chay' boqaDta'?		
+579623	6835667	pIghov.		
+579623	6835668	reghov.		
+579973	3978355	qatlh bIH luHajlu'?		
+579973	3978357	qatlh chaH luHaHlu'?		
+580619	4488986	boparHa' vIneH.		
+580619	4488987	DaparHa' vIneH.		
+581158	4454799	qatlh Dalonpu'?		
+581158	4454800	qatlh bolonpu'?		
+581818	4469764	not vIqIp.		
+581818	4469765	not ghaH vIqIp.		
+581818	4469766	not ghaH vIqIp jIH.		
+581818	4469767	not vIqIp jIH.		
+582372	6576361	chaH muS tam.		
+582372	6576362	bIH muS tam.		
+584136	4749117	borI'ta''a'?		
+584136	4749119	DarI'ta''a'?		
+584631	4425621	chaHvaD mamon.		
+584631	4425622	bIHvaD mamon.		
+585317	3988979	chaH vIqeltaH.		
+585317	3988980	bIH vIqeltaH.		
+588937	4052637	DubuQtaH pagh.		
+588937	4052638	DabuQlu'taHbe'.		
+599329	6937286	yIchechtaH!		
+599329	6937287	pechechtaH!		
+600228	6017102	QeHqu' nuvpu'.		
+600228	6096467	QeHqu' ghotpu'.		
+603087	5628782	tIngvo' 'evDaq chanDaq ghew tu'lu'.		
+603087	5628783	Dat ghew tu'lu'.		
+605665	4755464	DuH'a' poH leng?		
+605665	4755465	qIt'a' poH leng?		
+628538	6951342	Quch vIghro'.		
+628538	6951345	Quch vIghro'vetlh.		
+633483	767461	naDev yaHDaq maHtaH.		
+633483	767462	naDev tengchaHDaq maHtaH.		
+638823	6905078	je'.		
+638823	6905080	'oH je' ghaH.		
+638823	6905081	je' ghaH.		
+652907	6942547	QaD'a' beylI'lIj?		
+652907	6942548	QaD'a' beylI'raj?		
+660852	6894882	jItlhoghDI' jIQup.		
+660852	6894883	jInayDI' jIQup.		
+660852	6894885	jISawDI' jIQup.		
+665620	6404885	ngoy'wI' Sov pagh.		
+665620	6404886	ngoy'bogh nuv Sov pagh.		
+667957	6942481	bISoy'bej.		
+667957	6942483	SuSoy'bej.		
+682899	6095263	QapHa'choH HaSta jIH.		
+682899	6095266	QapHa'choHpu' HaSta jIH.		
+685572	6954900	'e'mamwI' vImuSHa'.		
+685572	6954901	'e'mamnalwI' vImuSHa'.		
+685572	6954906	me'wI' vImuSHa'.		
+685572	6954907	me'nalwI' vImuSHa'.		
+691362	6934857	qeQ lughImbe' ta' puqbe'.		
+691362	6934858	qeQ luvujbe' ta' puqbe'.		
+700359	6932801	tugh 'oH yIta' 'e' tamvaD yIja'.		
+700359	6932804	tugh 'oH ta'nIS 'e' tamvaD yIja'.		
+713009	6934611	roD bImI'a'?		
+713009	6934612	roD SumI'a'?		
+717604	6937496	bIqanlaw'.		
+717604	6937497	Suqanlaw'.		
+733417	2432262	megh DaSopta' qar'a'?		
+733417	2432263	megh boSopta' qar'a'?		
+766038	6835672	pIparbe'.		
+766038	6835675	reparbe'.		
+774967	6939076	tlhuQ Hutlh tam.		
+774967	6939077	tlhuQ ghajbe' tam.		
+783273	2343497	qatlhej 'e' Dachaw''a'?		
+783273	2343498	Satlhej 'e' bochaw''a'?		
+787277	7023578	bI'uq 'e' yImev!	9013	
+787277	7023579	Su'uq 'e' yImev!	9013	
+797366	767478	poH DaghajDI' qalegh vIneH.		
+797366	767479	bItlhabchugh qalegh vIneH.		
+842535	6934969	pe'vIlHa' HochvaD yIjatlh.		
+842535	6934970	pe'vIlHa' HochvaD pejatlh.		
+843097	1174630	muSbe'bej.		
+843097	1174633	loD muSbe'bejpu' be'.		
+843732	3682748	wejlogh jInayta'.		
+843732	3682749	wejlogh jISawta'.		
+866319	3220769	marIy' luDuQ tIqbe'bogh Sutmey.		
+866319	3220772	tIqbe'bogh Sutmey parHa'qu' marIy'.		

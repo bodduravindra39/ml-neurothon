@@ -1,0 +1,328 @@
+0	718896	Faemob.		
+0	4378621	Vilob fidön.		
+10	4954546	Spikof-li Linglänapüki?		
+10	5186795	Spikol-li Linglänapüki?		
+10	5186796	Spikols-li Linglänapüki?		
+10	7952889	Pükom-li Nelijapüki?		
+10	7953981	Кanom-li spikön Linglänapüki?		
+10	7953982	Кanof-li spikön Linglänapüki?		
+10	7953984	Кanon-li spikön Linglänapüki?		
+50	744873	Kikodo binols-li so lügik?		
+50	744877	Kikodo binol-li so lügik?		
+50	744880	Kikodo binor-li so lügik?		
+50	744882	Kikodo binors-li so lügik?		
+56	718905	Reidob buki.		
+56	719038	Logob buki.		
+56	1164902	Binob studan in niver.		
+56	3351386	Lilädob buki.		
+56	3501596	Lilädob buki at.		
+56	4317478	Oreidob buki.		
+68	4397416	No binob malädik.		
+68	5255371	No binom malädik.		
+88	785382	Binom flen obik.		
+88	2356155	Om binom flen obik.		
+88	7843752	Binon flen obik.		
+159	752185	Binos vamik adelo.		
+159	4232294	Hitos adelo, no-li?		
+159	7949157	Hitos adelo.		
+277	4329189	Plidom rojatis.		
+277	4329190	Plidof rojatis.		
+537	1394244	Reinos.		
+537	3418991	Reinon.		
+537	5982204	Älömibos.		
+906	3418007	No binob dokan.		
+906	5125018	No binob sanel.		
+1694	5186797	Spikol-li Fransänapüki?		
+1694	5186798	Spikols-li Fransänapüki?		
+1747	5186853	Spikol-li Volapüki?		
+1747	5186855	Spikols-li Volapüki?		
+2038	2109704	Tom fidom.		
+2038	2109708	Tom binom fidöl.		
+2248	4329134	Äfidob podi.		
+2248	4329176	Fidof podi.		
+2248	4951896	Fidof flukis.		
+2296	4171548	Kim älautom buki et?		
+2296	6859104	Kim älautom buki at?		
+2408	752163	No labof neflenis.		
+2408	7882564	No labom neflenis.		
+2579	4429177	Penolös me pen.		
+2579	4429178	Penolös me glöpapen.		
+2949	2342839	Binob libik.		
+2949	4481275	No binob jäfädik.		
+2949	5177162	No labob hifleni.		
+2949	7866226	Nu binob libik.		
+2955	5179947	Binom söl.		
+2955	5179948	Binom siör.		
+2956	744955	No löfilob oli plu.		
+2956	779082	No löfob omi plu.		
+2962	1860892	Binof profäsoran.		
+2962	3190543	Binom tidan.		
+3165	3513108	No labom jimateli.		
+3165	6568606	No labof mateli.		
+3410	2298291	Binob men.		
+3410	5390075	Binob man.		
+3410	6823757	Binob pul.		
+3528	1493460	Labom logis grünik.		
+3528	1493463	Labof logis grünik.		
+3545	5186831	Spikol-li Rusänapüki?		
+3545	5186832	Spikols-li Rusänapüki?		
+3647	745578	Löfob soli.		
+3647	752155	Lelöfilob soli.		
+3647	752157	Löfilob soli vemo.		
+3708	748582	Labob blodis tel.		
+3708	6000777	Labob gemis tel.		
+3765	4424328	Binoms tidans.		
+3765	4424329	Binofs tidans.		
+3765	4424330	Binons tidans.		
+4176	749108	Äspikof vifiko.		
+4176	3535199	Pükol vifiko.		
+4400	4329193	Plidof-li rojatis?		
+4400	4329194	Plidom-li rojatis?		
+4400	4329203	Plidol-li rojatis?		
+4605	4098029	Koledobsös.		
+4605	7293157	Efidobs.		
+5997	5186801	Spikol-li Deutänapüki?		
+5997	5186802	Spikols-li Deutänapüki?		
+6018	5143888	Spikol-li Sperantapüki?		
+6018	5143889	Spikols-li Sperantapüki?		
+6019	5186815	Spikol-li Svedänapüki?		
+6019	5186816	Spikols-li Svedänapüki?		
+6022	5186805	Spikol-li Hebreyapüki?		
+6022	5186806	Spikols-li Hebreyapüki?		
+6026	5186799	Spikol-li Larabänapüki?		
+6026	5186800	Spikols-li Larabänapüki?		
+6027	5177305	Spikol-li Nedänapüki?		
+6027	5186826	Spikols-li Nedänapüki?		
+6028	4448548	Spikol-li Tsyinänapüki?		
+6028	4448549	Spikols-li Tsyinänapüki?		
+6029	5186822	Spikol-li Katalonänapüki?		
+6029	5186823	Spikols-li Katalonänapüki?		
+6030	5143883	Spikol-li Litaliyänapüki?		
+6030	5143884	Spikols-li Litaliyänapüki?		
+6031	5186818	Spikol-li Latänapüki?		
+6031	5186819	Spikols-li Latänapüki?		
+6032	5186812	Spikol-li Spanyänapüki?		
+6032	5186813	Spikols-li Spanyänapüki?		
+6033	5186803	Spikol-li Türkänapüki?		
+6033	5186804	Spikols-li Türkänapüki?		
+6167	4448554	Binob Tsyinänik.		
+6167	4448557	Binob Tsyinänan.		
+6380	1882717	Löfob katis.		
+6380	4317480	Plidob katis.		
+8190	3501502	Jevals binoms gletikum ka dogs, sod kats binoms smalikum ka dogs.		
+8190	4257552	Jevods binons gretikums ka dogs, ab kats binons smalikums ka dogs.		
+8783	1883795	Dom oba binom gletik.		
+8783	4282407	Dom obik binon gretik.		
+8801	723331	Labom brodis kil.		
+8801	4171758	Labob jiblodis kil.		
+9087	722039	Binon-li kat su stul u dis stul?		
+9087	1397854	Kat binon-li su stul, u kat binon-li dis stul?		
+9201	6826253	Givolöd vati obe.		
+9201	7347714	Givolöd obe bosi al dlinön.		
+10081	3423585	Äluvokädol.		
+10081	7949151	Äsmülof.		
+10209	742287	Kanob spikön Linglänapüki.		
+10209	4417496	Spikob Linglänapüki.		
+10250	4317486	Eremob buki ädelo.		
+10250	6891087	Älemob buki ädelo.		
+10942	734451	Smilom ai.		
+10942	7949146	Smülolöd.		
+10990	740868	Kanol-li svimön?		
+10990	4456023	Li-kanol svimön?		
+11915	754764	Televidol-li?		
+11915	754766	Televidols-li?		
+11915	754768	Televidor-li?		
+11915	754769	Televidors-li?		
+12291	6707680	Vemo löfob söri ofik.		
+12291	6707681	Vemo löfob jigemi ofik.		
+15369	7956395	Tomas ävilom atosi.		
+15369	8002791	Tomas nedom oli velatiko.		
+15369	8002800	Tomas nedom oli.		
+16081	752176	Nolob, das no nolob.		
+16081	5951602	Nolob te das nolob nosi.		
+18536	1310851	Votükolös stäni.		
+18536	1310852	Votükorös stäni.		
+23612	719107	Tiks glünik nekölik slipons foetiko.		
+23612	732048	Tikods nekölik grünik slipons lezuniko.		
+24952	3418192	Om svimom äs fit.		
+24952	3418196	Om kanom svimön äs fit.		
+24964	5196137	Binobs flens.		
+24964	5196138	Binobs jiflens.		
+25153	4435734	Eperof speli valik.		
+25153	4442844	Eperom speli valik.		
+25153	4442897	Iperom speli valik.		
+26756	785404	Tidol Larabänapüki.		
+26756	785405	Tidols Larabänapüki.		
+26756	785406	Tidor Larabänapüki.		
+26756	785407	Tidors Larabänapüki.		
+30150	746333	In Laustralän spikoy Linglänapuki.		
+30150	7770388	Nelijapük papükom in Talop.		
+30177	1164890	Zif binon jönik.		
+30177	6789016	Zif binom jönik.		
+30719	7905664	Olifof-li?		
+30719	7905665	Olifom-li?		
+30896	4329070	Plidob ad fidön podis.		
+30896	7999035	Löfob apodis.		
+32908	4422370	Älilobs.		
+32908	4422371	Elilobs.		
+32956	4329150	Hiel Tom äsäjalom podi.		
+32956	4329151	Hiel Tom esäjalom podi.		
+34672	3190556	Äperobs reinajelömi obsik.		
+34672	3190557	Eperobs reinajelömi obsik.		
+35795	5186793	Spikol-li Yapänapüki?		
+35795	5186794	Spikols-li Yapänapüki?		
+36017	5196142	Binobs flens gudik.		
+36017	5196143	Binobs jiflens gudik.		
+36175	754808	Binos riskädik ad svimön in flumed at.		
+36175	6790466	Svimön in flum at binos pöligik.		
+37579	4189973	Löfom slipön.		
+37579	6865944	Löfof slipön.		
+37766	3390156	At binon rojat.		
+37766	4329186	Atos binon rojat.		
+38662	4908469	Ereinos in fot.		
+38662	4913170	Äreinos in fot.		
+38662	4913173	Äireinos in fot.		
+38662	4914991	Iireinos in fot.		
+39420	5186828	Spikol-li Bulgaränapüki?		
+39420	5186829	Spikols-li Bulgaränapüki?		
+40853	749126	Äbinos fasilik ad tuvön bür omik.		
+40853	749127	Ätuvob bür omik fasiliko.		
+43401	4375421	Binol kukel gudik, no-li?		
+43401	7918890	Tomas binom-li kukel gudik?		
+47083	752153	No fidob piäfis podas.		
+47083	752154	No fidob piäfi poda.		
+47282	7299675	Dom Freda labom cemis lul.		
+47282	7299679	In dom Freda binos cems lul.		
+48148	3472153	Mutob golön e tuvön Tomi.		
+48148	4099605	Mutob logön hieli Tom.		
+52336	4512752	Äpenom obe lelöfapenedi.		
+52336	4512754	Epenom obe lelöfapenedi.		
+53260	4424738	Plidol-li musigi ela Mozart?		
+53260	7670634	Do you like Mozart?		
+57611	2735226	Labon koapi nendöfik.		
+57611	2735229	Labom koapi nendöfik.		
+57611	2735230	Labof koapi nendöfik.		
+59654	2769316	Äbinobs gidiks.		
+59654	2769317	Äbinobs verätiks.		
+59654	2769318	Änepölobs.		
+63361	4427459	Voms binofs senöfik.		
+63361	4427468	Voms binofs senälöfik.		
+65318	4512857	No esuemol säki.		
+65318	4512858	No esuemols säki.		
+65699	3361046	No kanof pükön Nelijapüki.		
+65699	3361047	No kanom pükön Nelijapüki.		
+66193	6145844	No ädajonom oki.		
+66193	6145845	No ädajonof oki.		
+66338	5667805	Famül obik älödom is du yels teldeg.		
+66338	5668183	Famül oba älödom is yelis tels.		
+67223	2277889	No vilob lilädön buki at.		
+67223	2314251	No vilob reidön buki at.		
+67441	3507839	Openol penedi.		
+67441	7349329	Äpenob penedi.		
+68165	3190568	Spikol-li gudiko Fransänapüki?		
+68165	5186847	Spikols-li gudiko Fransänapüki?		
+68174	749128	Vilob lärnön Fransänapuki.		
+68174	749129	Vilob studön Fransänapüki.		
+84576	5079615	Aikanitob gudiko.		
+84576	7974545	Kanob kanitön.		
+85670	4149489	Logolöd omi. No melidom etosi.		
+85670	4244718	Logolöd omi. No meritom etosi.		
+85670	4244722	Logedön lü om. Etosi no meritom.		
+85921	5075830	Muton vitön pöki som.		
+85921	6900072	Muton vitön pökis som.		
+88939	3533313	Kisi Tom sagom?		
+88939	4390987	Kisi Tomas ägepükom?		
+91886	5097158	Voms binofs mens.		
+91886	5097159	Jimens binofs mens.		
+106070	7877813	Älogom dogi okik.		
+106070	7877821	Älogof dogi okik.		
+110866	5176851	Älöfob mani bäldik.		
+110866	5176853	Älöfob himeni bäldik.		
+117515	3190890	Vilob lifön in Brasilän.		
+117515	4268538	Vilob lödön in Brasilän.		
+123722	749067	Vilob golön ini foginän.		
+123722	749069	Vilob golön foginänio.		
+124674	5815848	Labobs cilis kil.		
+124674	6826247	Laboms jisonis kil.		
+125495	7866360	Slipom.		
+125495	7866361	Slipof.		
+131000	5179925	Opelom löli.		
+131000	5179927	Opelof löli.		
+136740	4171774	Kisi nolol?		
+136740	4427054	Kisi nolols-li?		
+137589	6308303	Cedon etosi veütik.		
+137589	6308305	Cedon das etos binom veütik.		
+137589	6308307	Etos pacedom veütik.		
+147325	4838133	Spikol-li Deutänapüki u Linglänapüki?		
+147325	4842098	Li-pükol Deutapüki u Nelijapüki?		
+148252	2764796	Vilob kosädön geno ko om.		
+148252	2764803	Rütob demü om.		
+148252	2764809	Rütob demü of.		
+157747	5186809	Spikol-li Klingonapüki?		
+157747	5186810	Spikols-li Klingonapüki?		
+160716	2113238	Nolobs das binol no stupik.		
+160716	2113239	Nolobs das binols no stupik.		
+162839	950902	No reidolöd ati seti.		
+162839	950903	No reidolsöd ati seti.		
+162839	950904	No reidoröd ati seti.		
+162839	950905	No reidorsöd ati seti.		
+163780	2764529	Dog obik kanof suemön Sperantapüki ab no kanof spikön oni.		
+163780	2764531	Dog obik kanom suemön Sperantapüki ab no kanom spikön oni.		
+163780	5251636	Dog obik kanon suemön Sperantapüki ab no kanon spikön oni.		
+171937	7975929	Dom binom-li omsik?		archaic
+171937	7977212	Dom binon-li omsik?		
+171937	7977214	Dom binon-li onsik?		
+171937	7977215	Dom binon-li ofsik?		
+171937	7977216	Dom binon-li onik?		singular
+173036	2735271	Binom so otgeniälik.		
+173036	2735272	Binom so fredik.		
+203118	5186843	Spikol-li püki obik?		
+203118	5186844	Spikols-li püki obik?		
+241395	2342544	Fidedolöd ko obs.		
+241395	2342545	Fidedolös ko obs.		
+243259	4002077	Yuniks mens mödik äkömoms in Moskvi al studön.		
+243259	4244837	Yunans mödik äkömons ini Moskva ad studön.		
+246770	6807340	Änolob das okusadon obi.		
+246770	6807346	Änolob das ovedob pakusadöl.		
+299754	4427472	Binob senöfik.		
+299754	4427473	Binob senälöfik.		
+307671	4329201	Rojatis liomödotik äremol-li?		
+307671	4329202	Rojatis liomödotik eremol-li?		
+308595	4395492	Löfof omi ed obi.		
+308595	4445349	Löfof ofi ed obi.		
+322925	5186835	Spikol-li Polänapüki?		
+322925	5186836	Spikols-li Polänapüki?		
+328383	5557920	Zif Boston binom-li gletik?		
+328383	5557923	El Boston binom-li zif gletik?		
+335841	5268771	Tagrodaslivil ädädikon.		
+335841	5271647	Tagrodaslivil brekon.		
+365227	753098	Hiel Tom nedom telefonön sanani.		
+365227	753099	Hiel Tom nedom vokön sanani.		
+386780	1394240	Äbonedob sali zuik löpü pötetakötäd oba.		
+386780	1394242	Äbegob sali läfulükik su pötets fransänik obik.		
+439952	4427474	Binobs senöfik.		
+439952	4427476	Binobs senälöfik.		
+439953	4427485	Binol senöfik.		
+439953	4427486	Binol senälöfik.		
+439953	4427489	Binols senöfik.		
+439953	4427491	Binols senälöfik.		
+541283	4399881	Äbinol matel lonediko.		
+541283	4399889	Äbinols matel e jimatel lonediko.		
+550220	4505299	Nu, maifükolöd logis olik!		
+550220	4505304	Nu, maifükolös logis olik.		
+582921	7952951	Ägivob apodi ome.		
+582921	7952955	Ägivob apodi ofe.		
+596308	5215993	No ogudikumos.		
+596308	5216045	No vedos gudikum.		
+616870	4913164	Oreinos in fot.		
+616870	4913166	Oireinos in fot.		
+623338	5143862	Binom tu liegik, adas vedom tifan.		
+623338	5143864	Binof tu liegik, adas vedof tifan.		
+628998	5271638	Tagrodaslivil obsik brekon.		
+628998	5271640	Tagrodaslivil obas brekon.		
+690600	6145895	Ospäkob lä ol.		
+690600	6145896	Ospäkob lä ols.		
+690601	6145897	Ospäkobs lä ol.		
+690601	6145898	Ospäkobs lä ols.		
+727399	6705803	Tomas äsagom das nu letos fidön.		
+727399	6705804	Tomas äsagom das nu kanon fidön.		

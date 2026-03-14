@@ -1,0 +1,2548 @@
+0	814470	Io mori de fame.		
+0	814517	Io ha ora 30 annos.		
+0	1184857	Io vole biber.		
+0	2476874	Io me abstine de bibitas alcoholic.		
+0	2779725	Io ha un fame terribile.		
+0	3132286	Nunc io ha trenta annos.		
+0	3357867	Io necessita mangiar qualcosa.		
+0	3526694	Io non bibe bira.		
+0	3706154	Io mangiara.		
+0	3706155	Io edera.		
+0	3837491	Io volerea alique de biber.		
+0	6480517	Io es moriente de fame.		
+0	6691834	Io ha fame!		
+10	815517	Parla ille anglese?		
+10	3360053	Esque vos parla anglese?		
+10	3360085	Esque tu parla anglese?		
+10	3813219	Esque tu non pote parlar anglese?		
+10	7953975	Esque ille pote parlar anglese?		
+40	815562	Il es quasi primavera.		
+40	1671421	Il tosto essera primavera.		
+40	2698967	Le primavera va tosto arrivar.		
+50	826313	Proque esser si triste?		
+50	1204108	Pro que tu aspecta tanto triste?		
+50	4471230	Que la ha facite irascer tanto?		
+50	4471231	Que la ha facite si irate?		
+50	5622281	Proque tu ha timor?		
+50	5622282	Proque tu es pavorose?		
+56	625286	Io vide un libro.		
+56	812425	Io va al schola a pede.		
+56	1188143	Io vade al labor.		
+56	1188277	Io legera un libro.		
+56	1203350	Io vade al schola.		
+56	2777979	Io studia.		
+56	2838814	Io legeva un libro.		
+56	2838853	Ora io lege un libro.		
+56	2838889	Io lege alicun libros.		
+56	3344418	Io ha legite un libro.		
+56	3706158	Io ira al schola.		
+68	3464039	Io non es stupide.		
+68	5595826	Io non es malade.		
+75	3360075	Ille parla anglese.		
+75	3828171	Ille parla currentemente le japonese.		
+118	1516913	Como longe restara tu hic?		
+118	2447461	Desde quando es tu hic?		
+118	3803784	Quante tempore ha restate tu?		
+118	3806729	Quante tempore ha remanite vos?		
+183	2780987	Aperi le porta, per favor.		
+183	3370624	Disserra le porta.		
+184	3807926	Tu bicycletta es melior que le mie.		
+184	3816085	Tu bicycletta es plus bon que le mie.		
+209	7855965	Il es periculose ir ibi sol.		
+209	7855966	Il es periculose ir illac sol.		
+273	1491194	Ille es un levante matinal.		
+273	3627654	Illa se leva tosto.		
+273	3627655	Illa se leva de bon hora.		
+273	3819151	Illa sole levar se tosto.		
+273	5231136	Ille es un matinero.		
+290	3868834	Nihil es sacre.		
+290	3868835	Nihil es sacrate.		
+314	3622844	Esque tu sape guidar?		
+314	3622845	Esque vos sape guidar?		
+314	3968164	Sape vos guidar?		
+321	1675434	Gratias a vos. Si il vos place, face.		
+321	2793540	Multe gratias! — Il esseva un placer.		
+321	3421769	Multe gratias! — Pro nihil.		
+345	1104704	Malgrado su ricchessa, ille non del toto es felice.		
+345	3413393	On non compra le felicitate.		
+345	3413394	On non pote comprar le felicitate.		
+345	3413395	Le felicitate non pote esser comprate.		
+345	3413396	On non pote emer le felicitate.		
+345	3413397	On non eme le felicitate.		
+355	1317472	Lassa me dicer un cosa.		
+355	3526680	Io voleva parlar con te super alique.		
+383	1200628	Io es de opinion que tu es in error.		
+383	3807826	Io crede que tu ha torto.		
+383	3816059	Io crede que vos ha torto.		
+447	1487477	Ille la ama.		
+447	5559236	Tu es inamorate de ille.		
+468	3128680	Le tempore fugi.		
+468	3128682	Le tempore vola.		
+468	3128695	Le tempore passa celeremente.		
+534	2699862	Per favor, degusta le torta.		
+534	2699866	Per favor, servi te del torta.		
+537	824932	Es pluviose hodie.		
+537	2657731	Le pluvia cade abundantemente.		
+537	3052547	Il niva foras.		
+537	3061850	Il pluve.		
+537	5210537	Il ha comenciate a pluver.		
+537	5616798	Il pluveva heri nocte.		
+537	5616799	Il ha pluvite heri nocte.		
+571	2718008	Como orthographia vos vostre nomine?		
+571	3350277	Esque tu poterea orthographiar tu nomine, per favor?		
+618	6705602	Tu opinion non importa.		
+618	6705603	Su opinion non conta.		
+688	2780709	Io arrivava hic heri.		
+688	3696060	Io esseva justo hic heri.		
+813	815143	Fumar es nocive pro le sanitate.		
+813	815144	Fumar es perniciose pro le sanitate.		
+813	1104696	Le fumar compromitte tu sanitate.		
+813	1430978	Le fumation poterea esser fatal.		
+824	2695450	Io ha prendite frigido.		
+824	6888236	Io suffre de un mal rheuma.		
+857	3627130	Esque tu pote solver iste problema?		
+857	3627132	Esque vos pote resolver iste problema?		
+858	5600914	Tu ha salvate mi vita.		
+858	5600915	Tu ha salvate a me le vita.		
+914	3837421	Passa me le sal.		
+914	5518210	Passa a me le sal, per favore.		
+953	2694162	Io ha habite un bon idea.		
+953	2782473	Io ha un idea.		
+1301	3136143	Un lingua nunquam suffice.		
+1301	6621288	Un sol lingua nunquam bastara.		
+1301	6621289	Un sol lingua non sufficera jammais.		
+1301	6628202	Un lingua nunquam basta.		
+1301	6628205	Un sol lingua non suffice jammais.		
+1308	2296211	Prefere tu the o caffe?		
+1308	2296228	Que prefere tu, the o caffe?		
+1308	2296230	Que te place plus, the o caffe?		
+1308	2479323	Que prefere tu: caffe o the?		
+1360	2687848	Le aqua non se combina con le oleo.		
+1360	3871366	Le aqua e le oleo non es miscibile.		
+1417	3442062	Il non ha Deo.		
+1417	3443130	Il ha nulle deo.		
+1434	2638528	Hic es prohibite fumar.		
+1434	2930624	Prohibite fumar.		
+1434	3084155	Non fumar!		
+1520	3988134	Grecia es un pais antique.		
+1520	3988136	Grecia es un vetere pais.		
+1520	3988138	Grecia es un vetule pais.		
+1539	3599955	Ubi es le matre?		
+1539	6705690	Ubi es tu mamma?		
+1552	3435060	Isto certo es possibile.		
+1552	3435062	Isto certemente es possibile.		
+1589	3988192	Esque te place tu labor?		
+1589	3990527	An tu labor te place?		
+1605	1421365	Io es libere hodie.		
+1605	2695439	Hodie io es libere.		
+1632	3088723	Io non vole ir a ulle parte.		
+1632	3088726	Io vole ir a necun loco.		
+1659	812785	Qui es le proprietario de iste auto?		
+1659	812786	De qui es iste auto?		
+1730	7855907	Tom se cubava.		
+1730	7855908	Tom se reposava.		
+1737	840025	Il ha un pomo super le scriptorio.		
+1737	3556009	Le malo es super le tabula.		
+1786	2478100	Fuma vos?		
+1786	5622313	Esque illa fuma?		
+1786	5622407	Esque vos fuma?		
+1793	3647792	Ubi es le vitros?		
+1793	3647793	Ubi es le berillos?		
+1820	3052636	Illo demandara alicun tempore.		
+1820	3127448	Isto prende multe tempore.		
+1820	3127454	Isto require multe tempore.		
+1854	3803779	Proque me demanda tu?		
+1854	3807349	Proque vos demanda?		
+1854	6674148	E proque tu demanda?		
+1854	6674149	E perque tu demanda?		
+1854	6674150	E quare tu demanda?		
+1854	6674151	E proque vos demanda?		
+1854	6674153	E perque vos demanda?		
+1854	6674154	E quare vos demanda?		
+1856	3265178	Quando va nos comenciar?		
+1856	3413387	Quando ille retorna a casa?		
+1856	3413389	Quando ille retornava?		
+1892	2773397	Vos es inter amicos.		
+1892	2773463	Vos son inter amicos.		
+1893	3211325	Vamos entrar!		
+1893	5210188	Nos vade a casa.		
+1916	1519944	Ego lo essayara.		
+1916	2979394	Io face le melior possibile.		
+1916	5498221	Io essaya de facer lo que io pote.		
+1938	2681293	Le plus tosto essera le melio.		
+1938	2838466	Quanto plus rapidemente, tanto melio!		
+1963	2706298	Que tu non face duo cosas in le mesme tempore.		
+1963	2860354	Illes qui chassa duo lepores al mesme tempore prendera nulle.		
+1963	2905298	Quatro oculos vide plus que duo.		
+1963	2983567	Le union face le fortia.		
+1963	3106617	Per manco de turdos on mangia merlas.		
+1963	3120323	Quatro oculos vale plus que duo.		
+1963	3263124	Si dispare le sol, suffice le luna.		
+1963	3307629	Hodie a me, deman a te.		
+1963	3550588	Alicuno qui chassa duo lepores attrappara nec uno nec le altere.		
+1963	3772637	Non face duo cosas al mesme tempore.		
+1963	3775638	Le union es le fortia.		
+1964	2784909	Viver es apprender.		
+1964	2794267	Il non es jammais tarde pro apprender.		
+1964	2925498	Quanto plus uno vive, tanto plus uno apprende.		
+1964	3045280	Il vale melio tarde que nunquam.		
+1967	3158476	Ecce Tatoeba.		
+1967	3158477	Ci es Tatoeba.		
+1967	3158478	Hic es Tatoeba.		
+2043	5535841	Ha isto alcun senso?		
+2043	5535843	Esque isto ha alcun senso?		
+2143	1211072	Vos vole un tassa de the?		
+2143	2296198	Vole tu un altere tassa de the?		
+2143	2296209	Non vole tu un the?		
+2143	4001459	Esque ille bibe caffe?		
+2248	5531583	Io ha mangiate le pomo.		
+2248	7954911	Io mangiava un pomo.		
+2252	3120365	Le fin se approxima.		
+2252	3120368	Le fin approcha.		
+2362	826505	Le mobiles esseva pulverose.		
+2362	826506	Le mobiles esseva pulverulente.		
+2399	5531577	Le pomo es matur.		
+2399	5531578	Le malo es matur.		
+2486	1307313	Pote io disconnecter le television?		
+2486	1307314	Pote io clauder le television?		
+2684	7874920	Nos son parentes.		
+2684	7874921	Nos es parentes.		
+2715	1342082	Mi sposa es vegetarian.		
+2715	1342083	Mi uxor es vegetariano.		
+2717	1078044	Illas es mi sorores.		
+2717	1342085	Ille es mi fratre.		
+2819	2770027	Io le ha trovate per hasardo.		
+2819	3084301	Per hasardo io le incontrava.		
+2893	1070047	Iste es mi libro.		
+2893	2344542	Iste libros es le mies.		
+2900	7853219	Tom esseva retardate.		
+2900	7976957	Tom ha essite retardate.		
+2948	815269	Io ama mi matre.		
+2948	3408131	Io ama multo mi matre.		
+2949	818068	Io es un homine libere.		
+2949	4465650	Io es libere.		
+2956	1204159	Io la non plus ama.		
+2956	7522184	Tu non me place plus.		
+3038	5532386	Nos compra.		
+3038	5606115	Nos comprava.		
+3038	5606116	Nos ha comprate.		
+3048	5501334	Io jejuna.		
+3048	5501336	Io es jejunante.		
+3059	7929648	An isto es blau?		
+3059	7929651	An illo es blau?		
+3059	7929653	Es illo blau?		
+3140	829668	Illa es alcoholica.		
+3140	2661033	Illa es un alcoholic.		
+3140	3212815	Ille ama le bottilia.		
+3140	6151578	Ille bibe multo.		
+3214	1501122	Ecce un libro, hic.		
+3214	3158483	Isto es un libro.		
+3214	4471218	Il ha un libro hic.		
+3214	5617517	Il es iste libro.		
+3220	825564	Io labora hic.		
+3220	825565	Io travalia hic.		
+3273	3226904	Illes parla espaniol.		
+3273	7058783	Io pote parlar espaniol.		
+3320	2933299	Heri il ha cadite nive.		
+3320	2933312	Il nivava heri.		
+3410	1481415	Ego es un garson.		
+3410	3850691	Io es un homine.		
+3437	3807938	Tu es fatigate, e io tamben.		
+3437	3816096	Tu es fatigate e anque io.		
+3461	3090516	Parla lentemente, per favor.		
+3461	3090524	Parla plus lentemente, per favor!		
+3513	2795137	Le prime mense del anno es januario.		
+3513	2795139	Januario es le prime mense del anno.		
+3539	2796336	Un amico in le casos de necessitate es un amico in veritate.		
+3539	3295445	Le ver amico on cognosce in le adversitate.		
+3540	1203188	Non toto lo que brilla es auro.		
+3540	2665329	Le apparentias es deceptive.		
+3540	2792111	Le cappucio non face le monacho.		
+3540	2965154	Non judicar un homine secundo su apparentia.		
+3549	1713818	Esser o Non Esser: Illo es le question.		
+3549	3284657	Esser o non esser, ecce le question.		
+3564	7902281	Io travalia con te.		
+3564	7902283	Io travalia con vos.		
+3611	1089186	Mesmo Roma non era construite durante un die.		
+3611	1089241	Mesmo le plus longe viage comencia con un passo.		
+3611	2700911	On non deveni maestro in un die.		
+3611	6537971	On non construeva Roma in un die.		
+3611	6537973	Roma non era facite in un die.		
+3629	3075417	Io non me face ulle idea de ubi illa habita.		
+3629	3075418	Io realmente non sape ubi illa habita.		
+3629	3627931	Io ha nulle idea de ubi ille vive.		
+3629	7977767	Io ha nulle idea ubi illa habita.		
+3633	3188125	Io vive e labora hic.		
+3633	3188128	Io habita e travalia hic.		
+3699	829544	Bon matino, Mike.		
+3699	1200832	Bon die, Mike.		
+3768	3932648	Qui tu pensa que tu es?		
+3768	3932650	Qui vos pensa que vos es?		
+3781	3344441	Que dice tu de vader al cinema?		
+3781	3357529	Que nos vide un film!		
+3805	4044977	Voler significa esser capace.		
+3805	4044981	Voler significa poter.		
+3815	3308687	Qui tace, consenti.		
+3815	3308688	Le silentio es consenso.		
+3826	2933342	Heri vespere il ha nivate.		
+3826	2933344	Il ha cadite nive heri vespere.		
+3827	2752590	Oh quante tempore sin vider te!		
+3827	2926131	Desde seculos io non vos ha vidite.		
+3827	3765112	Isto esseva ante longe tempore.		
+3827	3765113	Isto ha essite ante longe tempore.		
+3842	814503	Familia es plus importante que amicos.		
+3842	864119	Levar se tosto es multo bon.		
+3848	2796008	Tal patre, tal filio.		
+3848	2983092	Le malo non cade lontan del trunco.		
+3849	2910287	Ille qui ha essite ferite per un urso, ille time mesmo un trunco in le foreste.		
+3849	2913149	Qui in le lacte calide se arde le lingua, ille suffla le aqua fresc.		
+3906	1227220	Que tu me consilia de facer?		
+3906	2770774	Qual cosa es que vos me consilia de facer?		
+4094	5505556	Io prefere natar a skiar.		
+4094	5505566	Io prefere le natation al ski.		
+4120	2983079	Altere paises, altere costumes.		
+4120	2983081	Altere terras, altere habitos.		
+4291	2896282	Lontan del reguardo — lontan del corde.		
+4291	2897492	Oculo non vide, corde non dole.		
+4291	2897494	Oculos que non vide, corde que non senti.		
+4291	3111587	Lontano del oculos, lontano del corde.		
+4360	3813430	Tu non te leva si tosto como tu soror.		
+4360	3817173	Vos non vos leva si tosto como vostre soror.		
+4400	812376	Ama tu le oranges?		
+4400	834782	Ama vos le oranges?		
+4475	814670	Tu es tanto grande como io.		
+4475	1320380	Io es tanto vetule como ille.		
+4599	3436152	Io ha habite un die difficile.		
+4599	3436153	Io habeva un die difficile.		
+4605	1302141	Illa prendeva su dinar.		
+4605	3711600	Nos ha jam mangiate.		
+4649	3813323	Ha tu jam finite de facer tu deberes de schola?		
+4649	3817075	Ha vos jam finite de facer vostre deberes de schola?		
+4816	1819063	Il es ibi?		
+4816	2732979	Esque ille es hic?		
+4830	1188128	Illa ben parla anglese.		
+4830	3360079	Ille parla ben le anglese.		
+4864	5235135	Per favor, aperi le television.		
+4864	5235142	Aperira tu le television?		
+5347	3832117	Io spera sincermente que vos tosto vos recuperara de vostre maladia.		
+5347	3832123	Io spera sincermente que tu tosto te recuperara de tu maladia.		
+5572	2296247	Nos ha exhaurite le the.		
+5572	3699716	Nos non ha the.		
+5581	3627584	A que hora finira le mundo?		
+5581	6549486	Quando le mundo incontrara su fin?		
+5581	6549493	Quando le mundo arrivara a su fin?		
+5581	6549495	Quando le mundo attingera su fin?		
+5716	2701920	Io me sedeva al latere de illa.		
+5716	2701922	Io me sedeva a presso de illa.		
+5780	815399	Natal se approxima.		
+5780	4288868	Hiberno es venir.		@change
+5789	826977	Iste es tu cappello, nonne?		
+5789	1672876	Esque iste cappello es le tue?		
+5859	822858	Estranieros me intriga.		
+5859	822859	Estranieros es amusante.		
+5991	3090531	Parla vos de me?		
+5991	3179052	Esque tu te refere a me?		
+5992	5253039	Io oblidava.		
+5992	5253040	Io ha oblidate.		
+6028	4450548	Parla vos chinese?		
+6028	4450550	An vos parla chinese?		
+6035	2697504	Me dole le pectore.		
+6035	2697505	Le pectore me dole.		
+6035	2697506	Io ha mal al pectore.		
+6129	1430750	Io ama le linguas.		
+6129	3196351	Io ama linguas.		
+6151	1472861	Hodie, il face multe frigido.		
+6151	3074174	Il face frigido hodie.		
+6151	3084123	Hodie il face frigido.		
+6151	6698059	Hodie il face un frigido de puta.	8764	
+6463	5577719	Tu es frangente mi corde.		
+6463	5577736	Tu rumpe mi corde.		
+6756	7833707	Maria es un sinistrista.		
+6756	7848958	Maria es un levista.		
+6814	3145291	Deo es grande.		
+6814	3145294	Allah es le Esser Supreme.		
+6876	3421194	Lassa me parlar con te.		
+6876	3421225	Il me place parlar con te.		
+6876	3421230	Il me place conversar con te.		
+6876	3421232	Io ama conversar con te.		
+6977	2636823	Isto es un secreto.		
+6977	3096016	Non lo dice a quicunque.		
+7004	6690563	Non entrara tu?		
+7004	6690564	Non entrara vos?		
+7004	6690565	An tu non entrara?		
+7004	6690566	An vos non entrara?		
+7190	2344514	Necessitate care de lege.		
+7190	2344516	Necessitate non ha lege.		
+7190	2344517	Necessitate rumpe le lege.		
+7190	2929255	Le fame es le melior cocinero.		
+7190	3311356	Le fame es le condimento del cibo.		
+7190	3996565	Le fame es le cocinero le plus bon.		
+7229	3697981	Io sape nihil de isto.		
+7229	6888457	Io non sape alcun cosa de ille.		
+7232	3590644	Esque tu es ancora vigile?		
+7232	3635668	Esque illa dormi?		
+7232	5608175	Esque tu non es ancora dormiente?		
+7436	812323	A que hora te leva tu normalmente?		
+7436	834714	A que hora sole tu levar te?		
+7759	3084045	Io ama leger libros.		
+7759	5519458	Me place leger.		
+7759	5530791	Il me place leger.		
+7826	1819056	Vos es un cantatrice.		
+7826	1819057	Vos es un cantator.		
+7888	2290057	Me ama tu?		
+7888	2290059	Esque tu me ama?		
+8061	3590636	Qual es tu animal favorite?		
+8061	3590637	Qual es vostre animal favorite?		
+8177	7036576	Esque ille ha ris?		
+8177	7036578	Ha ille ris?		
+8258	821084	Iste casa pertine a ille.		
+8258	821085	Iste casa es sue.		
+8258	1126813	Isto es le casa ubi illa viveva.		
+8324	1305586	Ille es presentemente in le hospital.		
+8324	2344674	Illa es in le hospital in iste momento.		
+8415	1226534	Illa es amate de omnes.		
+8415	3832227	Tote le mundo le ama.		
+8415	3832231	Totes le ama.		
+8415	3832245	Ille gaude del estima general.		
+8470	2930666	Que cosa non attendite!		
+8470	3807775	Qual surprisa!		
+8746	1204106	Io te vole contar le historia.		
+8746	3232131	Io vole contar te un historia.		
+8746	3232132	Io vole contar vos un historia.		
+8858	3803823	Il me placerea poter ir a Japon.		
+8858	3806707	Si al minus io poteva ir a Japon.		
+8894	3061802	Le pluvia stoppava.		
+8894	3061803	Le pluvia cessava.		
+9034	3447848	Esque tu non lo senti?		
+9034	3447851	Esque tu non pote sentir lo?		
+9057	7743185	Illes perde tempore.		
+9057	7743187	Illas perde tempore.		
+9201	1441558	Per favor da me un vitro de aqua.		
+9201	2478112	Da me un bibita, per favor.		
+9201	3181394	Pote vos dar me un vitro de aqua, per favor?		
+9201	3181405	Esque vos pote dar me un vitro de aqua, si il vos place?		
+9395	825543	Le casa es infestate per spiritos.		
+9395	825545	Il ha spectros in iste casa.		
+9395	825546	In iste casa va phantasmas.		
+9510	1411768	Il non ha un catto.		
+9510	3444338	Il ha necuno hic.		
+9510	3786083	Il ha necuno ci.		
+9567	2698943	Il es possibile que il pluvera deman.		
+9567	3368184	Il es grande le possibilitate que il pluvera deman.		
+9611	1320633	Qui es Emily?		
+9611	6462044	Como va Emily?		
+9644	1435560	Io adora dansar.		
+9644	2344690	Io ama dansar.		
+9874	3655285	Non te aventura!		
+9874	3655286	Non vos aventura!		
+10081	1270411	Ille plorava.		
+10081	5622625	Illa plorava.		
+10081	5622626	Illa ha plorate.		
+10152	1214966	Esque vos ha frigide?		
+10152	3627960	Non ha tu frigido?		
+10217	1297397	Io parla anglese cata die.		
+10217	3360081	Io parla anglese tote le dies.		
+10285	3968168	Esque vos sape jocar al tennis?		
+10285	3968169	Sape vos jocar al tennis?		
+10296	3369993	Le pomo es dulce.		
+10296	3817564	Iste malo es dulce.		
+10549	2700520	Io debe mi successo a mi amico.		
+10549	2701182	Io regratia mi amica de mi successo.		
+10634	2695684	Io non sape que facer postea.		
+10634	5809939	Io non sape que facer de ora in avante.		
+10697	1437512	Deo creava le mundo dum sex dies.		
+10697	3839982	Deo ha create le mundo in sex dies.		
+10750	1305620	Io es felice de audir iste novas.		
+10750	3274633	Audir iste novas da me grande placer.		
+10889	831496	Crede tu in phantasmas?		
+10889	3803529	Crede vos in phantasmas?		
+10942	840068	Illa surride sempre.		
+10942	2773371	Illa es semper surridente.		
+10958	3803599	Io es si corpulente.		
+10958	3807360	Io es multo ingrassiate.		
+10983	815227	Non es tu fatigate?		
+10983	3807961	Non es vos fatigate?		
+11007	2756616	Tu responsa es false.		
+11007	2756619	Tu responsa es incorrecte.		
+11007	2756620	Tu responsa es erronee.		
+11016	7794933	Qual schola secundari tu visita?		
+11016	7794934	Qual schola secundari vos visita?		
+11125	815986	Anglese es le lingua del mundo.		
+11125	3360109	Le anglese es un lingua global.		
+11192	1270810	Dona me un chaise, si il vos place.		
+11192	1275795	Porta me un sedia, per favor.		
+11247	2703396	A que distantia es?		
+11247	3292832	Es il lontan?		
+11253	2838831	Io legeva un libro durante que io mangiava.		
+11253	2838832	Mangiante, io legeva un libro.		
+11253	2838871	Io lege un libro durante le mangiar.		
+11287	3751091	Io sempre te amara.		
+11287	3751093	Io vos amara semper.		
+11296	1178684	Esque illa te cognosce?		
+11296	1204091	Illa te cognosce?		
+11786	3427089	Que me dava tu?		
+11786	3427092	Que me ha date tu?		
+11788	1431065	Ille spectava le celo.		
+11788	3841918	Ille reguardava verso le celo.		
+11794	821230	Calcea te, per favor.		
+11794	821231	Mitte tu calceas, per favor.		
+11794	821233	Mitte tu scarpas, per favor.		
+11807	3831751	Ille dava a cata uno un stilo de graphite.		
+11807	3831824	Ille dava un stilo de graphite a cata uno de illes.		
+11885	814600	Que es isto in vostre tasca?		
+11885	2716190	Que ha tu in tu tasca?		
+11918	3524120	Esque tu sape jocar al chacos?		
+11918	3524121	Sape vos jocar al chacos?		
+11942	3357780	Tu esseva occupate.		
+11942	3357781	Tu era occupate.		
+12079	1211062	Esque tu sape sonar le piano?		
+12079	3444339	Esque ille sona le piano?		
+12184	3815468	Io amarea parlar te privatemente.		
+12184	3815505	Il me placerea parlar te privatemente.		
+12184	3815507	Il me placerea parlar vos privatemente.		
+12193	824204	Anglese non es mi lingua materne.		
+12193	3242775	Le anglese non es su prime lingua.		
+12231	3353186	Io necessita qualcosa pro poter scriber.		
+12231	3353188	Io necessita qualcosa pro scriber.		
+12469	1299458	Quanto libros ha tu?		
+12469	1410669	Quante libros possede ille?		
+12627	1211115	Limones es acerbe.		
+12627	2718622	Le limones es acerbe.		
+12789	815296	Io prefere morir a render me!		
+12789	2759931	Il es melior morir stante que viver geniculante.		
+13152	6607022	In le jardin il ha multe flores rubie.		
+13152	6611189	Il ha multe flores rubie in le jardin.		
+13213	2748431	Le terra se move in un orbita circum le sol.		
+13213	3193478	Le terra gira circum le sol.		
+13213	3193480	Le terra gravita circum le sol.		
+13213	3975580	Le terra torna circum le sol.		
+13224	2706616	Tom plorava usque a exhaurir le lacrimas.		
+13224	4465654	Thomas plorava.		
+13224	4465655	Tom plorava.		
+13226	830943	Tu me obstrue le passage.		
+13226	830944	Tu es in mi cammino.		
+13228	3807628	Ille a vices pote esser un typo estranie.		
+13228	3815817	A vices ille pote esser un individuo estranie.		
+13327	5498405	Ille sape nihil super su familia.		
+13327	5498406	Ille non sape ulle cosa super su familia.		
+13354	3693407	Esque tu ha alicun moneta?		
+13354	3813431	Non ha tu alicun moneta?		
+13354	3817178	Non ha tu qualque moneta?		
+13354	3817179	Non ha vos alicun moneta?		
+13354	3817181	Non ha vos qualque moneta?		
+13360	827331	Que dice tu de prender un pausa?		
+13360	1203324	Nos reposara?		
+13360	6888150	Va nos prender un pausa?		
+13463	3627247	Le can latra.	657	
+13463	4072753	Le catto miaulava.	657	
+13463	6092129	Le catto miaula.		
+13463	6092134	Le cattos miaula.		
+13463	6092136	Le catto dice "miau."		
+13463	6607017	Le lupo ulula.		
+13463	6611139	Un lupo ulula.		
+13562	1212525	Pote tu monstrar me le cammino al station?		
+13562	1482196	Poterea vos tanto amicalmente explicar le via al station?		
+13578	3090472	Io non parla le germano.		
+13578	3153140	Io non comprende germano.		
+13735	3589481	Esque pisce te place?		
+13735	3589483	Esque pisce vos place?		
+13780	3964925	Alicun amicos non pote esser reimplaciate.		
+13780	3964933	Alcun amicos non pote ser reimplaciate.		
+13782	1487532	Ille ama trainos.		
+13782	2703415	A ille multo place le trainos.		
+13801	3874421	Io studia ora plure linguas.		
+13801	3874422	Io nunc studia plure idiomas.		
+14208	814609	Io prende duo dies de congedo.		
+14208	2779801	Io prendera alicun dies de reposo.		
+14213	1226550	Illo es importante pro me.		
+14213	2688765	Illa ha multe importantia pro me.		
+14213	3963954	Isto significa multo pro me.		
+14327	3542940	Vostre invitatos attende.		
+14327	3542941	Tu invitatos attende.		
+14571	826240	Ille ha le etate sufficiente pro conducer un auto.		
+14571	826250	Ille es satis vetule pro guidar un auto.		
+14573	897025	Ille non me permitterea de conducer su auto.		
+14573	897027	Ille non voleva permitter me de conducer su auto.		
+14683	1501943	Ille ha un familia grande.		
+14683	1501944	Le sue es un grande familia.		
+14825	2774267	Potera vos venir deman?		
+14825	3550825	Esque tu pote venir deman?		
+14938	3086981	Prende le tempore que tu necessita. Il ha nulle haste.		
+14938	3086983	Prende le tempore que tu besoniara. Il non ha ulle haste.		
+14958	1089100	Illa esseva sol tote su vita.		
+14958	5519823	Illa ha remanite celibe durante su vita integre.		
+14982	2865733	Reflecte ante de parlar.		
+14982	2912945	Proba septe vices ante que tu talia le drappo.		
+15009	1204187	Io ja te diceva.		
+15009	3448350	Io jam te lo ha dicite.		
+15009	3448351	Io jam vos lo ha dicite.		
+15329	2691755	Ille lege multo.		
+15329	3453348	Illa lege multo.		
+15487	3812338	Io pensa que tu deberea mitter te a dieta.		
+15487	3816643	Io crede que tu deberea sequer un dieta.		
+15487	3816646	Io pensa que tu deberea observar un dieta.		
+15487	3816664	Io crede que tu deberea poner te a dieta.		
+15487	3816684	Io crede que vos deberea poner vos a dieta.		
+15487	3816700	Io pensa que vos deberea mitter vos a dieta.		
+15670	3807650	Io facera le melior possibile pro non turbar tu studios.		
+15670	3815827	Io facera toto lo possibile pro non perturbar vostre studios.		
+15678	2696739	Forsan io non es felice, ma io non ha le intention de occider me.		
+15678	3812116	Io esserea infelice, ma io non me suicidarea.		
+16016	5518182	Omne nostre effortios esseva in van.		
+16016	5519694	Tote nostre tentativas ha fallite.		
+16082	5359241	Tu es disloyal.		
+16082	5359243	Vos es disloyal.		
+16474	3360071	Parlar anglese non es facile.		
+16474	3360087	Parlar anglese es difficile.		
+16826	2929215	Le tempores cambia.		
+16826	3996619	Toto cambia.		
+17442	1188469	Le sol maniera de multiplicar le felicitate sur le terra es divider lo.		
+17442	3084293	Le sol maniera sur terra de multiplicar le felicitate es divider lo.		
+17493	830906	Io non pote dicer le contrario.		
+17493	830907	Io pote dicer nihil contra illo.		
+17512	3807266	Tu ha prendite le clave improprie.		
+17512	3815663	Tu debe prender un altere clave.		
+17565	2693637	Il me place ascoltar le musica.		
+17565	2693642	Io ama ascoltar le musica.		
+17962	813307	Face lo ancora un vice!		
+17962	1203365	Face lo de nove!		
+18509	3548384	Cata persona, sin ulle discrimination, ha derecto a pagamento equal pro equal labor.		
+18509	3548391	Totes, sin ulle discrimination, ha derecto de reciper equal pagamento pro equal travalio.		
+18650	3211850	Isto es un automobile.		
+18650	3211851	Isto es un auto.		
+18870	812296	Il ha exceptiones a omne regula.		
+18870	812298	Cata regula ha su exception.		
+19867	7742008	Es Tom hic?		
+19867	7742009	Esque Tom es hic?		
+19910	6705698	Es illa tu mamma?		
+19910	6705699	An illa es tu mamma?		
+20723	3689525	Ille esseva cubate in le divan.		
+20723	3689526	Ille esseva cubate in le lecto de reposo.		
+21289	6977400	Sami non habeva ulle religion.		
+21289	6977402	Sami habeva nulle religion.		
+22917	7031934	Io mangiava un catto.		
+22917	7031936	Io ha mangiate un catto.		
+23086	1342066	Cavallos es animales.		
+23086	3554415	Le cavallo es un animal.		
+23274	6993053	An illo es rubie?		
+23274	6993054	Es illo rubie?		
+23276	2778442	Io ha decidite de devenir un scientista.		
+23276	2778444	Io decideva devenir un scientista.		
+24245	824773	Tu me manca constantemente.		
+24245	824774	Tu me manca tote le tempore.		
+24677	1435563	Iste vespere vamos dansar.		
+24677	1435574	Hodie, vamos dansar.		
+24679	828976	Salute, Tom.		
+24679	828977	Hallo, Tom.		
+24681	7299644	Nemo se plange.		
+24681	7299645	Necuno se plange.		
+24681	7299647	Nemo querela.		
+24681	7299648	Necuno querela.		
+24683	7299651	Nemo voleva sposar Fadil.		
+24683	7299653	Nemo sposarea Fadil.		
+24683	7299654	Necuno sposarea Fadil.		
+25157	826922	Ille dimitteva su secretario.		
+25157	826927	Ille dimitteva su secretaria.		
+25159	815566	Ille vole biber qualcosa de frigide.		
+25159	2965172	Ille vole biber alique frigide.		
+25325	6707670	Io pensa que tu es stupide.		
+25325	6707671	Io pensa que vos es stupide.		
+25662	7558052	Illos son parve.		
+25662	7558053	Illes son parve.		
+25662	7558054	Illas son parve.		
+25679	7586653	Nostre matre nos comprava un canino.		
+25679	7586665	Nostre matre nos ha comprate un canino.		
+26737	7849025	Esque ille parla kurdo?		
+26737	7849733	Parla ille kurdo?		
+26737	7849738	Esque ille parla le kurde?		
+26737	7849740	Parla ille le kurde?		
+27203	3813445	Io oblida tu numero telephonic.		
+27203	3813447	Io non me memora tu numero telephonic.		
+27203	3817227	Io oblida vostre numero telephonic.		
+27777	826298	Illa plorava durante tote le nocte.		
+27777	5519774	Illa ha plorate sin cessar durante le nocte integre.		
+27806	829434	Tatoeba: Proque un lingua es plus que le summa de su parolas.		
+27806	829435	Tatoeba: Proque le linguage es plus que un summa de parolas.		
+28049	7743229	Illo non es lor culpa.		
+28049	7743230	Illo non es su culpa.		
+28114	3764800	Es io sol hic?		
+28114	3764801	Es io sol ci?		
+28248	1541753	Le pluvia batte contra le fenestras.		
+28248	3393373	Le pluvia faceva tic-tac contra le fenestra.		
+28358	3812065	A vices io non pote evitar de demonstrar mi emotiones.		
+28358	3816307	Io a vices non pote non demonstrar mi emotiones.		
+28573	2684698	Nos non ha tempore a perder.		
+28573	3129248	Le tempore urge.		
+28930	618188	Io parla interlingua.	270	
+28930	813174	Io sape parlar in interlingua.		
+28990	3421152	Gratias pro tu rapide responsa.		
+28990	3524447	Gratias pro tu prompte responsa.		
+29273	2865720	Quante linguas tu parla?		
+29273	2865721	Quante linguas vos parla?		
+29526	815602	Le homine propone, Deo dispone.		
+29526	3141551	On non escappa a su destino.		
+29624	2606209	Plena le blancos.		OK
+29624	2606221	Plena le formulario.		OK
+29733	1324886	Non tu sia tanto critic.		
+29733	3453606	Non sia tanto exigente.		
+29910	3342489	Le prudentia es le filia le plus vetule del sagessa.		
+29910	3350295	Le prudentia es le filio plus vetule del sapientia.		
+29923	897146	Illa comprava un par de bottas.		
+29923	1144070	Io comprava un par de scarpas.		
+30109	815153	Io esseva le homine le plus felice del mundo.		
+30109	2779713	Io es le homine le plus felice in le mundo.		
+30139	7797269	Etiam nos es de accordo.		
+30139	7797271	Etiam nos son de accordo.		
+30274	2730635	Ubi es mi jornal?		
+30274	2730636	Ubi es mi diario?		
+30293	3813245	Como osa tu parlar assi?		
+30293	3817061	Como osa vos parlar assi?		
+30316	814591	Io vole cantar un cantion.		
+30316	2694996	Io ha voluntate de cantar.		
+30318	863800	Le russos nunquam surride.		
+30318	863803	Le russos non surride jammais.		
+30340	4477137	Ille non dormi.		
+30340	4477138	Illa non dormi.		
+30381	3589588	Io ha facite un sonio estranie.		
+30381	3589589	Io faceva un sonio estranie.		
+30738	3447923	Io va incontrar te illac.		
+30738	7875194	Io vos videra illac.		
+30738	7875195	Io vos videra ibi.		
+30787	3628043	Illa le appoiava quandocunque ille habeva problemas.		
+30787	3628044	Illa sempre le appoiava quando ille habeva problemas.		
+30909	3817590	Io non legeva.		
+30909	3817591	Io non ha legite.		
+31116	6710452	An iste sede es libere?		
+31116	6710453	Es iste sede libere?		
+31191	3706883	Illes me ama totes.		
+31191	5518698	Tote le mundo me ama.		
+31406	812885	Lituania es membro del Union Europee.		
+31406	1177870	Lituania es membre del Europani Unione.		
+31440	2720772	Ille cognosce multe personas.		
+31440	2720773	Ille cognosce multe gente.		
+31511	5531586	Ille pella le pomo de illa.		
+31511	5531587	Ille pella le malo de illa.		
+32259	3704794	Le morte es similar al somno.		
+32259	3704795	Le morte es simile al somno.		
+32316	5601117	Io salvava tu vita.		
+32316	5601119	Io ha salvate tu vita.		
+32353	3579723	Illes son infantes.		
+32353	3580818	Illes es infantes.		
+32435	5577791	Ascolta tu corde.		
+32435	5577793	Ascolta vostre corde.		
+32441	3697758	Ille nunquam perde le capite.		
+32441	3697759	Ille non perde le capite jammais.		
+32458	3188048	Io ama papiliones.		
+32458	3188050	Le papiliones me place.		
+32666	879566	Carl semblava multo felice.		
+32666	879567	Carl pareva multo felice.		
+32669	814639	Un spongia absorbe aqua.		
+32669	3078315	Le spongia absorbe le aqua.		
+32728	3932677	Esque io debe lavar le lactuca?		
+32728	3932680	Debe io lavar le lactuca?		
+32754	3704844	Esque existe aqua super Marte?		
+32754	3704845	Esque il ha aqua super Marte?		
+32798	3807684	Isto non es tu cultello.		
+32798	3815950	Iste non es vostre cultello.		
+32871	820979	Nigre te va ben.		
+32871	820980	Nigre te sta ben.		
+32871	3140078	Le nigre te conveni.		
+32932	1483874	Esque Moscova vos place?		
+32932	2714032	Como vos ha placite Moscova?		
+32948	824947	Omne homines es equal.		
+32948	2679689	Le homines es totes equal.		
+32955	5531593	Le pomo ha cadite!		
+32955	5531594	Le pomo cadeva!		
+32955	5531595	Le malo ha cadite!		
+32955	5531596	Le malo cadeva!		
+33511	1204094	Io desira que io esserea juvene.		
+33511	3777999	Si al minus io esseva plus juvene.		
+33840	826302	Ille habita in le campania.		
+33840	2720794	Ille vive foris del urbe.		
+34287	3658401	Ille non sape le distinction del ben e del mal.		
+34287	3658402	Ille non sape distinguer le ben e le mal.		
+34519	2668411	Le suppa es ardente.		
+34519	3627120	Le suppa es multo calde.		
+34833	3813437	Aliquando, tu sonio devenira realitate.		
+34833	3817186	Aliquando, vostre sonio devenira realitate.		
+35269	1290896	Le tempesta destrueva tote le urbe.		
+35269	5519867	Le tempesta ha destruite le urbe in toto.		
+35474	826475	Que bon tiro!		
+35474	826476	Que bon tirator!		
+35912	824784	Tu me mancara quando tu es via.		
+35912	824785	Tu me mancara multo si tu parti.		
+35912	824786	Quantu tu parti tu me mancara multo.		
+35912	824788	Quando tu parti, tu me mancara.		
+35912	3817868	Tu a nos totes mancara quando tu partira.		
+36129	6588488	A mi patre il place que su caffe sia forte.		
+36129	6588489	A mi patre il place le caffe forte.		
+36236	3189931	Tu catto es nigre.		
+36236	6591792	Tu catta es nigre.		
+36431	5574301	Mi color preferite es blau.		
+36431	5574304	Mi color favorite es blau.		
+36454	2693812	Io lege un magazine.		
+36454	2693813	Io lege un revista.		
+36468	2700048	Helen sempre obtene le melior resultatos in su classe.		
+36468	2700052	Helen es semper le melior alumna del classe.		
+36533	7742998	Tom bibeva alique.		
+36533	7742999	Tom bibeva.		
+36772	2979453	Le portugese es un idioma que proveni del latino.		
+36772	2979455	Le portugese es un lingua proveniente del latino.		
+36845	1300658	Le dolor, in general, ha disparite.		
+36845	2344338	Le dolor ha disparite in major parte.		
+37370	2909796	Le diabolo non es tanto timibile como on le pictura.		
+37370	2909844	Al oculos del pavor toto es grande.		
+37550	5531724	Illes compra pan.		
+37550	7947390	Illas compra pan.		
+37555	2856503	Al infantes le amor es necesse.		
+37555	3942708	Le infantes ha besonio de amor.		
+38026	3132280	Io vole reguardar le television.		
+38026	3132281	Io vole mirar le television.		
+38758	2344430	Io es un vetule homine.		
+38758	2344432	Io es un vetere homine.		
+39420	3194799	Esque tu parla bulgaro?		
+39420	3194800	Esque vos parla bulgaro?		
+39420	3194802	Parla vos bulgaro?		
+39420	3194803	Parla tu bulgaro?		
+39458	2800146	Que significa "Tatoeba"?		
+39458	3987849	Que significa le parola Tatoeba?		
+39459	3862675	Qual es tu platto favorite?		
+39459	3862676	Qual es vostre platto favorite?		
+39463	2702814	Proque non lo comprende tu?		
+39463	2763377	Proque tu non comprende?		
+39463	2763378	Proque vos non comprende?		
+39463	2763477	Proque tu non intende?		
+39463	2763478	Proque vos non intende?		
+39593	3072231	Esque vos ha finite de leger iste libro?		
+39593	3817580	Ha tu jam legite le libro?		
+39653	3160218	Ille ha cadite in le fluvio.		
+39653	3160222	Ille cadeva in le fluvio.		
+39667	825856	Le computator nos sparnia tempore e problemas.		
+39667	1487029	Le computatores nos salva multe tempore e penas.		
+40125	1661431	Io diceva que il esserea melior si illa va sol.		
+40125	1661434	Io proponeva que illa va sol.		
+40142	3206887	Io conta con tu presentia.		
+40142	3206888	Io conta con vostre presentia.		
+40227	1200467	Regrettabilemente, mi patre non es in casa.		
+40227	1200468	Io lo regretta, ma mi patre non es ci.		
+40253	822931	Ille gania plus moneta de lo que ille pote expender.		
+40253	3353161	Illa gania plus que lo que dispende.		
+40299	3813305	Ha tu jam solvite tote le problemas?		
+40299	3817067	Ha vos jam solvite tote vostre problemas?		
+40348	2344546	Io amarea saper parlar anglese.		
+40348	3778054	Si al minus io sapeva parlar le anglese!		
+40590	2756556	Non specta le television.		
+40590	2756557	Non mira le television!		
+40590	2756592	Non specta le television, si il vos place.		
+40625	1479202	Ille non cessa surprender me.		
+40625	2344476	Ille non cessa de surprender me.		
+40625	2344481	Ille sempre me surprende.		
+40727	824828	Io te ama precisemente como tu es.		
+40727	3393138	Io vos ama pro qui vos es.		
+40727	3393141	Io te ama pro qui tu es.		
+41604	1307032	Esque Mary ha jam comenciate?		
+41604	1307033	Ha Mary jam comenciate?		
+41896	829527	Io le diceva que facer.		
+41896	829528	Io le diceva lo que ille debeva facer.		
+41911	3351451	Il non importa lo que tu lege, sed como tu lege.		
+41911	3351756	Lo que importa non es lo que on lege, ma como on lege.		
+41951	2691563	Ille es multo sensibile al frigido.		
+41951	3105077	Ille es multo pron al frigido.		
+42276	3813280	Le unic cosa que tu debe facer es applicar te plus a tu labor.		
+42276	3817160	Le unic cosa que vos debe facer es applicar vos plus a vostre labor.		
+42290	815285	Il se monstrava que iste rumor esseva sin fundamento.		
+42290	2716896	Casualmente, le rumor se ha revelate como false.		
+43681	6888193	Mi auto es defectuose.		
+43681	6888197	Mi auto es in panna.		
+43861	6953809	Le imperator non porta qualcunque vestimentos.		
+43861	6953812	Le imperator ha nulle vestimentos.		
+44456	3817646	Io approba tu plano.		
+44456	3817647	Io approba vostre plano.		
+44457	3195662	Conta me tu plano.		
+44457	3195663	Parla me de tu plano.		
+44805	2989494	Esque tu ha elegite?		
+44805	2989501	Esque vos ha elegite?		
+44805	2989505	Esque tu elegeva?		
+44805	2989509	Esque vos elegeva?		
+44805	2989516	Ha tu elegite?		
+44805	2989517	Ha vos elegite?		
+44805	2989525	Elegeva tu?		
+44805	2989528	Elegeva vos?		
+44872	2865724	Que pensa vos del libro?		
+44872	2865725	Que pensa tu del libro?		
+45000	813239	Si solmente le pluvia cessarea!		
+45000	3778059	Si al minus le pluvia stoppava.		
+45000	3778060	Si al minus il cessava de pluver.		
+45014	7532374	An tu ama le nive?		
+45014	7532377	Ama tu le nive?		
+45014	7532383	Te place le nive?		
+45014	7532386	An le nive te place?		
+45107	2700347	Que tu non te intromitte in nostre conversation.		
+45107	2700348	Que tu non interrumpe nostre conversation.		
+45112	7892032	Io vole parlar con tu matre.		
+45112	7892033	Io vole parlar con vostre matre.		
+45324	831414	On me confunde frequentemente con mi fratre.		
+45324	3188942	Io es sovente confundite con mi fratre.		
+45330	3704390	Io non vive pro eder; io ede pro viver.		
+45330	3704392	Io non vive pro mangiar; io mangia pro viver.		
+45854	818680	Le dinar es preste, dunque nos pote mangiar quandocunque nos vole.		
+45854	1501790	Le cena es preste; nos pote mangiar quando nos desira.		
+46542	2832740	Usque a ora il ha habite nulle problema.		
+46542	2832742	Il non ha habite ulle problema usque a ora.		
+46750	3132333	Ille curre rapidemente.		
+46750	6933708	Ille ambula rapidemente.		
+46968	962209	Es illa vostre filia unic?		
+46968	962211	Es illa su filia unic?		
+46968	962213	Es illa lor filia unic?		
+48067	2673318	On vende carne in iste magazin.		
+48067	2673320	In iste boteca nos vende carne.		
+49404	3112551	Pone tu cosas al latere.		
+49404	3112553	Pone al latere tu cosas.		
+49720	2718608	Tu deberea haber te presentate al puera.		
+49720	2718609	Vos deberea haber se presentate al puera.		
+49883	6102189	Esque tu trovava tu libro?		
+49883	6102190	Esque vos trovava vostre libro?		
+50222	2752728	Le die esseva calorose.		
+50222	3706827	Il esseva un jorno calorose.		
+50279	3813244	Como osa tu parlar me assi?		
+50279	3817060	Como osa vos parlar me assi?		
+50506	5569833	Ille habeva un filia.		
+50506	5569834	Ille ha habite un filia.		
+51378	3838450	Ille die venira.		
+51378	3838451	Ille jorno venira.		
+51462	2447435	Illes vive a proximitate.		
+51462	2447436	Illes vive presso.		
+51549	3813414	Tu te habituara tosto a viver hic.		
+51549	3817133	Tu tosto te habituara a viver hic.		
+51682	2673387	Ambes son multo intelligente.		
+51682	2673408	Ambes son multo perspicace.		
+52400	2679559	Toto ha su limites.		
+52400	2679578	Il ha un limite pro toto.		
+52400	3108205	Toto ha un limite.		
+52917	4061351	Io apprendera esperanto.		
+52917	4061356	Io va apprender esperanto.		
+53599	5559221	Ubi tu nata?		
+53599	5559222	Ubi vos nata?		
+54226	2812359	Traducer es trair.		
+54226	2813224	Le traductor es un traitor.		
+54647	3115378	Su comportamento me ha enoiate.		
+54647	3115379	Su comportamento me enoiava.		
+54647	3115380	Su conducta me ha vexate.		
+54647	3115381	Su conducta me vexava.		
+54647	3115382	Su comportamento me ha lassate contrariate.		
+54647	3115383	Su conducta lassava me contrariate.		
+54707	1417133	Finalmente, nihil continua eternemente.		
+54707	1441542	Al fin, nihil perdura pro sempre.		
+55377	3274622	Nos capturava duo vulpes.		
+55377	3274623	Nos ha capturate duo vulpes.		
+55908	5601319	Ille ha salvate le princessa.		
+55908	5601320	Ille salvava le princessa.		
+57024	7794947	Io non les considera como mi amicos.		
+57024	7794949	Io non las considera como mi amicas.		
+57805	2701999	Tu es ancora ci?		
+57805	2704356	Es tu ancora hic?		
+57805	3817913	Ha ille venite?		
+57819	2478560	Pensa tu que illo le placera?		
+57819	2478562	Pensa tu que ille lo appreciara?		
+57943	6459591	Io non vos bloca.		
+57943	6459592	Io non te bloca.		
+57943	6459593	Io non te obstrue.		
+57943	6459594	Io non vos obstrue.		
+59507	3191091	Vos esseva espaventate.		
+59507	3191092	Tu esseva espaventate.		
+59512	3086268	Ille time.		
+59512	3086269	Ille ha timor.		
+59606	6937895	Ille sembla haber fame.		
+59606	6937896	Ille pare haber fame.		
+59650	2476850	Io esseva correcte.		
+59650	2479172	Io habeva ration.		
+59859	3564533	Tom habeva un incubo.		
+59859	3564534	Tom ha habite un incubo.		
+60016	3279228	Illes non essera disillusionate.		
+60016	7807008	Illes non essera disappunctate.		
+60364	3813441	Parla me de tu vita quotidian.		
+60364	3817213	Parla me de vostre vita quotidian.		
+60636	820658	Illes vive al etage hic infra.		
+60636	820659	Illes vive al etage in basso.		
+60769	3129681	Illa es un soniator.		
+60769	4022813	Ille sonia.		
+62186	824865	Io te ama, cara mie.		
+62186	824868	Io te ama, mi tresor.		
+62618	2721257	Io ligava libros.		
+62618	2721258	Io ha ligate libros.		
+62636	3706627	Io diceva le veritate.		
+62636	3706629	Io ha dicite le veritate.		
+62840	3622969	Io salutava le studiantes con un prisa de manos.		
+62840	3622970	Io salutava le studentes con un prisa de mano.		
+63074	3600023	Tu cantava.		
+63074	3600025	Tu ha cantate.		
+63074	3600026	Vos cantava.		
+63074	3600027	Vos ha cantate.		
+63361	4427921	Le feminas son delicate.		
+63361	4427922	Le feminas son sensibile.		
+63361	4427923	Le feminas son susceptibile.		
+63473	3212003	Esque tu sposa sape guidar?		
+63473	3212008	Esque vostre sponsa sape guidar?		
+63504	5569245	Tu es nervose.		
+63504	5569246	Vos es nervose.		
+63510	3807683	Non morde tu ungulas.		
+63510	3815891	Non rode tu ungulas.		
+63510	3815893	Non morde vostre ungulas.		
+63510	3815894	Non rode vostre ungulas.		
+63982	3075428	Vos nata multo celeremente.		
+63982	3075429	Vos nata como un pisce.		
+64255	3087475	Desde alora nos es amicos le un del altere.		
+64255	3840746	Nos es amicos desde alora.		
+64255	3840747	Nos es amicas desde alora.		
+64255	3840748	Nos ha essite amicos desde alora.		
+64255	3840749	Nos ha essite amicas desde alora.		
+64517	3813531	Io ha lassate tu parapluvia in le autobus.		
+64517	3817441	Io ha oblidate tu parapluvia in le omnibus.		
+64517	3817444	Io ha oblidate vostre parapluvia in le bus.		
+64546	2737364	Io non pote levar me.		
+64546	3041591	Io non pote stoppar.		
+65258	2700349	Nos ha trovate lo que nos cercava.		
+65258	2700350	Nos ha trovate le cosa que nos cercava.		
+66214	7898883	Necuno mori.		
+66214	7898884	Nemo mori.		
+66575	7853234	Tom jaceva.		
+66575	7853235	Tom cubava.		
+66999	5606147	Illes comprava.		
+66999	5606149	Illas comprava.		
+66999	5606150	Illes ha comprate.		
+66999	5606151	Illas ha comprate.		
+67006	3416296	Illa ha essite arrestate.		
+67006	3416297	Illa esseva arrestate.		
+67623	824813	Io te ama plus que io ama la.		
+67623	824870	Io te ama plus que ille.		
+67921	5578287	Aperi tu corde.		
+67921	5578292	Aperi vostre corde.		
+68174	818052	Io vole apprender francese.		
+68174	4107197	Io vole apprender le francese.		
+68174	4107216	Io vole studiar le francese.		
+68174	4107222	Io vole studer le francese.		
+68174	4107283	Il me placerea studer le francese.		
+68174	4107284	Il me placerea studiar le francese.		
+68192	3835581	Tom parla le francese tamben.		
+68192	3835585	Tom parla anque le francese.		
+68487	2723188	Nos ha volate super le Atlantico.		
+68487	2723190	Nos volava super le Oceano Atlantic.		
+68588	3351764	Que illes facerea sin nos?		
+68588	3353101	Que facerea illes sin nos?		
+69458	5568827	Vole tu glacie?		
+69458	5568828	Vole vos glacie?		
+69458	5568829	Esque tu vole glacie?		
+69458	5568830	Esque vos vole glacie?		
+69463	3212852	Tote le studentes esseva presente.		
+69463	3212853	Tote le studiantes esseva presente.		
+70158	1305494	Ille es scientista.		
+70158	1305495	Ille es scientifico.		
+70279	2701927	Illa se sedeva al latere de ille.		
+70279	2701930	Illa se sedeva a presso de ille.		
+70888	3843028	Tu es mi inimico.		
+70888	3843032	Tu es mi inimica.		
+70888	3843036	Vos es mi inimicos.		
+70888	3843039	Vos es mi inimicas.		
+71154	3195690	Esque io pote confider in ille?		
+71154	3195692	Pote io fider me ad ille?		
+71481	1451628	Me place prender photos.		
+71481	1451630	Io ama prender photos.		
+71481	2695018	Il me place designar.		
+71504	2700999	A illa le placeva parlar de se mesme.		
+71504	2701005	A illa le placeva conversar super se mesme.		
+72055	1301858	Io time que iste clave non va.		
+72055	1301859	Infortunatemente iste clave non entra.		
+72455	3408215	Tu sape que io te ama.		
+72455	3416268	Vos sape que io ama vos.		
+72881	7772695	Proque tu non resta un momento?		
+72881	7772698	Proque tu non remane un momento?		
+73709	2698703	Io va al casa de Tom.		
+73709	4469902	Io trovara Tom.		
+73768	2704255	Iste voce es de Tom.		
+73768	2704256	Il es le voce de Tom.		
+74134	1118860	Illa gusta spectar aves.		
+74134	3206103	Illa ama observar aves.		
+74487	4483918	Tom non ha telephonate.		
+74487	4483919	Tom non ha appellate.		
+74861	3072544	Cognosce vos iste homine?		
+74861	3072545	Esque vos cognosce iste viro?		
+74992	830899	Nos debe tener un diario cata die.		
+74992	830900	Nos debe tener un jornal cata jorno.		
+75113	1672872	Qual es vostre fructo favorite?		
+75113	3240769	Qual es tu fructo preferite?		
+75597	5601348	Tom me ha salvate.		
+75597	5601349	Tom me salvava.		
+75908	5557270	Io iva al supermercato.		
+75908	5557369	Io esseva in le supermercato.		
+76430	822885	George ha un pomo de Adam incredibilemente grande.		
+76430	822886	George ha un nodo guttural incredibilemente grande.		
+76678	6888377	Tom lo ha vidite.		
+76678	6888378	Tom le ha vidite.		
+76748	6489448	Io lo perdeva.		
+76748	6489449	Io ha perdite lo.		
+78887	3883721	Illes adoptava le orphano.		
+78887	3883723	Illes adoptava le orphana.		
+79387	7952167	Io torturava le prisioneros.		
+79387	7954969	Io ha torturate le prisioneros.		
+80609	3131803	Isto es le loco exacte ubi illo ha evenite.		
+80609	3131806	Il esseva exactemente hic que illo ha evenite.		
+80833	3197844	Io te attendera hic.		
+80833	3197850	Io vos attendera hic.		
+82152	2853761	Io studiara multo.		
+82152	2853762	Io va studiar multo.		
+82158	2853753	Io viagiara deman.		
+82158	2853754	Io va viagiar deman.		
+82341	3705941	Tu non pote disdicer le appunctamento.		
+82341	3705945	Vos non pote cancellar le appunctamento.		
+82500	3542994	Io sempre habeva gusto pro musica.		
+82500	3542995	Io sempre amava le musica.		
+82830	3565724	E le avo, esque tu non le va a inhumar?		
+82830	3565728	E le avo, esque vos non le sepelira?		
+83007	3436139	Io videra si Tom es hic.		
+83007	3436142	Io va vider si Tom es ci.		
+83009	3436133	Io non ha essite honeste.		
+83009	3436136	Io non esseva honeste.		
+83009	3436137	Io non era honeste.		
+83120	2767659	Io es un amante de lo que es belle.		
+83120	2767661	Io ama lo que es belle.		
+83133	818056	Debe io facer venir un taxi pro vos?		
+83133	4079325	Esque vos vole que io appella un taxi?		
+83216	3532460	Le fortalessa ha cadite.		
+83216	3532461	Le fortalessa cadeva.		
+83218	3532408	Que haberea tu facite?		
+83218	3532410	Que haberea vos facite?		
+83220	3531955	Io crede que isto non essera multo difficile.		
+83220	5231375	Io crede que il non essera si difficile.		
+83467	3590639	Le rocchetta explodeva pauc secundas post le lanceamento.		
+83467	3590640	Le rocchetta ha explodite poc secundas post le lanceamento.		
+83477	3589760	Io non poteva non oscitar.		
+83477	3589764	Io non ha potite non oscitar.		
+83635	3599744	Emilia face un demanda a Quinto.		
+83635	3599749	Emilia face un question a Quinto.		
+83645	3598220	Io ha ancora besonio de poner vos alicun questiones.		
+83645	3598221	Io ha besonio de poner te alicun altere questiones.		
+83671	3595762	In Gallia il ha multe fluvios.		
+83671	3595763	In Gallia es grande le numero de fluvios.		
+83683	3595045	Le gente non ha moneta.		
+83683	3595048	Le personas non ha pecunia.		
+83694	2738716	Protege te contra le apes.		
+83694	2738717	Attention al apes!		
+83919	3103012	Le absentes ha sempre torto.		
+83919	4411671	Le absente semper es sin ration.		
+84031	826458	Le contrario de impractic es practic.		
+84031	826459	Le opposito de commode es incommode.		
+84143	1306776	Ille ha armas potente.		
+84143	1306777	Ille ha bracios potente.		
+84608	3696676	Ille se retirava del club.		
+84608	3696678	Ille se ha retirate del club.		
+84818	814440	Io es secur que io la videva duo annos retro.		
+84818	814441	Io es secur de haber la vidite duo annos retro.		
+85028	1302173	Duo drappos esseva sur le lecto.		
+85028	5231485	Il habeva duo drappos sur le lecto.		
+87088	3756874	Io non deberea jammais haber venite hic.		
+87088	3756879	Io nunquam deberea haber venite hic.		
+87621	3196329	Mi auto is illac.		
+87621	3196331	Mi automobile is ibi.		
+87882	7855910	Tom admira tu corage.		
+87882	7855911	Tom admira vostre corage.		
+88045	1481416	Audi tu alicun cosa?		
+88045	2661023	Ha tu audite alco?		
+88060	7977033	Tom es strabe.		
+88060	7977034	Tom ha strabismo.		
+88876	3189939	Esque tu me odia?		
+88876	3189940	Esque vos me odia?		
+89019	3087532	Si tu parlara a un homine in un lingua que ille comprende, isto ira a sua capite. Si tu le parlara in su lingua, isto ira a su corde.		
+89019	3545738	Si nos parla a un homine in un lingua que ille comprende, illo va a su mente. Si nos le parla in su lingua, illo va a su corde.		
+91023	3706812	Esque illo ibi es vostre can?		
+91023	3706813	Esque illo ibi es tu can?		
+91269	1443404	Ubi se trova le zoo?		
+91269	1495593	Ubi se trova le jardin zoologic?		
+91276	3748232	Le vita non consiste solmente in bon momentos.		
+91276	5623428	In le vita il ha le altos e le bassos.		
+91426	6698075	Tu mandava mi vita al merda.	8764	
+91426	6698077	Tu ha futuite mi vita.	8764	
+91603	2748452	Quante fratres ha vos?		
+91603	2748453	Quante fratres ha tu?		
+91833	6888373	Compra me nihil!		
+91833	6888374	Non compra me alcun cosa.		
+91845	6896748	Esque vos es un extraterrestre?		
+91845	6896752	Es vos un extraterrestre?		
+91845	6896755	Es tu un extraterrestre?		
+91845	6896758	Es vos un estraniero?		
+91845	7855937	Veni tu de un altere planeta?		
+91874	6535868	Nos non nos intende.		
+91874	6597908	Nos son inimicos.		
+91874	6597909	Nos son inimicas.		
+91999	2695649	Io non osa parlar le.		
+91999	2695651	Io non osa parlar con ille.		
+92013	5606065	Io comprava.		
+92013	5606066	Io ha comprate.		
+92048	3210338	Le animales ora curre.		
+92048	3210341	Le animales curre.		
+92052	3194679	Celle schola ha essite claudite.		
+92052	5490182	Illes claudeva celle schola.		
+92106	3353125	Iste es le jornal del die.		
+92106	3353126	Iste es le jornal de hodie.		
+92396	2695399	Io a pena comencia.		
+92396	2839587	Io ha justo ora comenciate.		
+93044	4078985	Io es de accordo con tu conditiones.		
+93044	4078987	Io accepta vostre conditiones.		
+93358	3705362	Le arma homicidal non ha essite trovate.		
+93358	3705364	Le arma homicidal non esseva trovate.		
+93362	3353259	Io non ha prejudicios.		
+93362	3408207	Io non es prejudiciose.		
+93485	7782117	Mangia ubi tu vole.		
+93485	7782119	Mangia ubi vos vole.		
+93683	3765139	Si Deo voleva que nos haberea un filio!		
+93683	3778733	Si al minus nos habeva un filio!		
+94490	7874932	Me place le solitate.		
+94490	7874933	Me place le solitude.		
+94490	7874935	Io ama le solitude.		
+94490	7874936	Io ama le solitate.		
+94546	3699432	Ille es un espaniol authentic.		
+94546	3699433	Ille es un hispano genuin.		
+94620	1435548	Io volerea dansar con vos.		
+94620	1435571	Io tanto amarea dansar con tu.		
+95118	2722451	Tu pare relaxate.		
+95118	2940759	Vos pare relaxate.		
+96765	3222625	Esque tu ama tu infantes?		
+96765	3222626	Esque vos ama vostre infantes?		
+97007	6705708	An tu mamma sape?		
+97007	6705710	Lo sape tu mamma?		
+97077	6584826	Io non es tu filia.		
+97077	6584827	Io non es vostre filia.		
+97088	3242728	Mangia lentemente. Sapora tu alimento.		
+97088	3242729	Mangia lentemente. Sapora vostre alimento.		
+97197	3195717	Pote vos oblidar vostre lingua materne?		
+97197	3195720	Esque tu pote oblidar tu lingua materne?		
+98299	6698093	Que merda tu diceva?	8764	
+98299	6698094	Que merda tu ha dicite?	8764	
+99674	7460587	Jupiter es un planeta gigante.		
+99674	7460616	Jupiter es un grande planeta, nonne?		
+99933	5498292	Illes es identic.		
+99933	5498294	Illas es identic.		
+99942	3637731	Illes es differente.		
+99942	3637732	Illas es differente.		
+100924	3232060	Tu parla germano.		
+100924	3232061	Vos parla germano.		
+102840	815430	On non senti dolor a un corpore estranie.		
+102840	3263668	Es indolor le colpo super le testa extranee.		
+103822	3817602	Il ha nihil a mangiar.		
+103822	3817604	Il non ha ulle cosa a mangiar.		
+104449	6617378	Io les lassava vader.		
+104449	6617379	Io les lassava partir.		
+105512	3093303	Ille veni deman.		
+105512	3807690	Ille venira deman.		
+106192	7570724	Tom pare addormite.		
+106192	7570727	Tom sembla dormir.		
+106352	2979694	Il non es tanto difficile quanto vos pensa.		
+106352	2979695	Il non es assi difficile como tu pensa.		
+106647	3926253	Tom non permitteva a Mary de basiar le.		
+106647	3926254	Tom non permitteva Mary a basiar le.		
+107108	2695654	Il non me place que on me tracta como un infante.		
+107108	2695656	Il non me place esser tractate como un infante.		
+107415	7855947	Le porta es ora aperite.		
+107415	7855948	Le porta es nunc aperite.		
+107841	3762716	Toto esseva troppo facile.		
+107841	3762717	Toto ha essite troppo facile.		
+108050	1441965	Il es regrettabile que io non pote accompaniar te.		
+108050	2478568	Io lo regretta, ma io non pote accompaniar te.		
+108176	1479209	Nos sia amicos.		
+108176	1479210	Que nos es amicos.		
+108176	2838662	Vole tu esser mi amico?		
+109325	3757085	Io deberea haber dicite nihil.		
+109325	3757087	Io non deberea haber dicite ulle cosa.		
+109664	815606	Per favor non interrumpe me quando io parla.		
+109664	3590631	Per favor, non me interrumpe durante que io parla.		
+109664	3590632	Non me interrumpe quando io parla, si il vos place.		
+109664	3590633	Vole ben non interrumper me durante que io parla.		
+110798	7480377	Mi sposa es palestine.		
+110798	7480378	Mi marita es palestine.		
+110798	7480379	Mi uxor es palestine.		
+111170	6888138	Le catta dormi.		
+111170	6888154	Le catto dormi.		
+111383	3227133	Le gusta le mangiar italian.		
+111383	3227134	Le gusta le cocina italian.		
+113391	2665206	Iste nubes nigre annuncia le pluvia.		
+113391	5760348	Ille nubes obscur annuncia pluvia.		
+114179	1819086	Illa le adjutava displaciar se de su mal disposition.		
+114179	1851319	Illa le adjutava a superar su mal humor.		
+114295	2721281	Fures ha rapinate le museo.		
+114295	2721282	Fures ha piliate le museo.		
+114468	813225	Felice es illa qui se marita con le filio de un matre morte.		
+114468	3118221	Felice es illa qui se marita con un homine cuje matre es jam morte.		
+114550	3698836	Ille refusava le mangiar con disgusto.		
+114550	3698837	Ille rejectava le mangiar con repugnantia.		
+115091	3216159	Es tu secur que tu vole isto?		
+115091	3216160	Es vos secur que vos vole isto?		
+115343	1409552	Il ha poc aqua in le situla.		
+115343	3123415	Il ha un pauco de aqua in le situla.		
+115956	3647807	Io oblidava mi contrasigno.		
+115956	3647808	Io ha oblidate mi contrasigno.		
+116119	3987903	Il es prohibite piscar hic.		
+116119	3987906	Le pisca es interdicte hic.		
+117250	3807616	Io non la ha jammais vidite rider.		
+117250	3807618	Io nunquam la ha vidite rider.		
+117259	5569773	Io non ha jammais vidite un iride.		
+117259	5569774	Io nunquam ha vidite un iride.		
+117394	1305579	Non mitte le naso in su affaires.		
+117394	1305583	Non ingere te in su affaires.		
+117479	2476882	Nos ha un sol chance.		
+117479	3132187	Nos ha solmente un opportunitate.		
+117859	3706863	Il non esseva un burla.		
+117859	3706866	Il non esseva un phrase burlesc.		
+117865	3706697	Isto es un mentita flagrante.		
+117865	3706698	Isto es pur mentita.		
+118057	6887522	Nostre stock es exhauste pro le momento.		
+118057	6887527	Actualmente nos non lo ha in stock.		
+118727	2728035	Io lo face un vice per septimana.		
+118727	2728036	Io lo face cata septimana.		
+118740	3464047	Nunc mi vita vadera melio!		
+118740	3464048	Ora mi vita ira melio!		
+119295	3701335	Porta foras iste scopatura.		
+119295	3701336	Porta foras iste immunditias.		
+119295	3701337	Porta foras iste residuos.		
+119475	3762813	Como pote io exir?		
+119475	3762817	Como pote io sortir?		
+119848	3701288	Limita te al factos.		
+119848	3701289	Limita vos al factos.		
+119881	3197912	Io nunquam dubitava de isto.		
+119881	3197914	Io ha nunquam dubitate de isto.		
+119881	3197917	Io non jammais dubitava de isto.		
+119881	3197918	Io non ha jammais dubitate de isto.		
+120368	3868912	Qui comprava isto pro te?		
+120368	3868914	Qui ha comprate isto pro te?		
+120447	3692863	Esque vos ha le resto?		
+120447	3692870	Esque vos ha moneta?		
+120925	3526914	Il me placerea que isto es ver.		
+120925	3778014	Si al minus isto esseva ver!		
+121093	3423333	Isto ha vermente succedite.		
+121093	3423336	Isto ha realmente occurrite.		
+121093	3423338	Isto ha in effecto accidite.		
+121093	3423340	Isto ha vermente evenite.		
+122403	2810626	Non face isto, si il vos place.		
+122403	3994324	Io voleva que tu non facerea isto.		
+122411	3408194	Tom me ha indicate le strata.		
+122411	3408198	Tom me indicava le strata.		
+122702	3813561	Io te prohibi fumar.		
+122702	3817452	Io vos prohibi fumar.		
+123618	1472855	Ille sempre oblida alicun cosa.		
+123618	3413374	Ille sempre se oblida del cosas.		
+124133	3192432	Io non crede que nos habera tempore sufficiente.		
+124133	3192433	Io crede que nos non habera tempore sufficiente.		
+124159	7856251	Tom rumpeva con me.		
+124159	7856252	Tom ha rumpite con me.		
+124713	3858346	Nemo se rememora.		
+124713	3858347	Necuno se rememora.		
+124942	7851543	Tom ha legite multe libros.		
+124942	7851544	Tom legeva multe libros.		
+125408	6937867	Inricchi vos!		
+125408	6937868	Inricchi te!		
+126141	3086284	Leva te e presenta te, per favor.		
+126141	3086297	Leva vos e face vos cognoscer, per favor.		
+126149	3206861	Io le considera como mi inimico.		
+126149	5505507	Io le reguarda como inimico.		
+126553	3762840	Como es tu gamba?		
+126553	3762842	Como es vostre gamba?		
+126788	826877	Plure succussas legier sequeva le seismo.		
+126788	826879	Diverse succussas legier sequeva le tremor de terra.		
+127677	5532860	Ille burla sempre.		
+127677	5532861	Ille es sempre burlante.		
+127677	5532862	Ille scherza sempre.		
+127677	5532863	Ille es sempre scherzante.		
+127779	1302199	On crede lo que on vide.		
+127779	2784167	Un imagine vale plus que mille parolas.		
+127825	1759443	Le Terra es troppo parve.		
+127825	2804004	Le terra es multo parve.		
+128129	825558	Es tu libere iste week-end?		
+128129	825559	Es tu libere iste fin de septimana?		
+128586	7795822	Nos non son le policia.		
+128586	7795823	Nos non es le policia.		
+128586	7795831	Nos non son policieros.		
+128586	7795832	Nos non es policieros.		
+129000	812900	Su longe capillos esseva completemente molliate.		
+129000	2703255	Le longe capillos de illa esseva toto molliate.		
+129469	3436167	Tu ha un visitator.		
+129469	3438145	Tu ha un visitante.		
+129516	3408191	Tom es assatis ric.		
+129516	3408192	Tom es satis ric.		
+129516	3408193	Tom es bastante ric.		
+129608	3408223	Tu non lo pote negar.		
+129608	3408225	Tu non pote negar isto.		
+129707	3762771	Esque iste es tu sposa?		
+129707	3762773	Esque illa es vostre sposa?		
+129804	3847387	Nos ha finite justo ora.		
+129804	3847389	Nos ha terminate justo ora.		
+129943	3834373	Illes ha sucro.		
+129943	3834374	Illas ha sucro.		
+131221	827350	Illa poneva un poco de moneta al latere pro un jorno pluviose.		
+131221	827354	Illa economisava un poco de moneta pro tempores difficile.		
+131324	1516901	Non plora. Ego te ama.		
+131324	6732413	Non plorar. Io te ama.		
+131752	1307325	Io translocava hic heri.		
+131752	1307326	Io me installava in iste casa heri.		
+133950	7278369	Illas son realmente lasse.		
+133950	7278372	Illas son realmente fatigate.		
+134187	2795966	Le parolas que uno parla es portate via per le vento; illos que uno scribe remane.		
+134187	4436675	Le parolas vola, le scriptos remane.		
+134480	2447486	Le indicator de combustibile es rupte.		
+134480	2447487	Le indicator de carburante es rupte.		
+134978	827130	Ille non se fide plus al doctor.		
+134978	827131	Ille non plus ha confidentia in le medico.		
+134988	5622387	Il es rigorosemente prohibite fumar.		
+134988	5622390	Fumar es strictemente prohibite.		
+135680	3464060	Illa me preparava the.		
+135680	3464061	Illa me ha preparate the.		
+136323	1435423	Quid es mal esser nude in vostre proprie domo?		
+136323	1435433	Il ha nulle damno esser nude in su proprie domo!		
+136417	815392	Que es super le tabula?		
+136417	6888379	Que ha il in iste officio?		
+136559	5532797	Tom combureva le littera.		
+136559	5532798	Tom ha comburite le littera.		
+136628	3259513	Non subestima tu proprie fortia.		
+136628	3259514	Non subestima vostre proprie fortia.		
+138046	831515	Quales es tu punctos forte?		
+138046	3240902	Quales es vostre punctos forte?		
+138074	826500	Il habeva duo tortas.		
+138074	826501	Il habeva duo pastisserias.		
+138316	2344654	Il sembla que ille crede lo que ille dice.		
+138316	2344655	Ille sembla creder lo que ille dice.		
+139032	3211529	Mi auto es a vostre disposition.		
+139032	3211530	Mi automobile es a tu disposition.		
+139118	815171	Tote le flores in le jardin ha marcite per manco de aqua.		
+139118	1516783	Tote le flores del jardin moriva a causa del manco de aqua.		
+139267	3839930	Ben. Nemo manca.		
+139267	3840816	Bon. Necuno es absente.		
+141012	3413372	Ille studia sempre.		
+141012	3413373	Ille studia a omne momento.		
+141014	3595235	Ille es sempre parate.		
+141014	3595242	Ille es sempre preste.		
+141456	3751182	In qual mense nos es ora?		
+141456	3751184	In que mense nos es nunc?		
+141811	1187819	Ma ille besoniava un labor.		
+141811	2719798	Ma ille habeva besonio de un empleo.		
+142011	815544	Duo plus duo face quatro.		
+142011	5760367	Duo vices duo es quatro.		
+142028	3786078	Ille forsan es intelligente, ma non sage.		
+142028	3786079	Ille pote esser intelligente, sed non sage.		
+142268	812396	Iste parola non se traduce ben.		
+142268	812397	Iste parola non es ben traducibile.		
+143459	827148	De que es facite le aspirina?		
+143459	827149	De que consiste le aspirina?		
+143616	5218810	Mi corde batte si forte!		
+143616	5218827	Mi corde batte con fortia.		
+144433	3813215	Es tu membro de alcun club?		
+144433	3817050	Es vos membro de alicun club?		
+144693	3628972	Ille ha essite dupate per su sposa.		
+144693	3629461	Ille esseva trappate per su marita.		
+146395	2344573	Proque pensa tu que Tom prefere habitar in le campania?		
+146395	2344575	Proque pensa tu que Tom prefere le vita rural?		
+146808	3350212	Il es melior que vos vos calma.		
+146808	3350220	Il es melior que tu te calma.		
+148102	3964617	Io demandara adjuta.		
+148102	3964620	Io va demandar adjuta.		
+148648	5558331	Ille batteva le record mundial.		
+148648	5558332	Ille ha battite le record mundial.		
+148797	7794929	Dansa tanto quanto tu vole.		
+148797	7794930	Dansa tanto quanto vos vole.		
+149504	2738160	Con qui esseva tu illac?		
+149504	2738164	Con qui ha tu vadite?		
+151434	3416333	Tote le studiantes rideva.		
+151434	3416334	Tote le studentes rideva.		
+151491	5566570	Io es claudente le porta.		
+151491	5566572	Io claude le porta.		
+152189	5230984	Saturno ha anellos.		
+152189	7460631	Saturno ha annellos.		
+152628	818349	Ille es un scriptor multo imaginative.		
+152628	818350	Ille es un autor multo imaginative.		
+152659	815614	A qui lo dava tu?		
+152659	1671128	A qui tu lo donava?		
+153042	1301864	Ille non esseva del toto satisfacite.		
+153042	1301865	Ille totalmente non esseva satisfacite.		
+153519	6588210	Mi francese es de merda.	8764	
+153519	6588212	Mi francese es merdose.		
+153747	3134350	Le musica ben merita esser appellate le linguage del angelos.		
+153747	3560592	On dice, con tote le ration, que le musica es le lingua del angelos.		
+153875	5559237	Tu es inamorate.		
+153875	5559238	Vos es inamorate.		
+153885	7781750	Maria es un spia feminin.		
+153885	7781756	Maria es un spion.		
+155642	6767871	Emi studiara le anglese.		
+155642	6767872	Emi studera le anglese.		
+155781	821287	Le medicos examina un röntgenogramma.		
+155781	821288	Le doctores examina un radiographia.		
+155801	1305541	Post que io le habeva vidite antea, io le recognosceva immediatemente.		
+155801	1414618	Como io jam le videva, io subito le recognosceva.		
+156130	962338	Ille me felicitava pro mi successo.		
+156130	962339	Ille me congratulava pro mi successo.		
+156249	7843728	Nihil es al television.		
+156249	7843729	Il ha nihil al television.		
+156544	2700720	Io ha demandate un favor a ille.		
+156544	3350293	Io le ha petite un favor.		
+158035	821235	Io me diverte multo in Canada.		
+158035	821236	Io me amusa ben in Canada.		
+158595	7460657	Multe lunas orbita circa Saturno.		
+158595	7460685	Saturno ha multe lunas.		
+158664	6888232	Io visitara mi oncle deman.		
+158664	6888233	Io visitara mi avunculo deman.		
+160558	1819072	Reguardante me in un speculo, ego in iste vice dice mentalmente gratias a te.		
+160558	2776604	Cata vice que io me mira in le speculo, in pensamento io vos dice gratias!		
+160581	3128646	Le tempore es le melior medico.		
+160581	3996582	Le tempore es le medico del dolor.		
+160734	3279502	Vos pote decider si vos parti o si vos resta hic.		
+160734	3279503	Tu ha le derecto de decider si tu va via o si tu resta hic.		
+161053	3045910	Qui sape face, qui non sape insenia.		
+161053	3968135	Qui sape facer, face. Qui non sape, insenia.		
+162323	6671313	Tom es tu amico.		
+162323	6671314	Tom es vostre amico.		
+162577	3531874	Il place al sciuros mangiar nuces.		
+162577	3531875	Il place al scuriolos mangiar nuces.		
+163443	3975622	Ille dormi como si ille esseva morte.		
+163443	3975625	Ille dormi como un trunco.		
+163560	3996657	Instrue tu infantes.		
+163560	3996662	Insenia tu infantes.		
+163560	3996663	Insenia a tu infantes.		
+163560	3996667	Instrue vostre infantes.		
+163560	3996668	Insenia vostre infantes.		
+163560	3996669	Insenia a vostre infantes.		
+163933	3631517	Tu habe un optime memoria!		
+163933	3631524	Vos habe un excellente memoria!		
+164115	3062187	Le patiente delira.		
+164115	3062189	Le patiente es delirante.		
+164842	3964575	Io te informara.		
+164842	3964576	Io vos informara.		
+165776	3180814	Ille me ha basiate super le labios.		
+165776	3180815	Ille me basiava super le labios.		
+165776	3180817	Ille me ha date un basio super le labios.		
+167019	3817576	Illa laborava in Belgica.		
+167019	3817577	Illa ha laborate in Belgica.		
+167670	5606080	Tu comprava.		
+167670	5606084	Tu ha comprate.		
+167670	5606142	Vos ha comprate.		
+167916	2259855	Illes sembla surprendite.		
+167916	2259856	Illas sembla surprendite.		
+168692	3762689	Il habeva necun haste.		
+168692	3762690	Il non habeva ulle haste.		
+169161	3031504	Io spera que tu ben dormiva.		
+169161	3031505	Io spera que vos ha ben dormite.		
+169178	3698215	Currente nulle riscos, nos nunquam succedera a facer ulle cosa.		
+169178	3698216	Si nos non va currer ulle riscos, nos non va jammais succeder a facer alique.		
+170187	3436126	Io imbraciava Tom.		
+170187	3436128	Io ha imbraciate Tom.		
+170662	3923210	Un tempesta approcha.		
+170662	3923211	Un tempesta se approxima.		
+170933	2738961	Vide tu, qui es veniente a nostre casa?		
+170933	2738962	Vide vos, qui veni a nostre casa?		
+171937	7977211	An le casa es lore?		
+171937	7977254	Es le casa lore?		
+171941	2703282	Io es un amico de Tom.		
+171941	2703286	Io es un amica de Tom.		
+171941	2703287	Io es le amica de Tom.		
+172455	3353278	Que pensa vos que occurrera?		
+172455	3353279	Que pensa tu que occurrera?		
+172468	3049421	Il ha nulle pisces.		
+172468	3049422	Il non ha ulle pisces.		
+173025	3141991	Le Luna es le satellite del Terra.		
+173025	3141993	Le luna es un satellite del terra.		
+173036	2735252	Ille es si gay.		
+173036	2735254	Ille es si gai.		
+173073	6977519	Danmark es un prision.		
+173073	6977520	Danmark es un carcere.		
+173389	2792400	Uno deveni un bon autor del mesme maniera que uno deveni un bon ebenista: per applanar su phrases.		
+173389	2792415	Del mesme maniera que uno deveni un bon ebenista per applanar le ligno, uno deveni un bon autor per lisiar le phrase.		
+173688	7730714	Ille es toxicomane.		
+173688	7730716	Illa es toxicomane.		
+174208	3628052	Illa es troppo vetule pro ille.		
+174208	3628054	Ille es troppo vetule pro illa.		
+175532	3211545	Illa ha de novo comenciate a plorar.		
+175532	3211546	Illa ha recomenciate a plorar.		
+175714	3706852	Il esseva azur obscur.		
+175714	3706853	Il esseva blau obscur.		
+176214	3130886	Isto ha essite un demanda simple.		
+176214	3160246	Isto esseva un demanda simple.		
+176866	3350250	Nos jocara al football hodie.		
+176866	3350251	Nos va jocar al football hodie.		
+176992	2925567	Le parola jace super mi lingua.		
+176992	3801923	Io ha le parola super le puncta del lingua.		
+177363	879313	Qual es le temperatura?		
+177363	1432836	Qual esse le temperatura?		
+177546	6120130	Es le pomo rubie?		
+177546	6120131	An le pomo es rubie?		
+178159	1501939	Bibe le medicina.		
+178159	5606249	Prende le remedios.		
+178159	5606251	Prende le medicamentos.		
+178183	3694741	Ille vinceva su inimico.		
+178183	3694744	Ille ha triumphate de su inimico.		
+178446	3817567	Tu oblidava mi die natal.		
+178446	3817569	Tu ha oblidate mi die natal.		
+178515	2703420	Iste es un mentita inoffensive.		
+178515	2703422	Il es un mentita innocente.		
+178969	2993171	Esque mi cappello nove te place?		
+178969	2993172	Esque il vos place mi cappello nove?		
+179214	3943660	Io non lo dicerea de iste maniera.		
+179214	3943661	Io non lo dicerea assi.		
+179214	3943662	Io lo formularea in un modo differente.		
+179214	3943663	Io me exprimerea de maniera differente.		
+179569	3938661	Maria habe expectationes non realistic.		
+179569	3938662	Maria habe expectationes irrealisabile.		
+181414	3887478	Tom es dependente de heroina.		
+181414	7730740	Tom es heroinomane.		
+181414	7730775	Tom es un heroinomano.		
+181777	5588666	Io va sovente al plagia.		
+181777	5588668	Io va frequentemente al plagia.		
+182062	5742756	Tom es un chauvinista.		
+182062	5754880	Tom es un machista.		
+182692	814535	Io non ha hancas large.		
+182692	814536	Io non ha coxas large.		
+182937	830910	Illa vole esser un interprete simultanee.		
+182937	830912	Illa vole devenir interprete simultanee.		
+183186	7806259	Io es probabilemente troppo vetule.		
+183186	7855941	Io apparentemente es troppo vetule.		
+183580	3836825	Un jorno ha 86400 secundas.		
+183580	3836828	Il ha 86400 secundas in un jorno.		
+183915	7730738	Tom es cocainomane.		
+183915	7855936	Tom es un cocainomano.		
+184169	6966497	Tom time dicer le veritate.		
+184169	7743371	Tom ha timor de dicer le veritate.		
+185384	7076479	Non me place focos de artificio.		
+185384	7076480	Io non ama focos de artificio.		
+185649	7794958	Tom es disinclinate a dicer le veritate.		
+185649	7794959	Tom non es volente a dicer le veritate.		
+185649	7797829	Tom non vole dicer le veritate.		
+185723	6670149	Ubi es tu camion?		
+185723	6670150	Ubi es vostre camion?		
+186705	7743218	Io visitara Boston con Tom.		
+186705	7743315	Io ira a Boston con Tom.		
+186976	7756051	Miaula Mao?		
+186976	7756052	An Mao miaula?		
+186976	7756053	Esque Mao miaula?		
+187137	6697047	Al merda con le neutralitate!	8764	
+187137	7794640	A basso le neutralismo!		
+187252	3353144	Ille mente impudentemente.		
+187252	6704121	Ille menti como un oration funebre.		
+187630	7874906	Le princessa es inenarrabilemente belle.		
+187630	7874907	Le princessa es indescriptibilemente belle.		
+187699	7952197	Ha tu schola un laboratorio linguistic?		
+187699	7952200	Esque tu schola ha un laboratorio linguistic?		
+187722	7896930	Io ha justo nunc vendite illo.		
+187722	7898879	Io lo ha justo nunc vendite.		
+188069	3951003	Le plus grande fortia in le vita es le recognoscentia.		
+188069	3951020	Le fortia le plus grande in le vita es le gratitude.		
+190105	830868	Non es bon rumper un promissa.		
+190105	830869	Non es juste mancar a un promissa.		
+190246	2825091	Ille non poteva trovar ulle refugio.		
+190246	2825093	Ille poteva trovar nulle refugio.		
+190625	2687627	Iste aqua es potabile.		
+190625	3085739	Iste aqua pote esser bibite sin risco.		
+192103	2344308	Quante flores compra tu?		
+192103	2344311	Quante flores comprava tu?		
+192103	2344313	Quante flores ha tu comprate?		
+192909	3255156	Iste flor ha un fragrantia forte, pote vos olfacer lo?		
+192909	3255158	Iste flor ha un aroma forte, esque tu pote olfacer lo?		
+196329	3847364	Tom e Mary es ambes vegetarianos.		
+196329	3847368	E Tom e Mary es vegetarianos.		
+198044	3642470	Iste travalio non ha ulle futuro.		
+198044	3642471	Iste travalio ha necun futuro.		
+203865	2702011	Le fratre de illa es maritate, ma ille ancora non ha infantes.		
+203865	3449236	Le fratre de ille es maritate, sed non ha infantes.		
+205364	7730737	Ille es heroinomane.		
+205364	7730769	Ille es un heroinomano.		
+206834	3671862	Comprender isto non es simple.		
+206834	3671864	Non es del toto facile comprender lo.		
+209751	2979687	Il non es assi facile como tu pensa.		
+209751	2979688	Il non es tanto facile quanto vos pensa.		
+211052	817991	Su conducta me horripila.		
+211052	818003	Su comportamento me irrita multo.		
+212003	3204745	Mary rideva sub cappa.		
+212003	3204746	Mary rideva se sub cappa.		
+213774	1301775	Tene te distante del foco.		
+213774	3655253	Non te approxima troppo al foco.		
+215682	5601101	Io salvava le catto.		
+215682	5601102	Io ha salvate le catto.		
+217011	3841904	Retira le bicycletta ab le trottoir!		
+217011	3841905	Retira le bicycletta del pavimento!		
+217520	1851325	Ille es un genio del genios.		
+217520	1851327	Ille es le personification del genialitate.		
+218000	3627907	Mi hobby es scriber historias.		
+218000	5233305	Mi passatempore es scriber romances.		
+221433	6888529	Nos non deberea haber veliate tote le nocte.		
+221433	6888532	Nos non haberea debite veliar tote le nocte.		
+222332	3757104	Tu deberea haber ite ibi sol.		
+222332	3757106	Vos deberea haber ite illac sol.		
+223237	7901030	Nos audiva un tiro.		
+223237	7901033	Nos ha audite un tiro.		
+225997	2701949	Le nave ha ancorate in le porto.		
+225997	2701953	Le nave ha jectate le ancora in le porto.		
+226787	3841913	Io non pote dicer vos tote mi secretos.		
+226787	3841914	Io non pote dicer a vos omne mi secretos.		
+228529	7730710	Io es toxicomane.		
+228529	7730753	Io es un junkie.		
+228529	7730754	Io es un toxicomano.		
+228529	7730756	Io es un toxicomana.		
+229315	2447456	Io anque non ha desiro de jocar.		
+229315	2447457	Io anque non ha gusto a jocar.		
+232036	7904720	Esque alicuno de vos reguardava ex le fenestra?		
+232036	7904726	Reguardava alicuno de vos ex le fenestra?		
+235920	863795	Ille ha comenciate un viage circa le mundo in barca.		
+235920	863797	Ille comenciava su viage circa le mundo in su barca de vela.		
+237536	7570713	Tom era insistente.		
+237536	7570714	Tom esseva insistente.		
+237540	5601333	Tom salvava tote le mundo.		
+237540	5601334	Tom ha salvate tote le mundo.		
+238060	3704180	Non crede a isto. Toto es un conto de fees.		
+238060	3704183	Non lo crede. Toto isto es phantasia.		
+238102	3929335	Le mottos indica illo que nos non habe e a que nos aspira.		
+238102	3929346	Le devisas indica illo que on non habe e a que on aspira.		
+238927	3708350	Le battalion se rendeva al inimico.		
+238927	3708351	Le battalion se ha rendite al inimico.		
+240399	3704758	Non permitte a ille viro de dominar te.		
+240399	3704760	Non permitte a iste viro de dominar vos.		
+241967	3702005	Le roba habeva guarnituras de dentella.		
+241967	3702006	Le roba esseva guarnite de dentella.		
+242243	3701383	Dice me francamente.		
+242243	3701384	Dice me con sinceritate.		
+242258	3700191	Bania le infantes, per favor.		
+242258	3700298	Vole ben baniar le infantes.		
+242259	3700304	Batte le ovos, per favor.		
+242259	3700305	Vole ben batter le ovos.		
+242774	3689554	Ille ha arrivate hic foris de halito.		
+242774	3689555	Ille ha arrivate hic anhelante.		
+242774	3689556	Ille arrivava hic anhelante.		
+242779	3689247	Ille nos face un visita de tempore a tempore.		
+242779	3689248	Ille nos visita de tempore in tempore.		
+242783	3698937	Ille furava le moneta.		
+242783	3698938	Ille ha furate le moneta.		
+242796	3687365	Ille parlava multo ben.		
+242796	3692215	Ille ha parlate multo ben.		
+242800	3690469	Ille recipeva un littera registrate.		
+242800	3690470	Ille ha recipite un littera registrate.		
+242820	3685996	Ille ha multe benes.		
+242820	3685997	Ille ha multe possessiones.		
+242820	3685998	Ille ha multe haberes.		
+242820	3685999	Ille ha multe proprietates.		
+242823	3685886	Ille me lo ha date spontaneemente.		
+242823	3685889	Ille me lo ha date de bon grado.		
+242825	3685651	Ille se me avantiava.		
+242825	3685652	Ille me ultrapassava.		
+242978	3694770	Ille non admitte interruptiones.		
+242978	3694772	Ille non permitte interruptiones.		
+242995	3658307	Ha tu comprate le billetes?		
+242995	3658308	Esque vos ha jam comprate le billetes?		
+243082	3678505	Esque tu iva a tu appunctamento?		
+243082	3678507	Esque vos iva a vostre appunctamento?		
+243342	3627536	Le flores diffunde un forte odor.		
+243342	3627537	Le flores exhala un forte odor.		
+243531	3690580	Esque tu pote contornar iste norma?		
+243531	3690581	Poterea vos contornar iste norma?		
+253887	2296224	Per favor disincombra le cosas de the.		
+253887	2696842	Per favor, retira del tabula le servicio a the.		
+254006	2698377	Que es il in error in le maniera como nos lo ha facite?		
+254006	2698378	Que es il in error in nostre maniera de facer lo?		
+259720	2780960	Io ha un marito jelose.		
+259720	2780961	Mi marito es jelose.		
+260322	3694347	Tu visage es obscurate per la umbra de un tristessa.		
+260322	3694469	Un umbra de tristessa obscura tu visage.		
+262040	2840410	Indorsa iste cheque.		
+262040	2840411	Firma super le reverso de iste cheque.		
+263432	5608746	Illo me dava multe placer.		
+263432	5608747	Illo me ha date multe placer.		
+263866	2870131	Tu te ha exprimite de maniera bastante diplomatic.		
+263866	2870133	Vos vos ha exprimite de maniera multo diplomatic.		
+265536	7730772	Tom deveniva un toxicomano.		
+265536	7730773	Tom deveniva un junkie.		
+269245	3696745	Ill attachava con un corda le fardo del cavallo.		
+269245	3696746	Ille fixava le fardello del cavallo con un corda.		
+271010	3051911	Il es nostre deber.		
+271010	3051916	Il es le deber nostre.		
+271265	3054832	Vole ben permitter que io retorna a vostre question.		
+271265	3054835	Permitte me de retornar a tu question!		
+271311	3057206	Il es clarmente le responsabilitate de Tom.		
+271311	3057207	Le responsabilitate incumbe clarmente a Tom.		
+271312	3057186	Me place gelato al fragas.		
+271312	3059725	Io ama glacie de fragas.		
+272250	3068173	Mary esseva convicte que illa nunquam se maritarea.		
+272250	3068174	Mary esseva convicte que illa non se maritarea jammais.		
+273198	3101052	Solmente iste viro ancora es sin sposa.		
+273198	3101053	Solmente iste viro non se ha ancora maritate.		
+273624	3060447	Io nunquam poterea esser assi como tu.		
+273624	3060449	Io non poterea jammais esser assi como tu.		
+274345	3132264	Il resta non le minime tracia de un dubita.		
+274345	3132266	Il resta non mesmo le plus tenue umbra de un dubita.		
+276151	3181407	Israel es un parve pais que offere un extraordinari combination del antique con le moderne.		
+276151	3181408	Le parve pais Israel offere un stupende combination del antique con le moderne.		
+276516	3198310	Io va prender te in dece minutas.		
+276516	3198316	Io te prendera in dece minutas.		
+276521	3198354	Nos non parla unquam.		
+276521	3198355	Nos nunquam parla.		
+276521	3198356	Nos non parla jammais.		
+276857	6888168	Ha tu nove calceos?		
+276857	6888170	Ha tu nove scarpas?		
+276905	3222631	Tom faceva quatro goals.		
+276905	3222632	Tom marcava quatro goals.		
+276965	2679353	Isto refuta tote criticas.		
+276965	5517128	Isto pote resister qualcunque critica.		
+280211	7797817	Io non ama le champagne.		
+280211	7797818	Non me place le champagne.		
+280862	3987791	Ha tu assistite al accidente?		
+280862	3987792	Esque tu habe assistite al accidente?		
+283237	3387646	Cambia tu pensatas, e tu cambia tu mundo.		
+283237	3399069	Cambia tu pensamentos e tu cambiara tu mundo.		
+283448	6891905	Que sape tu sur le blattas?		
+283448	6891906	Que sape vos sur le blattas?		
+283527	3410102	Io volerea saper plus del technologia empleate in le construction del pyramides egyptian.		
+283527	3413404	Il me placerea saper plus sur le technologia utilisate in le construction del pyramides egyptian.		
+284256	3426044	Tom pare malcontente.		
+284256	3426046	Il pare que Tom es malcontente.		
+284929	3442575	Ille non poteva non saper.		
+284929	3443499	Ille non poteva ignorar.		
+285105	3448363	Io tene Tom pro un idiota.		
+285105	3448364	Io reguarda Tom como un idiota.		
+285105	3448365	Io reputa Tom un idiota.		
+287578	3179229	Esque tu ha alicun typo de allergia?		
+287578	3292353	Es vos allergic a qualcosa?		
+290223	2769716	Ille semper lege bandas designate.		
+290223	3413377	Ille sempre lege le comics.		
+290223	3413378	Ille sempre lege le conto a designos.		
+290611	4442905	Illo es Carl.		
+290611	4442907	Ille es Carl.		
+290611	4442909	Ecce Carl.		
+291120	6482985	Le gente insimul esseva contra la guerra.		
+291120	6887913	Le populo in general esseva contra le guerra.		
+291423	3647785	Le honestitate es le ultime fortalessa.		
+291423	3647786	Le honestate es le ultime placia forte.		
+292684	3354842	On debe respectar le leges.		
+292684	3354844	Le leges debe esser respectate.		
+293445	2993188	Totos le habeva recognoscite.		
+293445	2993191	Tote le mundo le habeva recognoscite.		
+293534	3712794	Il non ha ulle dubita super isto.		
+293534	3712795	Il ha nulle dubita super isto.		
+294243	3109823	Es toto de vostre gusto?		
+294243	3751115	Es toto conforme a tu gusto?		
+294243	3751117	Es toto conforme a vostre gusto?		
+294539	3755777	Promitte me que tu retornara.		
+294539	3755778	Promitte a me que tu va retornar.		
+294580	3755772	Io cambiava le sententia completemente.		
+294580	3755775	Io ha cambiate le sententia completemente.		
+294711	3757172	Tu deberea haber mangiate qualcosa iste matino.		
+294711	3757173	Vos deberea haber mangiate alique iste matino.		
+295730	3783029	Democratia es alique simile a duo lupos e un agno decidente super lo que on dinara hodie.		
+295730	3785947	Il ha democratia quando il concerne duo lupos e un agno decider super le menu pro le dinar iste nocte.		
+296412	3817592	Nos a parve passos nos avicina al fin.		
+296412	3817593	Nos approcha lentemente del fin.		
+296412	3817595	Nos lentemente nos approxima al fin.		
+297101	3849648	Io jam sape le gusto que le nubes habe, sed io non ancora pote auder le riso del papiliones.		
+297101	3849706	Io jam sape saporar le nubes, ma io non succede totevia a auder le riso del papiliones.		
+297400	3858871	Solmente un artista pote interpretar le senso del vita.		
+297400	3927197	Solmente un artista pote divinar le signification del vita.		
+297404	3863523	Demanda e responsa es alique dogmatic, problema e solution es alique philosophic.		
+297404	3863526	Le methodo de question e responsa es dogmatic, illo de problema e solution es philosophic.		
+297405	3863405	Si toto eveni pro alicun ration, esque iste ration ha un ration de esser?		
+297405	3863406	Si toto occurre pro qualque ration, an iste ration habe un ration de esser?		
+297410	3859422	Alicuno con un corde felice non jammais se corrumpe.		
+297410	3859423	Nunquam se corrumpe qualcuno con un corde felice.		
+297626	3865031	Le energia es le materia del materia.		
+297626	3865032	Il es de energia que es facite le materia.		
+297858	3872396	Sagessa es un union de ethica e arte.		
+297858	3872398	Sapientia es un union de scientia moral e arte.		
+298315	7949377	Ambes son occupate.		
+298315	7949378	Tote le duo son occupate.		
+298372	3932970	Su conducta ha contrariate su amicos.		
+298372	3932972	Su comportamento contrariava su amicos.		
+298433	3192518	Pua va cantar in le ecclesia.		
+298433	3192519	Pua cantara in le ecclesia.		
+298527	3897547	Le error es instrumento necessari del veritate.		
+298527	3897548	Le error es necesse instrumento del veritate.		
+298646	3900715	Le derecto international es le principio de un legislation universal.		
+298646	3900719	Le derecto del gentes es le comenciamento de un legislation universal.		
+298815	3926281	Le tempore que vos hodie dissipa es perdite pro semper.		
+298815	3926290	Le tempore que tu hodie dilapida es irrecuperabilemente perdite.		
+299138	3941318	Ille me scribeva per medio de su secretario.		
+299138	3941319	Ille commandava que su secretario me scribeva.		
+299178	3938676	Io non ha jammais battite mi maestro al chacos.		
+299178	3938680	Io nunquam batteva mi maestro al chacos.		
+299178	3938681	Io nunquam succedeva a batter mi maestro al chacos.		
+299233	3938600	A nemo il place perder.		
+299233	7852086	A necuno le place perder.		
+299233	7878083	Necuno ama esser disfacite.		
+299754	4427892	Io es delicate.		
+299754	4427894	Io es sensibile.		
+299754	4427896	Io es susceptibile.		
+299925	3971873	Tom poterea haber eliminate alicunes de mi dubitas.		
+299925	3971875	Tom poterea haber eliminate partialmente mi dubitas.		
+299933	3967225	Le prime die del anno ha comenciate con ruito.		
+299933	3967245	Le prime die del anno arrivava strepitosemente.		
+299946	3140165	Ille continua a laborar malgrado su etate.		
+299946	3967180	Ille labora ancora, nonobstante su etate.		
+299973	3968149	Il me ha placite iste quaderno.		
+299973	3968150	Me place iste quaderno.		
+300137	3944588	Ille qui se bestifica elimina le dolor de esser un homine.		
+300137	6633164	Qui face un bestia de se mesme elimina le dolor de esser un homine.		
+300393	3981078	Como pote ille esser tanto cec con referentia a se mesme?		
+300393	3981079	Como pote ille ser assi cec in relation a se ipse?		
+300551	3983342	Permitte me de basiar tu mano.		
+300551	3983344	Permitte me de basiar vostre mano.		
+300762	3988361	Non te preoccupa multo del detalios.		
+300762	3988537	Non te preoccupa tanto del detalios.		
+300914	3996610	Le ancianos deveni infantes de novo.		
+300914	3996611	Le ancianos deveni infantes un secunde vice.		
+300915	3996445	Le vita del homine es breve.		
+300915	3996446	Le vita del homines es breve.		
+300916	3996447	Le amor proprie es cec.		
+300916	3996448	Le amor de se es cec.		
+301034	3998973	Nos ora face planos pro le vacantias.		
+301034	3998976	Nos ora programma le ferias.		
+301930	4026721	Io debeva mentir le.		
+301930	4026722	Io ha debite mentir le.		
+302589	3757022	Tu deberea haber appellate de policia.		
+302589	3757025	Vos deberea haber appellate le policia.		
+304207	3233556	Io ha nunquam essite forte in mathematica.		
+304207	3233557	Io non ha jammais essite forte in mathematica.		
+304880	829639	Ille immolava su tempore pro complir su deber.		
+304880	829649	Ille exequeva su deber al costo de su tempore.		
+307764	3084134	Nemo es plus rationabile que ille.		
+307764	3084137	Nemo es plus habile que ille.		
+307764	3084139	Nemo es plus intelligente que ille.		
+308595	4409870	Illa ama le e me.		
+308595	4445347	Illa ama la e me.		
+310233	3114292	Io me ha lassate portar via per le musica.		
+310233	3114294	Io me lassava transportar via per le musica.		
+310265	7976964	Le pruina ha guastate le flores.		
+310265	7977013	Le pruina guastava le flores.		
+310547	3988437	Tu deberea unir te a nos.		
+310547	3988438	Vos deberea unir vos a nos.		
+313535	2703386	Ille telephonava a illa quando ille arrivava al station.		
+313535	2703392	In arrivar al station, ille telephonava a illa.		
+318503	3687159	Nihil evenira.		
+318503	3687162	Nihil occurrera.		
+318503	3687164	Nihil va occurrer.		
+318503	3687165	Nihil va evenir.		
+319511	812375	Memora ben que nos hereditara le resultatos de vostre decisiones.		
+319511	834775	Non oblida que nos hereditara le consequentias de vostre decisiones.		
+319896	5059671	Si Deo vermente existerea, il esserea necessari abolir le.		
+319896	5060362	Si Deo realmente existerea, il esserea necessari facer le disparer.		
+321958	830892	Su morte me toccara profundemente.		
+321958	830893	Io securmente esserea triste si ille mori.		
+323907	6698057	Futue tu mamma, puta.	8764	
+323907	6698058	Futue tu matre, puta.	8764	
+324285	3813440	Tu capillos vermente sembla in disordine.		
+324285	3817212	Vostre capillos sembla vermente in disordine.		
+324285	5224443	Tu capillos sembla realmente negligite.		
+328037	3868860	Tu va rider.		
+328037	3868861	Vos va rider.		
+332746	4000463	Esque nunc tu ascolta musica?		
+332746	4000465	Esque vos ora ascolta musica?		
+333141	3762751	Esque tu diceva tres?		
+333141	3762752	Ha tu dicite tres?		
+333141	3762755	Esque vos diceva tres?		
+333143	3754104	Proque illo non me ha essite demandate?		
+333143	3754105	Proque on non me lo ha demandate?		
+333275	7977742	Quanto longemente vole facer tu lo?		
+333275	7977744	Quanto longemente vole facer vos lo?		
+334166	830920	Ille ha comprate un catto in un sacco.		
+334166	830921	Ille ha comprate un cassa claudite.		
+334166	830923	Ille ha comprate un catto pro lepore.		
+334187	3450697	Tatoeba contribue a ameliorar mi esperanto.		
+334187	3450700	Tatoeba contribue a abonar mi esperanto.		
+336402	3703738	Pro le minus sex centos viros ha morite in action.		
+336402	3703739	Al minus sex centos viros moriva in action.		
+336841	2344369	Vidente su matre, le puera erumpeva in lacrimas.		
+336841	2344375	Quando illa videva su matre, le puera comenciava a plorar.		
+336986	3595212	Io comprava un diario rubie.		
+336986	3595214	Io ha comprate un diario rubie.		
+337399	7962451	Esque Tom adjutava?		
+337399	7962452	An Tom adjutava?		
+337399	7962453	Adjutava Tom?		
+338292	812978	Tu debe cognoscer te.		
+338292	812979	On debe cognoscer se.		
+338306	818364	Ille es amabile verso me.		
+338306	818365	Ille es benevole verso me.		
+338306	818373	Ille es gentil verso me.		
+341677	3690763	Le ponte cedeva.		
+341677	3690766	Le ponte ha cedite.		
+341828	2476869	Io non es plus bon que un mendico.		
+341828	2476870	Io non es melior que un mendico.		
+343231	7899094	Sin vostre adjuta io ha nulle occasion.		
+343231	7899099	Sin vostre adjuta io non ha ulle occasion.		
+347282	625389	Io vide un senior e un seniora.		
+347282	3278346	Io vide un viro e un femina.		
+353702	3687897	Le diamantes es pro sempre.		
+353702	3687901	Le diamantes es eterne.		
+353702	3687903	Le brillantes es eterne.		
+357719	3841910	Tu diceva que tu vaderea a Boston con me.		
+357719	3841911	Tu ha dicite que tu irea a Boston con me.		
+358678	3696816	Que pensa tu que tu facerea?		
+358678	3696817	Que pensa vos que vos facerea?		
+359130	2476890	Tom subito escappava.		
+359130	2476891	Tom curreva pro non mancar lo.		
+360835	6668138	Io nunquam deveniva lasse.		
+360835	6668140	Io nunquam deveniva fatigate.		
+361710	6698135	Al merda con tu opinion.	8764	
+361710	6698136	Al merda con vostre opinion.	8764	
+361864	7855905	Tom rumpeva toto.		
+361864	7855906	Tom ha rumpite toto.		
+365640	6786311	An vos va dimitter me?		
+365640	6786313	Va vos dimitter me?		
+365808	6837941	Io pensava que tu odiava Tom.		
+365808	6837942	Io pensava que vos odiava Tom.		
+366273	6888185	Le interdiction non es plus prendite seriosemente per alcuno.		
+366273	6888186	Nemo prende plus le interdiction seriosemente.		
+367879	7743213	Proque Tom non visitava Boston?		
+367879	7743216	Proque Tom non ha visitate Boston?		
+367880	7742997	Proque Tom deberea visitar Boston?		
+367880	7898885	Proque Tom ha besonio de visitar Boston?		
+367885	7743214	Io visitava Boston con Tom.		
+367885	7743215	Io ha visitate Boston con Tom.		
+368065	6149635	Tom me ha invitate accompaniarle, ma io diceva que non voleva ir.		
+368065	6149639	Tom me invitava a accompaniar le, ma io diceva que io non voleva.		
+370406	3423356	Isto dole, in effecto.		
+370406	3423359	Isto realmente dole.		
+371970	6933860	Illes probabilemente studia.		
+371970	6933862	Illas probabilemente studia.		
+376932	6907350	Da me qualcosa frigide a biber.		
+376932	6907352	Me dara tu qualcosa frigide a biber?		
+376932	6907353	Vole tu dar me qualcosa frigide a biber?		
+379166	7730765	Tom era un toxicomano.		
+379166	7730766	Tom era un junkie.		
+379166	7730767	Tom es un toxicomano.		
+379166	7730768	Tom es un junkie.		
+382237	892913	Un auto es un cosa practic a posseder.		
+382237	892916	Il es practic posseder un auto.		
+387729	3975711	Monstra me que tu es coragiose.		
+387729	3975713	Monstra me que vos ha corage.		
+392541	7745622	Io ha nulle occasion de cocinar lo.		
+392541	7745624	Io non debe cocinar lo.		
+393993	3687876	Esque tu parla con tu plantas?		
+393993	3687879	Esque vos parla con vostre plantas?		
+398113	7880679	Corrige mi errores, per favor.		
+398113	7880680	Corrige mi errores, si il vos place.		
+398162	7855922	Ha tu justo nunc arrivate?		
+398162	7855924	Arrivava tu justo nunc?		
+398162	7855925	Arrivava vos justo nunc?		
+398529	7904733	Esque tu pote intender Tom?		
+398529	7904738	An tu pote comprender Tom?		
+398529	7904746	Pote tu comprender Tom?		
+398529	7904749	Pote tu intender Tom?		
+398529	7904750	Pote vos intender Tom?		
+398529	7904751	Pote vos comprender Tom?		
+398915	7903851	Qui credera tu?		
+398915	7903852	Qui va tu creder?		
+398915	7903853	Qui va vos creder?		
+398915	7903856	Qui credera vos?		
+399315	7938050	Io te audiva susurrar.		
+399315	7938051	Io vos audiva susurrar.		
+400266	7954958	Ille es al schola.		
+400266	7954961	Illo es in le schola.		
+400380	7967068	Le sucro non es bon pro le sanitate.		
+400380	7967070	Le sucro non es salubre.		
+401007	7980363	An tu le credeva?		
+401007	7980364	An vos le credeva?		
+401885	827682	Ille ama facer de un musca un elephante.		
+401885	827683	Ille ama facer un montania de un grano de sablo.		
+402730	2322253	Un nove sentimento veniva al mundo.		
+402730	2322283	Un nove sentimento ha venite al mundo.		
+402730	6826944	In le mundo il ha venite un nove sentimento.		
+406337	7924765	Nostre governamento se futue de nos.	8764	
+406337	7926955	A nostre governamento nos non importa.		
+406351	2704102	Le justitia es del latere mie.		
+406351	2704127	Io es in mi derecto.		
+406351	2704317	Le justitia es de mi latere.		
+407843	3178682	Illa attrahe viros capillute.		
+407843	3178683	Illa attrahe viros villute.		
+407843	3178687	Illa attrahe viros villose.		
+407843	3178690	Illa attrahe viros pilose.		
+408454	7643805	Tu nunquam passara.		
+408454	7643806	Vos nunquam passara.		
+408773	3868985	Io vide que vostre nomine es grec.		
+408773	3868986	Io vide que tu ha un nomine grec.		
+411422	7878097	Virtualmente necuno sape isto.		
+411422	7878099	Virtualmente nemo sape isto.		
+411422	7878100	Virtualmente necuno sape illo.		
+411422	7878101	Virtualmente nemo sape illo.		
+414111	2701964	Isto jam pertine al passato.		
+414111	2701983	Isto es jam in le passato.		
+415494	7794895	Tom age secundo su intuition.		
+415494	7794896	Tom seque su intuition.		
+416309	7743309	Tom ha devenite un patre.		
+416309	7768660	Tom deveniva un patre.		
+418349	6888390	Qual es le duration del garantia?		
+418349	6888392	Quanto dura le garantia?		
+418499	1409604	Iste dogma es melio un paradoxo.		
+418499	1441817	Iste dogma es plus tosto un paradoxo.		
+419060	2700932	Illa me ha revelate un grande numero de historias de su vita.		
+419060	2700942	Illa me ha narrate multe historias de su vita.		
+419298	6887570	Es aperte le supermercato iste vespere?		
+419298	6887573	Le supermercato es aperte iste vespere?		
+421703	3411945	Le papilion sedeva se super le mano.		
+421703	3413401	Le papilion se ha posate sur le mano.		
+423918	6698069	Tom ha vermente mandate toto al merda.	8764	
+423918	6973900	Tom ha vermente futuite toto.	8764	
+424203	6698060	Tom lo futueva de novo.		
+424203	6698061	Tom lo mandava al merda de novo.	8764	
+425249	7535451	Iste politicos son corrupte.		
+425249	7535452	Iste politicos es corrupte.		
+434175	3089332	Esque tu vole parlar super illes?		
+434175	3089338	Vole vos parlar super illes?		
+439953	4427899	Tu es susceptibile.		
+439953	4427901	Tu es sensibile.		
+439953	4427902	Tu es delicate.		
+439953	4427903	Vos es delicate.		
+439953	4427904	Vos es sensibile.		
+439953	4427905	Vos es susceptibile.		
+439953	4427909	Vos son susceptibile.		
+439953	4427910	Vos son sensibile.		
+439953	4427911	Vos son delicate.		
+441330	3711607	Nos vos regratia.		
+441330	3711608	Nos te regratia.		
+441798	3112534	Non reguarda alterubi.		
+441798	3112535	Non disvia le reguardo.		
+443012	3690538	Depost quante tempore es tu in iste affaire?		
+443012	3690539	Desde quante tempore es vos in iste affaire?		
+443111	3690780	Le massa ha reculate.		
+443111	3690781	Le multitude reculava.		
+443388	3692973	Non attribue ulle importantia a su capricios.		
+443388	3692978	Non face caso del capricios de illa.		
+443398	3685832	Ille se ha sentite multo deprimite post su fiasco.		
+443398	3685833	Su fiasco le habeva multo deprimite.		
+443400	3696851	Ille ha multe calma.		
+443400	3696852	Ille ha multe serenitate.		
+443400	3696853	Ille ha multe confidentia in se.		
+443418	3698207	Quanto sponde tu?		
+443418	3698208	Quanto sponde vos?		
+443455	3700733	Illa remaneva retro con qualque amicos.		
+443455	3700734	Illa remaneva retro con alicun amicos.		
+444047	3704096	Non me vexa per iste burlas.		
+444047	3704097	Non me irrita per iste burlas.		
+444047	3704099	Non me enoia per iste burlas.		
+444170	3708704	Io non es in bon sanitate.		
+444170	3708708	Io non gaude nunc de bon sanitate.		
+444170	3708710	Io es nunc in mal sanitate.		
+444193	3708416	Iste motor non ha assatis potentia.		
+444193	3708417	Ille motor non ha bastante potentia.		
+444489	2702029	Io non es decrepite.		
+444489	2702044	Io non es folle.		
+445159	3615787	Io non ha trovate ulle cosa nove.		
+445159	3615788	Io ha trovate nihil nove.		
+445523	2420344	Un sagio parla proque ille ha alique, que ille debe dicer. Un imbecille parla proque ille ha le deber de dicer alique.		
+445523	3331818	Le sagio parla proque ille ha alique a dicer. Le stulto parla proque ille non pote non dicer alique.		
+447576	2747206	Si uno reguarda fixemente le celo, ille non attinge su scopo.		
+447576	2781859	A ille qui mira le celo manca le scopo.		
+449691	3841915	Io ha necun commentario iste vice.		
+449691	3841916	Io non ha alcun commentario iste vice.		
+449737	3232018	Io debe laborar nunc.		
+449737	3232019	Io debe travaliar nunc.		
+450392	3809238	Io simplemente non pote non preoccupar me de te.		
+450392	3809240	Io simplemente no pote non preoccupar me de vos.		
+453037	3972293	Io pensava que nos era felice.		
+453037	3972294	Io pensava que nos esseva felice.		
+458114	2476884	Tom tentava tender le mano verso illa.		
+458114	2476885	Tom tentava communicar con illa.		
+472681	6888375	Tom e Mary remaneva amicos.		
+472681	6888376	Tom e Mary restava amicos.		
+474863	6887680	Proque es vos vestite?		
+474863	6887683	Proque es tu vestite?		
+477339	5601139	Illo salvava mi vita.		
+477339	5601141	Illo ha salvate a me le vita.		
+485699	2777840	Il es difficile non scriber satira. Nam qui es tanto patiente de un urbe injuste, tanto ferrose, pro retener se?		
+485699	2782544	Il es difficile non esser satiric. Nam qui, suffrente le maladias de un societate tanto injuste, pote ferrar se al puncto de retener se?		
+489101	2825029	Io ha certificato de traductor.		
+489101	2825030	Io es traductor professional.		
+491834	815984	Su declaration es le sequente.		
+491834	815985	Ecce le contento de su declaration.		
+494303	7730757	Esque Tom era un toxicomano?		
+494303	7730763	Era Tom un toxicomano?		
+494303	7730764	Era Tom un junkie?		
+495263	7104587	Que es necessari?		
+495263	7104588	Que es necesse?		
+496331	3960794	Ille non parla anglese, tanto minus germano.		
+496331	3960802	Ille non sape anglese, e ancora minus germano.		
+496704	6887635	Io pensa que on me ha lavate le cerebro.		
+496704	6887637	Io pensa que io ha suffrite un lavage del cerebro.		
+497193	2936364	Un pagina del libro ha cadite.		
+497193	2936382	Un pagina del libro se ha distachate.		
+498214	5613504	Esque tu ha assecurantia in caso de decesso?		
+498214	5613505	Ha vos assecurantia in caso de morte?		
+503529	825813	Omnes le respecta como lor director.		
+503529	825816	Totes le admira como lor chef.		
+503608	2973572	Quante studentes ha il in le schola?		
+503608	2973573	Quante studiantes esque il ha in le schola?		
+503611	2706502	Ille ha appellate nostre adjuta.		
+503611	2706511	Ille ha clamate pro nostre adjuta.		
+503728	2975594	Que bira esque vos bibe?		
+503728	2975595	Que bira esque tu bibe?		
+503865	2979738	Extende te e dormi.		
+503865	2979740	Extende vos e dormi.		
+504687	3353176	Que cosa ille diceva a vos super su aspirationes?		
+504687	3353180	Que vos diceva ille super su aspirationes?		
+504687	3353182	Que ille te diceva super su aspirationes?		
+505531	3066498	Isto es pur racismo!		
+505531	3066500	Isto es pur racialismo!		
+506350	3178694	Alora proque es io plorante de novo?		
+506350	3178698	Alora proque plora io de novo?		
+510317	3063559	Habitualmente io dormi profundemente.		
+510317	3063562	Habitualmente io ha un somno profunde.		
+510838	3070143	Il es plus facile pro un russo devenir un atheista que pro qualcunque altere persona in le mundo.		
+510838	3070168	Il es plus facile que un russo deveni atheista que qualcunque altere persona in le mundo.		
+511615	3197555	Probabilemente il essera multo periculose.		
+511615	3197556	Multo probabilemente il essera periculose.		
+511795	2634647	Il es difficile vader in le arena.		
+511795	2634658	Vader in le arena es difficile.		
+512027	3086826	Le geologistas ha un dicto — le roccas se rememora.		
+512027	3086828	Le geologos ha un dicto — le roccas habe memoria.		
+513768	3627926	Il ha tramvias in Berlin.		
+513768	3627927	Il ha tramways in Berlin.		
+513768	3627928	Il ha trams in Berlin.		
+516876	3137332	Isto es un utensile multo sophisticate.		
+516876	3137333	Isto es un apparato multo sophisticate.		
+518040	3149673	Shane es un paragon pro Joey.		
+518040	3149674	Shane es un parangon pro Joey.		
+518040	3149677	Shane es un modello pro Joey.		
+518164	3157285	Le pelliciero ha plus pelles de vulpe que de asino.		
+518164	3157287	Le pelliciero ha pelles de plus vulpes que asinos.		
+518502	3756928	Io non deberea jammais haber comprate isto.		
+518502	3756929	Io nunquam deberea haber comprate isto.		
+518804	7874909	Io vole dar te istos.		
+518804	7874911	Io vole dar vos istos.		
+520095	3160225	Ille le ha date accesso al edificio.		
+520095	3160227	Ille le dava accesso al edificio.		
+522022	3178270	Il ha pauc spectatores.		
+522022	3178273	Il ha poc spectatores.		
+529432	3241627	Saturno ha devorate su infantes.		
+529432	7460634	Saturno devorava su infantes.		
+537718	3436170	Vos non pote licentiar nos.		
+537718	3436171	Vos non pote dimitter nos.		
+537718	3438135	Vos non pote discargar nos.		
+539671	5402360	Il non es gay si le coliones non se continge.	8764	
+539671	5402363	Il non es gay a minus que le coliones se continge.	8764	
+540000	3705875	Nemo demanda de nascer.		
+540000	3705876	Necuno quere nascer.		
+540416	3965337	Illes retornara forsan.		
+540416	3965338	Forsan illes retornara.		
+540940	3408199	Proque Tom me mira in celle modo?		
+540940	3408200	Proque Tom me specta in ille modo?		
+543224	3423503	Maria es obsedite per le animales.		
+543224	3423505	Maria es obsedite de animales.		
+543282	4442667	Tom solmente vole tu attention.		
+543282	4442668	Tom solmente vole vostre attention.		
+544497	3368223	Su labor consiste in facer se odiar. On sempre le ulula, nunquam le applaude.		
+544497	3429818	Ille cerca a esser antipathic. Le gente le deride e necuno le lauda.		
+548649	3841897	Como sapeva vos que Tom e Mary esseva hic?		
+548649	3850882	Como sapeva tu que Tom e Mary es hic?		
+550484	6697056	Son nos futuite?	8764	
+550484	6697057	An nos son futuite?	8764	
+553704	3631457	Ille es analphabete.		
+553704	3631458	Ille es un analphabeto.		
+554215	7730776	Es tu un toxicomano?		
+554215	7730777	Esque tu es un toxicomano?		
+555588	3718966	Que tu sia felice in le vita que tu ha eligite!		
+555588	3718968	Que tu sia felice in le vita pro le qual tu ha optate!		
+565722	6937888	Toto es a bon mercato.		
+565722	6937889	Toto es incostose.		
+567187	3762735	Le vita nunquam es facile.		
+567187	3762737	Le vita non es jammais facile.		
+567187	3762739	Le vita non es facile jammais.		
+567628	3762870	Qui ha discargate le arma?		
+567628	3762871	Qui discargava le arma?		
+568667	3869790	Deo non es morte; certemente Ille vive.		
+568667	3869791	Deo non ha morite, Ille certo vive.		
+568687	3817610	A que pensa tu quando tu vade al lecto?		
+568687	3817611	A que pensa vos quando vos vade al lecto?		
+568689	3817578	Sape tu le persiano?		
+568689	3817579	Sape vos le persiano?		
+570793	7750071	Debe io registrar me?		
+570793	7750072	An io debe registrar me?		
+571676	7749086	Como vos me cognosce?		
+571676	7749087	Como tu me cognosce?		
+571676	7749093	Como tu me recognosceva?		
+571676	7749094	Como vos me recognosceva?		
+572067	3279505	Io ha arrivate troppo tarde.		
+572067	3279506	Io arrivava troppo tarde.		
+572973	3868866	Necuno de illes sape le francese.		
+572973	3868867	Necuno de illas sape le francese.		
+573614	7535471	Illes son totes corrupte.		
+573614	7535473	Illes es totes corrupte.		
+574247	7730779	Io es un cocainomano.		
+574247	7730781	Io es un cocainomana.		
+578318	6482981	Dice a ille que io non lo legeva.		
+578318	6887915	Dice le que io non lo ha legite.		
+578379	7883066	Que tu la diceva super me?		
+578379	7883067	Que tu le diceva super me?		
+578705	6933725	Tu deberea dicer les lo tosto.		
+578705	6933726	Tu deberea dicer las lo tosto.		
+587673	3972598	Le humor es tamben un maniera de dicer alique seriose.		
+587673	3972599	Le humor es anque un maniera de dicer alco seriose.		
+598744	4435055	Maria es un lesbiana.		
+598744	4435056	Maria es lesbian.		
+611192	5613473	Tom non vadeva al ceremonia.		
+611192	5613474	Tom non ha vadite al ceremonia.		
+613521	826869	Ille impone su voluntate.		
+613521	826870	Ille obtenera lo que ille vole.		
+613521	826871	Ille es determinate a facer su gusto.		
+614010	830916	Le ultime roman del scriptor vale le pena leger.		
+614010	830917	Le ultime roman del scriptor merita esser legite.		
+622780	6596901	Futue te, cornuto.		
+622780	6596902	Futue te, cornuta.		
+622780	6596904	Futue te, filio de puta.	8764	
+622780	6596905	Futue te, filia de puta.	8764	
+622780	6596908	Futue te, capite de virga.		
+622780	6596909	Futue te, testa de virga.		
+622780	6596910	Futue te, merda.	8764	
+633905	5569285	Tu es sempre in mi corde.		
+633905	5569290	Tu es semper in mi corde.		
+637710	6891587	Io restava intra.		
+637710	6891588	Io remaneva intra.		
+638424	7532805	Nos debe colonisar Marte.		
+638424	7532835	Nos ha besonio de colonisar Marte.		
+638493	5609424	Tom faceva lo accidentalmente.		
+638493	5609426	Tom lo ha facite accidentalmente.		
+638590	5609728	Illes non sedeva in le plagia.		
+638590	5609729	Illes non esseva sedite in le plagia.		
+638683	5612215	Esque tu attendeva nos?		
+638683	5612216	Esque tu nos ha attendite?		
+638734	5614556	Mi mundo es tu!		
+638734	5614557	Mi mundo es vos!		
+638786	5617343	Illo es un lingua fede.		
+638786	6888116	Isto es un linguage fede.		
+638823	5606100	Ille comprava.		
+638823	5606102	Illa ha comprate.		
+638823	5606103	Ille ha comprate.		
+665794	7875926	Tom menti multo.		
+665794	7875929	Tom dice multe mendacios.		
+673919	6901013	An animas existe?		
+673919	6901014	Esque animas existe?		
+673919	6901015	Existe animas?		
+675024	6907384	Isto es un duperia.		
+675024	6907385	Isto es un robamento.		
+675295	7532807	Pote nos colonisar Marte?		
+675295	7532808	Esque nos pote colonisar Marte?		
+675298	7532816	Esque Marte pote esser colonisate?		
+675298	7532818	Pote Marte esser colonisate?		
+675498	7590828	Alicun cosa debe esser facite super illo.		
+675498	7590829	On debe facer alicun cosa super illo.		
+682666	6887530	Non es tu quasi preste?		
+682666	6887531	Non es vos quasi preste?		
+682666	6887532	Non ha tu quasi finite?		
+682666	6887533	Non ha vos quasi finite?		
+683476	7773186	Illo es fake news.		
+683476	7773187	Illo es un nova false.		
+717914	5608787	Io non ha ulle musica classic.		
+717914	5608788	Io ha nulle musica classic.		
+718007	2699853	Non sia vergoniose, servi te del biscuits, per favor.		
+718007	2699855	Servi te del biscuits.		
+725577	7743207	Io guidava Tom per Boston.		
+725577	7743217	Io ha guidate Tom per Boston.		
+731401	7590570	Tom non pote adjutar.		
+731401	7590571	Tom forsan non adjutara.		
+731401	7590572	Tom non ha le permission de adjutar.		
+732398	2979614	Il non esseva tanto facile quanto io pensava.		
+732398	2979617	Il non ha essite tanto facile como io pensava.		
+753797	7743326	Tom non vole lassar Boston.		
+753797	7743327	Tom non vole partir de Boston.		
+757480	7884809	Parla vos yiddish?		
+757480	7884810	Parla tu yiddish?		
+757480	7884812	Parla vos judeogermano?		
+757480	7884813	Parla tu judeogermano?		
+770929	7950100	Esque vos es un ingeniero?		
+770929	7950102	Es vos un ingeniero?		
+770929	7950123	Es tu un ingeniero?		
+777239	3702825	Pro qui es illes?		
+777239	3702828	De qui es illes admiratores?		
+788838	7480384	Le palestinos son dishumanisate.		
+788838	7480430	On ha dishumanisate le palestinos.		
+789467	7946890	An tu vole un orange?		
+789467	7946891	Vole tu un orange?		
+789467	7946914	Vole vos un orange?		
+791071	1320677	Filiberto ha justo perdite su empleo.		
+791071	3421674	Filiberto veni de perder su empleo.		
+795580	7851231	Ha tu vomitate?		
+795580	7851232	An tu ha vomitate?		
+795580	7851234	Vomitava tu?		
+795580	7851235	Esque tu vomitava?		
+795580	7851237	An tu vomitava?		
+813443	7958487	Esque vos non ha telephonos?		
+813443	7958490	Non ha vos telephonos?		
+831109	7837468	Io es dependente de drogas.		
+831109	7837470	Io es narcomane.		
+831956	7904764	Quasi totos faceva fiasco.		
+831956	7906383	Quasi totos ha facite fiasco.		
+832052	7853028	Io non scribe multe litteras.		
+832052	7853037	Io non scribe litteras frequentemente.		
+832173	7794918	Io suggere que vos lo studia.		
+832173	7794919	Io suggere que tu lo studia.		
+832738	7855954	An tu vermente non me ama?		
+832738	7855958	Esque io vermente non te place?		
+832738	7855960	Esque io vermente non vos place?		
+833463	7878081	Nos nutriva le pisces.		
+833463	7878082	Nos ha nutrite le pisces.		
+833722	3968178	Le mangiar es multo bon.		
+833722	3968179	Le mangiar es optime.		
+833975	7855754	Io es si belle.		
+833975	7855755	Io es tanto belle.		
+833977	7874922	Es tu un nudista?		
+833977	7874923	Es vos un nudista?		
+833977	7874925	Esque tu es un nudista?		
+836291	7917133	Io non vole fanfaronar.		
+836291	7917135	Io non vole vangloriar.		
+837541	7954816	Esque illa es italian?		
+837541	7954818	Es illa italian?		
+838129	8005785	Nos non iva a pede.		
+838129	8005787	Nos non ambulava.		
+838130	8011903	Tom non spueva.		
+838130	8011904	Tom non sputava.		
+838143	7976977	Esque Tom nunquam se fatiga?		
+838143	7976978	Esque Tom non se fatiga jammais?		
+838144	7973862	An Tom dormi jammais?		
+838144	7973864	Dormi Tom jammais?		
+838146	7973855	An Tom se fatiga jammais?		
+838146	7973857	An Tom unquam se fatiga?		
+838147	7973847	An tu dormi jammais, Tom?		
+838147	7973851	Dormi tu jammais, Tom?		
+838148	7973843	Tom non natara.		
+838148	7973844	Tom non va natar.		
+838151	7973834	Proque Tom claudicava?		
+838151	7973836	Perque Tom claudicava?		
+838151	7973837	Quare Tom claudicava?		
+838152	8011898	Tom es plen de corage.		
+838152	8011899	Tom es coragiose.		
+838155	8005767	Tom non se reposarea.		
+838155	8005768	Tom non se cubarea.		
+838158	7982636	Tom non se ha retardate.		
+838158	7982637	Tom non se retardava.		
+838159	7977757	Tom ha retardate se de novo.		
+838159	7977758	Tom se ha retardate de novo.		
+838165	7982629	Tom portava lucto.		
+838165	7982630	Tom se affligeva.		
+838173	7979821	Donald Trump se futue del gente judee.		
+838173	7979822	Donald Trump se futue de judeos.		
+838331	7977743	Proque tu les cerca?		
+838331	7977745	Proque tu los cerca?		
+838331	7977746	Proque tu las cerca?		
+838331	7977747	Proque vos les cerca?		
+838331	7977748	Proque vos las cerca?		
+838331	7977749	Proque vos los cerca?		
+838334	7982624	Il ha un congestion del traffico super la autostrata.		
+838334	7982626	Le autostrata es congerite.		
+838404	3959711	Ancora un vice io essaya de restar con un gruppetto un pauc plus grande.		
+838404	3959713	De novo io essaya de restar con un gruppetto un poco major.		
+838407	3051682	Ab iste mundo on porta nihil.		
+838407	7975961	Le sudario ha nulle tascas.		
+838407	7975962	Le sudario non ha tascas.		
+839560	8021195	Le Statos Unite es de merda.	8764	
+839560	8021196	Le Statos Unite son de merda.	8764	
+840595	2696610	Isto ha essite un situation estranie.		
+840595	2696617	Iste situation ha essite peculiar.		
+841161	824188	Crede me, iste excusa es transparente.		
+841161	824190	Crede me, iste pretexto es futile.		
+841298	3600073	Io nunquam vos ha audite dicer mal de un esser human in vostre vita.		
+841298	3600078	Io nunquam te audeva dicer mal de un esser human in tu vita.		
+853057	1301127	Io non es candidato pro alcun cosa.		
+853057	1301131	Io es candidato pro nihil.		
+858163	3970076	Io contava con le possibilitate de que tu me adjutarea.		
+858163	3970077	Io contava con le possibilitate de tu adjuta.		
+861552	2687457	Aqua entra in le barca.		
+861552	2687966	Le barca prende aqua.		
+865351	3101016	Vos debe hastar vos multo!		
+865351	3101017	Tu debe hastar te multo!		
+865892	3177810	E como qualcunque habilitate, il non vermente es satis haber un virtute si on lo non usa.		
+865892	3178190	E il non suffice haber un virtute, o qualcunque habilitate, a minus que on lo usa.		
+867974	3411870	Io ha sempre amate studiar linguas.		
+867974	3411874	Io ha sempre amate studer linguas.		
+868004	2656939	Nos sole mangiar a sex horas.		
+868004	3423160	In general nos mangia a sex horas.		
+868574	2662138	Le amor non se impone per le fortia.		
+868574	3211618	Tu non commanda tu corde.		
+869685	3706187	Ille es un homine sin complexos.		
+869685	3706188	Illa es un persona sin complexos.		
+869775	2704181	Ille ha ganiate un fortuna.		
+869775	2704210	Ille ha ganiate le prime premio.		
+869775	2704214	Ille ha ganiate multe moneta.		
+869859	3777666	Ille non voleva admitter de vider nihil.		
+869859	3777672	Ille non voleva admitter de non vider ulle cosa.		
+870109	3934406	Omne articulos ha essite scribite per me ipse.		
+870109	3934407	Omne articulos esseva scribite per me mesme.		
+870160	3942879	Tu ha retornate, car al deos, leader de duo mundos.		
+870160	3942889	Vos ha retornate, estimate del deos, chef de stato de duo mundos.		
+870164	3941339	Es il possibile que illa semper me vincera?		
+870164	3941340	Es il possibile que io essera sempre vincite per illa?		
+870166	3941331	Abandonate per su marito, illa totevia esseva felice.		
+870166	3941332	Nonobstante haber essite abandonate per le marito, illa esseva felice.		
+870251	3959514	Nemo essaya de facer les cessar.		
+870251	3959518	Necuno se effortia a facer les cessar.		
+870252	3959467	Nos essaya de facer isto, naturalmente, tamben en 2003.		
+870252	3959468	Nos cerca a facer isto, evidentemente, anque in 2003.		
+870290	3967149	Quanto plus le mediedie se approchava, tanto plus forte esseva le ardor del sol.		
+870290	3967155	Quanto plus se approximava le mediedie, tanto plus fortemente le sol ardeva.		
+870327	3972207	Io jam sovente audiva lo que tu contava.		
+870327	3972208	Io jam habeva sovente audite lo que tu ha contate.		
+870328	3972494	Ille certemente refusara lo que tu va offerer le.		
+870328	3972496	Ille va certemente refusar lo que vos potera offerer le.		
+870340	3973045	Esque tu respondera sincermente a lo que io va demandar?		
+870340	3973050	An vos va responder sincermente a lo que io demandara?		
+870363	3975651	Tu non partira ante que tu responde a mi demanda.		
+870363	3975652	Tu non partira ante de haber respondite a mi demanda.		
+870366	3975718	Io videva que ille habeva cadite e jaceva in le fango.		
+870366	3975719	Io ha vidite que ille cadeva e ora jaceva in le fango.		
+870379	3978040	Ille non scribeva quando ille venira.		
+870379	3978041	Ille non me scribeva dicente quando ille veni.		
+870386	3979334	Tanto como tu, anque ille es mi amico.		
+870386	3979337	Tanto como vos, tamben ille es mi amico.		
+870387	3979372	Ille non solmente esseva punite, sed anque debeva compensar le damno causate.		
+870387	3979381	Non solmente ille ha essite punite, sed etiam ha debite indemnisar le damno causate.		
+870406	3983325	Lassa me respirar.		
+870406	3983327	Lassa me recuperar me un momento.		
+870407	3985498	Surride. Tu ha justo trovate un esperantista.		
+870407	3985500	Surride. Vos ha justo cognoscite un esperantista.		
+870429	3996704	Accusa nemo.		
+870429	3996705	Non accusa ulle persona.		
+870431	3996647	Irride te de nemo.		
+870431	3996648	Non te irride de ulle persona.		
+870432	3996626	Nihil dura multo.		
+870432	3996627	Nihil dura multe tempore.		
+870433	3996501	Obtempera le ration.		
+870433	3996504	Obedi al ration.		
+870448	3997263	Uno non pote cognoscer le realitate in se mesme.		
+870448	3997272	On non pote cognoscer le realitate tal qual illo es.		
+881904	3123839	Illa non supporta vider le sanguine.		
+881904	3123842	Illa non supporta le vista del sanguine.		
+881904	3124404	Illa non pote supportar le vision de sanguine.		
+894207	3704819	Trova le errores e corrige los!		
+894207	3704821	Trova le errores e emenda los!		
+894207	3704822	Trova le errores e rectifica los!		
+908468	2656928	Usque a que le morte nos parti.		
+908468	2672608	Usque a que le morte nos parti. Usque le morte nos parti.		
+909275	2979620	Il non ha essite tanto difficile quanto io pensava.		
+909275	2979621	Il non ha essite assi difficile como io pensava.		
+909883	3240745	Illo que es nove es ubique.		
+909883	3240757	Lo que es nove es ubicunque.		
+926540	2661043	Iste situation presenta alicun disavantages.		
+926540	5530821	Iste situation presenta alcun disavantages.		
+927839	2734622	Io essera a tu casa in un quarto de hora.		
+927839	2734623	Io essera a tu casa in dece-cinque minutas.		
+928152	2933185	Isto es un mendacio complete.		
+928152	2933212	Isto es pur phantasia.		
+928155	2934347	Super su capite nubes se condensa.		
+928155	2934353	Super su capite plana un periculo.		
+928930	3097066	Pardono, que diceva vos?		
+928930	3097410	Pardono, que ha vos dicite?		
+930596	3194821	Le amor face toto devenir possibile.		
+930596	3194822	Le amor face que toto deveni possibile.		
+931019	3228085	Interlingua sporona mi curiositate.		
+931019	3228087	Interlingua stimula mi curiositate.		
+931019	3228088	Interlingua incita mi curiositate.		
+931019	3228089	Interlingua instiga mi curiositate.		
+931034	3232211	Io non sentiva ni calor ni frigido.		
+931034	3232212	Io non sentiva nec calor nec frigido.		
+931117	3357875	Io debe telephonar le.		
+931117	3357876	Io debe telephonar a illa.		
+931121	3360019	Io sente un dolor multo forte al corde.		
+931121	3360020	Le corde me dole multo.		
+931127	3360037	Vamos al centro commercial.		
+931127	3360038	Que nos va al centro commercial.		
+931132	3408164	Ma illa es troppo divertente!		
+931132	3408165	Ma illo es troppo amusante!		
+931132	3408166	Ma ille es troppo delectante!		
+931134	3408168	Il non ha lo que dicer.		
+931134	3408169	Il ha nihil a dicer.		
+931145	3987778	Il esseva un poco como jectar benzina super le foco.		
+931145	3987779	Il ha essite plus o minus como jectar oleo in le foco.		
+931149	3987866	Io esseva multo sperantiose!		
+931149	3987867	Io era multo sperantiose!		

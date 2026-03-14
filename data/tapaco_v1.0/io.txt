@@ -1,0 +1,480 @@
+13	1705475	Me esas kelke fatigita.		
+13	1705480	Me kelke fatigesas.		
+40	971524	La printempo proximeskas per granda pazi.		
+40	1400392	La printempo esas hike.		
+56	879661	Me iras laborar.		
+56	883749	Me bezonas laboro.		
+56	895725	Me vidas libro.		
+56	895733	Me lektas un libro.		
+56	989165	Me lektis la libro.		
+56	1436790	Me lektis libri.		
+56	1473511	Me lektas ica libro.		
+56	1498865	Me lektos libro.		
+75	882193	Me ne parolas la Japoniana linguo.		
+75	893743	Il savas parolar Japoniane.		
+355	886361	Me volus diskutar ulo kun tu.		
+355	958851	Ka ni povas interparolar?		
+464	2380308	Me mortigos ilu.		
+464	2380309	Me ocidos ilu.		
+464	2380311	Me ilun mortigos.		
+464	2380312	Me ilun ocidos.		
+537	1427185	Niveskis.		
+537	1435653	Pluvis.		
+550	986036	Se me esabus ucelo, me povabus flugar til tu.		
+550	1105485	Se me esus ucelo, me flugus a tu.	843	
+813	963351	Fumar esas nociva por la saneso.		
+813	7899563	Fumar afektas la saneso.		
+1434	894159	Ne fumez.		
+1434	1030498	Vu ne darfas fumar hike.		
+1483	1436822	Lektez ica libro.		
+1483	1436826	Lektez ita libro.		
+1747	5186877	Ka vu parolas Volapük?		
+1747	5186879	Ka tu parolas Volapük?		
+1747	5186880	Ka vi parolas Volapük?		
+1940	969165	Portez me kune tu.		
+1940	969166	Lasez me akompanar tu.		
+1963	1451569	Ulo esas plu bona kam nulo.		
+1963	1885199	Ilqua deziras troa multo, ganas nulo.		
+1963	2102313	Ti qui chasas du kunikli sam-tempe kaptos nula.		
+1963	2594422	Quar okuli vidas plu multe kam du.		
+1963	2916403	Plu bona ulo kam nulo.		
+1967	2380271	Yen Tatoeba.		
+1967	2380272	Ico es Tatoeba.		
+1967	2380276	Ico esas Tatoeba.		
+2143	923315	Me volas taso de kafeo.		
+2143	1101182	Ka tu volas altra tasedo de teo?	843	
+2143	1406061	Ka vu deziras taso kun kafeo?		
+2143	1448089	Ka vu volas plusa taso de teo?		
+2143	1448091	Ka vu ne volas teo?		
+2143	1471489	Ka tu drinkas kafeo?		
+2143	1471490	Ka vu drinkas kafeo?		
+2143	2582803	Me deziras kafeo.		
+2143	2688266	Me bezonas kafeo.		
+2259	1091958	Nia frigorizilo esas ruptita.	843	
+2259	1097504	Nia frigorizilo ne funcionas.	843	
+2286	894214	Nun extere plu obskureskas.		
+2286	1215978	Esis nokto.	843	
+2467	994761	Ka me darfas uzar kredit-karto?		
+2467	1471565	Ka vu aceptas kredit-karto?		
+2536	928504	Voluntez apertar la botelo.		
+2536	1400455	Apertez la botelo.		
+2949	1075355	Me esas libera viro.	843	
+2949	1313867	Me sentas me sola.		
+2962	891878	Tu esas la chefo.		
+2962	1310377	Lu es medicin-doktoro	843	
+2962	1439371	El esas mediko.		
+3024	1400308	Quanta krayonin vu havas?		
+3024	1400309	Quanta krayonin tu havas?		
+3084	891644	Me retrovenis.		
+3084	2884124	Me retrovenas.		
+3330	884250	Vokez la polico!		
+3330	901461	Querigez la polico!		
+3448	3986965	Ka vu amas vua matro?		
+3448	3986967	Ka tu amas tua matro?		
+3517	1201897	Yen tua libro.	843	
+3517	2346527	Hike esas tua libro.		
+3517	2346528	Hike esas vua libro.		
+3517	2346530	Yen vua libro.		
+3540	958991	Ne judikez ulo pro ulua aspekto.		
+3540	973707	Ni nule judikez homi pro lia aspekto.		
+3673	1043724	Ta es mea amiko Tom.		
+3673	1043726	Ta es nia amiko Tom.		
+3724	998332	Me ne drinkas kafeo.		
+3724	998334	Me ne prizas drinkar kafeo.		
+3791	955220	To esas mea domo.		
+3791	1275992	Mea domo esas hike.	843	
+4288	1470203	Ka me darfas uzar la telefonilo?		
+4288	1470204	Ka me darfas telefonar?		
+4630	895963	Ka vu objektus se me fumos?		
+4630	1030501	Ka me darfas fumar hike?		
+4677	1097821	Il esis naske richa.	843	
+4677	3749484	Il naskesis richa.		
+5154	951277	On ne povas vivar sen aquo.		
+5154	1404283	Vu ne povus vivar sen aquo.		
+5154	1851548	Ne existas vivo sen aquo.		
+5483	1426119	Ne parolez kun la boko plena!		
+5483	1437572	Oportas ne parolar kun la boko plena.		
+5644	6552880	Me vekigis tu.		
+5644	6552881	Me vekigis vu.		
+5644	6552882	Me vekigis vi.		
+5653	952844	To esas bela robo.		
+5653	1435743	Bela vesto.		
+5991	893773	Ka tu aludas me?		
+5991	1015451	Ka vu parolas a me?		
+6041	1140594	Kad arivis letri por me?	843	
+6041	1140597	Kad esas letro por me?	843	
+6140	963377	Me ne volas vartar tante longe.		
+6140	1215993	Me ne volas vartar tale longe.		
+6571	2380328	Kande vu venis?		
+6571	2380330	Kande tu venis?		
+7264	913505	La libri esas sur la tablo.		
+7264	1400365	Esas kelka libri sur la skribotablo.		
+7272	1405278	Anke me vidis lo!		
+7272	1405279	Anke me vidis lu!		
+7500	2353979	Me ne plus toleros vua erori.		
+7500	2353986	Me ne plus pardonos vua erori.		
+8074	2511672	Me ne volis trublar vu.		
+8074	2511676	Me ne intencis pavorigar tu.		
+8074	2511677	Me ne intencis surprizar tu.		
+8258	973734	Ita esas elua domo.		
+8258	2346584	Ico esas la domo en qua ilu lojas.		
+8464	4249057	Ilu ne prontesos.		
+8464	4249059	Elu ne prontesos.		
+8464	4249060	Olu ne prontesos.		
+9561	997847	Ili kriis demandanta helpo.		
+9561	997851	Li kriis pro helpo.		
+9578	891748	Pluvis dum tri dii kontinue.		
+9578	900140	La pluvo duris dum tri dii.		
+9624	923277	Me prizas voyaji.		
+9624	996059	Me vere prizas voyajar.		
+9644	2346679	Me amas dansar.		
+9644	2346681	Me prizas dansar.		
+9745	939930	De qua esas ica letro?		
+9745	963488	Qua skribis ca letro?		
+9745	1429825	Qua skribis la letro?		
+9766	1471410	Kande on konstruktis la kastelo?		
+9766	1471411	Kande konstruktesis la kastelo?		
+10081	7763530	Lu ploris.		
+10081	7763535	Li ploris.		
+10344	987413	El havas blua okuli.		
+10344	987418	Elua okuli esas blua.		
+10396	2380281	La ciel' esas blua.		
+10396	2380284	La cielo esas blua.		
+10396	2380289	La cielo es blua.		
+11336	958528	La cielo esas plena de steli.		
+11336	958530	La cielo esis plena de steli.		
+11593	969181	Me volas irar kune tu.		
+11593	1427785	Me volas voyajar kun tu.		
+12340	937068	Qua deskovris la insulo?		
+12340	1429145	Da qua deskovresis l'insulo?		
+12401	7456020	Me nuntempe pardonos vu.		
+12401	7456021	Me nuntempe pardonos tu.		
+13253	1436493	Qua linguon on parolas en Usa?		
+13253	1436494	Qua linguo parolesas en Usa?		
+13253	1436495	Qua linguo esas parolata en Usa?		
+13253	1436496	Qua linguon on parol en Usa?		
+13463	4072747	La kato miaulis.	657	
+13463	6092131	La kato miaulas.		
+13463	6092133	La kati miaulas.		
+13463	6092138	La kato dicas "miau."		
+13463	6607018	La volfo ululas.		
+13463	6611140	Volfo ululas.		
+13728	959227	Savo esas povo.		
+13728	959228	Konocado esas povo		
+13989	900784	Elu vokis me posdimeze.		
+13989	900786	Elu telefonis me posdimeze.		
+14217	997881	Me esas certa ke ilu sucesos.		
+14217	1054415	Me es certa ke vu sucesos.		
+14840	895543	Quon signifikas ta vorto?		
+14840	895547	Quon signifikas ca vorto?		
+14840	1429226	Quon signifikas ica vorto?		
+14982	1437611	Atencez to quon tu es aganta!		
+14982	2916417	Nula komenco ante bona pripenso.		
+16025	1102284	Stono ne flotacas.	843	
+16025	1102285	Stoni ne natas.	843	
+17056	971471	Me nultempe lektis ica libro.		
+17056	1451736	Me nultempe lektis ta libro.		
+17056	1451737	Me nultempe lektabis ta libro.		
+17962	1424460	Probez itere.		
+17962	1426143	Agez lo itere!		
+18039	919557	Ta libro apartenas a Tony.		
+18039	919558	Ta esas libro di Tony.		
+18062	1136086	La loko esis kalma.	843	
+18062	1429217	Omno es kalma.		
+21413	987422	Me drinkis lakto.		
+21413	4689704	Me drinkas lakto.		
+23276	2778450	Me decidis divenar ciencisto.		
+23276	2778451	Me decidabas divenor ciencisto.		
+24412	893774	Me tre prizas la hundi.		
+24412	947051	Me amas hundi.		
+25153	4435717	El perdis omna espero.		
+25153	4435720	El tote desespereskis.		
+25153	4442842	Il tote desespereskis.		
+25153	4442870	Il perdabis omna espero.		
+25153	4442871	Il tote desespereskabis.		
+25323	2777127	Ube tu volas lojar?		
+25323	2777128	Ube vu volas lojar?		
+27226	1432810	Me nultempe oblivios vua politeso.		
+27226	1432815	Me nultempe oblivios via politeso.		
+27226	1432816	Me nultempe oblivios tua politeso.		
+28467	884212	La sola respondi utila esas olti qui propozas nova questioni.		
+28467	2582837	La nura utila respondaji esas ti qui genitas nova questioni.		
+30147	1435802	La Hispana parolesas en Mexikia.		
+30147	1649207	En Mexikia on parolas la Hispana.		
+30457	1470157	Qua idiomin tu parolas?		
+30457	1470158	Qua linguin vu parolas?		
+30583	4426281	Me esas leda.		
+30583	4426283	Me esas desbela.		
+30583	4426288	Me ledesas.		
+30583	4426289	Me desbelesas.		
+31105	2469058	Ka tu esas budisto?		
+31105	2469059	Ka tu esas buddhisto?		
+32125	3941307	La kardelo esas tre interesiva ucelo.		
+32125	3941308	La kardelo esas tre interesanta ucelo.		
+32235	4267984	Ni vivas en suburbo.		
+32235	4267986	Ni habitas avenurbo.		
+32237	4266541	Ka tu konocas ilua patro?		
+32237	4266542	Ka vu konocas elua patro?		
+32353	3579725	Li esas infanti.		
+32353	3579726	Li esas pueri.		
+33364	1100494	La aquo de la lago es tre kolda.	843	
+33364	1799184	La akuo de la lago esas tre kolda.		
+33392	939875	Junko esas jolia puerino.		
+33392	1070326	Junko esas bela yunino.	843	
+35801	894305	Me prizas kurar.		
+35801	959285	Me prizas marchar.		
+35801	959287	Me prizas promenar.		
+35906	963329	Poka studenti povas lektar la Latina.		
+35906	5158463	Poka lernanti savas quale lektar la Latina.		
+36113	5265026	Vundita homi vundas homi.		
+36113	5265031	Vunditi vundas altri.		
+36162	986098	Kad esas justa mea respondo?		
+36162	989146	Ka mea respondo esas korekta?		
+36696	1275999	Elu perdis libro.	843	
+36696	1276000	Ilu perdis libro.	843	
+36752	889545	Lakto esas desagreabla.		
+36752	919555	La lakto havis mala saporo.		
+37069	885957	On ne povas facar l'omleti sen ruptar l'ovi.		
+37069	889322	On ne povas koquar omleto sen ruptar ovi.		
+37606	5097075	Ni esas homini.		
+37606	5097081	Ni esas mulieri.		
+39248	884306	Ka tu dicis nulo ad il?		
+39248	986104	Ka tu volas dicar ke tu dicis nulo ad il?		
+39463	2763470	Pro quo tu ne komprenas ol?		
+39463	2763471	Pro quo vu ne komprenas ol?		
+39463	2763472	Pro quo vi ne komprenas ol?		
+39611	891688	Ica esas la maxim granda hotelo en ica urbo.		
+39611	2380324	Ico esas la plu granda hotelo en la urbo.		
+40908	886417	El esas ne nur afabla, ma honesta.		
+40908	970829	El esas ne nur jentila, el esas anke honesta.		
+43523	2688645	Me ne komendis to.		
+43523	3436235	Ta ne esas, quan me volas.		
+44025	6564956	Tre facilesas lernar natado.		
+44025	6564957	Esas tre facila lernar natado.		
+46894	1215968	Me dankas, fine me komprenas.	843	
+46894	2176992	Danko, me komprenas nun.		
+47068	1436797	Kun qua tu dineas?		
+47068	1436798	Kun qua vi dineas?		
+47068	1436799	Kun qua vu dineas?		
+47354	963379	Bob rividis il.		
+47354	963380	Bob vidis il itere.		
+48839	963327	Me kredas ke mea fakturo havas erorajo.		
+48839	1899686	Me pensas ke esas eroro en mea fakturo.		
+49133	1310506	Ye mea domo, nur esas mikra korto.	843	
+49133	1310511	Che me la gardeno es mikra.	843	
+49649	1294356	Tu koquas vere bone.	843	
+49649	1294358	Tu vere bone koquas.	843	
+50928	892408	La televiziono es tediva cadie.		
+50928	963462	Nula tv-spektajo fitas hodie.		
+50928	963463	Nula televizionajo fitas hodie.		
+51772	901484	Ka vu konocas la inventero di ta mashino?		
+51772	2133163	Ka vu savas qua inventis la mashino?		
+52435	891670	Bruiso vekigis lu.		
+52435	7838994	Bruiso vekigis li.		
+54155	1075327	El esas gravida depos ok monati.	843	
+54155	1075329	El esas en la okesma monato.	843	
+55918	1213245	Multa fishi mortis.	843	
+55918	1213249	Multa fishi perisis.	843	
+55921	1400421	Il venis en autobuso.		
+55921	1435782	Il venis per autobuso.		
+59654	2769313	Ni esis justa.		
+59654	2778005	Ni esis korekta.		
+60761	939769	Ka vu havas fratini?		
+60761	939771	Ka vi havas fratini?		
+60761	989159	Ka tu havas fratini?		
+63361	4426575	La mulieri esas sentiva.		
+63361	4426576	La mulieri esas sentema.		
+63653	2622905	Tom parolabas ye la telefonilo dum un horo.		
+63653	2622907	Tom telefonabas dum un horo.		
+65411	1321439	Me dicas a vu sekretajo.		
+65411	2077733	Me dicos a tu sekretajo.		
+65493	964954	Tom esas elektro-injenioro.		
+65493	2623011	Tom esas elektro-teknikisto.		
+65658	2517131	Tom ne laboras tam multa kam antee.		
+65658	2517134	Tom ne esas tam laborema kam antee.		
+69445	2346222	Yen nia instruisto.		
+69445	2346227	Hike venas nia instruisto.		
+70530	1471418	Me havas ne plu kam mil Yen-i.		
+70530	1471419	Me havas min kam mil Yen-i.		
+75050	940311	Me dormis poke lastanokte.		
+75050	4240873	Me ne multe dormis lasta nokto.		
+75304	895955	La preci kontinue augmentas.		
+75304	968532	La preci duros augmentar.		
+76957	4240992	Ilu konsideros ica.		
+76957	4240993	Elu konsideros ica.		
+76957	4240994	Lu konsideros ica.		
+88389	7204479	On odias me.		
+88389	7204481	Me odiesas.		
+88389	7204488	On abominas me.		
+89818	4249039	Hastez, puero!		
+89818	4249041	Hastez, puerino!		
+91819	870935	Me projetas irar a Kobe nexta semane.	496	
+91819	4632676	Me projektas iror a Kobe en la venonta semano.		
+91874	6540273	Ni ne interharmonias.		
+91874	6597911	Ni es enemiki.		
+91874	6597912	Ni esas enemiki.		
+94742	1331134	Me prizas kavali.		
+94742	1331136	Me amas kavali.		
+111394	1032177	Ilu juis biciklagar.		
+111394	1032178	Ilu juis vehar bicikle.		
+113322	5349070	Ca hundo esas homeosexuala.		
+113322	5349071	Ca hundo esas geyo.		
+115166	4586672	Tom ne povas facar ito.		
+115166	4586673	Tom esas nekapabla facar ito.		
+118239	1486811	Tom esas bravulo.		
+118239	1486812	Tom esas brava viro.		
+123514	2346489	Me mortigis Deo.		
+123514	2346494	Me ocidis Deo.		
+127041	1032173	Ica roko havas la formo di animalo.		
+127041	1032175	Ica roko aspektas quale animalo.		
+127239	996055	Il jus arivis adheme.		
+127239	1429861	Il jus arivis.		
+127524	967228	La lago plenigesas per fishi.		
+127524	1427184	La lago esas plena de fishi.		
+132327	4450566	Me prizas Chinia.		
+132327	4450567	Me amas Chinia.		
+132708	886329	Qua esas la temo di ilua nova romano?		
+132708	1425999	Qua esas la temo di lua romano maxim recenta?		
+138074	1097519	Esis du kuketi.	843	
+138074	1097520	Esis du kuki.	843	
+138745	1394755	Quale vu savas, on komparas vivo kun voyajo.		
+138745	1394757	Quale vu savas, vivo esas komparebla kun voyajo.		
+139440	889305	Nulu povas rezonar.		
+139440	2584362	Nulu savas la motivo.		
+139440	2584363	Nulu savas pro quo.		
+143301	894284	Il naskis en mikra urbo di Italia.		
+143301	3530693	Ilu naskis en mikra urbo en Italia.		
+143414	6546845	Pro quo la policistaro es hike?		
+143414	6546846	Pro quo la policani es hike?		
+143414	6546847	Pro quo la policisti es hike?		
+146442	1014567	Mea suba vesti esas trempita.		
+146442	1014571	Mea bracho esas trempita.		
+148252	2764557	Me volas koitar kun il.		
+148252	2764571	Me volas facar l'amoro kun lu.		
+149108	1425268	Vu esas vere tre laborema.		
+149108	1425274	Vu esas vere forta laborero.		
+153267	1016490	La libro skribesas da mea spozulo.		
+153267	1016495	La libro esas skribata da mea spozulo.		
+154283	1498827	Subite, ilu paroleskis.		
+154283	1498839	Subite, elu paroleskis.		
+156648	1451664	Kelly direktas la novajo-fako.		
+156648	1451666	Kelly direktas la novajo-seciono.		
+157277	2779292	Homi formikumis sur la strado.		
+157277	2779297	Multa homi esis en la strado.		
+157362	984471	En Wals ni havas proverbo.		
+157362	984473	En Wals esas proverbo.		
+158518	1790058	Pekunio importas tale.		
+158518	1790059	Pekunio importas en ita maniero.		
+159177	2346499	Ol es libera lando.		
+159177	2346500	Olu esas lando libera.		
+159177	2346501	Olu esas libera lando.		
+159395	973700	Nova ponto konstruktesas super la rivero.		
+159395	973701	On konstruktas nova ponto super la rivero.		
+162323	6671301	Tom esas tua amiko.		
+162323	6671302	Tom esas vua amiko.		
+162323	6671304	Tom esas via amiko.		
+166309	6556368	Ka irgu altra iros?		
+166309	6556369	Ka irgu altra iras?		
+172750	6201454	Me vidas vua kavalo.		
+172750	6201455	Me vidas tua kavalo.		
+173036	2735259	Il es tante geyala.		
+173036	2735262	Il es tante gaya.		
+185723	6670152	Ube esas vua kamiono?		
+185723	6670154	Ube esas tua kamiono?		
+185723	6670155	Ube esas via kamiono?		
+189826	1437549	Quon vu selektis?		
+189826	1437550	Quon vi selektis?		
+197375	1308478	Esas multa sovaja bestii en ita regiono.	843	
+197375	1308484	Esas multa sovaja bestii cirkume.	843	
+202751	1097795	Me es tre kontenta pri mea nov automobilo.	843	
+202751	1097797	Mea nov automobilo tre plezas me.	843	
+205150	1405281	Ka tu obtenis respondo?		
+205150	1405283	Ka vu obtenis respondo?		
+205150	1405284	Ka vi obtenis respondo?		
+205150	1405286	Ka vu recevis respondo?		
+205150	1405288	Ka vi recevis respondo?		
+205150	1405289	Ka tu recevis respondo?		
+219221	894138	Sep esas fortunoza nombro.		
+219221	894140	On dicas ke sep esas fortunoza nombro.		
+250725	1451751	Qua linguon parolos la exterterani?		
+250725	1451753	Qua idiomon parolos la alienijeni?		
+276003	2511684	Me vidis nula tigri.		
+276003	2511685	Me ne vidis irga tigri.		
+281164	6555081	Ni havas multa kozi facenda hodie.		
+281164	6555084	Ni havas multo facenda hodie.		
+290611	4442903	Yen Carl.		
+290611	4442904	Ta esas Carl.		
+308595	4409868	El amoras il e me.		
+308595	4445346	El amoras el e me.		
+308997	4423555	La korpin di la repteri kovras squami.		
+308997	4435503	La korpi di la repteri kovresas da squami.		
+309080	4426268	Me sentas me leda.		
+309080	4426269	Me sentas me desbela.		
+314742	1310469	Mea domo es konceptita kontre tertremi.	843	
+314742	1310473	La koncepto di mea domo inkluzas la posebleso de sismo.	843	
+338925	6201457	Mea patri ne esis boni.		
+338925	6201459	Mea patri ne esis bona homi.		
+355733	6604103	Esas desfacila facar co.		
+355733	6604104	Co esas desfacile facebla.		
+355733	6619789	Desfacilesas facar co.		
+361387	6696875	Tu flatuis.		
+361387	6696877	Tu gasifis.		
+372021	4438736	Sempre esas maxim tenebroza balde ante la jornesko.		
+372021	4438737	Sempre maxim tenebrozesas balde ante la jornesko.		
+380883	896103	Ta qua trovas amiko trovas trezoro.		
+380883	997945	Amiko fidela esas la trezoro maxim bela.		
+393668	1291883	Por mortigar muso, onu ne uzas pafilo.	843	
+393668	1291891	Onu ne pafas pasero per kanono.	843	
+397992	995197	Il deklaris sua amoro al yunino.		
+397992	995200	Il deklaris su al yunino.		
+399418	1451766	To ne esas exakte quon me havis en la mento.		
+399418	1451768	To ne esas exakte quon me pensabis.		
+402325	989175	Kenji ludas teniso.		
+402325	1007666	Kenji tenisas.		
+417568	1137587	Semblas ke tu prizas voyajar tra la mondo.	843	
+417568	1137590	Semblas ke plezas a tu voyajar tra la mondo	843	
+420418	1311355	Me vere prizis ta filmo!		
+420418	1311357	Ta filmo vere plezis a me!		
+422038	1414900	Tu vere nauzeigas.		
+422038	1414902	Tu reale nauzeigas.		
+430596	2346512	Esas multe plu sekura timesar kam amesar.		
+430596	2346514	Esas multe plu sekura esar timata kam amata.		
+433536	2582734	Me volis amorar Tom.		
+433536	2582737	Me volis amar Tom.		
+446208	2511670	Me ne promisis irgo.		
+446208	2511671	Me promisis nulo.		
+449631	6705860	Me nulafoye questionis vu pri irgo.		
+449631	6705862	Me nulafoye questionis tu pri irgo.		
+449631	6705863	Me nulafoye questionis vi pri irgo.		
+449631	6705864	Me nulafoye demandis irgo a vu.		
+484454	2762501	La normaleso es tediva.		
+484454	2762503	La normaleso es enoyigiva.		
+536204	6545918	Ni forjetis oli.		
+536204	6545920	Ni forjetis li.		
+544801	3432256	Vivez mulieri Italiana!		
+544801	3432259	Vivez homini Italiana!		
+608275	973030	Ultre, komencis pluvar.		
+608275	973031	Ultre, pluveskas.		
+691362	6934912	La princini ne kakas.		
+691362	6934913	La princini ne fekifas.		
+770929	7950110	Ka vu esas injenioro?		
+770929	7950112	Ka vu es injenioro?		
+770929	7950119	Ka tu esas injenioro?		
+770929	7950120	Ka tu es injenioro?		
+789467	7946888	Ka tu volas oranjo?		
+789467	7946904	Ka vi volas oranjo?		
+789467	7946905	Ka vu volas oranjo?		
+814463	7453481	Ube esas tua onkli?		
+814463	7453482	Ube esas vua onkli?		
+833559	7840230	Me havas du patri.		
+833559	7840231	Me havas du patruli.		
+833560	7840226	Me havas du matri.		
+833560	7840232	Me havas du patrini.		
+837087	7899556	Ka tu kompris la automobilo?		
+837087	7899557	Ka tu kompris automobilo?		
+905292	1472733	Segun esos lo granda dil rospo, lo granda dil stono.		
+905292	1472734	Se la rospo esas granda, granda esos la stono.		
+906309	1649043	Manjez merdo!		
+906309	1649044	Manjez feko!		
+931331	1405242	Me multe gratitudus vu se vu povus helpar me.		
+931331	1405245	Me multe gratitudus vi se vi povus helpar me.		
